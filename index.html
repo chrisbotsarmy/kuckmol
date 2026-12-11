@@ -11,103 +11,18 @@
 <meta property="og:image" content="og-image.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#14213d">
-<style>
-  :root{
-    --ink:#14213d; --rouge:#ef3340; --bleu:#00a3e0; --fond:#f6f4ef; --carte:#ffffff;
-    --gris:#5b6475; --bord:#e3e0d8; --rayon:18px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Segoe UI",-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--fond);color:var(--ink);font-size:17px;line-height:1.55}
-  a{color:inherit}
-  .wrap{max-width:980px;margin:0 auto;padding:0 18px}
-  .drapeau{height:8px;background:linear-gradient(to right,var(--rouge) 0 33.3%,#fff 33.3% 66.6%,var(--bleu) 66.6%)}
-
-  /* En-tête */
-  header{padding:28px 0 8px}
-  .marque{display:flex;align-items:center;gap:14px;text-decoration:none}
-  .marque img{width:58px;height:58px}
-  .marque b{font-size:34px;letter-spacing:-.5px;line-height:1}
-  .marque small{display:block;font-size:14px;color:var(--gris);font-weight:600;margin-top:4px}
-
-  /* Accroche */
-  .hero{padding:26px 0 10px}
-  .hero h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:0 0 12px;letter-spacing:-1px}
-  .hero h1 span{color:var(--rouge)}
-  .hero p{font-size:19px;max-width:640px;margin:0 0 22px;color:#2b3550}
-  .actions{display:flex;flex-wrap:wrap;gap:12px}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:#fff;color:var(--ink)}
-  .btn.plein{background:var(--ink);color:#fff}
-  .btn:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
-
-  /* Lien magique */
-  .lien{background:var(--carte);border:2px solid var(--ink);border-radius:var(--rayon);padding:18px;margin:30px 0 6px}
-  .lien h2{margin:0 0 4px;font-size:20px}
-  .lien p{margin:0 0 12px;color:var(--gris);font-size:15px}
-  .copie{display:flex;gap:8px;flex-wrap:wrap}
-  .copie input{flex:1 1 260px;min-width:0;font:600 15px ui-monospace,Consolas,monospace;padding:13px 12px;border:1px solid var(--bord);border-radius:12px;background:#faf9f6;color:var(--ink)}
-  .copie .btn{padding:12px 18px}
-
-  /* Lecteur */
-  #lecteur{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;border-radius:0 0 var(--rayon) var(--rayon);margin:0 -18px;padding:0;display:none}
-  #lecteur.actif{display:block}
-  #lecteur .ecran{position:relative;background:#000;aspect-ratio:16/9;max-height:56vh;margin:0 auto}
-  #lecteur video{width:100%;height:100%;display:block;background:#000}
-  #lecteur .radio{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#14213d,#0b5e86);font-weight:700;font-size:20px;text-align:center;padding:20px}
-  #lecteur.son .radio{display:flex}
-  #lecteur .barre{display:flex;align-items:center;gap:12px;padding:10px 16px}
-  #lecteur .barre b{flex:1}
-  #lecteur .barre button{background:#fff;color:var(--ink);border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
-  #erreur{display:none;background:#fff4d6;color:#5a4300;padding:10px 16px;font-size:15px}
-  #erreur.vis{display:block}
-
-  /* Chaînes */
-  h2.titre{font-size:28px;margin:46px 0 6px;letter-spacing:-.5px}
-  .sous{color:var(--gris);margin:0 0 18px}
-  .groupe h3{font-size:19px;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
-  .groupe h3 .pastille{font-size:13px;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px}
-  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
-  .chaine{display:flex;align-items:center;gap:12px;background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:12px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:72px;width:100%}
-  .chaine:hover{border-color:var(--ink)}
-  .chaine.joue{border:2px solid var(--rouge)}
-  .chaine .vignette{width:46px;height:46px;flex:0 0 46px;border-radius:12px;background:#eef0f4;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:20px}
-  .chaine .vignette img{max-width:100%;max-height:100%;object-fit:contain}
-  .chaine .nom{font-weight:700;font-size:16px;line-height:1.25}
-  .chaine .langue{display:inline-block;margin-top:3px;font-size:12px;font-weight:700;color:var(--gris);letter-spacing:.3px}
-  .chaine[disabled]{cursor:default;opacity:.75}
-  .chargement{color:var(--gris)}
-
-  /* Mode d'emploi */
-  .onglets{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
-  .onglets button{font:700 16px inherit;font-family:inherit;padding:11px 16px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
-  .onglets button[aria-selected="true"]{background:var(--ink);color:#fff}
-  .panneau{background:var(--carte);border:1px solid var(--bord);border-radius:var(--rayon);padding:20px}
-  .panneau[hidden]{display:none}
-  ol.etapes{list-style:none;counter-reset:e;margin:0;padding:0}
-  ol.etapes li{counter-increment:e;position:relative;padding:0 0 16px 50px;min-height:38px}
-  ol.etapes li::before{content:counter(e);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--rouge);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
-  ol.etapes li b.t{display:block}
-  .magasin{display:inline-block;margin-top:6px;padding:9px 14px;border-radius:10px;background:var(--bleu);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
-  .astuce{font-size:15px;color:var(--gris);margin:4px 0 0}
-
-  /* FAQ */
-  details{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:14px 16px;margin:10px 0}
-  summary{font-weight:700;cursor:pointer}
-  details p{margin:10px 0 0}
-
-  footer{margin:56px 0 0;padding:24px 0 40px;border-top:1px solid var(--bord);font-size:14px;color:var(--gris)}
-  footer p{margin:6px 0}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="drapeau"></div>
 <div class="wrap">
 
-<header>
+<header class="nav">
   <a class="marque" href="./">
     <img src="logo.svg" alt="" width="58" height="58">
     <span><b>Kuck mol!</b><small>Tele a Radio op Lëtzebuergesch</small></span>
   </a>
+  <a class="lien-res" href="ressources.html">📚 Ressources</a>
 </header>
 
 <section class="hero">
@@ -116,6 +31,7 @@
   <div class="actions">
     <a class="btn plein" href="#chaines">▶ Regarder maintenant</a>
     <a class="btn" href="#mode-emploi">📱 Sur mon téléphone</a>
+    <a class="btn" href="ressources.html">📚 Apprendre le luxembourgeois</a>
   </div>
 </section>
 
@@ -183,6 +99,11 @@
     </ol>
     <p class="astuce">Sur Mac, n'utilisez pas l'app Musique ni iTunes : ça ne marche pas avec cette playlist.</p>
   </div>
+</section>
+
+<section class="encart-res">
+  <div><h2>📚 Toutes les ressources pour apprendre</h2><p>Cours officiels et gratuits, dictionnaires, podcasts, YouTube, TikTok, applis...</p></div>
+  <a class="btn" href="ressources.html">Voir les ressources</a>
 </section>
 
 <section id="questions">

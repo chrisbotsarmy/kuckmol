@@ -30,4 +30,16 @@ https://adresse-du-flux
 
 - `index.html` : la page du site
 - `tele-letzebuerg.m3u` : la playlist (le seul fichier à modifier)
+- `ressources.html` et `ressources.json` : la page des ressources et sa liste
+- `style.css` : la mise en forme commune
 - `logo.svg`, `favicon.svg`, `og-image.png` : logo, icône d'onglet, image de partage
+
+## Mettre à jour la page Ressources
+
+La page `ressources.html` lit le fichier `ressources.json`. Chaque ressource s'écrit ainsi :
+
+```
+{"nom": "Nom affiché", "url": "https://adresse", "texte": "Une phrase d'explication.", "prix": "Gratuit"},
+```
+
+Attention : une virgule après chaque ressource, sauf la dernière d'une rubrique. Le plus simple : demander à Claude de faire la modification.

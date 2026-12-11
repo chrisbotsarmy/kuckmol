@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apprendre le luxembourgeois : toutes les ressources gratuites et officielles - Kuck mol!</title>
+<meta name="description" content="Cours officiels et gratuits (LLO.lu, INLL), Sproochentest, congé linguistique, dictionnaire LOD, podcasts, chaînes YouTube, comptes TikTok et Instagram, applis : tout pour apprendre le luxembourgeois.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Apprendre le luxembourgeois : toutes les ressources - Kuck mol!">
+<meta property="og:description" content="Cours officiels, dictionnaires, podcasts, YouTube, TikTok, applis : la liste complète pour apprendre le luxembourgeois.">
+<meta property="og:image" content="og-image.png">
+<meta name="theme-color" content="#14213d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="drapeau"></div>
+<div class="wrap">
+
+<header class="nav">
+  <a class="marque" href="./">
+    <img src="logo.svg" alt="" width="58" height="58">
+    <span><b>Kuck mol!</b><small>Tele a Radio op Lëtzebuergesch</small></span>
+  </a>
+  <a class="lien-res" href="./">📺 Télé et radio</a>
+</header>
+
+<section class="hero">
+  <h1>Apprendre le luxembourgeois : <span>toutes les ressources</span>.</h1>
+  <p>Cours officiels et gratuits, dictionnaires, podcasts, vidéos, comptes à suivre et applis. Choisissez une rubrique :</p>
+  <nav class="filtres" id="filtres"></nav>
+</section>
+
+<div id="rubriques"><p class="chargement">Chargement des ressources...</p></div>
+
+<section class="encart-res">
+  <div><h2>📺 Et pour pratiquer l'oreille ?</h2><p>RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, le 100,7... en direct et gratuitement.</p></div>
+  <a class="btn" href="./">Regarder la télé</a>
+</section>
+
+<footer>
+  <p><b>Kuck mol!</b> - un projet bénévole pour celles et ceux qui apprennent le luxembourgeois.</p>
+  <p>Liste indépendante, sans lien avec les organismes et créateurs cités. Une ressource a disparu ou en manque une ? La liste est mise à jour régulièrement.</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  function slug(t){ return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  fetch('ressources.json', { cache: 'no-cache' })
+    .then(function(r){ return r.json(); })
+    .then(function(rubriques){
+      var zone = document.getElementById('rubriques'), filtres = document.getElementById('filtres');
+      zone.innerHTML = '';
+      rubriques.forEach(function(r){
+        var id = slug(r.titre);
+        var a = el('a', null, r.icone + ' ' + r.titre); a.href = '#' + id; filtres.appendChild(a);
+        var s = el('section', 'rubrique'); s.id = id;
+        s.appendChild(el('h2', null, r.icone + ' ' + r.titre));
+        if (r.intro) s.appendChild(el('p', 'intro', r.intro));
+        var g = el('div', 'cartes');
+        r.liens.forEach(function(l){
+          var c = el('a', 'carte'); c.href = l.url; c.target = '_blank'; c.rel = 'noopener';
+          var h = el('span', 'haut');
+          h.appendChild(el('b', null, l.nom));
+          if (l.prix) h.appendChild(el('span', 'prix' + (/gratuit/i.test(l.prix) ? ' gratuit' : ''), l.prix));
+          c.appendChild(h);
+          c.appendChild(el('span', 'txt', l.texte));
+          try { c.appendChild(el('span', 'url', new URL(l.url).hostname.replace(/^www\./, '') + ' ↗')); } catch(e) {}
+          g.appendChild(c);
+        });
+        s.appendChild(g); zone.appendChild(s);
+      });
+      if (location.hash) { var t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+    })
+    .catch(function(){ document.getElementById('rubriques').innerHTML = '<p class="chargement">Impossible de charger la liste pour le moment.</p>'; });
+})();
+</script>
+</body>
+</html>

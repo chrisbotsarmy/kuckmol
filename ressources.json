@@ -1,0 +1,115 @@
+[
+  {
+    "titre": "Officiel et gratuit",
+    "icone": "🏛️",
+    "intro": "Les sources de l'État et de l'Institut national des langues (INLL).",
+    "liens": [
+      {"nom": "LLO.lu - Léier Lëtzebuergesch Online", "url": "https://llo.lu/fr", "texte": "Le cours en ligne officiel et gratuit de l'INLL, par niveaux, avec vidéos et exercices. Aussi en appli sur iPhone et Android.", "prix": "Gratuit"},
+      {"nom": "INLL - Cours de luxembourgeois", "url": "https://www.inll.lu/fr/", "texte": "L'Institut national des langues : cours à Luxembourg, Belval et Mersch, tous niveaux.", "prix": "Payant"},
+      {"nom": "Sproochentest (INLL)", "url": "https://www.inll.lu/en/sproochentest-en/", "texte": "Le test oral exigé pour la nationalité : déroulé, règles et exemples d'épreuves.", "prix": "Officiel"},
+      {"nom": "Remboursement des cours et du test", "url": "https://lifelong-learning.lu/particuliers/aides-formation-particulier/aide-a-l-acquisition-de-la-nationalite-luxembourgeoise/en", "texte": "En vue de la nationalité, l'État rembourse le Sproochentest et une partie des cours de luxembourgeois.", "prix": "Aide"},
+      {"nom": "Congé linguistique", "url": "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/formation-professionnelle/conge-linguistique.html", "texte": "Pour les salariés et indépendants : jusqu'à 200 heures de congé payé sur la carrière pour apprendre le luxembourgeois.", "prix": "Aide"},
+      {"nom": "Biergerpakt - échanges de langue", "url": "https://biergerpakt.zesummeliewen.lu/en/calendrier/", "texte": "Agenda des rencontres et tables de conversation gratuites dans tout le pays.", "prix": "Gratuit"},
+      {"nom": "Café des langues (Ville de Luxembourg)", "url": "https://www.vdl.lu/en/whats-on/cafe-des-langues", "texte": "Pour pratiquer à l'oral avec d'autres, dans une ambiance détendue.", "prix": "Gratuit"},
+      {"nom": "Trouver un cours près de chez vous", "url": "https://www.lifelong-learning.lu/", "texte": "Le moteur de recherche officiel des formations : cours des communes, associations et écoles.", "prix": "Officiel"}
+    ]
+  },
+  {
+    "titre": "Dictionnaires et outils",
+    "icone": "📖",
+    "intro": "Pour chercher un mot, l'entendre et écrire sans faute.",
+    "liens": [
+      {"nom": "LOD.lu", "url": "https://lod.lu/", "texte": "Le dictionnaire officiel, avec la prononciation audio et les traductions en français, allemand, anglais et portugais. Aussi en appli.", "prix": "Gratuit"},
+      {"nom": "Spellchecker.lu", "url": "https://spellchecker.lu/", "texte": "Le correcteur d'orthographe : collez votre texte, il souligne les fautes.", "prix": "Gratuit"},
+      {"nom": "Ortho-Trainer", "url": "https://ortho.lod.lu/", "texte": "Des exercices officiels pour apprendre l'orthographe luxembourgeoise.", "prix": "Gratuit"},
+      {"nom": "Sproochmaschinn.lu", "url": "https://sproochmaschinn.lu/", "texte": "Écrivez une phrase, la machine la lit à voix haute (et l'inverse).", "prix": "Gratuit"},
+      {"nom": "LuxASR (Université du Luxembourg)", "url": "https://luxasr.uni.lu/", "texte": "Transforme un enregistrement en luxembourgeois en texte écrit.", "prix": "Gratuit"},
+      {"nom": "Grammaire.lu", "url": "https://www.grammaire.lu/", "texte": "Toute la grammaire expliquée simplement.", "prix": "Gratuit"},
+      {"nom": "Exercice.lu", "url": "https://exercice.lu/", "texte": "Des centaines d'exercices par niveau, dont des exercices type Sproochentest.", "prix": "Gratuit"},
+      {"nom": "Forvo", "url": "https://forvo.com/languages/lb/", "texte": "Des mots prononcés par des personnes dont c'est la langue maternelle.", "prix": "Gratuit"}
+    ]
+  },
+  {
+    "titre": "Podcasts",
+    "icone": "🎧",
+    "intro": "À écouter dans le bus, en marchant ou en cuisinant.",
+    "liens": [
+      {"nom": "Poterkëscht (INLL)", "url": "https://www.inll.lu/en/poterkescht-the-podcast-in-luxembourgish-from-inll/", "texte": "Le podcast de l'INLL fait pour les apprenants : des conversations claires, par thèmes.", "prix": "Gratuit"},
+      {"nom": "Luxembourgish with Anne", "url": "https://podcasts.apple.com/podcast/id1713509185", "texte": "Vocabulaire, phrases du quotidien et conseils pour le Sproochentest, expliqués en anglais.", "prix": "Gratuit"},
+      {"nom": "News in Slow Luxembourgish", "url": "https://newsinslowluxembourgish.com/", "texte": "L'actualité racontée lentement, en luxembourgeois.", "prix": "Gratuit"},
+      {"nom": "Easy Luxembourgish", "url": "https://podcasts.apple.com/us/podcast/easy-luxembourgish/id1312849574", "texte": "Des leçons courtes, pas à pas.", "prix": "Gratuit"},
+      {"nom": "Sproochmates (RTL)", "url": "https://play.rtl.lu/shows/lb/sproochmates/episodes", "texte": "Les curiosités de la langue luxembourgeoise, en luxembourgeois.", "prix": "Gratuit"},
+      {"nom": "Gëlle Fro", "url": "https://open.spotify.com/show/3XUBS4Glcq93gKoCdXlMT8", "texte": "De longues interviews en luxembourgeois, pour les niveaux plus avancés.", "prix": "Gratuit"},
+      {"nom": "Tous les podcasts RTL", "url": "https://play.rtl.lu/", "texte": "Interviews, débats, culture : des heures de luxembourgeois parlé.", "prix": "Gratuit"}
+    ]
+  },
+  {
+    "titre": "Télé et vidéo",
+    "icone": "📺",
+    "intro": "En plus des chaînes en direct de Kuck mol!",
+    "liens": [
+      {"nom": "RTL Play", "url": "https://play.rtl.lu/", "texte": "Toutes les émissions de RTL en replay, gratuitement.", "prix": "Gratuit"},
+      {"nom": "De Journal (RTL)", "url": "https://play.rtl.lu/shows/lb/journal/episodes", "texte": "Le journal télévisé en luxembourgeois : les images aident à comprendre.", "prix": "Gratuit"},
+      {"nom": "Et wor emol zu Lëtzebuerg", "url": "https://play.rtl.lu/shows/lb/et-wor-emol-zu-letzebuerg/episodes", "texte": "Des documentaires sur l'histoire du pays.", "prix": "Gratuit"},
+      {"nom": "Capitani (Netflix)", "url": "https://www.netflix.com/title/81277858", "texte": "Une série policière luxembourgeoise, en luxembourgeois avec sous-titres.", "prix": "Abonnement"}
+    ]
+  },
+  {
+    "titre": "YouTube",
+    "icone": "▶️",
+    "intro": "Des leçons gratuites en vidéo.",
+    "liens": [
+      {"nom": "Luxembourgish with Anne", "url": "https://www.youtube.com/channel/UCh7_kWqrLaZea-IJH46KJEA", "texte": "La plus grosse chaîne pour apprendre le luxembourgeois : leçons et tests de niveau (en anglais).", "prix": "Gratuit"},
+      {"nom": "LuxDico", "url": "https://www.youtube.com/@luxdico/videos", "texte": "Les leçons de Jérôme Lulling, liées à Exercice.lu et Grammaire.lu.", "prix": "Gratuit"},
+      {"nom": "Learn Luxembourgish", "url": "https://www.youtube.com/@Learnluxembourgish123", "texte": "Des phrases utiles traduites et prononcées.", "prix": "Gratuit"},
+      {"nom": "ScienceLu", "url": "https://www.youtube.com/@ScienceLu", "texte": "Des vidéos de science en luxembourgeois, pour apprendre en s'amusant.", "prix": "Gratuit"}
+    ]
+  },
+  {
+    "titre": "TikTok et Instagram",
+    "icone": "📱",
+    "intro": "Un peu de luxembourgeois tous les jours, en scrollant.",
+    "liens": [
+      {"nom": "RTL Lëtzebuerg", "url": "https://www.tiktok.com/@rtl.letzebuerg", "texte": "TikTok : l'actualité en courtes vidéos, en luxembourgeois.", "prix": "TikTok"},
+      {"nom": "Luxembourgish with Anne", "url": "https://www.tiktok.com/@luxembourgishwithanne", "texte": "TikTok : mini-leçons pour débutants. Aussi sur Instagram : luxembourgishwithanne.", "prix": "TikTok"},
+      {"nom": "Science.lu", "url": "https://www.tiktok.com/@science.lu", "texte": "TikTok : la science expliquée en luxembourgeois.", "prix": "TikTok"},
+      {"nom": "Luxembourg Does It Best", "url": "https://www.tiktok.com/@luxembourgdoesitbest", "texte": "TikTok et Instagram : les bonnes adresses et les lieux du pays.", "prix": "TikTok"},
+      {"nom": "Gëlle Fro", "url": "https://www.tiktok.com/@gellefro", "texte": "TikTok : les meilleurs extraits du podcast.", "prix": "TikTok"},
+      {"nom": "learn_luxembourgish", "url": "https://www.instagram.com/learn_luxembourgish/", "texte": "Instagram : du vocabulaire illustré.", "prix": "Instagram"},
+      {"nom": "Lëtzebuergesch Léieren", "url": "https://www.instagram.com/letzebuergeschleieren/", "texte": "Instagram : un mot ou une expression par publication.", "prix": "Instagram"},
+      {"nom": "Fluent Luxembourgish", "url": "https://www.instagram.com/fluentluxembourgish/", "texte": "Instagram : vocabulaire du quotidien.", "prix": "Instagram"},
+      {"nom": "Meischmeme", "url": "https://www.instagram.com/meischmeme/", "texte": "Instagram : des mèmes en luxembourgeois, pour rire en apprenant.", "prix": "Instagram"}
+    ]
+  },
+  {
+    "titre": "Applis",
+    "icone": "📲",
+    "intro": "Pour réviser quelques minutes par jour.",
+    "liens": [
+      {"nom": "LLO", "url": "https://apps.apple.com/lu/app/llo/id1628802290", "texte": "L'appli du cours officiel LLO.lu (aussi sur Android).", "prix": "Gratuit"},
+      {"nom": "LOD.lu", "url": "https://apps.apple.com/lu/app/lod-lu/id6443731615", "texte": "Le dictionnaire officiel dans votre poche.", "prix": "Gratuit"},
+      {"nom": "Aurelux", "url": "https://aurelux.lu/en", "texte": "Leçons, jeux et exercices créés par un enseignant certifié, avec préparation aux tests.", "prix": "Gratuit + options"},
+      {"nom": "Wuertschatz", "url": "https://apps.apple.com/app/id1472781707", "texte": "Plus de 3 000 mots avec audio, par les créateurs d'Aurelux.", "prix": "Gratuit + options"},
+      {"nom": "Wuertle", "url": "https://wuertle.netlify.app/", "texte": "Le Wordle en luxembourgeois : un mot à deviner par jour.", "prix": "Gratuit"},
+      {"nom": "Anki - paquets en luxembourgeois", "url": "https://ankiweb.net/shared/decks?search=luxembourgish", "texte": "Des cartes de vocabulaire partagées par d'autres apprenants.", "prix": "Gratuit"}
+    ]
+  },
+  {
+    "titre": "Musique en luxembourgeois",
+    "icone": "🎵",
+    "intro": "Les paroles restent en tête : idéal pour le vocabulaire.",
+    "liens": [
+      {"nom": "Schëppe Siwen", "url": "https://open.spotify.com/artist/2A4r8lNz86d1etIRPCdBdw", "texte": "Rock et folk en luxembourgeois.", "prix": "Spotify"},
+      {"nom": "Serge Tonnar & Legotrip", "url": "https://open.spotify.com/artist/18juEfEJEA5qCSvot73lmj", "texte": "Chanson folk en luxembourgeois.", "prix": "Spotify"},
+      {"nom": "Turnup Tun", "url": "https://open.spotify.com/artist/6jaPkL4pNfa4aEDCIEYNP0", "texte": "Rap en luxembourgeois.", "prix": "Spotify"}
+    ]
+  },
+  {
+    "titre": "Communauté",
+    "icone": "👥",
+    "intro": "Pour poser ses questions et trouver d'autres apprenants.",
+    "liens": [
+      {"nom": "r/learnluxembourgish", "url": "https://www.reddit.com/r/learnluxembourgish/", "texte": "Le forum Reddit des apprenants, avec une FAQ très complète (en anglais).", "prix": "Gratuit"}
+    ]
+  }
+]
