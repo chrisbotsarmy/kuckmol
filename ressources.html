@@ -59,8 +59,9 @@
         s.appendChild(el('h2', null, r.icone + ' ' + r.titre));
         if (r.intro) s.appendChild(el('p', 'intro', r.intro));
         var g = el('div', 'cartes');
-        r.liens.forEach(function(l){
-          var c = el('a', 'carte'); c.href = l.url; c.target = '_blank'; c.rel = 'noopener';
+        r.liens.slice().sort(function(a, b){ return (b.vedette ? 1 : 0) - (a.vedette ? 1 : 0); }).forEach(function(l){
+          var c = el('a', 'carte' + (l.vedette ? ' vedette' : ''));
+          if (l.vedette) c.appendChild(el('span', 'coeur', '⭐ Coup de cœur')); c.href = l.url; c.target = '_blank'; c.rel = 'noopener';
           var h = el('span', 'haut');
           h.appendChild(el('b', null, l.nom));
           if (l.prix) h.appendChild(el('span', 'prix' + (/gratuit/i.test(l.prix) ? ' gratuit' : ''), l.prix));

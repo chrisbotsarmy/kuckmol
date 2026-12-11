@@ -107,3 +107,6 @@ footer p{margin:6px 0}
 .encart-res h2{margin:0 0 4px;font-size:22px}
 .encart-res p{margin:0;color:#c9d1e3}
 .encart-res .btn{background:#fff;color:var(--ink);border-color:#fff}
+.carte.vedette{grid-column:1/-1;border:2px solid var(--rouge);background:linear-gradient(135deg,#fff 60%,#fff1f2)}
+.carte.vedette b{font-size:20px}
+.carte .coeur{align-self:flex-start;font-size:13px;font-weight:800;color:#fff;background:var(--rouge);border-radius:999px;padding:3px 10px}
