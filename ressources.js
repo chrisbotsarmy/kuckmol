@@ -48,7 +48,7 @@
       s.appendChild(ul); liste.appendChild(s);
     });
     if (!total) liste.appendChild(txt('p', 'vide', KM.t('results_none')));
-    $('compte').textContent = total + ' ' + KM.t('results_count');
+    $('compte').textContent = total + ' ' + KM.t(total === 1 ? 'results_one' : 'results_count');
     var fav = null;
     data.rubriques.forEach(function(r){ r.liens.forEach(function(l){ if (l.vedette) fav = l; }); });
     if (fav) $('fav-desc').textContent = KM.pick(fav.desc);

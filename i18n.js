@@ -101,6 +101,7 @@ KM.T = {
   filter_all:    { fr: 'Toutes', en: 'Any', de: 'Alle', lb: 'All' },
   results_none:  { fr: 'Aucune ressource ne correspond. Effacez la recherche ou retirez un filtre.', en: 'No resource matches. Clear the search or remove a filter.', de: 'Keine Ressource passt. Suche löschen oder einen Filter entfernen.', lb: 'Keng Ressource passt. Läsch d\'Sich oder huel e Filter ewech.' },
   results_count: { fr: 'ressources', en: 'resources', de: 'Ressourcen', lb: 'Ressourcen' },
+  results_one: { fr: 'ressource', en: 'resource', de: 'Ressource', lb: 'Ressource' },
   index_label:   { fr: 'Rubriques', en: 'Sections', de: 'Rubriken', lb: 'Rubriken' },
   p_free:      { fr: 'Gratuit', en: 'Free', de: 'Kostenlos', lb: 'Gratis' },
   p_paid:      { fr: 'Payant', en: 'Paid', de: 'Kostenpflichtig', lb: 'Bezuelt' },
