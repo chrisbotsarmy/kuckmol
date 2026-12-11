@@ -1,0 +1,71 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RTLTeleLetzebuerg.lu@SD" tvg-logo="https://i.imgur.com/fkW5Gbl.png" group-title="Tele op Lëtzebuergesch",[LB] RTL Tele Lëtzebuerg
+https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8
+#EXTINF:-1 tvg-id="RTLZwee.lu@SD" tvg-logo="https://i.imgur.com/7SmCtyy.png" group-title="Tele op Lëtzebuergesch",[LB] RTL Zwee
+https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="Tele op Lëtzebuergesch",[LB] RTL Gold (Luxembourg)
+https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
+#EXTINF:-1 tvg-id="eldoTV.lu@SD" tvg-logo="https://i.imgur.com/vCMQLlt.png" group-title="Tele op Lëtzebuergesch",[LB] eldo.TV
+https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
+#EXTINF:-1 tvg-id="RTLWebRadioTV.lu@SD" tvg-logo="https://i.imgur.com/qyc8LsE.png" group-title="Tele op Lëtzebuergesch",[LB] RTL Web Radio TV
+https://rtlradio-streaming.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8
+#EXTINF:-1 tvg-id="DudelangeTV.lu@SD" tvg-logo="https://i.imgur.com/2dLYZsc.png" group-title="Tele op Lëtzebuergesch",[LB] Dudelange TV
+https://streamer20.multimedia.blue/Eltrona/DudelangeTV/playlist.m3u8
+#EXTINF:-1 tvg-id="MierschTV.lu@SD" tvg-logo="https://i.imgur.com/Vdc1GYP.jpg" group-title="Tele op Lëtzebuergesch",[LB] MierschTV
+https://streamer20.multimedia.blue/Post/MerschTV_IPTV/playlist.m3u8
+#EXTINF:-1 tvg-id="apartTV.lu@SD" tvg-logo="https://i.imgur.com/IBcMIcZ.png" group-title="Tele op Lëtzebuergesch",[LB] apart TV
+https://2-fss-2.streamhoster.com/pl_124/206820-4338160-1/playlist.m3u8
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] RTL Radio Lëtzebuerg
+https://stream.rtl.lu/data/live/radio/rtl/playlist.m3u8
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Radio 100komma7
+https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Eldoradio
+https://stream.eldo.lu/data/live/radio/eldo/playlist.m3u8
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] RTL Gold Radio
+https://stream.rtl.lu/data/live/radio/rtlgold/playlist.m3u8
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Radio Gutt Laun
+https://streams.radio.co/sa631ff66a/listen
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Radio Diddeleng
+https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
+#EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Free Radio Luxembourg (FRL)
+https://listen.radioking.com/radio/66160/stream/137599
+#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-logo="https://i.imgur.com/k0DCMTL.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR] 13eme Rue
+http://92.5.166.217:3000/direct/1295685361
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Aner Chaînen zu Lëtzebuerg",[DE] Cartoon Network CEE Germany
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://94.130.48.67:8042/stream/109/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Aner Chaînen zu Lëtzebuerg",[FR/NL] Disney Channel (Belgium)
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR] LCI
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="LCI.fr@HD" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR] LCI HD
+http://151.80.18.177:86/LCI_HD/index.m3u8
+#EXTINF:-1 tvg-id="LuxeTV.lu@SD" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR/EN/ZH/RU] Luxe TV
+http://103.154.3.101:5001/live/1736.m3u8
+#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" tvg-logo="https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg#10" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Luxembourg Global Radio TV
+https://stream.globalradio.lu/lgr/index.m3u8
+#EXTINF:-1 tvg-id="NickJr.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Nick Jr. (Germany)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://94.130.48.67:8042/stream/111/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Aner Chaînen zu Lëtzebuerg",[DE/EN] Nickelodeon (Germany)
+https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
+#EXTINF:-1 tvg-id="RTLTVI.be@SD" tvg-logo="https://i.imgur.com/2CimAAN.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR] RTL-TVI [Not 24/7]
+https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
+#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="Aner Chaînen zu Lëtzebuerg",[FR] RTL9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TodayRadio.lu@SD" tvg-logo="https://i.imgur.com/O1c6wpt.png" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Today Radio
+https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] RTL Today Radio
+https://stream.rtl.lu/data/live/radio/rtltoday/playlist.m3u8
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[FR RADIO] L'essentiel Radio
+https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] Luxembourg Global Radio
+https://radio.globalradio.lu:8000/radio.mp3
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Eldoradio Chill
+http://sc.bce.lu/eldochill
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Eldoradio Alternative
+http://sc.bce.lu/eldoalt
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Radio C Luxembourg
+https://edge01.streamonkey.net/radioc-live
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Generation Dance Radio
+http://generationdance.lu/radio/8030/hd

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuck mol! - Télé et radio luxembourgeoises gratuites pour pratiquer le luxembourgeois</title>
+<meta name="description" content="Regardez RTL Tele Lëtzebuerg, eldo.TV, RTL Zwee et écoutez RTL Radio, le 100,7, Eldoradio... gratuitement, sur téléphone ou ordinateur. Idéal pour pratiquer le luxembourgeois.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Kuck mol! - Télé et radio op Lëtzebuergesch">
+<meta property="og:description" content="La télé et la radio luxembourgeoises gratuites, pour pratiquer le luxembourgeois au quotidien.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14213d">
+<style>
+  :root{
+    --ink:#14213d; --rouge:#ef3340; --bleu:#00a3e0; --fond:#f6f4ef; --carte:#ffffff;
+    --gris:#5b6475; --bord:#e3e0d8; --rayon:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--fond);color:var(--ink);font-size:17px;line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 18px}
+  .drapeau{height:8px;background:linear-gradient(to right,var(--rouge) 0 33.3%,#fff 33.3% 66.6%,var(--bleu) 66.6%)}
+
+  /* En-tête */
+  header{padding:28px 0 8px}
+  .marque{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .marque img{width:58px;height:58px}
+  .marque b{font-size:34px;letter-spacing:-.5px;line-height:1}
+  .marque small{display:block;font-size:14px;color:var(--gris);font-weight:600;margin-top:4px}
+
+  /* Accroche */
+  .hero{padding:26px 0 10px}
+  .hero h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:0 0 12px;letter-spacing:-1px}
+  .hero h1 span{color:var(--rouge)}
+  .hero p{font-size:19px;max-width:640px;margin:0 0 22px;color:#2b3550}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:#fff;color:var(--ink)}
+  .btn.plein{background:var(--ink);color:#fff}
+  .btn:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+
+  /* Lien magique */
+  .lien{background:var(--carte);border:2px solid var(--ink);border-radius:var(--rayon);padding:18px;margin:30px 0 6px}
+  .lien h2{margin:0 0 4px;font-size:20px}
+  .lien p{margin:0 0 12px;color:var(--gris);font-size:15px}
+  .copie{display:flex;gap:8px;flex-wrap:wrap}
+  .copie input{flex:1 1 260px;min-width:0;font:600 15px ui-monospace,Consolas,monospace;padding:13px 12px;border:1px solid var(--bord);border-radius:12px;background:#faf9f6;color:var(--ink)}
+  .copie .btn{padding:12px 18px}
+
+  /* Lecteur */
+  #lecteur{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;border-radius:0 0 var(--rayon) var(--rayon);margin:0 -18px;padding:0;display:none}
+  #lecteur.actif{display:block}
+  #lecteur .ecran{position:relative;background:#000;aspect-ratio:16/9;max-height:56vh;margin:0 auto}
+  #lecteur video{width:100%;height:100%;display:block;background:#000}
+  #lecteur .radio{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:linear-gradient(135deg,#14213d,#0b5e86);font-weight:700;font-size:20px;text-align:center;padding:20px}
+  #lecteur.son .radio{display:flex}
+  #lecteur .barre{display:flex;align-items:center;gap:12px;padding:10px 16px}
+  #lecteur .barre b{flex:1}
+  #lecteur .barre button{background:#fff;color:var(--ink);border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
+  #erreur{display:none;background:#fff4d6;color:#5a4300;padding:10px 16px;font-size:15px}
+  #erreur.vis{display:block}
+
+  /* Chaînes */
+  h2.titre{font-size:28px;margin:46px 0 6px;letter-spacing:-.5px}
+  .sous{color:var(--gris);margin:0 0 18px}
+  .groupe h3{font-size:19px;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+  .groupe h3 .pastille{font-size:13px;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px}
+  .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
+  .chaine{display:flex;align-items:center;gap:12px;background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:12px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:72px;width:100%}
+  .chaine:hover{border-color:var(--ink)}
+  .chaine.joue{border:2px solid var(--rouge)}
+  .chaine .vignette{width:46px;height:46px;flex:0 0 46px;border-radius:12px;background:#eef0f4;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:20px}
+  .chaine .vignette img{max-width:100%;max-height:100%;object-fit:contain}
+  .chaine .nom{font-weight:700;font-size:16px;line-height:1.25}
+  .chaine .langue{display:inline-block;margin-top:3px;font-size:12px;font-weight:700;color:var(--gris);letter-spacing:.3px}
+  .chaine[disabled]{cursor:default;opacity:.75}
+  .chargement{color:var(--gris)}
+
+  /* Mode d'emploi */
+  .onglets{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+  .onglets button{font:700 16px inherit;font-family:inherit;padding:11px 16px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+  .onglets button[aria-selected="true"]{background:var(--ink);color:#fff}
+  .panneau{background:var(--carte);border:1px solid var(--bord);border-radius:var(--rayon);padding:20px}
+  .panneau[hidden]{display:none}
+  ol.etapes{list-style:none;counter-reset:e;margin:0;padding:0}
+  ol.etapes li{counter-increment:e;position:relative;padding:0 0 16px 50px;min-height:38px}
+  ol.etapes li::before{content:counter(e);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--rouge);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  ol.etapes li b.t{display:block}
+  .magasin{display:inline-block;margin-top:6px;padding:9px 14px;border-radius:10px;background:var(--bleu);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+  .astuce{font-size:15px;color:var(--gris);margin:4px 0 0}
+
+  /* FAQ */
+  details{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:14px 16px;margin:10px 0}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin:10px 0 0}
+
+  footer{margin:56px 0 0;padding:24px 0 40px;border-top:1px solid var(--bord);font-size:14px;color:var(--gris)}
+  footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="drapeau"></div>
+<div class="wrap">
+
+<header>
+  <a class="marque" href="./">
+    <img src="logo.svg" alt="" width="58" height="58">
+    <span><b>Kuck mol!</b><small>Tele a Radio op Lëtzebuergesch</small></span>
+  </a>
+</header>
+
+<section class="hero">
+  <h1>La télé et la radio luxembourgeoises, <span>gratuites</span>, pour pratiquer le luxembourgeois.</h1>
+  <p>RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, le 100,7... Regardez directement ici, ou sur votre téléphone avec l'application gratuite VLC.</p>
+  <div class="actions">
+    <a class="btn plein" href="#chaines">▶ Regarder maintenant</a>
+    <a class="btn" href="#mode-emploi">📱 Sur mon téléphone</a>
+  </div>
+</section>
+
+<section class="lien" aria-labelledby="t-lien">
+  <h2 id="t-lien">Le lien de la playlist</h2>
+  <p>Collez ce lien une fois dans VLC : la liste des chaînes se met à jour toute seule.</p>
+  <div class="copie">
+    <input id="url-playlist" type="text" readonly aria-label="Lien de la playlist">
+    <button class="btn plein" id="bouton-copier" type="button">Copier</button>
+    <a class="btn" href="tele-letzebuerg.m3u" download>Télécharger le fichier</a>
+  </div>
+</section>
+
+<div id="lecteur" aria-live="polite">
+  <div class="ecran">
+    <video id="video" controls playsinline></video>
+    <div class="radio"><span style="font-size:44px">📻</span><span id="nom-radio"></span></div>
+  </div>
+  <div id="erreur">Cette chaîne ne démarre pas dans le navigateur. Essayez-la dans VLC avec le lien de la playlist, ou passez à une autre chaîne.</div>
+  <div class="barre"><b id="en-cours"></b><button type="button" id="fermer">Fermer</button></div>
+</div>
+
+<section id="chaines">
+  <h2 class="titre">Les chaînes</h2>
+  <p class="sous">Touchez une chaîne pour la lancer. Si elle ne démarre pas, essayez-la dans VLC.</p>
+  <div id="liste"><p class="chargement">Chargement des chaînes...</p></div>
+</section>
+
+<section id="mode-emploi">
+  <h2 class="titre">Sur mon téléphone ou mon ordinateur</h2>
+  <p class="sous">Avec l'application gratuite VLC (le cône orange), en 2 minutes. Choisissez votre appareil :</p>
+  <div class="onglets" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="p-iphone" id="o-iphone">iPhone / iPad</button>
+    <button role="tab" aria-selected="false" aria-controls="p-android" id="o-android">Android</button>
+    <button role="tab" aria-selected="false" aria-controls="p-pc" id="o-pc">Ordinateur</button>
+  </div>
+
+  <div class="panneau" role="tabpanel" id="p-iphone" aria-labelledby="o-iphone">
+    <ol class="etapes">
+      <li><b class="t">Installez VLC</b>Dans l'App Store, cherchez « VLC media player ». C'est gratuit.<br><a class="magasin" href="https://apps.apple.com/app/vlc-media-player/id650377962">Ouvrir l'App Store</a></li>
+      <li><b class="t">Copiez le lien de la playlist</b>Appuyez sur le bouton <b>Copier</b> en haut de cette page.</li>
+      <li><b class="t">Dans VLC, ouvrez l'onglet « Réseau »</b>En bas de l'écran, puis appuyez sur <b>« Ouvrir un flux réseau »</b>.</li>
+      <li><b class="t">Collez le lien et validez</b>Appuyez dans le champ, choisissez <b>Coller</b>, puis <b>Ouvrir un flux réseau</b>.</li>
+      <li><b class="t">C'est parti</b>La première chaîne démarre. Changez de chaîne avec les boutons <b>⏭ suivant</b> et <b>⏮ précédent</b>.</li>
+    </ol>
+  </div>
+
+  <div class="panneau" role="tabpanel" id="p-android" aria-labelledby="o-android" hidden>
+    <ol class="etapes">
+      <li><b class="t">Installez VLC</b>Dans le Play Store, cherchez « VLC for Android ». C'est gratuit.<br><a class="magasin" href="https://play.google.com/store/apps/details?id=org.videolan.vlc">Ouvrir le Play Store</a></li>
+      <li><b class="t">Copiez le lien de la playlist</b>Appuyez sur le bouton <b>Copier</b> en haut de cette page.</li>
+      <li><b class="t">Dans VLC, ouvrez l'onglet « Plus »</b>En bas à droite, puis appuyez sur <b>« Nouveau flux »</b>.</li>
+      <li><b class="t">Collez le lien et validez</b>Appui long dans le champ, <b>Coller</b>, puis la flèche pour valider.</li>
+      <li><b class="t">C'est parti</b>La première chaîne démarre. Changez de chaîne avec les boutons <b>⏭ suivant</b> et <b>⏮ précédent</b>.</li>
+    </ol>
+  </div>
+
+  <div class="panneau" role="tabpanel" id="p-pc" aria-labelledby="o-pc" hidden>
+    <ol class="etapes">
+      <li><b class="t">Installez VLC</b>Sur le site officiel, cliquez sur le gros bouton orange « Télécharger VLC » et installez-le.<br><a class="magasin" href="https://www.videolan.org/vlc/">Site officiel de VLC</a></li>
+      <li><b class="t">Copiez le lien de la playlist</b>Cliquez sur le bouton <b>Copier</b> en haut de cette page.</li>
+      <li><b class="t">Dans VLC, ouvrez un flux réseau</b>Menu <b>Média</b> > <b>Ouvrir un flux réseau</b> (raccourci <b>Ctrl+N</b> sur PC, <b>Cmd+N</b> sur Mac).</li>
+      <li><b class="t">Collez le lien et cliquez sur Lire</b>Clic dans le champ, <b>Ctrl+V</b> (ou <b>Cmd+V</b> sur Mac), puis <b>Lire</b>.</li>
+      <li><b class="t">Choisissez une chaîne</b>Affichez la liste avec <b>Ctrl+L</b> (ou <b>Cmd+L</b>) et double-cliquez sur la chaîne voulue.</li>
+    </ol>
+    <p class="astuce">Sur Mac, n'utilisez pas l'app Musique ni iTunes : ça ne marche pas avec cette playlist.</p>
+  </div>
+</section>
+
+<section id="questions">
+  <h2 class="titre">Questions</h2>
+  <details><summary>C'est gratuit ? C'est légal ?</summary><p>Oui. Kuck mol! ne diffuse aucune vidéo : la playlist contient seulement des liens vers les flux que les chaînes et les radios mettent elles-mêmes en accès libre sur Internet.</p></details>
+  <details><summary>Une chaîne ne marche pas</summary><p>Ça arrive : une chaîne peut être momentanément coupée ou changer d'adresse. Passez à la suivante. Certaines chaînes ne démarrent pas dans le navigateur mais fonctionnent dans VLC.</p></details>
+  <details><summary>Que veulent dire LB, FR, DE, EN ?</summary><p>La langue de la chaîne : LB = luxembourgeois, FR = français, DE = allemand, EN = anglais.</p></details>
+  <details><summary>Comment progresser avec ?</summary><p>Commencez par la radio (RTL Radio Lëtzebuerg, le 100,7) en fond sonore, dans le bus ou en cuisinant. Puis regardez le journal télévisé de RTL Tele Lëtzebuerg : les images aident à comprendre.</p></details>
+</section>
+
+<footer>
+  <p><b>Kuck mol!</b> - un projet bénévole pour celles et ceux qui apprennent le luxembourgeois.</p>
+  <p>Liens issus des projets publics iptv-org et Radio Browser. Site non affilié aux chaînes citées. Les marques et logos appartiennent à leurs propriétaires.</p>
+  <p id="maj"></p>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var FICHIER = 'tele-letzebuerg.m3u';
+  var urlPlaylist = new URL(FICHIER, location.href).href;
+  var champ = document.getElementById('url-playlist');
+  champ.value = urlPlaylist;
+
+  // Copier le lien
+  document.getElementById('bouton-copier').addEventListener('click', function(){
+    var b = this;
+    function ok(){ b.textContent = 'Copié ✓'; setTimeout(function(){ b.textContent = 'Copier'; }, 2000); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(urlPlaylist).then(ok, function(){ champ.select(); document.execCommand('copy'); ok(); });
+    } else { champ.select(); document.execCommand('copy'); ok(); }
+  });
+
+  // Onglets du mode d'emploi (iPhone ouvert par défaut, Android si détecté)
+  var onglets = document.querySelectorAll('[role=tab]');
+  function ouvrir(id){
+    onglets.forEach(function(o){
+      var actif = o.id === id;
+      o.setAttribute('aria-selected', actif);
+      document.getElementById(o.getAttribute('aria-controls')).hidden = !actif;
+    });
+  }
+  onglets.forEach(function(o){ o.addEventListener('click', function(){ ouvrir(o.id); }); });
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua)) ouvrir('o-android');
+  else if (!/iPhone|iPad|iPod|Mobile/i.test(ua)) ouvrir('o-pc');
+
+  // Libellés des groupes de la playlist
+  var titres = {
+    'Tele op Lëtzebuergesch': ['📺 Télé en luxembourgeois', 'LB'],
+    'Radio op Lëtzebuergesch': ['📻 Radio en luxembourgeois', 'LB'],
+    'Aner Chaînen zu Lëtzebuerg': ['📺 Autres chaînes reçues au Luxembourg', ''],
+    'Aner Radioen zu Lëtzebuerg': ['📻 Autres radios du Luxembourg', '']
+  };
+
+  // Lecture de la playlist
+  function lire(texte){
+    var lignes = texte.split(/\r?\n/), chaines = [], info = null;
+    lignes.forEach(function(l){
+      l = l.trim();
+      if (l.indexOf('#EXTINF') === 0) {
+        var attrs = l.slice(0, l.search(/,(?=[^"]*$)/) === -1 ? l.length : l.search(/,(?=[^"]*$)/));
+        var nom = l.slice(attrs.length + 1).trim();
+        var g = /group-title="([^"]*)"/.exec(l), lo = /tvg-logo="([^"]*)"/.exec(l);
+        var tag = /^\[([^\]]+)\]\s*/.exec(nom);
+        info = { nom: nom.replace(/^\[[^\]]+\]\s*/, '').replace(/\s*\[[^\]]+\]$/, ''),
+                 tag: tag ? tag[1] : '', groupe: g ? g[1] : 'Autres', logo: lo ? lo[1] : '' };
+      } else if (l && l[0] !== '#' && info) {
+        info.url = l; chaines.push(info); info = null;
+      }
+    });
+    return chaines;
+  }
+
+  function afficher(chaines){
+    var liste = document.getElementById('liste'), groupes = [], par = {};
+    liste.innerHTML = '';
+    chaines.forEach(function(c){ if (!par[c.groupe]) { par[c.groupe] = []; groupes.push(c.groupe); } par[c.groupe].push(c); });
+    groupes.forEach(function(g){
+      var bloc = document.createElement('div'); bloc.className = 'groupe';
+      var h = document.createElement('h3');
+      h.textContent = (titres[g] ? titres[g][0] : g) + ' ';
+      var p = document.createElement('span'); p.className = 'pastille'; p.textContent = par[g].length; h.appendChild(p);
+      var grille = document.createElement('div'); grille.className = 'grille';
+      par[g].forEach(function(c){
+        var radio = /RADIO/i.test(c.tag) || /radio/i.test(g);
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'chaine';
+        var v = document.createElement('span'); v.className = 'vignette';
+        if (c.logo) { var im = document.createElement('img'); im.src = c.logo; im.alt = ''; im.loading = 'lazy'; im.onerror = function(){ v.textContent = radio ? '📻' : '📺'; }; v.appendChild(im); }
+        else v.textContent = radio ? '📻' : '📺';
+        var t = document.createElement('span');
+        var n = document.createElement('span'); n.className = 'nom'; n.textContent = c.nom;
+        var la = document.createElement('span'); la.className = 'langue';
+        var langue = c.tag.replace(/\s*RADIO/i, '').trim();
+        la.textContent = (langue ? langue + ' · ' : '') + (radio ? 'Radio' : 'Télé');
+        t.appendChild(n); t.appendChild(document.createElement('br')); t.appendChild(la);
+        b.appendChild(v); b.appendChild(t);
+        if (location.protocol === 'https:' && c.url.indexOf('http:') === 0) {
+          b.disabled = true; la.textContent += ' · dans VLC uniquement';
+        } else {
+          b.addEventListener('click', function(){ jouer(c, radio, b); });
+        }
+        grille.appendChild(b);
+      });
+      bloc.appendChild(h); bloc.appendChild(grille); liste.appendChild(bloc);
+    });
+  }
+
+  // Lecteur
+  var lecteur = document.getElementById('lecteur'), video = document.getElementById('video'),
+      erreur = document.getElementById('erreur'), hls = null, boutonActif = null;
+  function chargerHls(cb){
+    if (window.Hls) return cb();
+    var s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
+    s.onload = cb; s.onerror = cb; document.head.appendChild(s);
+  }
+  function jouer(c, radio, bouton){
+    erreur.classList.remove('vis');
+    if (boutonActif) boutonActif.classList.remove('joue');
+    boutonActif = bouton; bouton.classList.add('joue');
+    lecteur.classList.add('actif'); lecteur.classList.toggle('son', radio);
+    document.getElementById('en-cours').textContent = c.nom;
+    document.getElementById('nom-radio').textContent = c.nom;
+    if (hls) { hls.destroy(); hls = null; }
+    video.removeAttribute('src'); video.load();
+    var estHls = /\.m3u8(\?|$)/i.test(c.url);
+    var natif = video.canPlayType('application/vnd.apple.mpegurl');
+    if (estHls && !natif) {
+      chargerHls(function(){
+        if (window.Hls && Hls.isSupported()) {
+          hls = new Hls(); hls.loadSource(c.url); hls.attachMedia(video);
+          hls.on(Hls.Events.MANIFEST_PARSED, function(){ video.play().catch(function(){}); });
+          hls.on(Hls.Events.ERROR, function(e, d){ if (d.fatal) erreur.classList.add('vis'); });
+        } else { video.src = c.url; video.play().catch(function(){}); }
+      });
+    } else {
+      video.src = c.url; video.play().catch(function(){});
+    }
+    window.scrollTo({ top: lecteur.offsetTop, behavior: 'smooth' });
+  }
+  video.addEventListener('error', function(){ if (video.getAttribute('src')) erreur.classList.add('vis'); });
+  document.getElementById('fermer').addEventListener('click', function(){
+    if (hls) { hls.destroy(); hls = null; }
+    video.pause(); video.removeAttribute('src'); video.load();
+    lecteur.classList.remove('actif');
+    if (boutonActif) boutonActif.classList.remove('joue');
+  });
+
+  fetch(FICHIER, { cache: 'no-cache' })
+    .then(function(r){ if (!r.ok) throw 0; var d = r.headers.get('last-modified'); if (d) document.getElementById('maj').textContent = 'Playlist mise à jour le ' + new Date(d).toLocaleDateString('fr-FR', {day:'numeric', month:'long', year:'numeric'}) + '.'; return r.text(); })
+    .then(function(t){ afficher(lire(t)); })
+    .catch(function(){ document.getElementById('liste').innerHTML = '<p class="chargement">Impossible de charger la liste. Utilisez le bouton « Télécharger le fichier ».</p>'; });
+})();
+</script>
+</body>
+</html>
