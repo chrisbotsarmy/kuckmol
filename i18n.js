@@ -1,0 +1,156 @@
+/* Kuck mol! - textes de l'interface en 4 langues (fr, en, de, lb) */
+window.KM = window.KM || {};
+KM.LANGS = ['fr', 'en', 'de', 'lb'];
+KM.LANG_LABELS = { fr: 'Français', en: 'English', de: 'Deutsch', lb: 'Lëtzebuergesch' };
+
+KM.T = {
+  /* En-tête et pied de page */
+  nav_tv:        { fr: 'Télé et radio', en: 'TV and radio', de: 'TV und Radio', lb: 'Tele a Radio' },
+  nav_learn:     { fr: 'Apprendre', en: 'Learn', de: 'Lernen', lb: 'Léieren' },
+  lang_label:    { fr: 'Langue du site', en: 'Site language', de: 'Sprache der Seite', lb: 'Sprooch vum Site' },
+  tagline:       { fr: 'Télé et radio en luxembourgeois', en: 'TV and radio in Luxembourgish', de: 'TV und Radio auf Luxemburgisch', lb: 'Tele a Radio op Lëtzebuergesch' },
+  foot_about:    { fr: 'Un projet bénévole pour toutes celles et tous ceux qui apprennent le luxembourgeois.', en: 'A volunteer project for everyone learning Luxembourgish.', de: 'Ein ehrenamtliches Projekt für alle, die Luxemburgisch lernen.', lb: 'E benevolle Projet fir all déi, déi Lëtzebuergesch léieren.' },
+  foot_legal:    { fr: 'Kuck mol! ne diffuse aucune vidéo : le site rassemble des liens vers les flux que les chaînes mettent elles-mêmes en accès libre (sources : iptv-org, Radio Browser). Site indépendant, sans lien avec les chaînes et organismes cités.', en: 'Kuck mol! hosts no video: it gathers links to streams the broadcasters make freely available themselves (sources: iptv-org, Radio Browser). Independent site, not affiliated with the channels and organisations listed.', de: 'Kuck mol! verbreitet keine Videos: Die Seite sammelt Links zu Streams, die die Sender selbst frei zugänglich machen (Quellen: iptv-org, Radio Browser). Unabhängige Seite, ohne Verbindung zu den genannten Sendern und Einrichtungen.', lb: 'Kuck mol! verbreet keng Videoen: De Site sammelt Linken op Streams, déi d\'Sender selwer fräi zougänglech maachen (Quellen: iptv-org, Radio Browser). Onofhängege Site, ouni Verbindung mat den ernimmte Sender an Organismen.' },
+
+  /* Accueil : entrée de dictionnaire */
+  entry_pos:     { fr: 'interjection', en: 'interjection', de: 'Interjektion', lb: 'Interjektioun' },
+  entry_s1:      { fr: 'Regarde voir !', en: 'Have a look!', de: 'Schau mal!', lb: 'Ausrop, fir een op eppes opmierksam ze maachen.' },
+  entry_s2:      { fr: 'La télé et la radio luxembourgeoises en direct, gratuites, pour apprendre la langue en l\'écoutant tous les jours.', en: 'Luxembourgish TV and radio, live and free, to learn the language by hearing it every day.', de: 'Luxemburgisches Fernsehen und Radio, live und kostenlos, um die Sprache jeden Tag zu hören und zu lernen.', lb: 'Lëtzebuerger Tele a Radio, live a gratis, fir d\'Sprooch ze léieren, andeems een se all Dag héiert.' },
+  hero_watch:    { fr: 'Regarder RTL Tele Lëtzebuerg', en: 'Watch RTL Tele Lëtzebuerg', de: 'RTL Tele Lëtzebuerg ansehen', lb: 'RTL Tele Lëtzebuerg kucken' },
+  hero_phone:    { fr: 'Sur mon téléphone', en: 'On my phone', de: 'Auf meinem Handy', lb: 'Op mengem Handy' },
+  live:          { fr: 'En direct', en: 'Live', de: 'Live', lb: 'Live' },
+  player_hint:   { fr: 'Touchez pour lancer le direct', en: 'Tap to start the live stream', de: 'Tippen, um den Livestream zu starten', lb: 'Dréck, fir de Live ze starten' },
+  player_close:  { fr: 'Fermer', en: 'Close', de: 'Schließen', lb: 'Zoumaachen' },
+  player_error:  { fr: 'Cette chaîne ne démarre pas dans le navigateur. Essayez-la dans VLC avec le lien de la playlist, ou choisissez-en une autre.', en: 'This channel won\'t start in the browser. Try it in VLC with the playlist link, or pick another one.', de: 'Dieser Sender startet nicht im Browser. Versuchen Sie ihn in VLC mit dem Playlist-Link oder wählen Sie einen anderen.', lb: 'Dëse Sender start net am Browser. Probéier en am VLC mam Link vun der Playlist, oder huel en aneren.' },
+  now_playing:   { fr: 'En cours', en: 'Now playing', de: 'Läuft gerade', lb: 'Leeft elo' },
+
+  /* Guide des chaînes */
+  guide_title:   { fr: 'Les chaînes', en: 'Channels', de: 'Sender', lb: 'D\'Sender' },
+  guide_sub:     { fr: 'Touchez une chaîne pour la lancer. En premier : tout ce qui parle luxembourgeois.', en: 'Tap a channel to start it. First up: everything in Luxembourgish.', de: 'Tippen Sie auf einen Sender, um ihn zu starten. Ganz oben: alles auf Luxemburgisch.', lb: 'Dréck op e Sender, fir en ze starten. Uewen: alles op Lëtzebuergesch.' },
+  grp_tv_lb:     { fr: 'Télé en luxembourgeois', en: 'TV in Luxembourgish', de: 'TV auf Luxemburgisch', lb: 'Tele op Lëtzebuergesch' },
+  grp_radio_lb:  { fr: 'Radio en luxembourgeois', en: 'Radio in Luxembourgish', de: 'Radio auf Luxemburgisch', lb: 'Radio op Lëtzebuergesch' },
+  grp_tv_other:  { fr: 'Autres chaînes reçues au Luxembourg', en: 'Other channels received in Luxembourg', de: 'Weitere in Luxemburg empfangbare Sender', lb: 'Aner Sender zu Lëtzebuerg' },
+  grp_radio_other:{ fr: 'Autres radios du Luxembourg', en: 'Other radio stations in Luxembourg', de: 'Weitere Radiosender in Luxemburg', lb: 'Aner Radioen zu Lëtzebuerg' },
+  kind_tv:       { fr: 'Télé', en: 'TV', de: 'TV', lb: 'Tele' },
+  kind_radio:    { fr: 'Radio', en: 'Radio', de: 'Radio', lb: 'Radio' },
+  vlc_only:      { fr: 'dans VLC uniquement', en: 'VLC only', de: 'nur in VLC', lb: 'just am VLC' },
+  loading:       { fr: 'Chargement...', en: 'Loading...', de: 'Wird geladen...', lb: 'Gëtt gelueden...' },
+  load_error:    { fr: 'La liste n\'a pas pu être chargée. Rechargez la page ou téléchargez la playlist.', en: 'The list could not be loaded. Reload the page or download the playlist.', de: 'Die Liste konnte nicht geladen werden. Laden Sie die Seite neu oder die Playlist herunter.', lb: 'D\'Lëscht konnt net gelueden ginn. Lued d\'Säit nei oder lued d\'Playlist erof.' },
+  updated:       { fr: 'Liste mise à jour le', en: 'List updated on', de: 'Liste aktualisiert am', lb: 'Lëscht aktualiséiert den' },
+
+  /* Téléphone et VLC */
+  phone_title:   { fr: 'Sur votre téléphone ou ordinateur', en: 'On your phone or computer', de: 'Auf Ihrem Handy oder Computer', lb: 'Op Ärem Handy oder Computer' },
+  phone_sub:     { fr: 'Avec l\'application gratuite VLC, le cône orange. Collez le lien une fois : la liste se met à jour toute seule.', en: 'With the free VLC app, the orange cone. Paste the link once and the list updates itself.', de: 'Mit der kostenlosen App VLC, dem orangen Hütchen. Einmal den Link einfügen, die Liste aktualisiert sich von selbst.', lb: 'Mat der gratis App VLC, dem orangen Hittchen. Pech de Link eemol an, d\'Lëscht aktualiséiert sech eleng.' },
+  playlist_link: { fr: 'Lien de la playlist', en: 'Playlist link', de: 'Playlist-Link', lb: 'Link vun der Playlist' },
+  copy:          { fr: 'Copier le lien', en: 'Copy link', de: 'Link kopieren', lb: 'Link kopéieren' },
+  copied:        { fr: 'Lien copié', en: 'Link copied', de: 'Link kopiert', lb: 'Link kopéiert' },
+  download:      { fr: 'Télécharger le fichier', en: 'Download the file', de: 'Datei herunterladen', lb: 'Fichier eroflueden' },
+  dev_iphone:    { fr: 'iPhone et iPad', en: 'iPhone and iPad', de: 'iPhone und iPad', lb: 'iPhone an iPad' },
+  dev_android:   { fr: 'Android', en: 'Android', de: 'Android', lb: 'Android' },
+  dev_pc:        { fr: 'Ordinateur', en: 'Computer', de: 'Computer', lb: 'Computer' },
+  store_ios:     { fr: 'Ouvrir l\'App Store', en: 'Open the App Store', de: 'App Store öffnen', lb: 'App Store opmaachen' },
+  store_android: { fr: 'Ouvrir le Play Store', en: 'Open the Play Store', de: 'Play Store öffnen', lb: 'Play Store opmaachen' },
+  store_pc:      { fr: 'Site officiel de VLC', en: 'Official VLC website', de: 'Offizielle VLC-Website', lb: 'Offiziellen VLC-Site' },
+  ios_1: { fr: 'Installez « VLC media player » depuis l\'App Store. C\'est gratuit.', en: 'Install "VLC media player" from the App Store. It\'s free.', de: 'Installieren Sie „VLC media player“ aus dem App Store. Kostenlos.', lb: 'Installéier „VLC media player“ aus dem App Store. Et ass gratis.' },
+  ios_2: { fr: 'Copiez le lien de la playlist avec le bouton ci-dessus.', en: 'Copy the playlist link with the button above.', de: 'Kopieren Sie den Playlist-Link mit dem Button oben.', lb: 'Kopéier de Link vun der Playlist mam Knäppchen uewendriwwer.' },
+  ios_3: { fr: 'Dans VLC, ouvrez l\'onglet « Réseau », puis « Ouvrir un flux réseau ».', en: 'In VLC, open the "Network" tab, then "Open Network Stream".', de: 'Öffnen Sie in VLC den Tab „Netzwerk“, dann „Netzwerkstream öffnen“.', lb: 'Maach am VLC den Tab „Netzwierk“ op, duerno „Netzwierkstream opmaachen“.' },
+  ios_4: { fr: 'Collez le lien et validez : la première chaîne démarre. Les boutons ⏭ et ⏮ changent de chaîne.', en: 'Paste the link and confirm: the first channel starts. The ⏭ and ⏮ buttons switch channels.', de: 'Link einfügen und bestätigen: Der erste Sender startet. Mit ⏭ und ⏮ wechseln Sie den Sender.', lb: 'Pech de Link an a bestäteg: Den éischte Sender start. Mat ⏭ an ⏮ wiessels de de Sender.' },
+  and_1: { fr: 'Installez « VLC for Android » depuis le Play Store. C\'est gratuit.', en: 'Install "VLC for Android" from the Play Store. It\'s free.', de: 'Installieren Sie „VLC for Android“ aus dem Play Store. Kostenlos.', lb: 'Installéier „VLC for Android“ aus dem Play Store. Et ass gratis.' },
+  and_2: { fr: 'Copiez le lien de la playlist avec le bouton ci-dessus.', en: 'Copy the playlist link with the button above.', de: 'Kopieren Sie den Playlist-Link mit dem Button oben.', lb: 'Kopéier de Link vun der Playlist mam Knäppchen uewendriwwer.' },
+  and_3: { fr: 'Dans VLC, ouvrez l\'onglet « Plus », puis « Nouveau flux ».', en: 'In VLC, open the "More" tab, then "New stream".', de: 'Öffnen Sie in VLC den Tab „Mehr“, dann „Neuer Stream“.', lb: 'Maach am VLC den Tab „Méi“ op, duerno „Neie Stream“.' },
+  and_4: { fr: 'Collez le lien et validez : la première chaîne démarre. Les boutons ⏭ et ⏮ changent de chaîne.', en: 'Paste the link and confirm: the first channel starts. The ⏭ and ⏮ buttons switch channels.', de: 'Link einfügen und bestätigen: Der erste Sender startet. Mit ⏭ und ⏮ wechseln Sie den Sender.', lb: 'Pech de Link an a bestäteg: Den éischte Sender start. Mat ⏭ an ⏮ wiessels de de Sender.' },
+  pc_1:  { fr: 'Installez VLC depuis le site officiel (Windows et Mac).', en: 'Install VLC from the official website (Windows and Mac).', de: 'Installieren Sie VLC von der offiziellen Website (Windows und Mac).', lb: 'Installéier VLC vum offizielle Site (Windows a Mac).' },
+  pc_2:  { fr: 'Copiez le lien de la playlist avec le bouton ci-dessus.', en: 'Copy the playlist link with the button above.', de: 'Kopieren Sie den Playlist-Link mit dem Button oben.', lb: 'Kopéier de Link vun der Playlist mam Knäppchen uewendriwwer.' },
+  pc_3:  { fr: 'Dans VLC : menu Média, puis « Ouvrir un flux réseau » (Ctrl+N, ou Cmd+N sur Mac).', en: 'In VLC: Media menu, then "Open Network Stream" (Ctrl+N, or Cmd+N on Mac).', de: 'In VLC: Menü Medien, dann „Netzwerkstream öffnen“ (Strg+N, auf dem Mac Cmd+N).', lb: 'Am VLC: Menü Medien, duerno „Netzwierkstream opmaachen“ (Ctrl+N, um Mac Cmd+N).' },
+  pc_4:  { fr: 'Collez le lien, cliquez sur Lire, puis Ctrl+L (Cmd+L) pour voir toutes les chaînes.', en: 'Paste the link, click Play, then Ctrl+L (Cmd+L) to see every channel.', de: 'Link einfügen, auf Wiedergabe klicken, dann Strg+L (Cmd+L) für alle Sender.', lb: 'Pech de Link an, klick op Ofspillen, duerno Ctrl+L (Cmd+L) fir all d\'Sender ze gesinn.' },
+
+  /* Accueil : apprendre */
+  learn_title:   { fr: 'Aller plus loin', en: 'Go further', de: 'Weiter lernen', lb: 'Méi wäit goen' },
+  learn_sub:     { fr: 'Cours officiels, dictionnaires, podcasts, comptes à suivre : tout ce qu\'il faut pour apprendre, trié et vérifié.', en: 'Official courses, dictionaries, podcasts, accounts to follow: everything you need to learn, sorted and checked.', de: 'Offizielle Kurse, Wörterbücher, Podcasts, Accounts zum Folgen: alles zum Lernen, sortiert und geprüft.', lb: 'Offiziell Couren, Dictionnairen, Podcasten, Konte fir ze verfollegen: alles fir ze léieren, sortéiert a gepréift.' },
+  learn_cta:     { fr: 'Voir toutes les ressources', en: 'See all resources', de: 'Alle Ressourcen ansehen', lb: 'All Ressourcen ukucken' },
+
+  /* FAQ */
+  faq_title:     { fr: 'Questions fréquentes', en: 'Frequently asked questions', de: 'Häufige Fragen', lb: 'Dacks gestallte Froen' },
+  faq_q1: { fr: 'C\'est gratuit ? C\'est légal ?', en: 'Is it free? Is it legal?', de: 'Ist das kostenlos? Ist das legal?', lb: 'Ass dat gratis? Ass dat legal?' },
+  faq_a1: { fr: 'Oui. Kuck mol! ne diffuse aucune vidéo : la liste contient seulement des liens vers les flux que les chaînes et les radios mettent elles-mêmes en accès libre sur Internet.', en: 'Yes. Kuck mol! hosts no video: the list only contains links to streams the channels and radio stations make freely available online themselves.', de: 'Ja. Kuck mol! verbreitet keine Videos: Die Liste enthält nur Links zu Streams, die Sender und Radios selbst frei im Internet anbieten.', lb: 'Jo. Kuck mol! verbreet keng Videoen: D\'Lëscht huet just Linken op Streams, déi d\'Sender an d\'Radioe selwer fräi um Internet ubidden.' },
+  faq_q2: { fr: 'Une chaîne ne marche pas', en: 'A channel doesn\'t work', de: 'Ein Sender funktioniert nicht', lb: 'E Sender funktionéiert net' },
+  faq_a2: { fr: 'Une chaîne peut être coupée un moment ou changer d\'adresse. Passez à la suivante. Certaines chaînes ne démarrent que dans VLC.', en: 'A channel can be off air for a while or change address. Move on to the next one. Some channels only start in VLC.', de: 'Ein Sender kann zeitweise aus sein oder seine Adresse ändern. Nehmen Sie den nächsten. Manche Sender starten nur in VLC.', lb: 'E Sender ka mol eng Zäit ewech sinn oder seng Adress änneren. Huel deen nächsten. Verschidde Sender starten nëmmen am VLC.' },
+  faq_q3: { fr: 'Que veulent dire LB, FR, DE, EN ?', en: 'What do LB, FR, DE, EN mean?', de: 'Was bedeuten LB, FR, DE, EN?', lb: 'Wat bedeiten LB, FR, DE, EN?' },
+  faq_a3: { fr: 'La langue de la chaîne : LB luxembourgeois, FR français, DE allemand, EN anglais.', en: 'The channel\'s language: LB Luxembourgish, FR French, DE German, EN English.', de: 'Die Sprache des Senders: LB Luxemburgisch, FR Französisch, DE Deutsch, EN Englisch.', lb: 'D\'Sprooch vum Sender: LB Lëtzebuergesch, FR Franséisch, DE Däitsch, EN Englesch.' },
+  faq_q4: { fr: 'Comment progresser avec ?', en: 'How do I make progress with it?', de: 'Wie lerne ich damit am besten?', lb: 'Wéi léieren ech domat am beschten?' },
+  faq_a4: { fr: 'Commencez par la radio en fond sonore, dans le bus ou en cuisinant. Puis regardez le journal de RTL Tele Lëtzebuerg : les images aident à comprendre.', en: 'Start with the radio in the background, on the bus or while cooking. Then watch the RTL Tele Lëtzebuerg news: the pictures help you understand.', de: 'Fangen Sie mit Radio im Hintergrund an, im Bus oder beim Kochen. Dann die Nachrichten auf RTL Tele Lëtzebuerg: Die Bilder helfen beim Verstehen.', lb: 'Fänk mam Radio am Hannergrond un, am Bus oder beim Kachen. Duerno de Journal op RTL Tele Lëtzebuerg: D\'Biller hëllefen beim Verstoen.' },
+
+  /* Page ressources */
+  res_title_doc: { fr: 'Apprendre le luxembourgeois : toutes les ressources', en: 'Learn Luxembourgish: every resource', de: 'Luxemburgisch lernen: alle Ressourcen', lb: 'Lëtzebuergesch léieren: all Ressourcen' },
+  res_pos:       { fr: 'verbe', en: 'verb', de: 'Verb', lb: 'Verb' },
+  res_s1:        { fr: 'apprendre', en: 'to learn', de: 'lernen', lb: 'sech eppes bäibréngen' },
+  res_s2:        { fr: 'enseigner (le même mot sert pour les deux)', en: 'to teach (one word does both jobs)', de: 'lehren (ein Wort für beides)', lb: 'engem aneren eppes bäibréngen' },
+  res_lead:      { fr: 'Cours officiels, aides de l\'État, dictionnaires, podcasts, vidéos, comptes à suivre et applis : la liste complète, triée et vérifiée.', en: 'Official courses, state support, dictionaries, podcasts, videos, accounts to follow and apps: the complete list, sorted and checked.', de: 'Offizielle Kurse, staatliche Förderung, Wörterbücher, Podcasts, Videos, Accounts zum Folgen und Apps: die komplette Liste, sortiert und geprüft.', lb: 'Offiziell Couren, Hëllefe vum Staat, Dictionnairen, Podcasten, Videoen, Konte fir ze verfollegen an Appen: déi komplett Lëscht, sortéiert a gepréift.' },
+  start_title:   { fr: 'Par où commencer', en: 'Where to start', de: 'Wo anfangen', lb: 'Wou ufänken' },
+  start_1t: { fr: 'Suivre un cours', en: 'Take a course', de: 'Einen Kurs machen', lb: 'E Cours maachen' },
+  start_1d: { fr: 'LLO.lu, le cours en ligne gratuit de l\'État, niveau par niveau.', en: 'LLO.lu, the free state-run online course, level by level.', de: 'LLO.lu, der kostenlose staatliche Onlinekurs, Niveau für Niveau.', lb: 'LLO.lu, de gratis Online-Cours vum Staat, Niveau fir Niveau.' },
+  start_2t: { fr: 'Écouter tous les jours', en: 'Listen every day', de: 'Jeden Tag zuhören', lb: 'All Dag nolauschteren' },
+  start_2d: { fr: 'La radio en fond sonore, le journal de RTL le soir, ici sur Kuck mol!.', en: 'Radio in the background, the RTL news in the evening, right here on Kuck mol!.', de: 'Radio im Hintergrund, abends die RTL-Nachrichten, hier auf Kuck mol!.', lb: 'Radio am Hannergrond, owes de Journal op RTL, hei op Kuck mol!.' },
+  start_3t: { fr: 'Chercher chaque mot', en: 'Look up every word', de: 'Jedes Wort nachschlagen', lb: 'All Wuert nokucken' },
+  start_3d: { fr: 'LOD.lu, le dictionnaire officiel, avec la prononciation.', en: 'LOD.lu, the official dictionary, with pronunciation.', de: 'LOD.lu, das offizielle Wörterbuch, mit Aussprache.', lb: 'LOD.lu, den offiziellen Dictionnaire, mat der Aussprooch.' },
+  fav_label:     { fr: 'Notre coup de cœur', en: 'Our favourite', de: 'Unser Favorit', lb: 'Eise Favorit' },
+  fav_cta:       { fr: 'Voir sur TikTok', en: 'Watch on TikTok', de: 'Auf TikTok ansehen', lb: 'Op TikTok kucken' },
+  search_ph:     { fr: 'Rechercher une ressource', en: 'Search resources', de: 'Ressource suchen', lb: 'Ressource sichen' },
+  filter_free:   { fr: 'Gratuit seulement', en: 'Free only', de: 'Nur kostenlos', lb: 'Just gratis' },
+  filter_expl:   { fr: 'Expliqué en', en: 'Explained in', de: 'Erklärt auf', lb: 'Erkläert op' },
+  filter_all:    { fr: 'Toutes', en: 'Any', de: 'Alle', lb: 'All' },
+  results_none:  { fr: 'Aucune ressource ne correspond. Effacez la recherche ou retirez un filtre.', en: 'No resource matches. Clear the search or remove a filter.', de: 'Keine Ressource passt. Suche löschen oder einen Filter entfernen.', lb: 'Keng Ressource passt. Läsch d\'Sich oder huel e Filter ewech.' },
+  results_count: { fr: 'ressources', en: 'resources', de: 'Ressourcen', lb: 'Ressourcen' },
+  index_label:   { fr: 'Rubriques', en: 'Sections', de: 'Rubriken', lb: 'Rubriken' },
+  p_free:      { fr: 'Gratuit', en: 'Free', de: 'Kostenlos', lb: 'Gratis' },
+  p_paid:      { fr: 'Payant', en: 'Paid', de: 'Kostenpflichtig', lb: 'Bezuelt' },
+  p_freemium:  { fr: 'Gratuit + options', en: 'Free + paid options', de: 'Gratis + Optionen', lb: 'Gratis + Optiounen' },
+  p_aid:       { fr: 'Aide financière', en: 'Financial support', de: 'Förderung', lb: 'Finanziell Hëllef' },
+  p_official:  { fr: 'Officiel', en: 'Official', de: 'Offiziell', lb: 'Offiziell' },
+  p_tiktok:    { fr: 'TikTok', en: 'TikTok', de: 'TikTok', lb: 'TikTok' },
+  p_instagram: { fr: 'Instagram', en: 'Instagram', de: 'Instagram', lb: 'Instagram' },
+  res_missing: { fr: 'Il manque une ressource ? La liste est relue et complétée régulièrement.', en: 'Missing a resource? The list is reviewed and expanded regularly.', de: 'Fehlt eine Ressource? Die Liste wird regelmäßig geprüft und ergänzt.', lb: 'Feelt eng Ressource? D\'Lëscht gëtt reegelméisseg nogekuckt a completéiert.' },
+  res_back_tv: { fr: 'Et pour l\'oreille : la télé et la radio en direct', en: 'And for your ear: live TV and radio', de: 'Und fürs Ohr: TV und Radio live', lb: 'A fir d\'Ouer: Tele a Radio live' }
+};
+
+KM.lang = (function(){
+  var p = new URLSearchParams(location.search).get('lang');
+  if (p && KM.LANGS.indexOf(p) > -1) return p;
+  try { var s = localStorage.getItem('km_lang'); if (s && KM.LANGS.indexOf(s) > -1) return s; } catch (e) {}
+  var n = (navigator.languages || [navigator.language || 'fr']);
+  for (var i = 0; i < n.length; i++) { var c = (n[i] || '').slice(0, 2).toLowerCase(); if (KM.LANGS.indexOf(c) > -1) return c; }
+  return 'fr';
+})();
+
+KM.t = function(key){ var e = KM.T[key]; return e ? (e[KM.lang] || e.fr) : key; };
+KM.pick = function(obj){ return obj ? (obj[KM.lang] || obj.fr) : ''; };
+
+KM.apply = function(root){
+  (root || document).querySelectorAll('[data-i18n]').forEach(function(el){ el.textContent = KM.t(el.getAttribute('data-i18n')); });
+  (root || document).querySelectorAll('[data-i18n-attr]').forEach(function(el){
+    el.getAttribute('data-i18n-attr').split(';').forEach(function(pair){
+      var kv = pair.split(':'); el.setAttribute(kv[0], KM.t(kv[1]));
+    });
+  });
+  document.documentElement.lang = KM.lang;
+  document.querySelectorAll('.langues button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === KM.lang); });
+};
+
+KM.setLang = function(l){
+  KM.lang = l;
+  try { localStorage.setItem('km_lang', l); } catch (e) {}
+  var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
+  KM.apply();
+  document.dispatchEvent(new CustomEvent('km:lang'));
+};
+
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('.langues button').forEach(function(b){
+    b.addEventListener('click', function(){ KM.setLang(b.dataset.lang); });
+  });
+  /* liens internes : garder la langue */
+  document.querySelectorAll('a[data-keep-lang]').forEach(function(a){
+    a.addEventListener('click', function(){ var u = new URL(a.href, location.href); u.searchParams.set('lang', KM.lang); a.href = u.href; });
+  });
+  KM.apply();
+});

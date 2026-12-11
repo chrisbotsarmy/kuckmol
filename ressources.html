@@ -3,79 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apprendre le luxembourgeois : toutes les ressources gratuites et officielles - Kuck mol!</title>
-<meta name="description" content="Cours officiels et gratuits (LLO.lu, INLL), Sproochentest, congé linguistique, dictionnaire LOD, podcasts, chaînes YouTube, comptes TikTok et Instagram, applis : tout pour apprendre le luxembourgeois.">
+<title>Apprendre le luxembourgeois : toutes les ressources - Kuck mol!</title>
+<meta name="description" content="Cours officiels et gratuits (LLO.lu, INLL), Sproochentest, remboursements et congé linguistique, dictionnaire LOD, podcasts, YouTube, TikTok, applis : la liste complète pour apprendre le luxembourgeois, en 4 langues.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Apprendre le luxembourgeois : toutes les ressources - Kuck mol!">
-<meta property="og:description" content="Cours officiels, dictionnaires, podcasts, YouTube, TikTok, applis : la liste complète pour apprendre le luxembourgeois.">
+<meta property="og:description" content="Cours officiels, aides, dictionnaires, podcasts, vidéos, comptes à suivre et applis : la liste complète, triée et vérifiée.">
 <meta property="og:image" content="og-image.png">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#17212b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
 </head>
 <body>
-<div class="drapeau"></div>
-<div class="wrap">
 
-<header class="nav">
-  <a class="marque" href="./">
-    <img src="logo.svg" alt="" width="58" height="58">
-    <span><b>Kuck mol!</b><small>Tele a Radio op Lëtzebuergesch</small></span>
-  </a>
-  <a class="lien-res" href="./">📺 Télé et radio</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" data-keep-lang>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#17212b"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#17212b"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#17212b"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
+      <b>Kuck mol!</b>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="./" data-i18n="nav_tv" data-keep-lang>Télé et radio</a>
+      <a href="ressources.html" aria-current="page" data-i18n="nav_learn" data-keep-lang>Apprendre</a>
+    </nav>
+    <div class="langues" role="group" data-i18n-attr="aria-label:lang_label">
+      <button type="button" data-lang="fr" title="Français">FR</button>
+      <button type="button" data-lang="en" title="English">EN</button>
+      <button type="button" data-lang="de" title="Deutsch">DE</button>
+      <button type="button" data-lang="lb" title="Lëtzebuergesch">LB</button>
+    </div>
+  </div>
 </header>
 
-<section class="hero">
-  <h1>Apprendre le luxembourgeois : <span>toutes les ressources</span>.</h1>
-  <p>Cours officiels et gratuits, dictionnaires, podcasts, vidéos, comptes à suivre et applis. Choisissez une rubrique :</p>
-  <nav class="filtres" id="filtres"></nav>
+<main>
+<section class="r-hero">
+  <div class="wrap">
+    <div class="entree">
+      <h1 class="mot">léieren</h1>
+      <span class="phon">[ˈlæɪərən]<i data-i18n="res_pos">verbe</i></span>
+      <ol>
+        <li data-i18n="res_s1">apprendre</li>
+        <li data-i18n="res_s2">enseigner</li>
+      </ol>
+    </div>
+    <p class="lead" data-i18n="res_lead"></p>
+  </div>
 </section>
 
-<div id="rubriques"><p class="chargement">Chargement des ressources...</p></div>
-
-<section class="encart-res">
-  <div><h2>📺 Et pour pratiquer l'oreille ?</h2><p>RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, le 100,7... en direct et gratuitement.</p></div>
-  <a class="btn" href="./">Regarder la télé</a>
+<section class="wrap depart">
+  <h2 data-i18n="start_title">Par où commencer</h2>
+  <ol>
+    <li><a href="https://llo.lu/fr" data-i18n="start_1t"></a><p data-i18n="start_1d"></p></li>
+    <li><a href="./" data-keep-lang data-i18n="start_2t"></a><p data-i18n="start_2d"></p></li>
+    <li><a href="https://lod.lu/" data-i18n="start_3t"></a><p data-i18n="start_3d"></p></li>
+  </ol>
 </section>
 
-<footer>
-  <p><b>Kuck mol!</b> - un projet bénévole pour celles et ceux qui apprennent le luxembourgeois.</p>
-  <p>Liste indépendante, sans lien avec les organismes et créateurs cités. Une ressource a disparu ou en manque une ? La liste est mise à jour régulièrement.</p>
+<section class="wrap">
+  <div class="fav">
+    <span class="avatar" aria-hidden="true">MF</span>
+    <div>
+      <span class="badge" data-i18n="fav_label">Notre coup de cœur</span>
+      <b>Max Feller</b>
+      <p id="fav-desc"></p>
+    </div>
+    <a class="btn" href="https://www.tiktok.com/@maxfelleronline" data-i18n="fav_cta">Voir sur TikTok</a>
+  </div>
+</section>
+
+<div class="wrap ressources">
+  <aside class="index">
+    <b data-i18n="index_label">Rubriques</b>
+    <ol id="index"></ol>
+  </aside>
+  <div>
+    <div class="filtres">
+      <input type="search" id="q" data-i18n-attr="placeholder:search_ph;aria-label:search_ph">
+      <label><input type="checkbox" id="gratuit"> <span data-i18n="filter_free">Gratuit seulement</span></label>
+      <label><span data-i18n="filter_expl">Expliqué en</span>
+        <select id="expl">
+          <option value="" data-i18n="filter_all">Toutes</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="lb">Lëtzebuergesch</option>
+        </select>
+      </label>
+    </div>
+    <p class="compte" id="compte"></p>
+    <div id="liste"><p class="etat" data-i18n="loading">Chargement...</p></div>
+    <p class="compte" data-i18n="res_missing"></p>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="retour">
+    <b data-i18n="res_back_tv"></b>
+    <a class="btn plein" href="./" data-keep-lang data-i18n="nav_tv">Télé et radio</a>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div><b>Kuck mol!</b><p data-i18n="tagline"></p></div>
+    <div><p data-i18n="foot_about"></p><p data-i18n="foot_legal"></p></div>
+  </div>
 </footer>
 
-</div>
-<script>
-(function(){
-  function slug(t){ return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
-  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  fetch('ressources.json', { cache: 'no-cache' })
-    .then(function(r){ return r.json(); })
-    .then(function(rubriques){
-      var zone = document.getElementById('rubriques'), filtres = document.getElementById('filtres');
-      zone.innerHTML = '';
-      rubriques.forEach(function(r){
-        var id = slug(r.titre);
-        var a = el('a', null, r.icone + ' ' + r.titre); a.href = '#' + id; filtres.appendChild(a);
-        var s = el('section', 'rubrique'); s.id = id;
-        s.appendChild(el('h2', null, r.icone + ' ' + r.titre));
-        if (r.intro) s.appendChild(el('p', 'intro', r.intro));
-        var g = el('div', 'cartes');
-        r.liens.slice().sort(function(a, b){ return (b.vedette ? 1 : 0) - (a.vedette ? 1 : 0); }).forEach(function(l){
-          var c = el('a', 'carte' + (l.vedette ? ' vedette' : ''));
-          if (l.vedette) c.appendChild(el('span', 'coeur', '⭐ Coup de cœur')); c.href = l.url; c.target = '_blank'; c.rel = 'noopener';
-          var h = el('span', 'haut');
-          h.appendChild(el('b', null, l.nom));
-          if (l.prix) h.appendChild(el('span', 'prix' + (/gratuit/i.test(l.prix) ? ' gratuit' : ''), l.prix));
-          c.appendChild(h);
-          c.appendChild(el('span', 'txt', l.texte));
-          try { c.appendChild(el('span', 'url', new URL(l.url).hostname.replace(/^www\./, '') + ' ↗')); } catch(e) {}
-          g.appendChild(c);
-        });
-        s.appendChild(g); zone.appendChild(s);
-      });
-      if (location.hash) { var t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
-    })
-    .catch(function(){ document.getElementById('rubriques').innerHTML = '<p class="chargement">Impossible de charger la liste pour le moment.</p>'; });
-})();
-</script>
+<script src="ressources.js"></script>
 </body>
 </html>

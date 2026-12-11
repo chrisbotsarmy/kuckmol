@@ -3,262 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kuck mol! - Télé et radio luxembourgeoises gratuites pour pratiquer le luxembourgeois</title>
-<meta name="description" content="Regardez RTL Tele Lëtzebuerg, eldo.TV, RTL Zwee et écoutez RTL Radio, le 100,7, Eldoradio... gratuitement, sur téléphone ou ordinateur. Idéal pour pratiquer le luxembourgeois.">
+<title>Kuck mol! - Télé et radio luxembourgeoises en direct, gratuites</title>
+<meta name="description" content="RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, Radio 100,7... Regardez la télé et écoutez la radio luxembourgeoises en direct et gratuitement, pour apprendre le luxembourgeois. En français, English, Deutsch et Lëtzebuergesch.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Kuck mol! - Télé et radio op Lëtzebuergesch">
-<meta property="og:description" content="La télé et la radio luxembourgeoises gratuites, pour pratiquer le luxembourgeois au quotidien.">
+<meta property="og:title" content="Kuck mol! - Tele a Radio op Lëtzebuergesch">
+<meta property="og:description" content="La télé et la radio luxembourgeoises en direct et gratuites, pour apprendre la langue.">
 <meta property="og:image" content="og-image.png">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#17212b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
 </head>
 <body>
-<div class="drapeau"></div>
-<div class="wrap">
 
-<header class="nav">
-  <a class="marque" href="./">
-    <img src="logo.svg" alt="" width="58" height="58">
-    <span><b>Kuck mol!</b><small>Tele a Radio op Lëtzebuergesch</small></span>
-  </a>
-  <a class="lien-res" href="ressources.html">📚 Ressources</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" data-keep-lang>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#17212b"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#17212b"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#17212b"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
+      <b>Kuck mol!</b>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="./" aria-current="page" data-i18n="nav_tv" data-keep-lang>Télé et radio</a>
+      <a href="ressources.html" data-i18n="nav_learn" data-keep-lang>Apprendre</a>
+    </nav>
+    <div class="langues" role="group" data-i18n-attr="aria-label:lang_label">
+      <button type="button" data-lang="fr" title="Français">FR</button>
+      <button type="button" data-lang="en" title="English">EN</button>
+      <button type="button" data-lang="de" title="Deutsch">DE</button>
+      <button type="button" data-lang="lb" title="Lëtzebuergesch">LB</button>
+    </div>
+  </div>
 </header>
 
+<main>
 <section class="hero">
-  <h1>La télé et la radio luxembourgeoises, <span>gratuites</span>, pour pratiquer le luxembourgeois.</h1>
-  <p>RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, le 100,7... Regardez directement ici, ou sur votre téléphone avec l'application gratuite VLC.</p>
-  <div class="actions">
-    <a class="btn plein" href="#chaines">▶ Regarder maintenant</a>
-    <a class="btn" href="#mode-emploi">📱 Sur mon téléphone</a>
-    <a class="btn" href="ressources.html">📚 Apprendre le luxembourgeois</a>
+  <div class="wrap">
+    <div class="entree">
+      <h1 class="mot">Kuck mol!</h1>
+      <span class="phon">[kʊk moːl]<i data-i18n="entry_pos">interjection</i></span>
+      <ol>
+        <li><q data-i18n="entry_s1">Regarde voir !</q></li>
+        <li data-i18n="entry_s2">La télé et la radio luxembourgeoises en direct, gratuites, pour apprendre la langue en l'écoutant tous les jours.</li>
+      </ol>
+      <div class="actions">
+        <button class="btn plein" type="button" id="lancer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span data-i18n="hero_watch">Regarder RTL Tele Lëtzebuerg</span></button>
+        <a class="btn" href="#vlc" data-i18n="hero_phone">Sur mon téléphone</a>
+      </div>
+    </div>
+
+    <div class="lecteur" id="lecteur">
+      <div class="ecran">
+        <video id="video" playsinline controls hidden></video>
+        <button class="affiche" type="button" id="affiche">
+          <span class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg></span>
+          <span data-i18n="player_hint">Touchez pour lancer le direct</span>
+        </button>
+        <div class="radio-visu" aria-hidden="true"><div class="ondes"><i></i><i></i><i></i><i></i><i></i></div><b id="radio-nom"></b></div>
+      </div>
+      <div class="erreur" id="erreur" data-i18n="player_error"></div>
+      <div class="barre">
+        <span class="direct" data-i18n="live">En direct</span>
+        <span class="titre" id="en-cours">RTL Tele Lëtzebuerg</span>
+        <button type="button" id="fermer" hidden data-i18n="player_close">Fermer</button>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="lien" aria-labelledby="t-lien">
-  <h2 id="t-lien">Le lien de la playlist</h2>
-  <p>Collez ce lien une fois dans VLC : la liste des chaînes se met à jour toute seule.</p>
-  <div class="copie">
-    <input id="url-playlist" type="text" readonly aria-label="Lien de la playlist">
-    <button class="btn plein" id="bouton-copier" type="button">Copier</button>
-    <a class="btn" href="tele-letzebuerg.m3u" download>Télécharger le fichier</a>
+<section class="section" id="chaines">
+  <div class="wrap">
+    <h2 data-i18n="guide_title">Les chaînes</h2>
+    <p class="sous" data-i18n="guide_sub">Touchez une chaîne pour la lancer.</p>
+    <div class="guide" id="guide"><p class="etat" data-i18n="loading">Chargement...</p></div>
+    <p class="maj" id="maj"></p>
   </div>
 </section>
 
-<div id="lecteur" aria-live="polite">
-  <div class="ecran">
-    <video id="video" controls playsinline></video>
-    <div class="radio"><span style="font-size:44px">📻</span><span id="nom-radio"></span></div>
-  </div>
-  <div id="erreur">Cette chaîne ne démarre pas dans le navigateur. Essayez-la dans VLC avec le lien de la playlist, ou passez à une autre chaîne.</div>
-  <div class="barre"><b id="en-cours"></b><button type="button" id="fermer">Fermer</button></div>
-</div>
-
-<section id="chaines">
-  <h2 class="titre">Les chaînes</h2>
-  <p class="sous">Touchez une chaîne pour la lancer. Si elle ne démarre pas, essayez-la dans VLC.</p>
-  <div id="liste"><p class="chargement">Chargement des chaînes...</p></div>
-</section>
-
-<section id="mode-emploi">
-  <h2 class="titre">Sur mon téléphone ou mon ordinateur</h2>
-  <p class="sous">Avec l'application gratuite VLC (le cône orange), en 2 minutes. Choisissez votre appareil :</p>
-  <div class="onglets" role="tablist">
-    <button role="tab" aria-selected="true" aria-controls="p-iphone" id="o-iphone">iPhone / iPad</button>
-    <button role="tab" aria-selected="false" aria-controls="p-android" id="o-android">Android</button>
-    <button role="tab" aria-selected="false" aria-controls="p-pc" id="o-pc">Ordinateur</button>
-  </div>
-
-  <div class="panneau" role="tabpanel" id="p-iphone" aria-labelledby="o-iphone">
-    <ol class="etapes">
-      <li><b class="t">Installez VLC</b>Dans l'App Store, cherchez « VLC media player ». C'est gratuit.<br><a class="magasin" href="https://apps.apple.com/app/vlc-media-player/id650377962">Ouvrir l'App Store</a></li>
-      <li><b class="t">Copiez le lien de la playlist</b>Appuyez sur le bouton <b>Copier</b> en haut de cette page.</li>
-      <li><b class="t">Dans VLC, ouvrez l'onglet « Réseau »</b>En bas de l'écran, puis appuyez sur <b>« Ouvrir un flux réseau »</b>.</li>
-      <li><b class="t">Collez le lien et validez</b>Appuyez dans le champ, choisissez <b>Coller</b>, puis <b>Ouvrir un flux réseau</b>.</li>
-      <li><b class="t">C'est parti</b>La première chaîne démarre. Changez de chaîne avec les boutons <b>⏭ suivant</b> et <b>⏮ précédent</b>.</li>
-    </ol>
-  </div>
-
-  <div class="panneau" role="tabpanel" id="p-android" aria-labelledby="o-android" hidden>
-    <ol class="etapes">
-      <li><b class="t">Installez VLC</b>Dans le Play Store, cherchez « VLC for Android ». C'est gratuit.<br><a class="magasin" href="https://play.google.com/store/apps/details?id=org.videolan.vlc">Ouvrir le Play Store</a></li>
-      <li><b class="t">Copiez le lien de la playlist</b>Appuyez sur le bouton <b>Copier</b> en haut de cette page.</li>
-      <li><b class="t">Dans VLC, ouvrez l'onglet « Plus »</b>En bas à droite, puis appuyez sur <b>« Nouveau flux »</b>.</li>
-      <li><b class="t">Collez le lien et validez</b>Appui long dans le champ, <b>Coller</b>, puis la flèche pour valider.</li>
-      <li><b class="t">C'est parti</b>La première chaîne démarre. Changez de chaîne avec les boutons <b>⏭ suivant</b> et <b>⏮ précédent</b>.</li>
-    </ol>
-  </div>
-
-  <div class="panneau" role="tabpanel" id="p-pc" aria-labelledby="o-pc" hidden>
-    <ol class="etapes">
-      <li><b class="t">Installez VLC</b>Sur le site officiel, cliquez sur le gros bouton orange « Télécharger VLC » et installez-le.<br><a class="magasin" href="https://www.videolan.org/vlc/">Site officiel de VLC</a></li>
-      <li><b class="t">Copiez le lien de la playlist</b>Cliquez sur le bouton <b>Copier</b> en haut de cette page.</li>
-      <li><b class="t">Dans VLC, ouvrez un flux réseau</b>Menu <b>Média</b> > <b>Ouvrir un flux réseau</b> (raccourci <b>Ctrl+N</b> sur PC, <b>Cmd+N</b> sur Mac).</li>
-      <li><b class="t">Collez le lien et cliquez sur Lire</b>Clic dans le champ, <b>Ctrl+V</b> (ou <b>Cmd+V</b> sur Mac), puis <b>Lire</b>.</li>
-      <li><b class="t">Choisissez une chaîne</b>Affichez la liste avec <b>Ctrl+L</b> (ou <b>Cmd+L</b>) et double-cliquez sur la chaîne voulue.</li>
-    </ol>
-    <p class="astuce">Sur Mac, n'utilisez pas l'app Musique ni iTunes : ça ne marche pas avec cette playlist.</p>
+<section class="section" id="vlc">
+  <div class="wrap vlc">
+    <div>
+      <h2 data-i18n="phone_title">Sur votre téléphone ou ordinateur</h2>
+      <p class="sous" data-i18n="phone_sub">Avec l'application gratuite VLC.</p>
+      <div class="lien-box">
+        <label for="url-playlist" data-i18n="playlist_link">Lien de la playlist</label>
+        <input id="url-playlist" type="text" readonly>
+        <div class="actions">
+          <button class="btn plein" type="button" id="copier"><span data-i18n="copy">Copier le lien</span></button>
+          <a class="btn" href="tele-letzebuerg.m3u" download data-i18n="download">Télécharger le fichier</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="onglets" role="tablist">
+        <button role="tab" id="o-ios" aria-controls="p-ios" aria-selected="true" data-i18n="dev_iphone">iPhone et iPad</button>
+        <button role="tab" id="o-and" aria-controls="p-and" aria-selected="false" data-i18n="dev_android">Android</button>
+        <button role="tab" id="o-pc" aria-controls="p-pc" aria-selected="false" data-i18n="dev_pc">Ordinateur</button>
+      </div>
+      <div role="tabpanel" id="p-ios" aria-labelledby="o-ios">
+        <ol class="etapes"><li data-i18n="ios_1"></li><li data-i18n="ios_2"></li><li data-i18n="ios_3"></li><li data-i18n="ios_4"></li></ol>
+        <a class="magasin" href="https://apps.apple.com/app/vlc-media-player/id650377962" data-i18n="store_ios">Ouvrir l'App Store</a>
+      </div>
+      <div role="tabpanel" id="p-and" aria-labelledby="o-and" hidden>
+        <ol class="etapes"><li data-i18n="and_1"></li><li data-i18n="and_2"></li><li data-i18n="and_3"></li><li data-i18n="and_4"></li></ol>
+        <a class="magasin" href="https://play.google.com/store/apps/details?id=org.videolan.vlc" data-i18n="store_android">Ouvrir le Play Store</a>
+      </div>
+      <div role="tabpanel" id="p-pc" aria-labelledby="o-pc" hidden>
+        <ol class="etapes"><li data-i18n="pc_1"></li><li data-i18n="pc_2"></li><li data-i18n="pc_3"></li><li data-i18n="pc_4"></li></ol>
+        <a class="magasin" href="https://www.videolan.org/vlc/" data-i18n="store_pc">Site officiel de VLC</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="encart-res">
-  <div><h2>📚 Toutes les ressources pour apprendre</h2><p>Cours officiels et gratuits, dictionnaires, podcasts, YouTube, TikTok, applis...</p></div>
-  <a class="btn" href="ressources.html">Voir les ressources</a>
+<section class="section">
+  <div class="wrap">
+    <h2 data-i18n="learn_title">Aller plus loin</h2>
+    <p class="sous" data-i18n="learn_sub"></p>
+    <div class="portes">
+      <a class="porte" href="ressources.html#officiel" data-keep-lang><b data-i18n="start_1t"></b><span data-i18n="start_1d"></span></a>
+      <a class="porte" href="ressources.html#outils" data-keep-lang><b data-i18n="start_3t"></b><span data-i18n="start_3d"></span></a>
+      <a class="porte" href="ressources.html" data-keep-lang><b data-i18n="learn_cta"></b><span data-i18n="res_lead"></span></a>
+    </div>
+  </div>
 </section>
 
-<section id="questions">
-  <h2 class="titre">Questions</h2>
-  <details><summary>C'est gratuit ? C'est légal ?</summary><p>Oui. Kuck mol! ne diffuse aucune vidéo : la playlist contient seulement des liens vers les flux que les chaînes et les radios mettent elles-mêmes en accès libre sur Internet.</p></details>
-  <details><summary>Une chaîne ne marche pas</summary><p>Ça arrive : une chaîne peut être momentanément coupée ou changer d'adresse. Passez à la suivante. Certaines chaînes ne démarrent pas dans le navigateur mais fonctionnent dans VLC.</p></details>
-  <details><summary>Que veulent dire LB, FR, DE, EN ?</summary><p>La langue de la chaîne : LB = luxembourgeois, FR = français, DE = allemand, EN = anglais.</p></details>
-  <details><summary>Comment progresser avec ?</summary><p>Commencez par la radio (RTL Radio Lëtzebuerg, le 100,7) en fond sonore, dans le bus ou en cuisinant. Puis regardez le journal télévisé de RTL Tele Lëtzebuerg : les images aident à comprendre.</p></details>
+<section class="section">
+  <div class="wrap faq">
+    <h2 data-i18n="faq_title">Questions fréquentes</h2>
+    <details><summary data-i18n="faq_q1"></summary><p data-i18n="faq_a1"></p></details>
+    <details><summary data-i18n="faq_q2"></summary><p data-i18n="faq_a2"></p></details>
+    <details><summary data-i18n="faq_q3"></summary><p data-i18n="faq_a3"></p></details>
+    <details><summary data-i18n="faq_q4"></summary><p data-i18n="faq_a4"></p></details>
+  </div>
 </section>
+</main>
 
-<footer>
-  <p><b>Kuck mol!</b> - un projet bénévole pour celles et ceux qui apprennent le luxembourgeois.</p>
-  <p>Liens issus des projets publics iptv-org et Radio Browser. Site non affilié aux chaînes citées. Les marques et logos appartiennent à leurs propriétaires.</p>
-  <p id="maj"></p>
+<footer class="pied">
+  <div class="wrap">
+    <div><b>Kuck mol!</b><p data-i18n="tagline"></p></div>
+    <div><p data-i18n="foot_about"></p><p data-i18n="foot_legal"></p></div>
+  </div>
 </footer>
 
-</div>
-
-<script>
-(function(){
-  var FICHIER = 'tele-letzebuerg.m3u';
-  var urlPlaylist = new URL(FICHIER, location.href).href;
-  var champ = document.getElementById('url-playlist');
-  champ.value = urlPlaylist;
-
-  // Copier le lien
-  document.getElementById('bouton-copier').addEventListener('click', function(){
-    var b = this;
-    function ok(){ b.textContent = 'Copié ✓'; setTimeout(function(){ b.textContent = 'Copier'; }, 2000); }
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(urlPlaylist).then(ok, function(){ champ.select(); document.execCommand('copy'); ok(); });
-    } else { champ.select(); document.execCommand('copy'); ok(); }
-  });
-
-  // Onglets du mode d'emploi (iPhone ouvert par défaut, Android si détecté)
-  var onglets = document.querySelectorAll('[role=tab]');
-  function ouvrir(id){
-    onglets.forEach(function(o){
-      var actif = o.id === id;
-      o.setAttribute('aria-selected', actif);
-      document.getElementById(o.getAttribute('aria-controls')).hidden = !actif;
-    });
-  }
-  onglets.forEach(function(o){ o.addEventListener('click', function(){ ouvrir(o.id); }); });
-  var ua = navigator.userAgent;
-  if (/Android/i.test(ua)) ouvrir('o-android');
-  else if (!/iPhone|iPad|iPod|Mobile/i.test(ua)) ouvrir('o-pc');
-
-  // Libellés des groupes de la playlist
-  var titres = {
-    'Tele op Lëtzebuergesch': ['📺 Télé en luxembourgeois', 'LB'],
-    'Radio op Lëtzebuergesch': ['📻 Radio en luxembourgeois', 'LB'],
-    'Aner Chaînen zu Lëtzebuerg': ['📺 Autres chaînes reçues au Luxembourg', ''],
-    'Aner Radioen zu Lëtzebuerg': ['📻 Autres radios du Luxembourg', '']
-  };
-
-  // Lecture de la playlist
-  function lire(texte){
-    var lignes = texte.split(/\r?\n/), chaines = [], info = null;
-    lignes.forEach(function(l){
-      l = l.trim();
-      if (l.indexOf('#EXTINF') === 0) {
-        var attrs = l.slice(0, l.search(/,(?=[^"]*$)/) === -1 ? l.length : l.search(/,(?=[^"]*$)/));
-        var nom = l.slice(attrs.length + 1).trim();
-        var g = /group-title="([^"]*)"/.exec(l), lo = /tvg-logo="([^"]*)"/.exec(l);
-        var tag = /^\[([^\]]+)\]\s*/.exec(nom);
-        info = { nom: nom.replace(/^\[[^\]]+\]\s*/, '').replace(/\s*\[[^\]]+\]$/, ''),
-                 tag: tag ? tag[1] : '', groupe: g ? g[1] : 'Autres', logo: lo ? lo[1] : '' };
-      } else if (l && l[0] !== '#' && info) {
-        info.url = l; chaines.push(info); info = null;
-      }
-    });
-    return chaines;
-  }
-
-  function afficher(chaines){
-    var liste = document.getElementById('liste'), groupes = [], par = {};
-    liste.innerHTML = '';
-    chaines.forEach(function(c){ if (!par[c.groupe]) { par[c.groupe] = []; groupes.push(c.groupe); } par[c.groupe].push(c); });
-    groupes.forEach(function(g){
-      var bloc = document.createElement('div'); bloc.className = 'groupe';
-      var h = document.createElement('h3');
-      h.textContent = (titres[g] ? titres[g][0] : g) + ' ';
-      var p = document.createElement('span'); p.className = 'pastille'; p.textContent = par[g].length; h.appendChild(p);
-      var grille = document.createElement('div'); grille.className = 'grille';
-      par[g].forEach(function(c){
-        var radio = /RADIO/i.test(c.tag) || /radio/i.test(g);
-        var b = document.createElement('button'); b.type = 'button'; b.className = 'chaine';
-        var v = document.createElement('span'); v.className = 'vignette';
-        if (c.logo) { var im = document.createElement('img'); im.src = c.logo; im.alt = ''; im.loading = 'lazy'; im.onerror = function(){ v.textContent = radio ? '📻' : '📺'; }; v.appendChild(im); }
-        else v.textContent = radio ? '📻' : '📺';
-        var t = document.createElement('span');
-        var n = document.createElement('span'); n.className = 'nom'; n.textContent = c.nom;
-        var la = document.createElement('span'); la.className = 'langue';
-        var langue = c.tag.replace(/\s*RADIO/i, '').trim();
-        la.textContent = (langue ? langue + ' · ' : '') + (radio ? 'Radio' : 'Télé');
-        t.appendChild(n); t.appendChild(document.createElement('br')); t.appendChild(la);
-        b.appendChild(v); b.appendChild(t);
-        if (location.protocol === 'https:' && c.url.indexOf('http:') === 0) {
-          b.disabled = true; la.textContent += ' · dans VLC uniquement';
-        } else {
-          b.addEventListener('click', function(){ jouer(c, radio, b); });
-        }
-        grille.appendChild(b);
-      });
-      bloc.appendChild(h); bloc.appendChild(grille); liste.appendChild(bloc);
-    });
-  }
-
-  // Lecteur
-  var lecteur = document.getElementById('lecteur'), video = document.getElementById('video'),
-      erreur = document.getElementById('erreur'), hls = null, boutonActif = null;
-  function chargerHls(cb){
-    if (window.Hls) return cb();
-    var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
-    s.onload = cb; s.onerror = cb; document.head.appendChild(s);
-  }
-  function jouer(c, radio, bouton){
-    erreur.classList.remove('vis');
-    if (boutonActif) boutonActif.classList.remove('joue');
-    boutonActif = bouton; bouton.classList.add('joue');
-    lecteur.classList.add('actif'); lecteur.classList.toggle('son', radio);
-    document.getElementById('en-cours').textContent = c.nom;
-    document.getElementById('nom-radio').textContent = c.nom;
-    if (hls) { hls.destroy(); hls = null; }
-    video.removeAttribute('src'); video.load();
-    var estHls = /\.m3u8(\?|$)/i.test(c.url);
-    var natif = video.canPlayType('application/vnd.apple.mpegurl');
-    if (estHls && !natif) {
-      chargerHls(function(){
-        if (window.Hls && Hls.isSupported()) {
-          hls = new Hls(); hls.loadSource(c.url); hls.attachMedia(video);
-          hls.on(Hls.Events.MANIFEST_PARSED, function(){ video.play().catch(function(){}); });
-          hls.on(Hls.Events.ERROR, function(e, d){ if (d.fatal) erreur.classList.add('vis'); });
-        } else { video.src = c.url; video.play().catch(function(){}); }
-      });
-    } else {
-      video.src = c.url; video.play().catch(function(){});
-    }
-    window.scrollTo({ top: lecteur.offsetTop, behavior: 'smooth' });
-  }
-  video.addEventListener('error', function(){ if (video.getAttribute('src')) erreur.classList.add('vis'); });
-  document.getElementById('fermer').addEventListener('click', function(){
-    if (hls) { hls.destroy(); hls = null; }
-    video.pause(); video.removeAttribute('src'); video.load();
-    lecteur.classList.remove('actif');
-    if (boutonActif) boutonActif.classList.remove('joue');
-  });
-
-  fetch(FICHIER, { cache: 'no-cache' })
-    .then(function(r){ if (!r.ok) throw 0; var d = r.headers.get('last-modified'); if (d) document.getElementById('maj').textContent = 'Playlist mise à jour le ' + new Date(d).toLocaleDateString('fr-FR', {day:'numeric', month:'long', year:'numeric'}) + '.'; return r.text(); })
-    .then(function(t){ afficher(lire(t)); })
-    .catch(function(){ document.getElementById('liste').innerHTML = '<p class="chargement">Impossible de charger la liste. Utilisez le bouton « Télécharger le fichier ».</p>'; });
-})();
-</script>
+<script src="tele.js"></script>
 </body>
 </html>

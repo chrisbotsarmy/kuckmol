@@ -1,115 +1,240 @@
-[
-  {
-    "titre": "Officiel et gratuit",
-    "icone": "🏛️",
-    "intro": "Les sources de l'État et de l'Institut national des langues (INLL).",
-    "liens": [
-      {"nom": "LLO.lu - Léier Lëtzebuergesch Online", "url": "https://llo.lu/fr", "texte": "Le cours en ligne officiel et gratuit de l'INLL, par niveaux, avec vidéos et exercices. Aussi en appli sur iPhone et Android.", "prix": "Gratuit"},
-      {"nom": "INLL - Cours de luxembourgeois", "url": "https://www.inll.lu/fr/", "texte": "L'Institut national des langues : cours à Luxembourg, Belval et Mersch, tous niveaux.", "prix": "Payant"},
-      {"nom": "Sproochentest (INLL)", "url": "https://www.inll.lu/en/sproochentest-en/", "texte": "Le test oral exigé pour la nationalité : déroulé, règles et exemples d'épreuves.", "prix": "Officiel"},
-      {"nom": "Remboursement des cours et du test", "url": "https://www.lifelong-learning.lu/particuliers/aides-formation-particulier/aide-a-l-acquisition-de-la-nationalite-luxembourgeoise/en", "texte": "En vue de la nationalité, l'État rembourse le Sproochentest et une partie des cours de luxembourgeois.", "prix": "Aide"},
-      {"nom": "Congé linguistique", "url": "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/formation-professionnelle/conge-linguistique.html", "texte": "Pour les salariés et indépendants : jusqu'à 200 heures de congé payé sur la carrière pour apprendre le luxembourgeois.", "prix": "Aide"},
-      {"nom": "Biergerpakt - échanges de langue", "url": "https://biergerpakt.zesummeliewen.lu/en/calendrier/", "texte": "Agenda des rencontres et tables de conversation gratuites dans tout le pays.", "prix": "Gratuit"},
-      {"nom": "Café des langues (Ville de Luxembourg)", "url": "https://www.vdl.lu/en/whats-on/cafe-des-langues", "texte": "Pour pratiquer à l'oral avec d'autres, dans une ambiance détendue.", "prix": "Gratuit"},
-      {"nom": "Trouver un cours près de chez vous", "url": "https://www.lifelong-learning.lu/", "texte": "Le moteur de recherche officiel des formations : cours des communes, associations et écoles.", "prix": "Officiel"}
-    ]
-  },
-  {
-    "titre": "Dictionnaires et outils",
-    "icone": "📖",
-    "intro": "Pour chercher un mot, l'entendre et écrire sans faute.",
-    "liens": [
-      {"nom": "LOD.lu", "url": "https://lod.lu/", "texte": "Le dictionnaire officiel, avec la prononciation audio et les traductions en français, allemand, anglais et portugais. Aussi en appli.", "prix": "Gratuit"},
-      {"nom": "Spellchecker.lu", "url": "https://spellchecker.lu/", "texte": "Le correcteur d'orthographe : collez votre texte, il souligne les fautes.", "prix": "Gratuit"},
-      {"nom": "Ortho-Trainer", "url": "https://ortho.lod.lu/", "texte": "Des exercices officiels pour apprendre l'orthographe luxembourgeoise.", "prix": "Gratuit"},
-      {"nom": "Sproochmaschinn.lu", "url": "https://sproochmaschinn.lu/", "texte": "Écrivez une phrase, la machine la lit à voix haute (et l'inverse).", "prix": "Gratuit"},
-      {"nom": "LuxASR (Université du Luxembourg)", "url": "https://luxasr.uni.lu/", "texte": "Transforme un enregistrement en luxembourgeois en texte écrit.", "prix": "Gratuit"},
-      {"nom": "Grammaire.lu", "url": "https://www.grammaire.lu/", "texte": "Toute la grammaire expliquée simplement.", "prix": "Gratuit"},
-      {"nom": "Exercice.lu", "url": "https://exercice.lu/", "texte": "Des centaines d'exercices par niveau, dont des exercices type Sproochentest.", "prix": "Gratuit"},
-      {"nom": "Forvo", "url": "https://forvo.com/languages/lb/", "texte": "Des mots prononcés par des personnes dont c'est la langue maternelle.", "prix": "Gratuit"}
-    ]
-  },
-  {
-    "titre": "Podcasts",
-    "icone": "🎧",
-    "intro": "À écouter dans le bus, en marchant ou en cuisinant.",
-    "liens": [
-      {"nom": "Poterkëscht (INLL)", "url": "https://www.inll.lu/en/poterkescht-the-podcast-in-luxembourgish-from-inll/", "texte": "Le podcast de l'INLL fait pour les apprenants : des conversations claires, par thèmes.", "prix": "Gratuit"},
-      {"nom": "Luxembourgish with Anne", "url": "https://podcasts.apple.com/podcast/id1713509185", "texte": "Vocabulaire, phrases du quotidien et conseils pour le Sproochentest, expliqués en anglais.", "prix": "Gratuit"},
-      {"nom": "News in Slow Luxembourgish", "url": "https://newsinslowluxembourgish.com/", "texte": "L'actualité racontée lentement, en luxembourgeois.", "prix": "Gratuit"},
-      {"nom": "Easy Luxembourgish", "url": "https://podcasts.apple.com/us/podcast/easy-luxembourgish/id1312849574", "texte": "Des leçons courtes, pas à pas.", "prix": "Gratuit"},
-      {"nom": "Sproochmates (RTL)", "url": "https://play.rtl.lu/shows/lb/sproochmates/episodes", "texte": "Les curiosités de la langue luxembourgeoise, en luxembourgeois.", "prix": "Gratuit"},
-      {"nom": "Gëlle Fro", "url": "https://open.spotify.com/show/3XUBS4Glcq93gKoCdXlMT8", "texte": "De longues interviews en luxembourgeois, pour les niveaux plus avancés.", "prix": "Gratuit"},
-      {"nom": "Tous les podcasts RTL", "url": "https://play.rtl.lu/", "texte": "Interviews, débats, culture : des heures de luxembourgeois parlé.", "prix": "Gratuit"}
-    ]
-  },
-  {
-    "titre": "Télé et vidéo",
-    "icone": "📺",
-    "intro": "En plus des chaînes en direct de Kuck mol!",
-    "liens": [
-      {"nom": "RTL Play", "url": "https://play.rtl.lu/", "texte": "Toutes les émissions de RTL en replay, gratuitement.", "prix": "Gratuit"},
-      {"nom": "De Journal (RTL)", "url": "https://play.rtl.lu/shows/lb/journal/episodes", "texte": "Le journal télévisé en luxembourgeois : les images aident à comprendre.", "prix": "Gratuit"},
-      {"nom": "Et wor emol zu Lëtzebuerg", "url": "https://play.rtl.lu/shows/lb/et-wor-emol-zu-letzebuerg/episodes", "texte": "Des documentaires sur l'histoire du pays.", "prix": "Gratuit"},
-      {"nom": "Capitani (Netflix)", "url": "https://www.netflix.com/title/81277858", "texte": "Une série policière luxembourgeoise, en luxembourgeois avec sous-titres.", "prix": "Abonnement"}
-    ]
-  },
-  {
-    "titre": "YouTube",
-    "icone": "▶️",
-    "intro": "Des leçons gratuites en vidéo.",
-    "liens": [
-      {"nom": "Luxembourgish with Anne", "url": "https://www.youtube.com/channel/UCh7_kWqrLaZea-IJH46KJEA", "texte": "La plus grosse chaîne pour apprendre le luxembourgeois : leçons et tests de niveau (en anglais).", "prix": "Gratuit"},
-      {"nom": "LuxDico", "url": "https://www.youtube.com/@luxdico/videos", "texte": "Les leçons de Jérôme Lulling, liées à Exercice.lu et Grammaire.lu.", "prix": "Gratuit"},
-      {"nom": "Learn Luxembourgish", "url": "https://www.youtube.com/@Learnluxembourgish123", "texte": "Des phrases utiles traduites et prononcées.", "prix": "Gratuit"},
-      {"nom": "ScienceLu", "url": "https://www.youtube.com/@ScienceLu", "texte": "Des vidéos de science en luxembourgeois, pour apprendre en s'amusant.", "prix": "Gratuit"}
-    ]
-  },
-  {
-    "titre": "TikTok et Instagram",
-    "icone": "📱",
-    "intro": "Un peu de luxembourgeois tous les jours, en scrollant.",
-    "liens": [
-      {"nom": "RTL Lëtzebuerg", "url": "https://www.tiktok.com/@rtl.letzebuerg", "texte": "TikTok : l'actualité en courtes vidéos, en luxembourgeois.", "prix": "TikTok"},
-      {"nom": "Luxembourgish with Anne", "url": "https://www.tiktok.com/@luxembourgishwithanne", "texte": "TikTok : mini-leçons pour débutants. Aussi sur Instagram : luxembourgishwithanne.", "prix": "TikTok"},
-      {"nom": "Science.lu", "url": "https://www.tiktok.com/@science.lu", "texte": "TikTok : la science expliquée en luxembourgeois.", "prix": "TikTok"},
-      {"nom": "Luxembourg Does It Best", "url": "https://www.tiktok.com/@luxembourgdoesitbest", "texte": "TikTok et Instagram : les bonnes adresses et les lieux du pays.", "prix": "TikTok"},
-      {"nom": "Gëlle Fro", "url": "https://www.tiktok.com/@gellefro", "texte": "TikTok : les meilleurs extraits du podcast.", "prix": "TikTok"},
-      {"nom": "learn_luxembourgish", "url": "https://www.instagram.com/learn_luxembourgish/", "texte": "Instagram : du vocabulaire illustré.", "prix": "Instagram"},
-      {"nom": "Lëtzebuergesch Léieren", "url": "https://www.instagram.com/letzebuergeschleieren/", "texte": "Instagram : un mot ou une expression par publication.", "prix": "Instagram"},
-      {"nom": "Fluent Luxembourgish", "url": "https://www.instagram.com/fluentluxembourgish/", "texte": "Instagram : vocabulaire du quotidien.", "prix": "Instagram"},
-      {"nom": "Meischmeme", "url": "https://www.instagram.com/meischmeme/", "texte": "Instagram : des mèmes en luxembourgeois, pour rire en apprenant.", "prix": "Instagram"}
-    ]
-  },
-  {
-    "titre": "Applis",
-    "icone": "📲",
-    "intro": "Pour réviser quelques minutes par jour.",
-    "liens": [
-      {"nom": "LLO", "url": "https://apps.apple.com/lu/app/llo/id1628802290", "texte": "L'appli du cours officiel LLO.lu (aussi sur Android).", "prix": "Gratuit"},
-      {"nom": "LOD.lu", "url": "https://apps.apple.com/lu/app/lod-lu/id6443731615", "texte": "Le dictionnaire officiel dans votre poche.", "prix": "Gratuit"},
-      {"nom": "Aurelux", "url": "https://aurelux.lu/en", "texte": "Leçons, jeux et exercices créés par un enseignant certifié, avec préparation aux tests.", "prix": "Gratuit + options"},
-      {"nom": "Wuertschatz", "url": "https://apps.apple.com/app/id1472781707", "texte": "Plus de 3 000 mots avec audio, par les créateurs d'Aurelux.", "prix": "Gratuit + options"},
-      {"nom": "Wuertle", "url": "https://wuertle.netlify.app/", "texte": "Le Wordle en luxembourgeois : un mot à deviner par jour.", "prix": "Gratuit"},
-      {"nom": "Anki - paquets en luxembourgeois", "url": "https://ankiweb.net/shared/decks?search=luxembourgish", "texte": "Des cartes de vocabulaire partagées par d'autres apprenants.", "prix": "Gratuit"}
-    ]
-  },
-  {
-    "titre": "Musique en luxembourgeois",
-    "icone": "🎵",
-    "intro": "Les paroles restent en tête : idéal pour le vocabulaire.",
-    "liens": [
-      {"nom": "Schëppe Siwen", "url": "https://open.spotify.com/artist/2A4r8lNz86d1etIRPCdBdw", "texte": "Rock et folk en luxembourgeois.", "prix": "Spotify"},
-      {"nom": "Serge Tonnar & Legotrip", "url": "https://open.spotify.com/artist/18juEfEJEA5qCSvot73lmj", "texte": "Chanson folk en luxembourgeois.", "prix": "Spotify"},
-      {"nom": "Turnup Tun", "url": "https://open.spotify.com/artist/6jaPkL4pNfa4aEDCIEYNP0", "texte": "Rap en luxembourgeois.", "prix": "Spotify"}
-    ]
-  },
-  {
-    "titre": "Communauté",
-    "icone": "👥",
-    "intro": "Pour poser ses questions et trouver d'autres apprenants.",
-    "liens": [
-      {"nom": "r/learnluxembourgish", "url": "https://www.reddit.com/r/learnluxembourgish/", "texte": "Le forum Reddit des apprenants, avec une FAQ très complète (en anglais).", "prix": "Gratuit"}
-    ]
-  }
-]
+{
+  "rubriques": [
+    {
+      "id": "officiel",
+      "titre": {"fr": "Cours officiels", "en": "Official courses", "de": "Offizielle Kurse", "lb": "Offiziell Couren"},
+      "intro": {"fr": "Les cours de l'État, des communes et des organismes agréés.", "en": "Courses run by the state, the municipalities and approved providers.", "de": "Kurse des Staates, der Gemeinden und anerkannter Anbieter.", "lb": "Coure vum Staat, vun de Gemengen a vun unerkannten Organismen."},
+      "liens": [
+        {"nom": "LLO.lu - Léier Lëtzebuergesch Online", "url": "https://llo.lu/fr", "prix": "free", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le cours en ligne de l'Institut national des langues : niveaux A1 à B2, vidéos, exercices et modules métiers. Aussi en appli.", "en": "The National Language Institute's online course: levels A1 to B2, videos, exercises and job-specific modules. Also available as an app.", "de": "Der Onlinekurs des Nationalen Sprachinstituts: Niveau A1 bis B2, Videos, Übungen und Berufsmodule. Auch als App.", "lb": "Den Online-Cours vum Institut national des langues: Niveau A1 bis B2, Videoen, Übungen a Beruffsmoduler. Och als App."}},
+        {"nom": "INLL - Institut national des langues", "url": "https://www.inll.lu/en/languages/luxembourgish/", "prix": "paid", "langs": ["lb"],
+         "desc": {"fr": "Les cours de référence, du niveau A1 au C1, à Luxembourg, Belval et Mersch.", "en": "The reference courses, from A1 to C1, in Luxembourg City, Belval and Mersch.", "de": "Die Referenzkurse von A1 bis C1, in Luxemburg-Stadt, Belval und Mersch.", "lb": "D'Referenzcoure vun A1 bis C1, zu Lëtzebuerg, Belval an Miersch."}},
+        {"nom": "Moving Languages", "url": "https://www.inll.lu/en/courses/", "prix": "paid", "langs": ["lb"],
+         "desc": {"fr": "Un programme intensif de huit semaines en immersion, organisé par l'INLL.", "en": "An intensive eight-week immersion programme run by the INLL.", "de": "Ein achtwöchiges Intensivprogramm mit Immersion, organisiert vom INLL.", "lb": "En intensivt Programm vun aacht Wochen an der Immersioun, organiséiert vum INLL."}},
+        {"nom": "Université populaire", "url": "https://www.unipop.lu/formations/langues/", "prix": "paid", "langs": ["lb"],
+         "desc": {"fr": "Des cours du soir de luxembourgeois à plusieurs niveaux.", "en": "Evening Luxembourgish courses at several levels.", "de": "Luxemburgisch-Abendkurse auf mehreren Niveaus.", "lb": "Owescoure Lëtzebuergesch op méi Niveauen."}},
+        {"nom": "Cours près de chez vous (lifelong-learning.lu)", "url": "https://www.lifelong-learning.lu/", "prix": "official", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le moteur de recherche officiel : cours des communes, associations et écoles, avec dates et prix.", "en": "The official search engine: courses run by municipalities, associations and schools, with dates and prices.", "de": "Die offizielle Suchmaschine: Kurse von Gemeinden, Vereinen und Schulen, mit Terminen und Preisen.", "lb": "Déi offiziell Sichmaschinn: Coure vu Gemengen, Associatiounen a Schoulen, mat Datumen a Präisser."}},
+        {"nom": "Cours d'intégration (SFA)", "url": "https://men.public.lu/en/systeme-educatif/formation-adultes/integration-nationalite/integration.html", "prix": "official", "langs": ["fr","en","de"],
+         "desc": {"fr": "Les cours soutenus par le Service de la formation des adultes, souvent à petit prix dans les communes.", "en": "Courses backed by the Adult Education Department, often low-cost in the municipalities.", "de": "Vom Dienst für Erwachsenenbildung geförderte Kurse, oft günstig in den Gemeinden.", "lb": "Coure, déi vum Service de la formation des adultes ënnerstëtzt ginn, dacks bëlleg an de Gemengen."}},
+        {"nom": "lux.lu", "url": "https://www.lux.lu/", "prix": "official", "langs": ["lb","fr","de","en"],
+         "desc": {"fr": "La plateforme officielle qui rassemble toute l'information sur la langue luxembourgeoise.", "en": "The official platform that gathers all information on the Luxembourgish language.", "de": "Die offizielle Plattform mit allen Informationen zur luxemburgischen Sprache.", "lb": "Déi offiziell Plattform mat allen Informatiounen iwwert d'Lëtzebuerger Sprooch."}},
+        {"nom": "Zenter fir d'Lëtzebuerger Sprooch (ZLS)", "url": "https://portal.education.lu/zls", "prix": "official", "langs": ["lb"],
+         "desc": {"fr": "Le centre officiel de la langue : règles d'orthographe, publications et une hotline pour vos questions.", "en": "The official language centre: spelling rules, publications and a helpline for your questions.", "de": "Das offizielle Sprachzentrum: Rechtschreibregeln, Publikationen und eine Hotline für Ihre Fragen.", "lb": "Den offiziellen Zenter fir d'Sprooch: Orthografiereegelen, Publikatiounen an eng Hotline fir Är Froen."}}
+      ]
+    },
+    {
+      "id": "nationalite",
+      "titre": {"fr": "Nationalité et certificats", "en": "Citizenship and certificates", "de": "Staatsbürgerschaft und Zertifikate", "lb": "Nationalitéit an Zertifikater"},
+      "intro": {"fr": "Le Sproochentest, les aides et les diplômes officiels.", "en": "The Sproochentest, financial support and official diplomas.", "de": "Der Sproochentest, Förderungen und offizielle Diplome.", "lb": "De Sproochentest, d'Hëllefen an déi offiziell Diplomer."},
+      "liens": [
+        {"nom": "Sproochentest", "url": "https://www.inll.lu/en/sproochentest-en/", "prix": "official", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le test oral exigé pour la nationalité : expression orale niveau A2 et compréhension orale niveau B1.", "en": "The oral test required for citizenship: speaking at A2 level and listening at B1 level.", "de": "Der mündliche Test für die Staatsbürgerschaft: Sprechen auf Niveau A2, Hörverstehen auf Niveau B1.", "lb": "De mëndlechen Test fir d'Nationalitéit: Schwätzen um Niveau A2 a Verstoen um Niveau B1."}},
+        {"nom": "Remboursement du test et des cours", "url": "https://www.lifelong-learning.lu/particuliers/aides-formation-particulier/aide-a-l-acquisition-de-la-nationalite-luxembourgeoise/en", "prix": "aid", "langs": ["fr","en","de"],
+         "desc": {"fr": "En vue de la nationalité, l'État rembourse le Sproochentest et une partie des cours de luxembourgeois.", "en": "If you are applying for citizenship, the state refunds the Sproochentest and part of your Luxembourgish courses.", "de": "Im Hinblick auf die Staatsbürgerschaft erstattet der Staat den Sproochentest und einen Teil der Luxemburgischkurse.", "lb": "Fir d'Nationalitéit rembourséiert de Staat de Sproochentest an en Deel vun de Lëtzebuergesch-Couren."}},
+        {"nom": "Congé linguistique", "url": "https://guichet.public.lu/fr/citoyens/travail/conges-jours-feries/formation-professionnelle/conge-linguistique.html", "prix": "aid", "langs": ["fr","en","de"],
+         "desc": {"fr": "Pour les salariés et indépendants : jusqu'à 200 heures de congé payé sur la carrière pour apprendre le luxembourgeois.", "en": "For employees and the self-employed: up to 200 hours of paid leave over your career to learn Luxembourgish.", "de": "Für Angestellte und Selbstständige: bis zu 200 Stunden bezahlter Urlaub im Berufsleben, um Luxemburgisch zu lernen.", "lb": "Fir Salariéen an Indépendanten: bis zu 200 Stonne bezuelte Congé an der Carrière, fir Lëtzebuergesch ze léieren."}},
+        {"nom": "Diplômes LaF (Lëtzebuergesch als Friemsprooch)", "url": "https://guichet.public.lu/en/citoyens/famille-education/formation-adultes/non-diplomante/cours-langues.html", "prix": "official", "langs": ["fr","en","de"],
+         "desc": {"fr": "Les diplômes officiels de luxembourgeois langue étrangère, gérés par l'INLL.", "en": "The official diplomas in Luxembourgish as a foreign language, managed by the INLL.", "de": "Die offiziellen Diplome für Luxemburgisch als Fremdsprache, verwaltet vom INLL.", "lb": "Déi offiziell Diplomer fir Lëtzebuergesch als Friemsprooch, déi den INLL geréiert."}},
+        {"nom": "Zertifikat Lëtzebuerger Orthographie (ZLO)", "url": "https://orthotrainer.lu/", "prix": "official", "langs": ["lb"],
+         "desc": {"fr": "Le certificat officiel d'orthographe. L'Orthotrainer sert aussi à s'y préparer.", "en": "The official spelling certificate. The Orthotrainer also helps you prepare for it.", "de": "Das offizielle Rechtschreibzertifikat. Der Orthotrainer bereitet auch darauf vor.", "lb": "Den offiziellen Orthografie-Zertifikat. Den Orthotrainer bereet een och dorop vir."}}
+      ]
+    },
+    {
+      "id": "outils",
+      "titre": {"fr": "Dictionnaires et outils", "en": "Dictionaries and tools", "de": "Wörterbücher und Tools", "lb": "Dictionnairen an Tools"},
+      "intro": {"fr": "Pour chercher un mot, l'entendre, le conjuguer et l'écrire sans faute.", "en": "To look up a word, hear it, conjugate it and spell it right.", "de": "Um ein Wort nachzuschlagen, zu hören, zu konjugieren und richtig zu schreiben.", "lb": "Fir e Wuert nozekucken, ze héieren, ze konjugéieren a richteg ze schreiwen."},
+      "liens": [
+        {"nom": "LOD.lu", "url": "https://lod.lu/", "prix": "free", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le dictionnaire officiel : prononciation audio, conjugaisons et traductions en français, allemand, anglais, portugais et néerlandais.", "en": "The official dictionary: audio pronunciation, conjugations and translations into French, German, English, Portuguese and Dutch.", "de": "Das offizielle Wörterbuch: Aussprache zum Anhören, Konjugationen und Übersetzungen ins Französische, Deutsche, Englische, Portugiesische und Niederländische.", "lb": "Den offiziellen Dictionnaire: Aussprooch zum Lauschteren, Konjugatiounen an Iwwersetzungen op Franséisch, Däitsch, Englesch, Portugisesch an Hollännesch."}},
+        {"nom": "Spellchecker.lu", "url": "https://spellchecker.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Le correcteur d'orthographe officiel : collez votre texte, il souligne les fautes.", "en": "The official spellchecker: paste your text and it underlines the mistakes.", "de": "Die offizielle Rechtschreibprüfung: Text einfügen, Fehler werden unterstrichen.", "lb": "Den offiziellen Spellchecker: Text afügen, d'Feeler ginn ënnerstrach."}},
+        {"nom": "Orthotrainer", "url": "https://orthotrainer.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Plus de 400 exercices d'orthographe avec un parcours guidé et les règles à télécharger.", "en": "Over 400 spelling exercises with a guided path and downloadable rules.", "de": "Über 400 Rechtschreibübungen mit Lernpfad und Regeln zum Herunterladen.", "lb": "Iwwer 400 Orthografie-Übunge mat engem Léierwee an de Reegelen zum Eroflueden."}},
+        {"nom": "Sproochmaschinn", "url": "https://sproochmaschinn.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Écrivez un texte, elle le lit à voix haute. Parlez, elle l'écrit.", "en": "Type a text and it reads it aloud. Speak and it writes it down.", "de": "Text eingeben, sie liest ihn vor. Sprechen, sie schreibt mit.", "lb": "Schreif en Text, si liest en vir. Schwätz, si schreift et op."}},
+        {"nom": "D'Lëtzebuerger Verben", "url": "https://www.verben.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Toutes les conjugaisons des verbes luxembourgeois.", "en": "Every conjugation of Luxembourgish verbs.", "de": "Alle Konjugationen der luxemburgischen Verben.", "lb": "All d'Konjugatioune vun de Lëtzebuerger Verben."}},
+        {"nom": "LuxASR (Université du Luxembourg)", "url": "https://luxasr.uni.lu/", "prix": "free", "langs": ["en","lb"],
+         "desc": {"fr": "Transforme un enregistrement en luxembourgeois en texte écrit.", "en": "Turns a Luxembourgish recording into written text.", "de": "Wandelt eine luxemburgische Aufnahme in geschriebenen Text um.", "lb": "Mécht aus enger lëtzebuergescher Opnam e geschriwwenen Text."}},
+        {"nom": "Luxdico", "url": "https://www.luxdico.com/", "prix": "free", "langs": ["fr","lb"],
+         "desc": {"fr": "Un dictionnaire français-luxembourgeois avec beaucoup d'expressions.", "en": "A French-Luxembourgish dictionary with many expressions.", "de": "Ein Französisch-Luxemburgisch-Wörterbuch mit vielen Redewendungen.", "lb": "E Franséisch-Lëtzebuergesch-Dictionnaire mat ville Ausdréck."}},
+        {"nom": "Grammaire.lu", "url": "https://www.grammaire.lu/", "prix": "free", "langs": ["fr","en","lb"],
+         "desc": {"fr": "Toute la grammaire luxembourgeoise expliquée simplement.", "en": "All of Luxembourgish grammar, simply explained.", "de": "Die ganze luxemburgische Grammatik, einfach erklärt.", "lb": "Déi ganz Lëtzebuerger Grammatik, einfach erkläert."}},
+        {"nom": "Exercice.lu", "url": "https://exercice.lu/", "prix": "free", "langs": ["fr","en","lb"],
+         "desc": {"fr": "Des centaines d'exercices par niveau, dont des exercices de type Sproochentest.", "en": "Hundreds of exercises by level, including Sproochentest-style practice.", "de": "Hunderte Übungen nach Niveau, auch im Stil des Sproochentest.", "lb": "Honnerte vun Übungen no Niveau, och am Stil vum Sproochentest."}},
+        {"nom": "Forvo", "url": "https://forvo.com/languages/lb/", "prix": "free", "langs": ["en","fr","de"],
+         "desc": {"fr": "Des milliers de mots prononcés par des personnes dont c'est la langue maternelle.", "en": "Thousands of words pronounced by native speakers.", "de": "Tausende Wörter, gesprochen von Muttersprachlern.", "lb": "Dausende vu Wierder, ausgeschwat vu Leit mat Lëtzebuergesch als Mammesprooch."}},
+        {"nom": "Wikibooks - Luxembourgish", "url": "https://en.wikibooks.org/wiki/Luxembourgish", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Un manuel libre et gratuit, en anglais, leçon par leçon.", "en": "A free open textbook, lesson by lesson.", "de": "Ein freies, kostenloses Lehrbuch auf Englisch, Lektion für Lektion.", "lb": "E fräit a gratis Léierbuch op Englesch, Lektioun fir Lektioun."}}
+      ]
+    },
+    {
+      "id": "manuels",
+      "titre": {"fr": "Manuels", "en": "Textbooks", "de": "Lehrbücher", "lb": "Léierbicher"},
+      "intro": {"fr": "Pour travailler avec un livre, seul ou en cours.", "en": "For working with a book, on your own or in class.", "de": "Zum Lernen mit einem Buch, allein oder im Kurs.", "lb": "Fir mat engem Buch ze schaffen, eleng oder am Cours."},
+      "liens": [
+        {"nom": "Schwätzt Dir Lëtzebuergesch? (INLL)", "url": "https://www.inll.lu/en/languages/luxembourgish/", "prix": "paid", "langs": ["lb"],
+         "desc": {"fr": "Le manuel de référence de l'INLL, en trois tomes A1, A2 et B1, utilisé dans la plupart des cours.", "en": "The INLL's reference textbook, in three volumes (A1, A2, B1), used in most courses.", "de": "Das Referenzlehrbuch des INLL in drei Bänden (A1, A2, B1), in den meisten Kursen verwendet.", "lb": "D'Referenzbuch vum INLL an dräi Bänn (A1, A2, B1), an de meeschte Coure benotzt."}},
+        {"nom": "Le luxembourgeois à grande vitesse (Assimil)", "url": "https://assimil.com/en/other-titles/2022-le-luxembourgeois-a-grande-vitesse-9782700581614.html", "prix": "paid", "langs": ["fr"],
+         "desc": {"fr": "Une méthode pour francophones, avec audio en ligne, pour vivre ou travailler au Luxembourg.", "en": "A course for French speakers, with streaming audio, for living or working in Luxembourg.", "de": "Eine Methode für Französischsprachige mit Online-Audio, für Leben und Arbeit in Luxemburg.", "lb": "Eng Method fir Franséischsproocheg mat Online-Audio, fir zu Lëtzebuerg ze liewen oder ze schaffen."}},
+        {"nom": "Luxemburgisch Anfänger (Assimil)", "url": "https://www.assimil.com/en/workbooks/1917-luxemburgisch-anfaenger-9783896253019.html", "prix": "paid", "langs": ["de"],
+         "desc": {"fr": "Un cahier d'exercices pour germanophones, niveaux A1-A2.", "en": "A workbook for German speakers, levels A1-A2.", "de": "Ein Übungsheft für Deutschsprachige, Niveau A1-A2.", "lb": "En Übungsheft fir Däitschsproocheg, Niveau A1-A2."}},
+        {"nom": "Lëtzebuergesch - Vom Schnëssen und Schneeken (Duden)", "url": "https://gouvernement.lu/dam-assets/images-documents/actualites/2025/09/22-publication-duden/communiqu-de-presse-vf.pdf", "prix": "paid", "langs": ["de"],
+         "desc": {"fr": "Le livre Duden consacré à la langue luxembourgeoise, en allemand.", "en": "The Duden book about the Luxembourgish language, in German.", "de": "Das Duden-Buch über die luxemburgische Sprache.", "lb": "D'Duden-Buch iwwert d'Lëtzebuerger Sprooch, op Däitsch."}},
+        {"nom": "Lëtzebuergesch léiere mat mp3 (Ville de Luxembourg)", "url": "https://www.vdl.lu/sites/default/files/media/document/Apprendre%20le%20Luxembourgeois%20avec%20des%20fichiers%20mp3%20gratuits.pdf", "prix": "free", "langs": ["fr","lb"],
+         "desc": {"fr": "Une méthode audio gratuite créée par les enseignants de la Ville, à écouter partout.", "en": "A free audio course created by the City's teachers, to listen to anywhere.", "de": "Ein kostenloser Audiokurs der Lehrkräfte der Stadt, überall zu hören.", "lb": "Eng gratis Audio-Method vun den Enseignante vun der Stad, fir iwwerall ze lauschteren."}}
+      ]
+    },
+    {
+      "id": "pratique",
+      "titre": {"fr": "Parler avec d'autres", "en": "Speak with others", "de": "Mit anderen sprechen", "lb": "Mat anere schwätzen"},
+      "intro": {"fr": "Tables de conversation et rencontres gratuites, pour oser parler.", "en": "Free conversation tables and meetups, to dare to speak.", "de": "Kostenlose Gesprächsrunden und Treffen, um sich zu trauen zu sprechen.", "lb": "Gratis Gespréichsdëscher an Treffen, fir sech ze trauen ze schwätzen."},
+      "liens": [
+        {"nom": "Biergerpakt - Sproochentreffen", "url": "https://biergerpakt.zesummeliewen.lu/en/calendrier/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Agenda des rencontres et modules de langue gratuits dans tout le pays.", "en": "Calendar of free meetups and language modules across the country.", "de": "Kalender kostenloser Treffen und Sprachmodule im ganzen Land.", "lb": "Agenda vu gratis Treffen a Sproochmoduler am ganze Land."}},
+        {"nom": "Café des langues (Ville de Luxembourg)", "url": "https://www.vdl.lu/en/whats-on/cafe-des-langues", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Une table par langue : on s'assoit à celle du luxembourgeois et on discute.", "en": "One table per language: sit at the Luxembourgish one and chat.", "de": "Ein Tisch pro Sprache: am Luxemburgisch-Tisch Platz nehmen und plaudern.", "lb": "Een Dësch pro Sprooch: setz dech un de Lëtzebuergeschen Dësch a schwätz mat."}},
+        {"nom": "ASTI - tables de conversation", "url": "https://www.asti.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Tables de conversation et coaching linguistique avec des bénévoles.", "en": "Conversation tables and language coaching with volunteers.", "de": "Gesprächsrunden und Sprachcoaching mit Freiwilligen.", "lb": "Gespréichsdëscher a Sproochcoaching mat Benevollen."}},
+        {"nom": "Schnëssen (Université du Luxembourg)", "url": "https://infolux.uni.lu/schnessen/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Une appli de recherche : enregistrez-vous en luxembourgeois et aidez la science à étudier la langue.", "en": "A research app: record yourself in Luxembourgish and help science study the language.", "de": "Eine Forschungs-App: Nehmen Sie sich auf Luxemburgisch auf und helfen Sie der Sprachforschung.", "lb": "Eng Fuerschungs-App: Huel dech op Lëtzebuergesch op an hëllef der Fuerschung iwwert d'Sprooch."}}
+      ]
+    },
+    {
+      "id": "podcasts",
+      "titre": {"fr": "Podcasts", "en": "Podcasts", "de": "Podcasts", "lb": "Podcasten"},
+      "intro": {"fr": "À écouter dans le bus, en marchant ou en cuisinant.", "en": "For the bus, a walk or while cooking.", "de": "Für den Bus, den Spaziergang oder beim Kochen.", "lb": "Fir am Bus, beim Spadséieren oder beim Kachen."},
+      "liens": [
+        {"nom": "Poterkëscht (INLL)", "url": "https://www.inll.lu/en/poterkescht-the-podcast-in-luxembourgish-from-inll/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Le podcast de l'INLL fait pour les apprenants : conversations claires, par thèmes.", "en": "The INLL's podcast made for learners: clear conversations, by topic.", "de": "Der Podcast des INLL für Lernende: klare Gespräche, nach Themen.", "lb": "De Podcast vum INLL fir Léierender: kloer Gespréicher, no Themen."}},
+        {"nom": "Luxembourgish with Anne", "url": "https://podcasts.apple.com/podcast/id1713509185", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Vocabulaire, phrases du quotidien et conseils pour le Sproochentest, de A1 à B1.", "en": "Vocabulary, everyday phrases and Sproochentest tips, from A1 to B1.", "de": "Wortschatz, Alltagssätze und Tipps zum Sproochentest, von A1 bis B1.", "lb": "Vocabulaire, Sätz aus dem Alldag an Tipps fir de Sproochentest, vun A1 bis B1."}},
+        {"nom": "News in Slow Luxembourgish", "url": "https://newsinslowluxembourgish.com/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "L'actualité racontée lentement, pour s'entraîner à comprendre.", "en": "The news read slowly, to practise listening.", "de": "Nachrichten langsam gesprochen, um das Hörverstehen zu trainieren.", "lb": "D'Noriichte lues gelies, fir d'Verstoen ze trainéieren."}},
+        {"nom": "Easy Luxembourgish", "url": "https://podcasts.apple.com/us/podcast/easy-luxembourgish/id1312849574", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Des leçons courtes, pas à pas.", "en": "Short lessons, step by step.", "de": "Kurze Lektionen, Schritt für Schritt.", "lb": "Kuerz Lektiounen, Schrëtt fir Schrëtt."}},
+        {"nom": "Sproochmates (RTL)", "url": "https://play.rtl.lu/shows/lb/sproochmates/episodes", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Les curiosités de la langue, racontées en luxembourgeois.", "en": "The quirks of the language, told in Luxembourgish.", "de": "Die Besonderheiten der Sprache, auf Luxemburgisch erzählt.", "lb": "D'Kuriositéite vun der Sprooch, op Lëtzebuergesch erzielt."}},
+        {"nom": "Gëlle Fro", "url": "https://open.spotify.com/show/3XUBS4Glcq93gKoCdXlMT8", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "De longues interviews en luxembourgeois, pour les niveaux avancés.", "en": "Long interviews in Luxembourgish, for advanced learners.", "de": "Lange Interviews auf Luxemburgisch, für Fortgeschrittene.", "lb": "Laang Interviewen op Lëtzebuergesch, fir Fortgeschratt."}},
+        {"nom": "RTL Podcasts", "url": "https://play.rtl.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Interviews, débats, culture : des heures de luxembourgeois parlé.", "en": "Interviews, debates, culture: hours of spoken Luxembourgish.", "de": "Interviews, Debatten, Kultur: stundenlang gesprochenes Luxemburgisch.", "lb": "Interviewen, Debatten, Kultur: Stonne laang geschwatent Lëtzebuergesch."}}
+      ]
+    },
+    {
+      "id": "medias",
+      "titre": {"fr": "Télé, presse et lecture", "en": "TV, press and reading", "de": "TV, Presse und Lesen", "lb": "Tele, Press a Liesen"},
+      "intro": {"fr": "En plus des chaînes en direct de Kuck mol!.", "en": "On top of Kuck mol!'s live channels.", "de": "Zusätzlich zu den Live-Sendern von Kuck mol!.", "lb": "Nieft de Live-Sender vu Kuck mol!."},
+      "liens": [
+        {"nom": "RTL Play", "url": "https://play.rtl.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Toutes les émissions de RTL en replay.", "en": "All RTL shows on demand.", "de": "Alle RTL-Sendungen in der Mediathek.", "lb": "All d'RTL-Emissiounen am Replay."}},
+        {"nom": "De Journal (RTL)", "url": "https://play.rtl.lu/shows/lb/journal/episodes", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Le journal télévisé : les images aident à comprendre.", "en": "The TV news: the pictures help you understand.", "de": "Die Fernsehnachrichten: die Bilder helfen beim Verstehen.", "lb": "De Journal op der Tele: d'Biller hëllefen beim Verstoen."}},
+        {"nom": "RTL.lu", "url": "https://www.rtl.lu/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "L'actualité écrite en luxembourgeois : idéal pour s'entraîner à lire.", "en": "News written in Luxembourgish: ideal for reading practice.", "de": "Nachrichten auf Luxemburgisch geschrieben: ideal zum Lesenüben.", "lb": "Noriichten op Lëtzebuergesch geschriwwen: ideal fir d'Liesen ze üben."}},
+        {"nom": "Wikipedia op Lëtzebuergesch", "url": "https://lb.wikipedia.org/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Des dizaines de milliers d'articles en luxembourgeois sur tous les sujets.", "en": "Tens of thousands of articles in Luxembourgish on every subject.", "de": "Zehntausende Artikel auf Luxemburgisch zu allen Themen.", "lb": "Zéngdausende vun Artikelen op Lëtzebuergesch iwwer all Theema."}},
+        {"nom": "Et wor emol zu Lëtzebuerg", "url": "https://play.rtl.lu/shows/lb/et-wor-emol-zu-letzebuerg/episodes", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Des documentaires sur l'histoire du pays.", "en": "Documentaries about the country's history.", "de": "Dokumentationen zur Geschichte des Landes.", "lb": "Dokumentarfilmer iwwert d'Geschicht vum Land."}},
+        {"nom": "Capitani (Netflix)", "url": "https://www.netflix.com/title/81277858", "prix": "paid", "langs": ["lb"],
+         "desc": {"fr": "Une série policière luxembourgeoise, avec sous-titres.", "en": "A Luxembourgish crime series, with subtitles.", "de": "Eine luxemburgische Krimiserie, mit Untertiteln.", "lb": "Eng Lëtzebuerger Krimiserie, mat Ënnertitelen."}}
+      ]
+    },
+    {
+      "id": "youtube",
+      "titre": {"fr": "YouTube", "en": "YouTube", "de": "YouTube", "lb": "YouTube"},
+      "intro": {"fr": "Des leçons gratuites en vidéo.", "en": "Free video lessons.", "de": "Kostenlose Videolektionen.", "lb": "Gratis Video-Lektiounen."},
+      "liens": [
+        {"nom": "Luxembourgish with Anne", "url": "https://www.youtube.com/channel/UCh7_kWqrLaZea-IJH46KJEA", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Leçons, prononciation et préparation au Sproochentest.", "en": "Lessons, pronunciation and Sproochentest preparation.", "de": "Lektionen, Aussprache und Vorbereitung auf den Sproochentest.", "lb": "Lektiounen, Aussprooch a Preparatioun op de Sproochentest."}},
+        {"nom": "LuxDico", "url": "https://www.youtube.com/@luxdico/videos", "prix": "free", "langs": ["fr","en","lb"],
+         "desc": {"fr": "Les leçons liées à Exercice.lu et Grammaire.lu.", "en": "The lessons linked to Exercice.lu and Grammaire.lu.", "de": "Die Lektionen zu Exercice.lu und Grammaire.lu.", "lb": "D'Lektiounen zu Exercice.lu a Grammaire.lu."}},
+        {"nom": "Learn Luxembourgish", "url": "https://www.youtube.com/@Learnluxembourgish123", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Des phrases utiles, traduites et prononcées.", "en": "Useful phrases, translated and pronounced.", "de": "Nützliche Sätze, übersetzt und ausgesprochen.", "lb": "Nëtzlech Sätz, iwwersat an ausgeschwat."}},
+        {"nom": "Lëtzebuergesch mam Leslie", "url": "https://www.youtube.com/results?search_query=L%C3%ABtzebuergesch+mam+Leslie", "prix": "free", "langs": ["fr","lb"],
+         "desc": {"fr": "Des cours gratuits pour débutants, expliqués en français.", "en": "Free beginner lessons, explained in French.", "de": "Kostenlose Anfängerlektionen, auf Französisch erklärt.", "lb": "Gratis Lektioune fir Ufänker, op Franséisch erkläert."}},
+        {"nom": "ScienceLu", "url": "https://www.youtube.com/@ScienceLu", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Des vidéos de science en luxembourgeois, pour apprendre en s'amusant.", "en": "Science videos in Luxembourgish, to learn while having fun.", "de": "Wissenschaftsvideos auf Luxemburgisch, Lernen mit Spaß.", "lb": "Wëssenschaftsvideoen op Lëtzebuergesch, fir mat Spaass ze léieren."}}
+      ]
+    },
+    {
+      "id": "reseaux",
+      "titre": {"fr": "TikTok et Instagram", "en": "TikTok and Instagram", "de": "TikTok und Instagram", "lb": "TikTok an Instagram"},
+      "intro": {"fr": "Un peu de luxembourgeois tous les jours, en scrollant.", "en": "A bit of Luxembourgish every day, while scrolling.", "de": "Jeden Tag ein bisschen Luxemburgisch, beim Scrollen.", "lb": "All Dag e bësse Lëtzebuergesch, beim Scrollen."},
+      "liens": [
+        {"nom": "Max Feller", "url": "https://www.tiktok.com/@maxfelleronline", "prix": "tiktok", "langs": ["en","lb"], "vedette": true,
+         "desc": {"fr": "Les mots et tournures qui font sonner « vraiment luxembourgeois », expliqués en quelques secondes. Notre coup de cœur.", "en": "The words and turns of phrase that make you sound truly Luxembourgish, explained in seconds. Our favourite.", "de": "Die Wörter und Wendungen, mit denen man wirklich luxemburgisch klingt, in Sekunden erklärt. Unser Favorit.", "lb": "D'Wierder an Ausdréck, mat deenen s du wierklech Lëtzebuergesch kléngs, an e puer Sekonnen erkläert. Eise Favorit."}},
+        {"nom": "RTL Lëtzebuerg", "url": "https://www.tiktok.com/@rtl.letzebuerg", "prix": "tiktok", "langs": ["lb"],
+         "desc": {"fr": "L'actualité en courtes vidéos.", "en": "The news in short videos.", "de": "Nachrichten in kurzen Videos.", "lb": "D'Aktualitéit a kuerze Videoen."}},
+        {"nom": "Luxembourgish with Anne", "url": "https://www.tiktok.com/@luxembourgishwithanne", "prix": "tiktok", "langs": ["en"],
+         "desc": {"fr": "Mini-leçons pour débutants.", "en": "Mini lessons for beginners.", "de": "Mini-Lektionen für Anfänger.", "lb": "Mini-Lektioune fir Ufänker."}},
+        {"nom": "Science.lu", "url": "https://www.tiktok.com/@science.lu", "prix": "tiktok", "langs": ["lb"],
+         "desc": {"fr": "La science expliquée en luxembourgeois.", "en": "Science explained in Luxembourgish.", "de": "Wissenschaft auf Luxemburgisch erklärt.", "lb": "Wëssenschaft op Lëtzebuergesch erkläert."}},
+        {"nom": "Luxembourg Does It Best", "url": "https://www.tiktok.com/@luxembourgdoesitbest", "prix": "tiktok", "langs": ["lb","en"],
+         "desc": {"fr": "Les bonnes adresses et les lieux du pays.", "en": "Great places and addresses around the country.", "de": "Gute Adressen und Orte im ganzen Land.", "lb": "Gutt Adressen a Plazen am ganze Land."}},
+        {"nom": "Gëlle Fro", "url": "https://www.tiktok.com/@gellefro", "prix": "tiktok", "langs": ["lb"],
+         "desc": {"fr": "Les meilleurs extraits du podcast.", "en": "The best clips from the podcast.", "de": "Die besten Ausschnitte aus dem Podcast.", "lb": "Déi bescht Extraite vum Podcast."}},
+        {"nom": "learn_luxembourgish", "url": "https://www.instagram.com/learn_luxembourgish/", "prix": "instagram", "langs": ["en"],
+         "desc": {"fr": "Du vocabulaire illustré.", "en": "Illustrated vocabulary.", "de": "Illustrierter Wortschatz.", "lb": "Illustréierte Vocabulaire."}},
+        {"nom": "Lëtzebuergesch Léieren", "url": "https://www.instagram.com/letzebuergeschleieren/", "prix": "instagram", "langs": ["lb"],
+         "desc": {"fr": "Un mot ou une expression par publication.", "en": "One word or expression per post.", "de": "Ein Wort oder Ausdruck pro Beitrag.", "lb": "E Wuert oder en Ausdrock pro Post."}},
+        {"nom": "Fluent Luxembourgish", "url": "https://www.instagram.com/fluentluxembourgish/", "prix": "instagram", "langs": ["en"],
+         "desc": {"fr": "Le vocabulaire du quotidien.", "en": "Everyday vocabulary.", "de": "Alltagswortschatz.", "lb": "Vocabulaire aus dem Alldag."}},
+        {"nom": "Meischmeme", "url": "https://www.instagram.com/meischmeme/", "prix": "instagram", "langs": ["lb"],
+         "desc": {"fr": "Des mèmes en luxembourgeois, pour rire en apprenant.", "en": "Memes in Luxembourgish, to laugh while you learn.", "de": "Memes auf Luxemburgisch, Lachen beim Lernen.", "lb": "Memen op Lëtzebuergesch, fir beim Léieren ze laachen."}}
+      ]
+    },
+    {
+      "id": "applis",
+      "titre": {"fr": "Applis et cours en ligne", "en": "Apps and online courses", "de": "Apps und Onlinekurse", "lb": "Appen an Online-Coursen"},
+      "intro": {"fr": "Pour réviser quelques minutes par jour.", "en": "For a few minutes of practice a day.", "de": "Für ein paar Minuten Übung am Tag.", "lb": "Fir all Dag e puer Minutten ze widderhuelen."},
+      "liens": [
+        {"nom": "LLO (appli)", "url": "https://apps.apple.com/lu/app/llo/id1628802290", "prix": "free", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le cours officiel LLO.lu sur téléphone (aussi sur Android).", "en": "The official LLO.lu course on your phone (also on Android).", "de": "Der offizielle Kurs LLO.lu auf dem Handy (auch für Android).", "lb": "Den offiziellen Cours LLO.lu um Handy (och op Android)."}},
+        {"nom": "LOD.lu (appli)", "url": "https://apps.apple.com/lu/app/lod-lu/id6443731615", "prix": "free", "langs": ["fr","en","de","lb"],
+         "desc": {"fr": "Le dictionnaire officiel dans votre poche.", "en": "The official dictionary in your pocket.", "de": "Das offizielle Wörterbuch für die Hosentasche.", "lb": "Den offiziellen Dictionnaire an der Täsch."}},
+        {"nom": "Aurelux", "url": "https://aurelux.lu/en", "prix": "freemium", "langs": ["fr","en","de"],
+         "desc": {"fr": "Leçons, jeux et préparation aux tests, créés par un enseignant.", "en": "Lessons, games and test preparation, created by a teacher.", "de": "Lektionen, Spiele und Testvorbereitung, von einem Lehrer erstellt.", "lb": "Lektiounen, Spiller an Testpreparatioun, vun engem Enseignant gemaach."}},
+        {"nom": "Wuertschatz", "url": "https://apps.apple.com/app/id1472781707", "prix": "freemium", "langs": ["fr","en","de"],
+         "desc": {"fr": "Plus de 3 000 mots avec audio.", "en": "Over 3,000 words with audio.", "de": "Über 3.000 Wörter mit Audio.", "lb": "Iwwer 3.000 Wierder mat Audio."}},
+        {"nom": "LuxQuiz", "url": "https://apps.apple.com/us/app/id1390823591", "prix": "freemium", "langs": ["fr","en"],
+         "desc": {"fr": "Plus de 100 grilles de mots, trois niveaux de difficulté.", "en": "Over 100 word grids, three difficulty levels.", "de": "Über 100 Wortgitter, drei Schwierigkeitsstufen.", "lb": "Iwwer 100 Wuertgitteren, dräi Schwieregkeetsniveauen."}},
+        {"nom": "LëtzLearn", "url": "https://www.letzlearn.co.uk/fr", "prix": "freemium", "langs": ["fr","en"],
+         "desc": {"fr": "Un cours pour débutants : les six premières leçons sont gratuites, sans compte.", "en": "A beginner course: the first six lessons are free, no account needed.", "de": "Ein Anfängerkurs: die ersten sechs Lektionen sind kostenlos, ohne Konto.", "lb": "E Cours fir Ufänker: déi éischt sechs Lektioune si gratis, ouni Kont."}},
+        {"nom": "Sproo", "url": "https://sproo.lu/fr/ressources-gratuites-apprendre-luxembourgeois", "prix": "freemium", "langs": ["fr","en"],
+         "desc": {"fr": "Une appli de leçons et de vocabulaire, avec une version gratuite.", "en": "A lessons and vocabulary app, with a free version.", "de": "Eine App für Lektionen und Wortschatz, mit Gratisversion.", "lb": "Eng App fir Lektiounen a Vocabulaire, mat enger gratis Versioun."}},
+        {"nom": "Luxembourgish with Anne (cours)", "url": "https://courses.luxembourgishwithanne.lu", "prix": "paid", "langs": ["en"],
+         "desc": {"fr": "Cours en ligne A1 à B2 et préparation à l'oral du Sproochentest.", "en": "Online courses from A1 to B2 and Sproochentest oral exam preparation.", "de": "Onlinekurse von A1 bis B2 und Vorbereitung auf die mündliche Prüfung des Sproochentest.", "lb": "Online-Coure vun A1 bis B2 a Preparatioun op de mëndlechen Deel vum Sproochentest."}},
+        {"nom": "Wuertle", "url": "https://wuertle.netlify.app/", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Le Wordle en luxembourgeois : un mot à deviner par jour.", "en": "Wordle in Luxembourgish: one word to guess a day.", "de": "Wordle auf Luxemburgisch: jeden Tag ein Wort zum Raten.", "lb": "Wordle op Lëtzebuergesch: all Dag e Wuert fir ze roden."}},
+        {"nom": "Anki (paquets de cartes)", "url": "https://ankiweb.net/shared/decks?search=luxembourgish", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Des cartes de vocabulaire partagées par d'autres apprenants.", "en": "Vocabulary flashcards shared by other learners.", "de": "Vokabelkarten, geteilt von anderen Lernenden.", "lb": "Vocabulaire-Kaarten, gedeelt vun anere Léierender."}}
+      ]
+    },
+    {
+      "id": "musique",
+      "titre": {"fr": "Musique", "en": "Music", "de": "Musik", "lb": "Musek"},
+      "intro": {"fr": "Les paroles restent en tête : idéal pour le vocabulaire.", "en": "Lyrics stick in your head: ideal for vocabulary.", "de": "Liedtexte bleiben im Kopf: ideal für den Wortschatz.", "lb": "Lidder bleiwen am Kapp: ideal fir de Vocabulaire."},
+      "liens": [
+        {"nom": "Schëppe Siwen", "url": "https://open.spotify.com/artist/2A4r8lNz86d1etIRPCdBdw", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Rock et folk en luxembourgeois.", "en": "Rock and folk in Luxembourgish.", "de": "Rock und Folk auf Luxemburgisch.", "lb": "Rock a Folk op Lëtzebuergesch."}},
+        {"nom": "Serge Tonnar & Legotrip", "url": "https://open.spotify.com/artist/18juEfEJEA5qCSvot73lmj", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Chanson folk en luxembourgeois.", "en": "Folk songs in Luxembourgish.", "de": "Folklieder auf Luxemburgisch.", "lb": "Folk-Lidder op Lëtzebuergesch."}},
+        {"nom": "Turnup Tun", "url": "https://open.spotify.com/artist/6jaPkL4pNfa4aEDCIEYNP0", "prix": "free", "langs": ["lb"],
+         "desc": {"fr": "Rap en luxembourgeois.", "en": "Rap in Luxembourgish.", "de": "Rap auf Luxemburgisch.", "lb": "Rap op Lëtzebuergesch."}}
+      ]
+    },
+    {
+      "id": "communaute",
+      "titre": {"fr": "Communauté", "en": "Community", "de": "Community", "lb": "Communautéit"},
+      "intro": {"fr": "Pour poser ses questions et trouver d'autres apprenants.", "en": "To ask questions and find other learners.", "de": "Um Fragen zu stellen und andere Lernende zu finden.", "lb": "Fir Froen ze stellen an aner Léierender ze fannen."},
+      "liens": [
+        {"nom": "r/learnluxembourgish", "url": "https://www.reddit.com/r/learnluxembourgish/", "prix": "free", "langs": ["en"],
+         "desc": {"fr": "Le forum des apprenants, avec une FAQ très complète.", "en": "The learners' forum, with a very complete FAQ.", "de": "Das Forum der Lernenden, mit sehr ausführlichen FAQ.", "lb": "De Forum vun de Léierender, mat enger ganz kompletter FAQ."}},
+        {"nom": "r/Luxembourg", "url": "https://www.reddit.com/r/Luxembourg/", "prix": "free", "langs": ["en","fr","de","lb"],
+         "desc": {"fr": "La communauté de tout le pays : vie pratique, actualité et beaucoup de conseils.", "en": "The whole country's community: daily life, news and plenty of tips.", "de": "Die Community des ganzen Landes: Alltag, Aktuelles und viele Tipps.", "lb": "D'Communautéit vum ganze Land: Alldag, Aktualitéit a vill Tipps."}}
+      ]
+    }
+  ]
+}
