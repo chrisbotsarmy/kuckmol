@@ -62,9 +62,9 @@ https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] Luxembourg Global Radio
 https://radio.globalradio.lu:8000/radio.mp3
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Eldoradio Chill
-http://sc.bce.lu/eldochill
+https://stream.eldo.lu/data/live/radio/eldochill/playlist.m3u8
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Eldoradio Alternative
-http://sc.bce.lu/eldoalt
+https://stream.eldo.lu/data/live/radio/eldoalt/playlist.m3u8
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Radio C Luxembourg
 https://edge01.streamonkey.net/radioc-live
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Generation Dance Radio
