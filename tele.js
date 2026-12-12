@@ -169,7 +169,7 @@
       var haut = scene.getBoundingClientRect().top;
       if (haut < 0 || haut > window.innerHeight * .5) scene.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
-    if (change) brancher(c.url); else video.play().catch(function(){});
+    if (change) { video._essai = 0; brancher(c.url); } else video.play().catch(function(){});
     majSon(); marquer();
   }
   function premiere(){ return chaines.filter(function(c){ return !c.radio && !bloquee(c); })[0]; }
