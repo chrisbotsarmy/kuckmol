@@ -2,28 +2,28 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kuck mol! - Télé et radio luxembourgeoises en direct, gratuites</title>
-<meta name="description" content="RTL Tele Lëtzebuerg, eldo.TV, RTL Radio, Radio 100,7... Regardez la télé et écoutez la radio luxembourgeoises en direct et gratuitement, pour apprendre le luxembourgeois. En français, English, Deutsch et Lëtzebuergesch.">
+<meta name="description" content="RTL Tele Lëtzebuerg, RTL Radio, Eldoradio, 100,7 et toutes les chaînes du Luxembourg en direct et gratuitement, sur téléphone, ordinateur et télé. Pour apprendre le luxembourgeois en l'écoutant chaque jour.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Kuck mol! - Tele a Radio op Lëtzebuergesch">
-<meta property="og:description" content="La télé et la radio luxembourgeoises en direct et gratuites, pour apprendre la langue.">
+<meta property="og:title" content="Kuck mol! - Télé et radio luxembourgeoises en direct">
+<meta property="og:description" content="Toutes les chaînes et radios du Luxembourg en direct, gratuitement. Pour apprendre le luxembourgeois en l'écoutant chaque jour.">
 <meta property="og:image" content="og-image.png">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#17212b">
+<meta name="theme-color" content="#0a1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-nuit.webp">
 <link rel="stylesheet" href="style.css">
 <script src="i18n.js"></script>
 </head>
 <body>
 
-<header class="top">
+<header class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="./" data-keep-lang>
-      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#17212b"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#17212b"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#17212b"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
-      <b>Kuck mol!</b>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#fff"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#fff"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#0a1626"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
+      Kuck mol!
     </a>
     <nav class="menu" aria-label="Menu">
       <a href="./" aria-current="page" data-i18n="nav_tv" data-keep-lang>Télé et radio</a>
@@ -39,112 +39,152 @@
 </header>
 
 <main>
-<section class="hero">
-  <div class="wrap">
-    <div class="entree">
-      <h1 class="mot">Kuck mol!</h1>
-      <span class="phon">[kʊk moːl]<i data-i18n="entry_pos">interjection</i></span>
-      <ol>
-        <li><q data-i18n="entry_s1">Regarde voir !</q></li>
-        <li data-i18n="entry_s2">La télé et la radio luxembourgeoises en direct, gratuites, pour apprendre la langue en l'écoutant tous les jours.</li>
-      </ol>
-      <div class="actions">
-        <button class="btn plein" type="button" id="lancer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span data-i18n="hero_watch">Regarder RTL Tele Lëtzebuerg</span></button>
-        <a class="btn" href="#vlc" data-i18n="hero_phone">Sur mon téléphone</a>
-      </div>
+<section class="scene" id="scene">
+  <video id="video" playsinline muted autoplay preload="none" aria-label="RTL Tele Lëtzebuerg"></video>
+  <div class="scene-shade"></div>
+  <div class="scene-copy wrap">
+    <p class="onair"><span class="dot"></span><span data-i18n="on_air">En direct sur</span> <b id="onair-nom">RTL Tele Lëtzebuerg</b></p>
+    <h1 data-i18n="hero_title">La télé et la radio luxembourgeoises, en direct.</h1>
+    <p class="lede" data-i18n="hero_lede"></p>
+    <div class="cta">
+      <button type="button" class="btn btn-amber" id="regarder"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i18n="hero_sound">Regarder avec le son</span></button>
+      <a class="btn btn-glass" href="#radio"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 8.5h14a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19v-9A1.5 1.5 0 0 1 5 8.5zm3.5 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM14 12v1.5h4V12zm0 3v1.5h4V15zM6.6 7 16.8 3.2l.5 1.4L10.9 7z"/></svg><span data-i18n="hero_radio">Écouter la radio</span></a>
     </div>
+  </div>
+  <div class="scene-bar wrap">
+    <div>
+      <p class="rail-label" data-i18n="rail_label">Chaînes en luxembourgeois</p>
+      <div class="rail" id="rail"></div>
+    </div>
+    <div class="ctrl">
+      <button type="button" id="son" data-i18n-attr="aria-label:unmute"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="son-ico" d="M4 9v6h4l5 4V5L8 9zm12.5 3 2.6-2.6-1.1-1.1-2.6 2.6-2.6-2.6-1.1 1.1 2.6 2.6-2.6 2.6 1.1 1.1 2.6-2.6 2.6 2.6 1.1-1.1z"/></svg></button>
+      <button type="button" id="plein" data-i18n-attr="aria-label:fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg></button>
+    </div>
+  </div>
+  <p class="scene-err" id="erreur" data-i18n="player_error"></p>
+</section>
 
-    <div class="lecteur" id="lecteur">
-      <div class="ecran">
-        <video id="video" playsinline controls hidden></video>
-        <button class="affiche" type="button" id="affiche">
-          <span class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg></span>
-          <span data-i18n="player_hint">Touchez pour lancer le direct</span>
-        </button>
-        <div class="radio-visu" aria-hidden="true"><div class="ondes"><i></i><i></i><i></i><i></i><i></i></div><b id="radio-nom"></b></div>
-      </div>
-      <div class="erreur" id="erreur" data-i18n="player_error"></div>
-      <div class="barre">
-        <span class="direct" data-i18n="live">En direct</span>
-        <span class="titre" id="en-cours">RTL Tele Lëtzebuerg</span>
-        <button type="button" id="fermer" hidden data-i18n="player_close">Fermer</button>
-      </div>
+<section class="rangee" id="tele">
+  <div class="wrap">
+    <div class="rangee-tete">
+      <div><h2 data-i18n="grp_tv_lb">Télé en luxembourgeois</h2><p data-i18n="sec_tv_sub"></p></div>
     </div>
+    <ul class="grille" id="g-tv-lb"></ul>
   </div>
 </section>
 
-<section class="section" id="chaines">
+<section class="rangee" id="radio">
   <div class="wrap">
-    <h2 data-i18n="guide_title">Les chaînes</h2>
-    <p class="sous" data-i18n="guide_sub">Touchez une chaîne pour la lancer.</p>
-    <div class="guide" id="guide"><p class="etat" data-i18n="loading">Chargement...</p></div>
+    <div class="rangee-tete">
+      <div><h2 data-i18n="grp_radio_lb">Radio en luxembourgeois</h2><p data-i18n="sec_radio_sub"></p></div>
+    </div>
+    <ul class="grille radio" id="g-radio-lb"></ul>
+  </div>
+</section>
+
+<section class="rangee" id="autres">
+  <div class="wrap">
+    <div class="rangee-tete">
+      <div><h2 data-i18n="grp_tv_other">Autres chaînes reçues au Luxembourg</h2><p data-i18n="sec_other_sub"></p></div>
+    </div>
+    <ul class="grille petite" id="g-tv-other"></ul>
+    <div class="rangee-tete" style="margin-top:48px"><div><h2 data-i18n="grp_radio_other" style="font-size:clamp(24px,2.4vw,30px)">Autres radios du Luxembourg</h2></div></div>
+    <ul class="grille radio" id="g-radio-other"></ul>
     <p class="maj" id="maj"></p>
   </div>
 </section>
 
-<section class="section" id="vlc">
-  <div class="wrap vlc">
+<section class="bande">
+  <div class="wrap">
+    <h2 data-i18n="band_title">La méthode la plus simple : écouter tous les jours.</h2>
+    <p data-i18n="band_text"></p>
+  </div>
+  <span class="legende"><span data-i18n="band_caption"></span>. GilPe, CC BY-SA 3.0</span>
+</section>
+
+<section class="vlc" id="vlc">
+  <div class="wrap">
     <div>
       <h2 data-i18n="phone_title">Sur votre téléphone ou ordinateur</h2>
-      <p class="sous" data-i18n="phone_sub">Avec l'application gratuite VLC.</p>
+      <p class="vlc-intro" data-i18n="phone_sub"></p>
       <div class="lien-box">
         <label for="url-playlist" data-i18n="playlist_link">Lien de la playlist</label>
         <input id="url-playlist" type="text" readonly>
         <div class="actions">
-          <button class="btn plein" type="button" id="copier"><span data-i18n="copy">Copier le lien</span></button>
-          <a class="btn" href="tele-letzebuerg.m3u" download data-i18n="download">Télécharger le fichier</a>
+          <button type="button" class="btn btn-amber" id="copier"><span data-i18n="copy">Copier le lien</span></button>
+          <a class="btn btn-line" href="tele-letzebuerg.m3u" download data-i18n="download">Télécharger le fichier</a>
         </div>
       </div>
-    </div>
-    <div>
       <div class="onglets" role="tablist">
-        <button role="tab" id="o-ios" aria-controls="p-ios" aria-selected="true" data-i18n="dev_iphone">iPhone et iPad</button>
-        <button role="tab" id="o-and" aria-controls="p-and" aria-selected="false" data-i18n="dev_android">Android</button>
-        <button role="tab" id="o-pc" aria-controls="p-pc" aria-selected="false" data-i18n="dev_pc">Ordinateur</button>
+        <button type="button" role="tab" id="o-ios" aria-controls="p-ios" aria-selected="true" data-i18n="dev_iphone">iPhone et iPad</button>
+        <button type="button" role="tab" id="o-and" aria-controls="p-and" aria-selected="false" data-i18n="dev_android">Android</button>
+        <button type="button" role="tab" id="o-pc" aria-controls="p-pc" aria-selected="false" data-i18n="dev_pc">Ordinateur</button>
       </div>
-      <div role="tabpanel" id="p-ios" aria-labelledby="o-ios">
-        <ol class="etapes"><li data-i18n="ios_1"></li><li data-i18n="ios_2"></li><li data-i18n="ios_3"></li><li data-i18n="ios_4"></li></ol>
-        <a class="magasin" href="https://apps.apple.com/app/vlc-media-player/id650377962" data-i18n="store_ios">Ouvrir l'App Store</a>
-      </div>
-      <div role="tabpanel" id="p-and" aria-labelledby="o-and" hidden>
-        <ol class="etapes"><li data-i18n="and_1"></li><li data-i18n="and_2"></li><li data-i18n="and_3"></li><li data-i18n="and_4"></li></ol>
-        <a class="magasin" href="https://play.google.com/store/apps/details?id=org.videolan.vlc" data-i18n="store_android">Ouvrir le Play Store</a>
-      </div>
-      <div role="tabpanel" id="p-pc" aria-labelledby="o-pc" hidden>
-        <ol class="etapes"><li data-i18n="pc_1"></li><li data-i18n="pc_2"></li><li data-i18n="pc_3"></li><li data-i18n="pc_4"></li></ol>
-        <a class="magasin" href="https://www.videolan.org/vlc/" data-i18n="store_pc">Site officiel de VLC</a>
+      <div role="tabpanel" id="p-ios"><ol class="etapes"><li data-i18n="ios_1"></li><li data-i18n="ios_2"></li><li data-i18n="ios_3"></li><li data-i18n="ios_4"></li></ol><p><a class="etapes-lien" href="https://apps.apple.com/app/vlc-media-player/id650377962" data-i18n="store_ios"></a></p></div>
+      <div role="tabpanel" id="p-and" hidden><ol class="etapes"><li data-i18n="and_1"></li><li data-i18n="and_2"></li><li data-i18n="and_3"></li><li data-i18n="and_4"></li></ol><p><a class="etapes-lien" href="https://play.google.com/store/apps/details?id=org.videolan.vlc" data-i18n="store_android"></a></p></div>
+      <div role="tabpanel" id="p-pc" hidden><ol class="etapes"><li data-i18n="pc_1"></li><li data-i18n="pc_2"></li><li data-i18n="pc_3"></li><li data-i18n="pc_4"></li></ol><p><a class="etapes-lien" href="https://www.videolan.org/vlc/" data-i18n="store_pc"></a></p></div>
+    </div>
+    <div class="tel" aria-hidden="true">
+      <div class="ecran">
+        <div class="ecran-video"><span><i class="dot"></i>RTL Tele Lëtzebuerg</span></div>
+        <div class="ecran-titre"><i></i>Tele Letzebuerg.m3u</div>
+        <ul>
+          <li><span class="v"><img src="img/logos/rtl-tele.webp" alt=""></span>RTL Tele Lëtzebuerg</li>
+          <li><span class="v"><img src="img/logos/rtl-zwee.webp" alt=""></span>RTL Zwee</li>
+          <li><span class="v"><img src="img/logos/eldo-tv.webp" alt=""></span>eldo.TV</li>
+          <li><span class="v"><img src="img/logos/radio-rtl.webp" alt=""></span>RTL Radio Lëtzebuerg</li>
+          <li><span class="v"><img src="img/logos/radio-1007.webp" alt=""></span>Radio 100,7</li>
+          <li><span class="v"><img src="img/logos/eldoradio.webp" alt=""></span>Eldoradio</li>
+          <li><span class="v"><img src="img/logos/radio-guttlaun.webp" alt=""></span>Radio Gutt Laun</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="apprendre">
   <div class="wrap">
-    <h2 data-i18n="learn_title">Aller plus loin</h2>
-    <p class="sous" data-i18n="learn_sub"></p>
-    <div class="portes">
-      <a class="porte" href="ressources.html#officiel" data-keep-lang><b data-i18n="start_1t"></b><span data-i18n="start_1d"></span></a>
-      <a class="porte" href="ressources.html#outils" data-keep-lang><b data-i18n="start_3t"></b><span data-i18n="start_3d"></span></a>
-      <a class="porte" href="ressources.html" data-keep-lang><b data-i18n="learn_cta"></b><span data-i18n="res_lead"></span></a>
+    <div class="apprendre-tete">
+      <div><h2 data-i18n="learn_title">Aller plus loin</h2><p data-i18n="learn_sub"></p></div>
+      <a class="btn btn-line" href="ressources.html" data-keep-lang data-i18n="learn_more">Les 76 ressources</a>
+    </div>
+    <div class="cartes">
+      <a class="carte" href="ressources.html#officiel" data-keep-lang><img src="img/ville-jour.webp" alt="" loading="lazy"><h3 data-i18n="learn_c1t"></h3><p data-i18n="learn_c1d"></p></a>
+      <a class="carte" href="ressources.html#pratique" data-keep-lang><img src="img/marche.webp" alt="" loading="lazy"><h3 data-i18n="learn_c2t"></h3><p data-i18n="learn_c2d"></p></a>
+      <a class="carte" href="ressources.html#reseaux" data-keep-lang><img src="img/schueberfouer.webp" alt="" loading="lazy"><h3 data-i18n="learn_c3t"></h3><p data-i18n="learn_c3d"></p></a>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap faq">
+<section class="faq">
+  <div class="wrap">
     <h2 data-i18n="faq_title">Questions fréquentes</h2>
-    <details><summary data-i18n="faq_q1"></summary><p data-i18n="faq_a1"></p></details>
-    <details><summary data-i18n="faq_q2"></summary><p data-i18n="faq_a2"></p></details>
-    <details><summary data-i18n="faq_q3"></summary><p data-i18n="faq_a3"></p></details>
-    <details><summary data-i18n="faq_q4"></summary><p data-i18n="faq_a4"></p></details>
+    <div>
+      <details><summary data-i18n="faq_q1"></summary><p data-i18n="faq_a1"></p></details>
+      <details><summary data-i18n="faq_q2"></summary><p data-i18n="faq_a2"></p></details>
+      <details><summary data-i18n="faq_q3"></summary><p data-i18n="faq_a3"></p></details>
+      <details><summary data-i18n="faq_q4"></summary><p data-i18n="faq_a4"></p></details>
+    </div>
   </div>
 </section>
 </main>
 
+<div class="dock" id="dock" aria-live="polite">
+  <span class="dock-logo" id="dock-logo"></span>
+  <div class="dock-txt"><b id="dock-nom"></b><span><i class="dot"></i><span data-i18n="live">En direct</span></span></div>
+  <button type="button" class="lire" id="dock-lire" data-i18n-attr="aria-label:pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="dock-ico" d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg></button>
+  <button type="button" class="stop" id="dock-stop" data-i18n-attr="aria-label:player_close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/></svg></button>
+  <audio id="audio" preload="none"></audio>
+</div>
+
 <footer class="pied">
   <div class="wrap">
-    <div><b>Kuck mol!</b><p data-i18n="tagline"></p></div>
-    <div><p data-i18n="foot_about"></p><p data-i18n="foot_legal"></p></div>
+    <div><a class="logo" href="./" data-keep-lang>Kuck mol!</a><p data-i18n="tagline"></p></div>
+    <div>
+      <p data-i18n="foot_about"></p>
+      <p data-i18n="foot_legal"></p>
+      <p class="credits"><span data-i18n="credits"></span> : Benh LIEU SONG (CC BY-SA 3.0), GilPe (CC BY-SA 3.0), Daderot (CC0), Denise Hastert (CC BY-SA 4.0).</p>
+    </div>
   </div>
 </footer>
 
