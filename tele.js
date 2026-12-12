@@ -127,23 +127,30 @@
     s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
     s.onload = cb; s.onerror = cb; document.head.appendChild(s);
   }
-  function brancher(url){
+  var MSE = !!(window.MediaSource || window.ManagedMediaSource);
+  function natif(url){ video.src = url; video.play().catch(function(){}); }
+  function brancher(url, essai){
     if (hls) { hls.destroy(); hls = null; }
+    video.removeAttribute('src');
     $('erreur').classList.remove('vis');
-    if (/\.m3u8(\?|$)/i.test(url) && !video.canPlayType('application/vnd.apple.mpegurl')) {
+    if (/\.m3u8(\?|$)/i.test(url) && MSE) {
       chargerHls(function(){
-        if (window.Hls && Hls.isSupported()) {
-          hls = new Hls({ maxBufferLength: 20 });
-          hls.loadSource(url); hls.attachMedia(video);
-          hls.on(Hls.Events.MANIFEST_PARSED, function(){ video.play().catch(function(){}); });
-          hls.on(Hls.Events.ERROR, function(e, d){ if (d.fatal) echec(); });
-        } else { video.src = url; video.play().catch(function(){}); }
+        if (!(window.Hls && Hls.isSupported())) return natif(url);
+        hls = new Hls({ maxBufferLength: 20, liveSyncDurationCount: 3 });
+        hls.loadSource(url); hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, function(){ video.play().catch(function(){}); });
+        hls.on(Hls.Events.ERROR, function(e, d){
+          if (!d.fatal) return;
+          if (d.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError();
+          else if (!essai) brancher(url, 1);
+          else echec();
+        });
       });
-    } else { video.src = url; video.play().catch(function(){}); }
+    } else natif(url);
   }
   function echec(){ if (scene.classList.contains('son')) $('erreur').classList.add('vis'); scene.classList.remove('vivant'); }
   video.addEventListener('playing', function(){ scene.classList.add('vivant'); $('erreur').classList.remove('vis'); });
-  video.addEventListener('error', function(){ if (video.getAttribute('src')) echec(); });
+  video.addEventListener('error', function(){ if (video.getAttribute('src') && tvCourante) { if (!video._essai) { video._essai = 1; brancher(tvCourante.url, 1); } else echec(); } });
 
   function majSon(){
     $('son-ico').setAttribute('d', video.muted ? ICO.mute : ICO.son);
@@ -190,7 +197,7 @@
     $('dock-nom').textContent = c.nom;
     dock.classList.add('vis');
     if (audio._hls) { audio._hls.destroy(); audio._hls = null; }
-    if (/\.m3u8(\?|$)/i.test(c.url) && !audio.canPlayType('application/vnd.apple.mpegurl')) {
+    if (/\.m3u8(\?|$)/i.test(c.url) && MSE) {
       chargerHls(function(){
         if (window.Hls && Hls.isSupported()) { audio._hls = new Hls(); audio._hls.loadSource(c.url); audio._hls.attachMedia(audio); audio.play().catch(function(){}); }
       });
