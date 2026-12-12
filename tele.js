@@ -18,7 +18,7 @@
   };
 
   var $ = function(id){ return document.getElementById(id); };
-  var scene = $('scene'), video = $('video'), audio = $('audio'), dock = $('dock');
+  var scene = $('live'), video = $('video'), audio = $('audio'), dock = $('dock');
   var chaines = [], tvCourante = null, radioCourante = null, hls = null, majDate = null;
   var https = location.protocol === 'https:';
 
@@ -159,13 +159,15 @@
       if (dock.classList.contains('vis')) stopRadio();
       scene.classList.add('son');
       video.muted = false;
-      if (window.scrollY > 60) window.scrollTo({ top: 0, behavior: 'smooth' });
+      var haut = scene.getBoundingClientRect().top;
+      if (haut < 0 || haut > window.innerHeight * .5) scene.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
     if (change) brancher(c.url); else video.play().catch(function(){});
     majSon(); marquer();
   }
   function premiere(){ return chaines.filter(function(c){ return !c.radio && !bloquee(c); })[0]; }
   $('regarder').addEventListener('click', function(){ regarder(tvCourante || premiere(), true); });
+  $('activer').addEventListener('click', function(){ regarder(tvCourante || premiere(), true); });
   $('son').addEventListener('click', function(){
     if (!tvCourante) return regarder(premiere(), true);
     if (video.muted) regarder(tvCourante, true);
