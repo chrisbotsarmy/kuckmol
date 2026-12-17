@@ -6,6 +6,8 @@
    Produit : index.html, ressources.html (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main) */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const SITE = 'https://kuckmol.lu';
+/* Crédit en pied de page : nom et profil LinkedIn de l'auteur (laisser LINKEDIN vide pour afficher le nom sans lien) */
+const AUTEUR = 'Christophe Regnault', LINKEDIN = 'https://www.linkedin.com/in/tochristopheregnault/';
 const R = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
 
 /* Textes : on exécute i18n.js dans un bac à sable pour récupérer KM.T */
@@ -116,6 +118,7 @@ function donnees(l, page){
 
 function page(l, nom){
   let h = R('modeles/' + nom);
+  h = h.replace('<!--AUTEUR-->', LINKEDIN ? '<a href="' + att(LINKEDIN) + '" target="_blank" rel="noopener author">' + esc(AUTEUR) + '</a>' : esc(AUTEUR));
   h = h.replace('{{lang}}', l).replace('<!--SEO-->', tete(l, nom)).replace('<!--JSONLD-->', donnees(l, nom));
   LANGS.forEach(x => { h = h.split('{{url_' + x + '}}').join(url(x, nom)); });
   h = h.replace(/<a data-lang="(\w+)"/g, (m, x) => x === l ? m + ' aria-current="true"' : m);
@@ -123,7 +126,7 @@ function page(l, nom){
   h = h.replace(/data-i18n-attr="([^"]+)"/g, (m, v) => m + v.split(';').map(p => { const kv = p.split(':'); return ' ' + kv[0] + '="' + att(t(kv[1], l)) + '"'; }).join(''));
   h = h.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, a, tag, k, vieux, z) => a + esc(t(k, l)) + z);
   h = nom === 'index.html' ? grilles(h, l) : ressources(h, l);
-  if (/\{\{|<!--SEO|<!--JSONLD/.test(h)) throw new Error('Marqueur non remplacé dans ' + nom + ' (' + l + ')');
+  if (/\{\{|<!--SEO|<!--JSONLD|<!--AUTEUR/.test(h)) throw new Error('Marqueur non remplacé dans ' + nom + ' (' + l + ')');
   const dossier = l === DEFAUT ? __dirname : path.join(__dirname, l);
   fs.mkdirSync(dossier, { recursive: true });
   fs.writeFileSync(path.join(dossier, nom), h.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- Page fabriquée par build.js : modifier modeles/' + nom + ' ou i18n.js, puis relancer "node build.js" -->'));

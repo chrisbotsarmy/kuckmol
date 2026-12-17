@@ -328,3 +328,11 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 /* FAQ : liens de téléchargement */
 .faq .faq-liens{margin:-8px 0 22px;padding:0;list-style:none;display:grid;gap:8px;max-width:40em}
 .faq .faq-liens a{color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Pied de page : grand logo centré, slogan, crédit de l'auteur */
+.pied .pied-marque{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pied .pied-marque .logo{flex-direction:column;gap:14px;font-size:28px;margin-bottom:10px}
+.pied .pied-marque .logo svg{width:132px;height:132px}
+.pied .pied-marque p{margin:0;font-size:15px}
+.pied .auteur a{color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){.pied .pied-marque .logo svg{width:104px;height:104px}}
