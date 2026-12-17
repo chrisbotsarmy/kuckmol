@@ -74,7 +74,7 @@
   [gratuit, expl].forEach(function(e){ e.addEventListener('change', rendre); });
   document.addEventListener('km:lang', rendre);
 
-  fetch('ressources.json', { cache: 'no-cache' })
+  fetch('/ressources.json', { cache: 'no-cache' })
     .then(function(r){ return r.json(); })
     .then(function(d){
       data = d; rendre();

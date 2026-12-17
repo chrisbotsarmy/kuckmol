@@ -1,7 +1,7 @@
 /* Kuck mol! - page Télé et radio : scène en direct, grilles de chaînes, lecteur radio */
 (function(){
-  var FICHIER = 'tele-letzebuerg.m3u';
-  var BASE_LOGO = 'https://chrisbotsarmy.github.io/kuckmol/';
+  var FICHIER = '/tele-letzebuerg.m3u';
+  var BASES_LOGO = ['https://chrisbotsarmy.github.io/kuckmol/', 'https://kuckmol.lu/'];
   var GROUPES = {
     'Tele op Lëtzebuergesch':     { grille: 'g-tv-lb',       radio: false },
     'Aner Chaînen zu Lëtzebuerg': { grille: 'g-tv-other',    radio: false },
@@ -37,7 +37,7 @@
         var g = /group-title="([^"]*)"/.exec(l), lo = /tvg-logo="([^"]*)"/.exec(l);
         var tag = /^\[([^\]]+)\]\s*/.exec(brut);
         var logo = lo ? lo[1] : '';
-        if (logo.indexOf(BASE_LOGO) === 0) logo = logo.slice(BASE_LOGO.length);
+        BASES_LOGO.forEach(function(b){ if (logo.indexOf(b) === 0) logo = '/' + logo.slice(b.length); });
         info = {
           nom: brut.replace(/^\[[^\]]+\]\s*/, '').replace(/\s*\[[^\]]+\]$/, '').replace(/\s*\(\d+p\)$/, '').replace('100komma7', '100,7'),
           langue: tag ? tag[1].replace(/\s*RADIO/i, '').trim() : '',
@@ -216,7 +216,7 @@
   $('dock-stop').addEventListener('click', stopRadio);
 
   /* ---------- Lien de la playlist et onglets ---------- */
-  var urlPlaylist = new URL(FICHIER, location.href.split('?')[0].split('#')[0]).href;
+  var urlPlaylist = new URL(FICHIER, location.origin).href;
   $('url-playlist').value = urlPlaylist;
   $('copier').addEventListener('click', function(){
     var s = this.querySelector('span');
