@@ -105,7 +105,7 @@ function donnees(l, page){
   const site = { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!', description: t('tagline', l), inLanguage: LANGS };
   if (page === 'index.html') {
     g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('meta_title_home', l), description: t('meta_desc_home', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' } },
-      { '@type': 'FAQPage', inLanguage: l, mainEntity: [1, 2, 3, 4].map(n => ({ '@type': 'Question', name: t('faq_q' + n, l), acceptedAnswer: { '@type': 'Answer', text: t('faq_a' + n, l) } })) },
+      { '@type': 'FAQPage', inLanguage: l, mainEntity: [1, 2, 3, 4, 5, 6].map(n => ({ '@type': 'Question', name: t('faq_q' + n, l), acceptedAnswer: { '@type': 'Answer', text: t('faq_a' + n, l) + (n === 6 ? ' ' + t('vlc_dl_pc', l) + ' (https://www.videolan.org/vlc/) ; ' + t('vlc_dl_ios', l) + ' (https://apps.apple.com/app/vlc-media-player/id650377962) ; ' + t('vlc_dl_android', l) + ' (https://play.google.com/store/apps/details?id=org.videolan.vlc)' : '') } })) },
       { '@type': 'ItemList', name: t('guide_title', l), itemListElement: chaines.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.nom })) });
   } else {
     g.push(site, { '@type': 'CollectionPage', '@id': ici, url: ici, name: t('res_title_doc', l), description: t('meta_desc_res', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' },
