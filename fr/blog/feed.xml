@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Kuck mol! - Blog</title>
+<link>https://kuckmol.lu/fr/blog/</link>
+<description>Des conseils pour apprendre le luxembourgeois, les coulisses du projet et ce qui se passe au Luxembourg.</description>
+<language>fr</language>
+<atom:link href="https://kuckmol.lu/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Apprendre le luxembourgeois avec la télé et la radio</title><link>https://kuckmol.lu/fr/blog/apprendre-le-luxembourgeois-avec-la-tele-et-la-radio/</link><guid>https://kuckmol.lu/fr/blog/apprendre-le-luxembourgeois-avec-la-tele-et-la-radio/</guid><pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate><description>Les cours donnent la grammaire. L'oreille, elle, se forme avec la télé et la radio : une routine de 15 minutes par jour.</description></item>
+</channel></rss>

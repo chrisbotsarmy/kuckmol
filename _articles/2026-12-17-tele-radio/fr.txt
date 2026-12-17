@@ -1,0 +1,39 @@
+titre: Apprendre le luxembourgeois avec la télé et la radio
+description: Une routine simple de 15 minutes par jour pour apprendre le luxembourgeois avec la télé et la radio : quoi écouter, quoi regarder et comment tenir.
+chapo: Les cours donnent la grammaire. L'oreille, elle, se forme avec la télé et la radio : une routine de 15 minutes par jour.
+slug: apprendre-le-luxembourgeois-avec-la-tele-et-la-radio
+---
+<p>Les cours donnent la grammaire et le vocabulaire. Ce qui manque le plus souvent, c'est l'oreille : entendre la langue telle qu'elle est parlée, à vitesse réelle, tous les jours. La télé et la radio luxembourgeoises servent exactement à ça, et elles sont gratuites.</p>
+<p>Voici une routine simple, pensée pour tenir dans la durée : quinze minutes par jour, en trois temps.</p>
+
+<h2>Pourquoi l'écoute quotidienne change tout</h2>
+<p>Une langue se reconnaît avant de se comprendre. À force d'écoute, l'oreille repère la mélodie des phrases et les mots qui reviennent sans cesse. Le jour où ces mots apparaissent en cours, ils sont déjà familiers.</p>
+<p>La régularité compte plus que la durée. Quinze minutes chaque jour apportent davantage que deux heures le dimanche, parce que l'oreille n'a pas le temps d'oublier.</p>
+
+<h2>La routine en trois temps</h2>
+<h3>1. Cinq minutes de radio, sans effort</h3>
+<p>Le matin, lancez une radio en luxembourgeois pendant le café ou dans les transports : RTL Radio Lëtzebuerg, Radio 100,7 ou Eldoradio. Ne cherchez pas à tout comprendre. Le but est seulement d'habituer l'oreille au rythme de la langue.</p>
+<h3>2. Cinq minutes de télé, avec attention</h3>
+<p>Plus tard dans la journée, regardez cinq minutes du journal sur RTL Tele Lëtzebuerg. L'image aide énormément : une carte, un visage connu ou un titre à l'écran donnent le sujet, et le sujet aide à comprendre les mots. Essayez de deviner de quoi on parle, puis vérifiez à l'image.</p>
+<h3>3. Cinq minutes pour trois mots</h3>
+<p>Notez trois mots ou expressions que vous avez entendus plusieurs fois. Cherchez-les dans le <a href="https://lod.lu/" target="_blank" rel="noopener">Lëtzebuerger Online Dictionnaire (LOD)</a> : vous y trouverez la traduction et la prononciation. Trois mots par jour, cela fait plus de mille mots en un an.</p>
+
+<div class="encadre"><b>À retenir</b><p>La radio le matin pour l'oreille, la télé dans la journée pour le sens, trois mots le soir pour la mémoire.</p></div>
+
+<h2>Quoi écouter selon votre niveau</h2>
+<ul>
+<li><strong>Débutant (A1-A2)</strong> : la météo, les titres du journal et la publicité. Les phrases sont courtes et reviennent d'un jour à l'autre.</li>
+<li><strong>Intermédiaire (B1)</strong> : le journal en entier, les reportages et les interviews. Les sujets changent et le vocabulaire s'élargit.</li>
+<li><strong>Pour le plaisir, à tout niveau</strong> : une radio musicale en fond. Les animateurs parlent comme dans la vie de tous les jours.</li>
+</ul>
+
+<h2>Trois erreurs qui découragent</h2>
+<ul>
+<li><strong>Vouloir tout comprendre.</strong> Au début, saisir le sujet d'un reportage est déjà une réussite.</li>
+<li><strong>Attendre d'avoir « le niveau ».</strong> L'écoute ne demande aucun prérequis. Au contraire, elle prépare le terrain pour les cours.</li>
+<li><strong>Écouter beaucoup, puis plus du tout.</strong> Mieux vaut un rendez-vous court et fixe, toujours au même moment de la journée.</li>
+</ul>
+
+<h2>Par où commencer aujourd'hui</h2>
+<p>Sur <a href="{{home}}">la page d'accueil de Kuck mol!</a>, les chaînes et les radios en luxembourgeois sont regroupées en haut de la liste. Un clic suffit pour lancer le direct, sans compte à créer. J'ai créé ce site pour avoir, en tant qu'apprenant, tout le luxembourgeois parlé au même endroit.</p>
+<p>Pour aller plus loin, la page <a href="{{res}}">Apprendre le luxembourgeois</a> rassemble les cours, les dictionnaires et les applis qui complètent bien cette routine.</p>

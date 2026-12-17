@@ -19,6 +19,18 @@ KM.T = {
   /* En-tête et pied de page */
   nav_tv:        { fr: 'Télé et radio', en: 'TV and radio', de: 'TV und Radio', lb: 'Tele a Radio' },
   nav_learn:     { fr: 'Apprendre', en: 'Learn', de: 'Lernen', lb: 'Léieren' },
+  nav_blog:      { fr: 'Blog', en: 'Blog', de: 'Blog', lb: 'Blog' },
+  blog_h1:       { fr: 'Le blog', en: 'The blog', de: 'Der Blog', lb: 'De Blog' },
+  blog_lead:     { fr: 'Des conseils pour apprendre le luxembourgeois, les coulisses du projet et ce qui se passe au Luxembourg.', en: 'Tips for learning Luxembourgish, news from the project and what is going on in Luxembourg.', de: 'Tipps zum Luxemburgischlernen, Neues aus dem Projekt und aus Luxemburg.', lb: 'Tipps fir Lëtzebuergesch ze léieren, Neiegkeeten aus dem Projet an aus Lëtzebuerg.' },
+  blog_title_doc:{ fr: 'Blog : apprendre le luxembourgeois au quotidien', en: 'Blog: learning Luxembourgish day by day', de: 'Blog: Luxemburgisch lernen im Alltag', lb: 'Blog: Lëtzebuergesch léieren am Alldag' },
+  meta_desc_blog:{ fr: 'Le blog de Kuck mol! : conseils et méthodes pour apprendre le luxembourgeois avec la télé et la radio, coulisses du projet et actualité du Luxembourg.', en: 'The Kuck mol! blog: tips and methods for learning Luxembourgish with TV and radio, news from the project and from Luxembourg.', de: 'Der Blog von Kuck mol!: Tipps und Methoden, um mit TV und Radio Luxemburgisch zu lernen, Neues aus dem Projekt und aus Luxemburg.', lb: 'De Blog vu Kuck mol!: Tipps a Methode fir mat Tele a Radio Lëtzebuergesch ze léieren, Neiegkeeten aus dem Projet an aus Lëtzebuerg.' },
+  blog_read:     { fr: 'min de lecture', en: 'min read', de: 'Min. Lesezeit', lb: 'Min. Liesezäit' },
+  blog_by:       { fr: 'Par', en: 'By', de: 'Von', lb: 'Vum' },
+  blog_more:     { fr: 'À lire aussi', en: 'Read next', de: 'Auch interessant', lb: 'Och interessant' },
+  blog_readmore: { fr: 'Lire l\'article', en: 'Read the article', de: 'Artikel lesen', lb: 'Artikel liesen' },
+  cat_apprendre: { fr: 'Apprendre', en: 'Learning', de: 'Lernen', lb: 'Léieren' },
+  cat_projet:    { fr: 'Le projet', en: 'The project', de: 'Das Projekt', lb: 'De Projet' },
+  cat_actu:      { fr: 'Luxembourg', en: 'Luxembourg', de: 'Luxemburg', lb: 'Lëtzebuerg' },
   lang_label:    { fr: 'Langue du site', en: 'Site language', de: 'Sprache der Seite', lb: 'Sprooch vum Site' },
   tagline:       { fr: 'Télé et radio en luxembourgeois', en: 'TV and radio in Luxembourgish', de: 'TV und Radio auf Luxemburgisch', lb: 'Tele a Radio op Lëtzebuergesch' },
   foot_about:    { fr: 'Un projet bénévole pour toutes celles et tous ceux qui apprennent le luxembourgeois.', en: 'A volunteer project for everyone learning Luxembourgish.', de: 'Ein ehrenamtliches Projekt für alle, die Luxemburgisch lernen.', lb: 'E benevolle Projet fir all déi, déi Lëtzebuergesch léieren.' },
@@ -176,6 +188,9 @@ KM.lang = (function(){
 
 /* Adresse de la page courante dans une autre langue */
 KM.url = function(l){
+  /* chaque page annonce ses équivalents (balises hreflang) : c'est la référence, y compris pour le blog */
+  var eq = document.querySelector && document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+  if (eq && eq.getAttribute('href')) { try { return new URL(eq.getAttribute('href'), location.href).pathname; } catch (e) {} }
   var page = /ressources\.html$/.test(location.pathname) ? 'ressources.html' : '';
   return (l === KM.LANGS[0] ? '/' : '/' + l + '/') + page;
 };
@@ -211,7 +226,7 @@ document.addEventListener('DOMContentLoaded', function(){
   document.querySelectorAll('.langues a').forEach(function(a){
     a.addEventListener('click', function(){
       try { localStorage.setItem('km_lang', a.dataset.lang); } catch (e) {}
-      a.href = KM.url(a.dataset.lang) + location.hash;
+      a.href = a.getAttribute('href').split('#')[0] + location.hash;
     });
   });
   KM.apply();

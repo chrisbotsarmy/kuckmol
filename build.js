@@ -2,8 +2,11 @@
    (pour Google et pour les assistants IA, qui ne lisent pas le JavaScript).
 
    Lancer :  node build.js
-   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json
-   Produit : index.html, ressources.html (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main) */
+   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json, _articles/ (le blog)
+   Produit : index.html, ressources.html, blog/ (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main)
+
+   Blog : un dossier par article dans _articles/, avec meta.json (date, categorie) et un fichier par langue (lb.txt, fr.txt, de.txt, en.txt).
+   Chaque fichier commence par "titre:", "description:", "chapo:", "slug:", puis une ligne "---", puis le texte de l'article en HTML. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const SITE = 'https://kuckmol.lu';
 /* Crédit en pied de page : nom et profil LinkedIn de l'auteur (laisser LINKEDIN vide pour afficher le nom sans lien) */
@@ -116,24 +119,134 @@ function donnees(l, page){
   return '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c') + '</script>';
 }
 
-function page(l, nom){
-  let h = R('modeles/' + nom);
-  h = h.replace('<!--AUTEUR-->', LINKEDIN ? '<a href="' + att(LINKEDIN) + '" target="_blank" rel="noopener author">' + esc(AUTEUR) + '</a>' : esc(AUTEUR));
-  h = h.replace('{{lang}}', l).replace('<!--SEO-->', tete(l, nom)).replace('<!--JSONLD-->', donnees(l, nom));
-  LANGS.forEach(x => { h = h.split('{{url_' + x + '}}').join(url(x, nom)); });
+/* Étapes communes à toutes les pages : auteur, langue, liens vers les autres langues, textes traduits */
+function habiller(h, l, autres){
+  h = h.replace(/<!--AUTEUR-->/g, LINKEDIN ? '<a href="' + att(LINKEDIN) + '" target="_blank" rel="noopener author">' + esc(AUTEUR) + '</a>' : esc(AUTEUR));
+  h = h.replace('{{lang}}', l);
+  LANGS.forEach(x => { h = h.split('{{url_' + x + '}}').join(autres[x]); });
+  h = h.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l));
   h = h.replace(/<a data-lang="(\w+)"/g, (m, x) => x === l ? m + ' aria-current="true"' : m);
   /* attributs traduits, puis textes traduits */
   h = h.replace(/data-i18n-attr="([^"]+)"/g, (m, v) => m + v.split(';').map(p => { const kv = p.split(':'); return ' ' + kv[0] + '="' + att(t(kv[1], l)) + '"'; }).join(''));
-  h = h.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, a, tag, k, vieux, z) => a + esc(t(k, l)) + z);
-  h = nom === 'index.html' ? grilles(h, l) : ressources(h, l);
-  if (/\{\{|<!--SEO|<!--JSONLD|<!--AUTEUR/.test(h)) throw new Error('Marqueur non remplacé dans ' + nom + ' (' + l + ')');
-  const dossier = l === DEFAUT ? __dirname : path.join(__dirname, l);
+  return h.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, a, tag, k, vieux, z) => a + esc(t(k, l)) + z);
+}
+function ecrire(chemin, nom, h, source){
+  if (/\{\{|<!--(SEO|JSONLD|AUTEUR|CORPS)/.test(h)) throw new Error('Marqueur non remplacé dans ' + source);
+  const dossier = path.join(__dirname, chemin);
   fs.mkdirSync(dossier, { recursive: true });
-  fs.writeFileSync(path.join(dossier, nom), h.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- Page fabriquée par build.js : modifier modeles/' + nom + ' ou i18n.js, puis relancer "node build.js" -->'));
+  fs.writeFileSync(path.join(dossier, nom), h.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- Page fabriquée par build.js : modifier ' + source + ', puis relancer "node build.js" -->'));
+}
+
+function page(l, nom){
+  const autres = {}; LANGS.forEach(x => { autres[x] = url(x, nom); });
+  let h = R('modeles/' + nom).replace('<!--SEO-->', tete(l, nom)).replace('<!--JSONLD-->', donnees(l, nom));
+  h = habiller(h, l, autres);
+  h = nom === 'index.html' ? grilles(h, l) : ressources(h, l);
+  ecrire(l === DEFAUT ? '' : l, nom, h, 'modeles/' + nom + ' ou i18n.js');
+}
+
+/* ---------- Blog ---------- */
+const blogUrl = l => url(l, 'index.html') + 'blog/';
+const MOIS = { fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+  lb: ['Januar', 'Februar', 'Mäerz', 'Abrëll', 'Mee', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'] };
+const dateTexte = (iso, l) => { const p = iso.split('-').map(Number), m = MOIS[l][p[1] - 1]; return l === 'fr' || l === 'en' ? p[2] + ' ' + m + ' ' + p[0] : p[2] + '. ' + m + ' ' + p[0]; };
+
+function lireArticles(){
+  const base = path.join(__dirname, '_articles');
+  if (!fs.existsSync(base)) return [];
+  return fs.readdirSync(base).filter(d => fs.statSync(path.join(base, d)).isDirectory()).map(id => {
+    const meta = JSON.parse(R('_articles/' + id + '/meta.json'));
+    if (!/^\d{4}-\d\d-\d\d$/.test(meta.date || '')) throw new Error('Date manquante ou mal écrite (AAAA-MM-JJ) : _articles/' + id + '/meta.json');
+    if (!KM.T['cat_' + meta.categorie]) throw new Error('Catégorie inconnue dans _articles/' + id + '/meta.json : ' + meta.categorie);
+    const a = { id, date: meta.date, maj: meta.maj || meta.date, categorie: meta.categorie };
+    LANGS.forEach(l => {
+      const f = '_articles/' + id + '/' + l + '.txt';
+      if (!fs.existsSync(path.join(__dirname, f))) throw new Error('Il manque la version "' + l + '" de l\'article : ' + f);
+      const brut = R(f), i = brut.search(/^---\s*$/m);
+      if (i < 0) throw new Error('Ligne "---" introuvable dans ' + f);
+      const v = { corps: brut.slice(i).replace(/^---\s*\n?/, '').trim() };
+      brut.slice(0, i).split(/\r?\n/).forEach(x => { const m = /^(\w+)\s*:\s*(.+)$/.exec(x.trim()); if (m) v[m[1]] = m[2].trim(); });
+      ['titre', 'description', 'chapo', 'slug'].forEach(k => { if (!v[k]) throw new Error('Champ "' + k + '" manquant dans ' + f); });
+      if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(v.slug)) throw new Error('Slug invalide dans ' + f + ' (minuscules, chiffres et tirets uniquement) : ' + v.slug);
+      v.minutes = Math.max(1, Math.round(v.corps.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
+      a[l] = v;
+    });
+    return a;
+  }).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : (x.id < y.id ? -1 : 1));
+}
+const articles = lireArticles();
+const artUrl = (a, l) => blogUrl(l) + a[l].slug + '/';
+
+function teteBlog(l, o){
+  const ici = SITE + o.autres[l];
+  return ['<title>' + esc(o.titre) + '</title>',
+    '<meta name="description" content="' + att(o.desc) + '">',
+    '<link rel="canonical" href="' + ici + '">']
+    .concat(LANGS.map(x => '<link rel="alternate" hreflang="' + x + '" href="' + SITE + o.autres[x] + '">'))
+    .concat(['<link rel="alternate" hreflang="x-default" href="' + SITE + o.autres[DEFAUT] + '">',
+    '<link rel="alternate" type="application/rss+xml" title="Kuck mol! - Blog" href="' + SITE + blogUrl(l) + 'feed.xml">',
+    '<meta property="og:type" content="' + (o.article ? 'article' : 'website') + '">', '<meta property="og:site_name" content="Kuck mol!">',
+    '<meta property="og:url" content="' + ici + '">', '<meta property="og:locale" content="' + LOCALE[l] + '">',
+    '<meta property="og:title" content="' + att(o.titre) + '">', '<meta property="og:description" content="' + att(o.desc) + '">',
+    '<meta property="og:image" content="' + SITE + '/og-image.png">'])
+    .concat(o.article ? ['<meta property="article:published_time" content="' + o.article.date + '">', '<meta property="article:modified_time" content="' + o.article.maj + '">'] : [])
+    .concat(['<meta name="twitter:card" content="summary_large_image">']).join('\n');
+}
+const jsonld = g => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c') + '</script>';
+const SITE_LD = l => ({ '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!', description: t('tagline', l), inLanguage: LANGS });
+const AUTEUR_LD = Object.assign({ '@type': 'Person', name: AUTEUR }, LINKEDIN ? { url: LINKEDIN, sameAs: [LINKEDIN] } : {});
+const EDITEUR_LD = { '@type': 'Organization', '@id': SITE + '/#editeur', name: 'Kuck mol!', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/favicon-192.png' } };
+
+const carte = (a, l) => '<li class="b-carte"><a href="' + artUrl(a, l) + '"><span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><h3>' + esc(a[l].titre) +
+  '</h3><p>' + esc(a[l].chapo) + '</p><span class="b-pied"><time datetime="' + a.date + '">' + esc(dateTexte(a.date, l)) + '</time><span>' + a[l].minutes + ' ' + esc(t('blog_read', l)) +
+  '</span></span></a></li>';
+
+function pagesBlog(l){
+  /* la liste des articles */
+  const autres = {}; LANGS.forEach(x => { autres[x] = blogUrl(x); });
+  const ici = SITE + blogUrl(l);
+  let h = R('modeles/blog.html')
+    .replace('<!--SEO-->', teteBlog(l, { titre: t('blog_title_doc', l) + ' - Kuck mol!', desc: t('meta_desc_blog', l), autres }))
+    .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD, { '@type': 'Blog', '@id': ici, url: ici, name: t('blog_title_doc', l), description: t('meta_desc_blog', l), inLanguage: l,
+      isPartOf: { '@id': SITE + '/#site' }, publisher: { '@id': SITE + '/#editeur' },
+      blogPost: articles.map(a => ({ '@type': 'BlogPosting', headline: a[l].titre, url: SITE + artUrl(a, l), datePublished: a.date, dateModified: a.maj })) }]));
+  h = remplir(habiller(h, l, autres), 'b-liste', articles.map(a => carte(a, l)).join(''));
+  ecrire(blogUrl(l), 'index.html', h, 'modeles/blog.html ou i18n.js');
+
+  /* une page par article */
+  articles.forEach(a => {
+    const v = a[l], alt = {}; LANGS.forEach(x => { alt[x] = artUrl(a, x); });
+    const adr = SITE + artUrl(a, l), src = '_articles/' + a.id + '/' + l + '.txt';
+    let p = R('modeles/article.html')
+      .replace('<!--SEO-->', teteBlog(l, { titre: (v.titre + ' - Kuck mol!').length <= 60 ? v.titre + ' - Kuck mol!' : v.titre, desc: v.description, autres: alt, article: a }))
+      .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD,
+        { '@type': 'BlogPosting', '@id': adr + '#article', mainEntityOfPage: adr, url: adr, headline: v.titre, description: v.description, inLanguage: l,
+          datePublished: a.date, dateModified: a.maj, author: AUTEUR_LD, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
+          articleSection: t('cat_' + a.categorie, l), isPartOf: { '@id': SITE + blogUrl(l) } },
+        { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
+          { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
+    p = habiller(p, l, alt).replace('<!--CORPS-->', v.corps.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)));
+    p = remplir(p, 'b-meta', '<span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><time datetime="' + a.date + '">' + esc(dateTexte(a.date, l)) + '</time><span>' +
+      v.minutes + ' ' + esc(t('blog_read', l)) + '</span>');
+    p = remplir(remplir(p, 'b-titre', esc(v.titre)), 'b-chapo', esc(v.chapo));
+    const suite = articles.filter(x => x !== a).slice(0, 3);
+    p = suite.length ? remplir(p, 'b-suite', suite.map(x => carte(x, l)).join('')) : p.replace(/<section class="b-suite"[\s\S]*?<\/section>\s*/, '');
+    ecrire(artUrl(a, l), 'index.html', p, src);
+  });
+
+  /* le flux RSS de la langue */
+  const d = iso => new Date(iso + 'T08:00:00Z').toUTCString();
+  fs.writeFileSync(path.join(__dirname, blogUrl(l), 'feed.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n<title>Kuck mol! - ' +
+    esc(t('nav_blog', l)) + '</title>\n<link>' + ici + '</link>\n<description>' + esc(t('blog_lead', l)) + '</description>\n<language>' + l + '</language>\n<atom:link href="' + ici +
+    'feed.xml" rel="self" type="application/rss+xml"/>\n' + articles.map(a => '<item><title>' + esc(a[l].titre) + '</title><link>' + SITE + artUrl(a, l) + '</link><guid>' + SITE + artUrl(a, l) +
+    '</guid><pubDate>' + d(a.date) + '</pubDate><description>' + esc(a[l].chapo) + '</description></item>\n').join('') + '</channel></rss>\n');
 }
 
 const PAGES = ['index.html', 'ressources.html'];
 LANGS.forEach(l => PAGES.forEach(p => page(l, p)));
+LANGS.forEach(pagesBlog);
 
 /* L'adresse /lb/ renvoie vers la racine, où se trouve la version luxembourgeoise */
 PAGES.forEach(p => {
@@ -145,8 +258,11 @@ PAGES.forEach(p => {
 
 /* Plan du site, avec les équivalences entre langues */
 const jour = new Date().toISOString().slice(0, 10);
+const entrees = PAGES.map(p => { const e = { maj: jour, u: {} }; LANGS.forEach(l => { e.u[l] = url(l, p); }); return e; })
+  .concat([{ maj: articles.length ? articles.map(a => a.maj).sort().pop() : jour, u: LANGS.reduce((o, l) => (o[l] = blogUrl(l), o), {}) }])
+  .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })));
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
-  PAGES.map(p => LANGS.map(l => '  <url>\n    <loc>' + SITE + url(l, p) + '</loc>\n    <lastmod>' + jour + '</lastmod>\n' +
-    LANGS.map(x => '    <xhtml:link rel="alternate" hreflang="' + x + '" href="' + SITE + url(x, p) + '"/>\n').join('') +
-    '    <xhtml:link rel="alternate" hreflang="x-default" href="' + SITE + url(DEFAUT, p) + '"/>\n  </url>\n').join('')).join('') + '</urlset>\n');
-console.log('OK : ' + LANGS.length * PAGES.length + ' pages, ' + chaines.length + ' chaînes, ' + data.rubriques.reduce((n, r) => n + r.liens.length, 0) + ' ressources.');
+  entrees.map(e => LANGS.map(l => '  <url>\n    <loc>' + SITE + e.u[l] + '</loc>\n    <lastmod>' + e.maj + '</lastmod>\n' +
+    LANGS.map(x => '    <xhtml:link rel="alternate" hreflang="' + x + '" href="' + SITE + e.u[x] + '"/>\n').join('') +
+    '    <xhtml:link rel="alternate" hreflang="x-default" href="' + SITE + e.u[DEFAUT] + '"/>\n  </url>\n').join('')).join('') + '</urlset>\n');
+console.log('OK : ' + LANGS.length * PAGES.length + ' pages, ' + articles.length + ' article(s) de blog en ' + LANGS.length + ' langues, ' + chaines.length + ' chaînes, ' + data.rubriques.reduce((n, r) => n + r.liens.length, 0) + ' ressources.');
