@@ -20,6 +20,7 @@ KM.T = {
   nav_tv:        { fr: 'Télé et radio', en: 'TV and radio', de: 'TV und Radio', lb: 'Tele a Radio' },
   nav_learn:     { fr: 'Apprendre', en: 'Learn', de: 'Lernen', lb: 'Léieren' },
   nav_blog:      { fr: 'Blog', en: 'Blog', de: 'Blog', lb: 'Blog' },
+  menu_label:    { fr: 'Menu', en: 'Menu', de: 'Menü', lb: 'Menü' },
   blog_h1:       { fr: 'Le blog', en: 'The blog', de: 'Der Blog', lb: 'De Blog' },
   blog_lead:     { fr: 'Des conseils pour apprendre le luxembourgeois, les coulisses du projet et ce qui se passe au Luxembourg.', en: 'Tips for learning Luxembourgish, news from the project and what is going on in Luxembourg.', de: 'Tipps zum Luxemburgischlernen, Neues aus dem Projekt und aus Luxemburg.', lb: 'Tipps fir Lëtzebuergesch ze léieren, Neiegkeeten aus dem Projet an aus Lëtzebuerg.' },
   blog_title_doc:{ fr: 'Blog : apprendre le luxembourgeois au quotidien', en: 'Blog: learning Luxembourgish day by day', de: 'Blog: Luxemburgisch lernen im Alltag', lb: 'Blog: Lëtzebuergesch léieren am Alldag' },
@@ -230,4 +231,14 @@ document.addEventListener('DOMContentLoaded', function(){
     });
   });
   KM.apply();
+
+  /* Menu sur mobile : le bouton à trois barres ouvre et ferme la liste des pages */
+  var nav = document.getElementById('nav'), burger = document.querySelector('.burger');
+  if (nav && burger) {
+    var ouvrir = function(oui){ nav.classList.toggle('ouvert', oui); burger.setAttribute('aria-expanded', oui ? 'true' : 'false'); };
+    burger.addEventListener('click', function(e){ e.stopPropagation(); ouvrir(!nav.classList.contains('ouvert')); });
+    document.addEventListener('click', function(e){ if (nav.classList.contains('ouvert') && !e.target.closest('#menu')) ouvrir(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && nav.classList.contains('ouvert')) { ouvrir(false); burger.focus(); } });
+    document.querySelectorAll('#menu a').forEach(function(a){ a.addEventListener('click', function(){ ouvrir(false); }); });
+  }
 });
