@@ -7,7 +7,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const SITE = 'https://kuckmol.lu';
 /* Crédit en pied de page : nom et profil LinkedIn de l'auteur (laisser LINKEDIN vide pour afficher le nom sans lien) */
-const AUTEUR = 'Christophe Regnault', LINKEDIN = '';
+const AUTEUR = 'Christophe Regnault', LINKEDIN = 'https://www.linkedin.com/in/tochristopheregnault/';
 const R = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
 
 /* Textes : on exécute i18n.js dans un bac à sable pour récupérer KM.T */
