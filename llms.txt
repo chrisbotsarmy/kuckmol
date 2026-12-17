@@ -2,7 +2,7 @@
 
 > Kuck mol! (kuckmol.lu) is a free, volunteer-run website that gathers the live streams of Luxembourg's TV channels and radio stations in one place, plus a curated list of 76 resources for learning Luxembourgish. "Kuck mol!" is Luxembourgish for "Have a look!". The site exists in four languages: Luxembourgish (default), French, German and English.
 
-Kuck mol! hosts no video or audio itself: it only links to the streams that broadcasters make freely available (sources: iptv-org, Radio Browser). It is independent and not affiliated with the channels or organisations it lists. No account, no payment, no advertising.
+Kuck mol! hosts no video or audio itself: it only links to the streams that broadcasters make freely available. It is independent and not affiliated with the channels or organisations it lists. No account, no payment, no advertising.
 
 Who it is for: people learning Luxembourgish (for work, daily life or the Sproochentest, the language test for Luxembourgish nationality) who want to hear the language every day.
 
@@ -14,7 +14,7 @@ Who it is for: people learning Luxembourgish (for work, daily life or the Sprooc
 - [Live TV and radio (English)](https://kuckmol.lu/en/): main page, live player and channel list
 - [Playlist M3U](https://kuckmol.lu/tele-letzebuerg.m3u): the full channel list as an M3U playlist, to open in VLC on a phone, computer or TV
 
-Channels in Luxembourgish include RTL Tele Lëtzebuerg, RTL Zwee, RTL Gold, eldo.TV and local channels; radio stations in Luxembourgish include RTL Radio Lëtzebuerg, Radio 100,7, Eldoradio and Radio Gutt Laun. Other channels and stations received in Luxembourg (French, German, English) are listed separately.
+Channels in Luxembourgish include RTL Tele Lëtzebuerg, RTL Zwee, RTL Gold, eldo.TV and local channels; radio stations in Luxembourgish include RTL Radio Lëtzebuerg, Radio 100,7, Eldoradio and Radio Gutt Laun. A few other free channels and stations from Luxembourg (English, French, music) are listed separately. Only streams that the broadcasters themselves make freely and publicly available are listed: pay channels and subscriber-only channels are not included.
 
 ## Resources for learning Luxembourgish
 
@@ -32,6 +32,10 @@ Articles on learning Luxembourgish with TV and radio, news from the project and 
 - [Blog (français)](https://kuckmol.lu/fr/blog/)
 - [Blog (Deutsch)](https://kuckmol.lu/de/blog/)
 - [Blog (English)](https://kuckmol.lu/en/blog/)
+
+## About
+
+- [Legal notice and privacy](https://kuckmol.lu/en/legal.html): who runs the site, which streams are listed, removal requests, data protection
 
 ## Optional
 

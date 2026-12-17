@@ -124,7 +124,7 @@
   function chargerHls(cb){
     if (window.Hls) return cb();
     var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
+    s.src = '/vendor/hls.min.js';   /* lecteur hébergé sur le site (hls.js, licence Apache 2.0) */
     s.onload = cb; s.onerror = cb; document.head.appendChild(s);
   }
   var MSE = !!(window.MediaSource || window.ManagedMediaSource);

@@ -73,6 +73,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/ressources.html"/>
   </url>
   <url>
+    <loc>https://kuckmol.lu/legal.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/legal.html"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/fr/legal.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/legal.html"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/de/legal.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/legal.html"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/en/legal.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/legal.html"/>
+  </url>
+  <url>
     <loc>https://kuckmol.lu/blog/</loc>
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/blog/"/>

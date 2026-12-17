@@ -9,8 +9,6 @@
    Chaque fichier commence par "titre:", "description:", "chapo:", "slug:", puis une ligne "---", puis le texte de l'article en HTML. */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const SITE = 'https://kuckmol.lu';
-/* Crédit en pied de page : nom et profil LinkedIn de l'auteur (laisser LINKEDIN vide pour afficher le nom sans lien) */
-const AUTEUR = 'Christophe Regnault', LINKEDIN = 'https://www.linkedin.com/in/tochristopheregnault/';
 const R = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
 
 /* Textes : on exécute i18n.js dans un bac à sable pour récupérer KM.T */
@@ -88,10 +86,10 @@ function ressources(html, l){
 }
 
 function tete(l, page){
-  const accueil = page === 'index.html';
-  const titre = accueil ? t('meta_title_home', l) : t('res_title_doc', l) + ' - Kuck mol!';
-  const desc = t(accueil ? 'meta_desc_home' : 'meta_desc_res', l);
-  const og = t(accueil ? 'og_desc_home' : 'res_lead', l);
+  const accueil = page === 'index.html', legal = page === 'legal.html';
+  const titre = accueil ? t('meta_title_home', l) : (legal ? t('legal_title', l) : t('res_title_doc', l)) + ' - Kuck mol!';
+  const desc = t(accueil ? 'meta_desc_home' : legal ? 'meta_desc_legal' : 'meta_desc_res', l);
+  const og = t(accueil ? 'og_desc_home' : legal ? 'meta_desc_legal' : 'res_lead', l);
   const ici = SITE + url(l, page);
   return ['<title>' + esc(titre) + '</title>',
     '<meta name="description" content="' + att(desc) + '">',
@@ -110,8 +108,10 @@ function donnees(l, page){
   const site = { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!', description: t('tagline', l), inLanguage: LANGS };
   if (page === 'index.html') {
     g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('meta_title_home', l), description: t('meta_desc_home', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' } },
-      { '@type': 'FAQPage', inLanguage: l, mainEntity: [1, 2, 3, 4, 5, 6].map(n => ({ '@type': 'Question', name: t('faq_q' + n, l), acceptedAnswer: { '@type': 'Answer', text: t('faq_a' + n, l) + (n === 6 ? ' ' + t('vlc_dl_pc', l) + ' (https://www.videolan.org/vlc/) ; ' + t('vlc_dl_ios', l) + ' (https://apps.apple.com/app/vlc-media-player/id650377962) ; ' + t('vlc_dl_android', l) + ' (https://play.google.com/store/apps/details?id=org.videolan.vlc)' : '') } })) },
+      { '@type': 'FAQPage', inLanguage: l, mainEntity: [1, 2, 3, 4, 5, 6, 7].map(n => ({ '@type': 'Question', name: t('faq_q' + n, l), acceptedAnswer: { '@type': 'Answer', text: t('faq_a' + n, l) + (n === 6 ? ' ' + t('vlc_dl_pc', l) + ' (https://www.videolan.org/vlc/) ; ' + t('vlc_dl_ios', l) + ' (https://apps.apple.com/app/vlc-media-player/id650377962) ; ' + t('vlc_dl_android', l) + ' (https://play.google.com/store/apps/details?id=org.videolan.vlc)' : '') } })) },
       { '@type': 'ItemList', name: t('guide_title', l), itemListElement: chaines.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.nom })) });
+  } else if (page === 'legal.html') {
+    g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('legal_title', l), description: t('meta_desc_legal', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' } });
   } else {
     g.push(site, { '@type': 'CollectionPage', '@id': ici, url: ici, name: t('res_title_doc', l), description: t('meta_desc_res', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' },
       hasPart: data.rubriques.map(r => ({ '@type': 'ItemList', name: pick(r.titre, l), url: ici + '#' + r.id, numberOfItems: r.liens.length })) });
@@ -121,17 +121,16 @@ function donnees(l, page){
 
 /* Étapes communes à toutes les pages : auteur, langue, liens vers les autres langues, textes traduits */
 function habiller(h, l, autres){
-  h = h.replace(/<!--AUTEUR-->/g, LINKEDIN ? '<a href="' + att(LINKEDIN) + '" target="_blank" rel="noopener author">' + esc(AUTEUR) + '</a>' : esc(AUTEUR));
   h = h.replace('{{lang}}', l);
   LANGS.forEach(x => { h = h.split('{{url_' + x + '}}').join(autres[x]); });
-  h = h.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l));
+  h = h.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)).split('{{legal}}').join(url(l, 'legal.html'));
   h = h.replace(/<a data-lang="(\w+)"/g, (m, x) => x === l ? m + ' aria-current="true"' : m);
   /* attributs traduits, puis textes traduits */
   h = h.replace(/data-i18n-attr="([^"]+)"/g, (m, v) => m + v.split(';').map(p => { const kv = p.split(':'); return ' ' + kv[0] + '="' + att(t(kv[1], l)) + '"'; }).join(''));
   return h.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, a, tag, k, vieux, z) => a + esc(t(k, l)) + z);
 }
 function ecrire(chemin, nom, h, source){
-  if (/\{\{|<!--(SEO|JSONLD|AUTEUR|CORPS)/.test(h)) throw new Error('Marqueur non remplacé dans ' + source);
+  if (/\{\{|<!--(SEO|JSONLD|CORPS)/.test(h)) throw new Error('Marqueur non remplacé dans ' + source);
   const dossier = path.join(__dirname, chemin);
   fs.mkdirSync(dossier, { recursive: true });
   fs.writeFileSync(path.join(dossier, nom), h.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- Page fabriquée par build.js : modifier ' + source + ', puis relancer "node build.js" -->'));
@@ -141,7 +140,7 @@ function page(l, nom){
   const autres = {}; LANGS.forEach(x => { autres[x] = url(x, nom); });
   let h = R('modeles/' + nom).replace('<!--SEO-->', tete(l, nom)).replace('<!--JSONLD-->', donnees(l, nom));
   h = habiller(h, l, autres);
-  h = nom === 'index.html' ? grilles(h, l) : ressources(h, l);
+  h = nom === 'index.html' ? grilles(h, l) : nom === 'ressources.html' ? ressources(h, l) : h;
   ecrire(l === DEFAUT ? '' : l, nom, h, 'modeles/' + nom + ' ou i18n.js');
 }
 
@@ -196,7 +195,6 @@ function teteBlog(l, o){
 }
 const jsonld = g => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c') + '</script>';
 const SITE_LD = l => ({ '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!', description: t('tagline', l), inLanguage: LANGS });
-const AUTEUR_LD = Object.assign({ '@type': 'Person', name: AUTEUR }, LINKEDIN ? { url: LINKEDIN, sameAs: [LINKEDIN] } : {});
 const EDITEUR_LD = { '@type': 'Organization', '@id': SITE + '/#editeur', name: 'Kuck mol!', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/favicon-192.png' } };
 
 const carte = (a, l) => '<li class="b-carte"><a href="' + artUrl(a, l) + '"><span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><h3>' + esc(a[l].titre) +
@@ -223,7 +221,7 @@ function pagesBlog(l){
       .replace('<!--SEO-->', teteBlog(l, { titre: (v.titre + ' - Kuck mol!').length <= 60 ? v.titre + ' - Kuck mol!' : v.titre, desc: v.description, autres: alt, article: a }))
       .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD,
         { '@type': 'BlogPosting', '@id': adr + '#article', mainEntityOfPage: adr, url: adr, headline: v.titre, description: v.description, inLanguage: l,
-          datePublished: a.date, dateModified: a.maj, author: AUTEUR_LD, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
+          datePublished: a.date, dateModified: a.maj, author: { '@id': SITE + '/#editeur' }, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
           articleSection: t('cat_' + a.categorie, l), isPartOf: { '@id': SITE + blogUrl(l) } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
           { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
@@ -244,7 +242,7 @@ function pagesBlog(l){
     '</guid><pubDate>' + d(a.date) + '</pubDate><description>' + esc(a[l].chapo) + '</description></item>\n').join('') + '</channel></rss>\n');
 }
 
-const PAGES = ['index.html', 'ressources.html'];
+const PAGES = ['index.html', 'ressources.html', 'legal.html'];
 LANGS.forEach(l => PAGES.forEach(p => page(l, p)));
 LANGS.forEach(pagesBlog);
 
