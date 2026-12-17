@@ -1,7 +1,7 @@
 # Kuck mol!
 
 Télé et radio luxembourgeoises en direct, et toutes les ressources pour apprendre le luxembourgeois.
-Site en 4 langues (FR, EN, DE, LB) : https://chrisbotsarmy.github.io/kuckmol/
+Site en 4 langues, une adresse par langue : https://kuckmol.lu/ (français), https://kuckmol.lu/en/, https://kuckmol.lu/de/, https://kuckmol.lu/lb/
 
 ## Mettre à jour
 
@@ -13,8 +13,23 @@ Site en 4 langues (FR, EN, DE, LB) : https://chrisbotsarmy.github.io/kuckmol/
   (langues d'explication) et une `desc` en `fr`, `en`, `de`, `lb`. `"vedette": true` met un lien en avant.
 - **Textes du site** : `i18n.js` (une entrée par texte, dans les 4 langues).
 
+## Pages par langue (référencement)
+
+Les pages `index.html`, `ressources.html` et les dossiers `en/`, `de/`, `lb/` sont fabriqués par `build.js`
+à partir de `modeles/`, `i18n.js`, `tele-letzebuerg.m3u` et `ressources.json`. Ne pas les modifier à la main.
+
+Après un changement de texte, de chaîne ou de ressource, relancer : `node build.js`
+(le site affiché se met à jour tout seul ; cette commande met à jour la version lue par Google et les assistants IA,
+ainsi que `sitemap.xml`).
+
+- `robots.txt`, `sitemap.xml` : moteurs de recherche
+- `llms.txt` : présentation du site pour les assistants IA
+- `consent.js` : Google Analytics, chargé seulement après accord du visiteur. L'identifiant se règle dans `i18n.js` (`KM.GA_ID`).
+
 ## Fichiers
 
-- `index.html` + `tele.js` : page Télé et radio (lecteur et guide des chaînes)
-- `ressources.html` + `ressources.js` : page Apprendre
+- `modeles/index.html`, `modeles/ressources.html` : structure des deux pages
+- `build.js` : fabrique les pages de chaque langue
+- `tele.js` : page Télé et radio (lecteur et guide des chaînes)
+- `ressources.js` : page Apprendre
 - `style.css`, `logo.svg`, `favicon.svg`, `og-image.png`

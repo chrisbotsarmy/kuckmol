@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--SEO-->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=7">
+<script src="/i18n.js?v=7"></script>
+<!--JSONLD-->
+</head>
+<body class="page-res">
+
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="logo" href="./" data-keep-lang style="color:#fff">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#fff"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#fff"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#0a1626"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
+      Kuck mol!
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="./" data-i18n="nav_tv" data-keep-lang>Télé et radio</a>
+      <a href="ressources.html" aria-current="page" data-i18n="nav_learn" data-keep-lang>Apprendre</a>
+    </nav>
+    <div class="langues" role="group" data-i18n-attr="aria-label:lang_label">
+      <a data-lang="fr" hreflang="fr" href="{{url_fr}}" title="Français">FR</a>
+      <a data-lang="en" hreflang="en" href="{{url_en}}" title="English">EN</a>
+      <a data-lang="de" hreflang="de" href="{{url_de}}" title="Deutsch">DE</a>
+      <a data-lang="lb" hreflang="lb" href="{{url_lb}}" title="Lëtzebuergesch">LB</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="r-hero">
+  <div class="wrap">
+    <h1 data-i18n="res_h1">Apprendre le luxembourgeois</h1>
+    <p class="lede" data-i18n="res_lead"></p>
+    <div class="recherche">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg>
+      <input type="search" id="q" data-i18n-attr="placeholder:search_ph;aria-label:search_ph">
+    </div>
+    <nav class="puces" id="puces" aria-label="Rubriques"></nav>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="depart">
+    <h2 data-i18n="start_title">Par où commencer</h2>
+    <ol>
+      <li><a href="https://llo.lu/fr" data-i18n="start_1t"></a><p data-i18n="start_1d"></p></li>
+      <li><a href="./" data-keep-lang data-i18n="start_2t"></a><p data-i18n="start_2d"></p></li>
+      <li><a href="https://lod.lu/" data-i18n="start_3t"></a><p data-i18n="start_3d"></p></li>
+    </ol>
+  </section>
+
+  <div class="fav">
+    <span class="avatar" aria-hidden="true">MF</span>
+    <div>
+      <span class="badge" data-i18n="fav_label">Notre coup de cœur</span>
+      <b>Max Feller</b>
+      <p id="fav-desc"></p>
+    </div>
+    <a class="btn btn-amber" href="https://www.tiktok.com/@maxfelleronline" target="_blank" rel="noopener" data-i18n="fav_cta">Voir sur TikTok</a>
+  </div>
+</div>
+
+<div class="wrap ressources">
+  <aside class="index">
+    <b data-i18n="index_label">Rubriques</b>
+    <ol id="index"></ol>
+  </aside>
+  <div>
+    <div class="filtres">
+      <label><input type="checkbox" id="gratuit"> <span data-i18n="filter_free">Gratuit seulement</span></label>
+      <label><span data-i18n="filter_expl">Expliqué en</span>
+        <select id="expl">
+          <option value="" data-i18n="filter_all">Toutes</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="lb">Lëtzebuergesch</option>
+        </select>
+      </label>
+    </div>
+    <p class="nb" id="compte"></p>
+    <div id="liste"></div>
+    <p class="manque" data-i18n="res_missing"></p>
+  </div>
+</div>
+
+<section class="retour">
+  <div class="wrap">
+    <h2 data-i18n="res_back_tv"></h2>
+    <a class="btn btn-amber" href="./" data-keep-lang><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i18n="nav_tv">Télé et radio</span></a>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div><a class="logo" href="./" data-keep-lang>Kuck mol!</a><p data-i18n="tagline"></p></div>
+    <div>
+      <p data-i18n="foot_about"></p>
+      <p data-i18n="foot_legal"></p>
+      <p><button type="button" class="lien-cookies" id="cookies-ouvrir" data-i18n="cookie_manage" hidden></button></p>
+      <p class="credits"><span data-i18n="credits"></span> : Benh LIEU SONG (CC BY-SA 3.0).</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/consent.js?v=7"></script>
+<script src="/ressources.js?v=7"></script>
+</body>
+</html>

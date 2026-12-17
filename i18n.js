@@ -4,6 +4,18 @@ KM.LANGS = ['fr', 'en', 'de', 'lb'];
 KM.LANG_LABELS = { fr: 'Français', en: 'English', de: 'Deutsch', lb: 'Lëtzebuergesch' };
 
 KM.T = {
+  /* Référencement : titres et descriptions par langue (repris par build.js) */
+  meta_title_home: { fr: 'Kuck mol! - Télé et radio luxembourgeoises en direct, gratuites', en: 'Kuck mol! - Luxembourgish TV and radio, live and free', de: 'Kuck mol! - Luxemburgisches Fernsehen und Radio, live und kostenlos', lb: 'Kuck mol! - Lëtzebuerger Tele a Radio, live a gratis' },
+  meta_desc_home:  { fr: 'RTL Tele Lëtzebuerg, RTL Radio, Eldoradio, 100,7 et toutes les chaînes du Luxembourg en direct et gratuitement, sur téléphone, ordinateur et télé. Pour apprendre le luxembourgeois en l\'écoutant chaque jour.', en: 'RTL Tele Lëtzebuerg, RTL Radio, Eldoradio, 100,7 and every channel from Luxembourg, live and free on your phone, computer and TV. Learn Luxembourgish by hearing it every day.', de: 'RTL Tele Lëtzebuerg, RTL Radio, Eldoradio, 100,7 und alle Sender aus Luxemburg, live und kostenlos auf Handy, Computer und Fernseher. Luxemburgisch lernen, indem man es jeden Tag hört.', lb: 'RTL Tele Lëtzebuerg, RTL Radio, Eldoradio, 100,7 an all d\'Sender vu Lëtzebuerg, live a gratis um Handy, um Computer an op der Tele. Lëtzebuergesch léieren, andeems een et all Dag héiert.' },
+  og_desc_home:    { fr: 'Toutes les chaînes et radios du Luxembourg en direct, gratuitement. Pour apprendre le luxembourgeois en l\'écoutant chaque jour.', en: 'Every TV channel and radio station from Luxembourg, live and free. Learn Luxembourgish by hearing it every day.', de: 'Alle Fernseh- und Radiosender aus Luxemburg, live und kostenlos. Luxemburgisch lernen, indem man es jeden Tag hört.', lb: 'All d\'Tele- a Radiosender vu Lëtzebuerg, live a gratis. Lëtzebuergesch léieren, andeems een et all Dag héiert.' },
+  meta_desc_res:   { fr: 'Cours officiels et gratuits (LLO.lu, INLL), Sproochentest, congé linguistique, dictionnaire LOD, podcasts, YouTube, TikTok, applis : la liste complète pour apprendre le luxembourgeois, en 4 langues.', en: 'Official and free courses (LLO.lu, INLL), Sproochentest, language leave, the LOD dictionary, podcasts, YouTube, TikTok and apps: the complete list for learning Luxembourgish, in 4 languages.', de: 'Offizielle und kostenlose Kurse (LLO.lu, INLL), Sproochentest, Sprachurlaub, das Wörterbuch LOD, Podcasts, YouTube, TikTok und Apps: die vollständige Liste zum Luxemburgischlernen, in 4 Sprachen.', lb: 'Offiziell a gratis Couren (LLO.lu, INLL), Sproochentest, Sproochenurlaub, den Dictionnaire LOD, Podcasten, YouTube, TikTok an Appen: déi komplett Lëscht fir Lëtzebuergesch ze léieren, a 4 Sproochen.' },
+
+  /* Mesure d'audience : bandeau de consentement */
+  cookie_text:   { fr: 'Kuck mol! utilise Google Analytics pour compter les visites, seulement si vous êtes d\'accord. Aucune publicité.', en: 'Kuck mol! uses Google Analytics to count visits, only if you agree. No advertising.', de: 'Kuck mol! nutzt Google Analytics, um die Besuche zu zählen, nur wenn Sie einverstanden sind. Keine Werbung.', lb: 'Kuck mol! benotzt Google Analytics, fir d\'Visitten ze zielen, just wann Dir d\'accord sidd. Keng Reklamm.' },
+  cookie_accept: { fr: 'Accepter', en: 'Accept', de: 'Akzeptieren', lb: 'Akzeptéieren' },
+  cookie_refuse: { fr: 'Refuser', en: 'Decline', de: 'Ablehnen', lb: 'Refuséieren' },
+  cookie_manage: { fr: 'Gérer les cookies', en: 'Manage cookies', de: 'Cookies verwalten', lb: 'Cookien astellen' },
+
   /* En-tête et pied de page */
   nav_tv:        { fr: 'Télé et radio', en: 'TV and radio', de: 'TV und Radio', lb: 'Tele a Radio' },
   nav_learn:     { fr: 'Apprendre', en: 'Learn', de: 'Lernen', lb: 'Léieren' },
@@ -144,13 +156,30 @@ KM.T = {
   res_back_tv: { fr: 'Et pour l\'oreille : la télé et la radio en direct', en: 'And for your ear: live TV and radio', de: 'Und fürs Ohr: TV und Radio live', lb: 'A fir d\'Ouer: Tele a Radio live' }
 };
 
+/* Identifiant de mesure Google Analytics 4 (G-XXXXXXXXXX). Vide = aucune mesure, aucun bandeau. */
+KM.GA_ID = '';
+
+/* Chaque langue a sa page : / (français), /en/, /de/, /lb/. La langue vient de la page elle-même. */
 KM.lang = (function(){
-  var p = new URLSearchParams(location.search).get('lang');
-  if (p && KM.LANGS.indexOf(p) > -1) return p;
-  try { var s = localStorage.getItem('km_lang'); if (s && KM.LANGS.indexOf(s) > -1) return s; } catch (e) {}
-  var n = (navigator.languages || [navigator.language || 'fr']);
-  for (var i = 0; i < n.length; i++) { var c = (n[i] || '').slice(0, 2).toLowerCase(); if (KM.LANGS.indexOf(c) > -1) return c; }
-  return 'fr';
+  var h = (document.documentElement.lang || '').slice(0, 2).toLowerCase();
+  return KM.LANGS.indexOf(h) > -1 ? h : 'fr';
+})();
+
+/* Adresse de la page courante dans une autre langue */
+KM.url = function(l){
+  var page = /ressources\.html$/.test(location.pathname) ? 'ressources.html' : '';
+  return (l === 'fr' ? '/' : '/' + l + '/') + page;
+};
+
+/* Anciens liens en ?lang=xx, et choix de langue déjà enregistré : on envoie vers la bonne page */
+(function(){
+  var p = null, s = null, q = new URLSearchParams(location.search);
+  if (q.has('lang')) p = q.get('lang');
+  try { s = localStorage.getItem('km_lang'); } catch (e) {}
+  var racine = !/^\/(en|de|lb)\//.test(location.pathname);
+  var cible = (p && KM.LANGS.indexOf(p) > -1) ? p : (racine && !document.referrer && s && KM.LANGS.indexOf(s) > -1 ? s : null);
+  if (cible && cible !== KM.lang) location.replace(KM.url(cible) + location.hash);
+  else if (p) { q.delete('lang'); var r = q.toString(); history.replaceState(null, '', location.pathname + (r ? '?' + r : '') + location.hash); }
 })();
 
 KM.t = function(key){ var e = KM.T[key]; return e ? (e[KM.lang] || e.fr) : key; };
@@ -163,25 +192,18 @@ KM.apply = function(root){
       var kv = pair.split(':'); el.setAttribute(kv[0], KM.t(kv[1]));
     });
   });
-  document.documentElement.lang = KM.lang;
-  document.querySelectorAll('.langues button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === KM.lang); });
-};
-
-KM.setLang = function(l){
-  KM.lang = l;
-  try { localStorage.setItem('km_lang', l); } catch (e) {}
-  var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
-  KM.apply();
-  document.dispatchEvent(new CustomEvent('km:lang'));
+  document.querySelectorAll('.langues a').forEach(function(a){
+    if (a.dataset.lang === KM.lang) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  });
 };
 
 document.addEventListener('DOMContentLoaded', function(){
-  document.querySelectorAll('.langues button').forEach(function(b){
-    b.addEventListener('click', function(){ KM.setLang(b.dataset.lang); });
-  });
-  /* liens internes : garder la langue */
-  document.querySelectorAll('a[data-keep-lang]').forEach(function(a){
-    a.addEventListener('click', function(){ var u = new URL(a.href, location.href); u.searchParams.set('lang', KM.lang); a.href = u.href; });
+  /* Le choix de langue est retenu pour la prochaine visite */
+  document.querySelectorAll('.langues a').forEach(function(a){
+    a.addEventListener('click', function(){
+      try { localStorage.setItem('km_lang', a.dataset.lang); } catch (e) {}
+      a.href = KM.url(a.dataset.lang) + location.hash;
+    });
   });
   KM.apply();
 });
