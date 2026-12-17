@@ -22,7 +22,7 @@
   function bandeau(){
     if (document.querySelector('.consent')) return;
     var b = document.createElement('div');
-    b.className = 'consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-live', 'polite');
+    b.className = 'consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-live', 'polite'); b.setAttribute('aria-label', 'Cookies');
     var p = document.createElement('p'); p.textContent = KM.t('cookie_text'); b.appendChild(p);
     var a = document.createElement('div'); a.className = 'actions';
     [['cookie_refuse', 'non'], ['cookie_accept', 'oui']].forEach(function(x){

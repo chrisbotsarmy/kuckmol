@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="lb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 - Kuck mol!</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1626">
+<style>
+html,body{height:100%;margin:0}
+body{background:#0a1626;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}
+main{padding:32px 24px;max-width:520px}
+img{width:112px;height:112px}
+h1{font-size:34px;line-height:1.15;margin:20px 0 10px}
+p{color:#b9c4d2;font-size:17px;line-height:1.5;margin:0 0 26px}
+a{display:inline-block;background:#fff;color:#0a1626;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid #00a3e0;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <img src="/favicon.svg" alt="Kuck mol!" width="112" height="112">
+  <h1 id="t">Dës Säit gëtt et net</h1>
+  <p id="p">D'Adress ass falsch oder d'Säit gouf geréckelt.</p>
+  <a id="a" href="/">Zréck op d'Haaptsäit</a>
+</main>
+<script>
+(function(){
+  var T = {
+    fr: ['Cette page n\'existe pas', 'L\'adresse est erronée ou la page a été déplacée.', 'Retour à l\'accueil', '/fr/'],
+    de: ['Diese Seite gibt es nicht', 'Die Adresse ist falsch oder die Seite wurde verschoben.', 'Zur Startseite', '/de/'],
+    en: ['This page does not exist', 'The address is wrong or the page has moved.', 'Back to the home page', '/en/']
+  };
+  var m = /^\/(fr|de|en)(\/|$)/.exec(location.pathname), l = m && m[1];
+  if (!l) { try { l = localStorage.getItem('km_lang'); } catch (e) {} }
+  if (!T[l]) return;
+  document.documentElement.lang = l;
+  document.getElementById('t').textContent = T[l][0];
+  document.getElementById('p').textContent = T[l][1];
+  var a = document.getElementById('a'); a.textContent = T[l][2]; a.href = T[l][3];
+})();
+</script>
+</body>
+</html>
