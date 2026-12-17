@@ -27,8 +27,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0a1626">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=15">
-<script src="/i18n.js?v=15"></script>
+<link rel="stylesheet" href="/style.css?v=16">
+<script src="/i18n.js?v=16"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://kuckmol.lu/#site","url":"https://kuckmol.lu/","name":"Kuck mol!","description":"TV and radio in Luxembourgish","inLanguage":["lb","fr","de","en"]},{"@type":"WebPage","@id":"https://kuckmol.lu/en/legal.html","url":"https://kuckmol.lu/en/legal.html","name":"Legal notice and privacy","description":"Who runs Kuck mol!, which streams are listed, how to request a removal and what the site does (and does not do) with your data.","inLanguage":"en","isPartOf":{"@id":"https://kuckmol.lu/#site"}}]}</script>
 </head>
 <body class="page-res page-blog">
@@ -72,9 +72,18 @@
   <h2 data-i18n="legal_h_removal">Requesting a change or a removal</h2>
   <p><span data-i18n="legal_removal">Do you represent a channel or a station and want a correction or your stream removed? Write to us and the request will be handled quickly:</span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>
   <h2 data-i18n="legal_h_data">Your data</h2>
-  <p data-i18n="legal_data">The site asks for no account and no sign-up. To count visits it uses Google Analytics, only if you accept it in the banner: without your consent, no analytics cookie is set. You can change your mind at any time with the cookie link at the bottom of every page. Your language choice and your answer to the banner are stored in your browser, nowhere else.</p>
+  <p data-i18n="legal_data">The site asks for no account and no sign-up, and sets no cookies: so there is no banner to accept. To know how many people visit and which pages are read, it uses Umami, a cookie-free analytics tool. Visits are counted anonymously: no profile, no tracking from one site to another, no advertising. Your IP address is only used to work out the country and is not stored. Only overall statistics are kept, in the European Union: pages viewed, referring site, country, type of device and browser. They serve one purpose: knowing what is useful, to improve the site.</p>
+  <h2 data-i18n="legal_h_store">Cookies and storage in your browser</h2>
+  <p data-i18n="legal_store">Here is the complete list of what the site stores on your device.</p>
+  <div class="tableau"><table>
+    <thead><tr><th scope="col" data-i18n="legal_th_name">Name</th><th scope="col" data-i18n="legal_th_type">Type</th><th scope="col" data-i18n="legal_th_role">What it is for</th><th scope="col" data-i18n="legal_th_time">Duration</th></tr></thead>
+    <tbody>
+      <tr><td data-i18n="legal_td_c_name">None</td><td data-i18n="legal_td_c_type">Cookie</td><td data-i18n="legal_td_c_role">The site sets no cookies: no analytics, no advertising, no social networks.</td><td data-i18n="legal_td_none">Not applicable</td></tr>
+      <tr><td><code>km_lang</code></td><td data-i18n="legal_td_l_type">Browser local storage</td><td data-i18n="legal_td_l_role">Remembering the language you chose. This information stays in your browser and is not sent anywhere.</td><td data-i18n="legal_td_l_time">Until you clear it in your browser</td></tr>
+    </tbody>
+  </table></div>
   <h2 data-i18n="legal_h_tech">Technical services</h2>
-  <p data-i18n="legal_tech">The site is hosted on GitHub Pages (GitHub, Inc.), which processes technical connection data, including your IP address. The fonts and the video player are hosted on the site itself. The live preview on the home page and the channels or stations you start load directly from the broadcaster's server, which then receives your IP address.</p>
+  <p data-i18n="legal_tech">The site is hosted on GitHub Pages (GitHub, Inc.), which processes technical connection data, including your IP address. The fonts and the video player are hosted on the site itself. Analytics are provided by Umami (Umami Software, Inc.), with data hosted in the European Union. The live preview on the home page and the channels or stations you start load directly from the broadcaster's server, which then receives your IP address.</p>
   <h2 data-i18n="legal_h_rights">Your rights</h2>
   <p data-i18n="legal_rights">You can ask to access, correct or erase your data, and object to its processing, by writing to the address above. You can also lodge a complaint with the National Commission for Data Protection (CNPD) in Luxembourg.</p>
   <h2 data-i18n="legal_h_credits">Photos</h2>
@@ -95,14 +104,14 @@
     <div>
       <p class="pied-liens"><a href="/en/" data-i18n="nav_tv">TV and radio</a><a href="/en/ressources.html" data-i18n="nav_learn">Learn</a><a href="/en/blog/" data-i18n="nav_blog">Blog</a></p>
       <p data-i18n="foot_about">A volunteer project for everyone learning Luxembourgish.</p>
+      <p class="pied-gratuit" data-i18n="foot_free">100% free, volunteer-run site: no advertising, no subscription, no revenue.</p>
       <p class="auteur contact"><span data-i18n="foot_contact">A question?</span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>
       <p data-i18n="foot_legal">Kuck mol! hosts no video: it only links to the streams that channels and stations broadcast freely on the internet themselves. Independent site, not affiliated with the channels and organisations listed.</p>
       <p><a class="lien-legal" href="/en/legal.html" data-i18n="legal_title">Legal notice and privacy</a></p>
-      <p><button type="button" class="lien-cookies" id="cookies-ouvrir" data-i18n="cookie_manage" hidden>Manage cookies</button></p>
     </div>
   </div>
 </footer>
 
-<script src="/consent.js?v=15"></script>
+<script src="/mesure.js?v=16"></script>
 </body>
 </html>
