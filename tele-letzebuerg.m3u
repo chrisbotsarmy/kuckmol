@@ -29,37 +29,15 @@ https://streams.radio.co/sa631ff66a/listen
 https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
 #EXTINF:-1 group-title="Radio op Lëtzebuergesch",[LB RADIO] Free Radio Luxembourg (FRL)
 https://listen.radioking.com/radio/66160/stream/137599
-#EXTINF:-1 tvg-id="13emeRue.fr@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/13e-rue.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR] 13eme Rue
-http://92.5.166.217:3000/direct/1295685361
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Germany" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/cartoon.webp" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Aner Chaînen zu Lëtzebuerg",[DE] Cartoon Network CEE Germany
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://94.130.48.67:8042/stream/109/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.be@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/disney.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR/NL] Disney Channel (Belgium)
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/lci.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR] LCI
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="LCI.fr@HD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/lci.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR] LCI HD
-http://151.80.18.177:86/LCI_HD/index.m3u8
-#EXTINF:-1 tvg-id="LuxeTV.lu@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/luxe-tv.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR/EN/ZH/RU] Luxe TV
-http://103.154.3.101:5001/live/1736.m3u8
-#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" tvg-logo="https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Luxembourg Global Radio TV
+#EXTINF:-1 tvg-id="LuxembourgGlobalRadioTV.lu@HD" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Luxembourg Global Radio TV
 https://stream.globalradio.lu/lgr/index.m3u8
-#EXTINF:-1 tvg-id="NickJr.de@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/nickjr.webp" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Nick Jr. (Germany)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://94.130.48.67:8042/stream/111/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.de@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/nick.webp" group-title="Aner Chaînen zu Lëtzebuerg",[DE/EN] Nickelodeon (Germany)
-https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="RTLTVI.be@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/rtl-tvi.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR] RTL-TVI [Not 24/7]
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
-#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/rtl9.webp" group-title="Aner Chaînen zu Lëtzebuerg",[FR] RTL9
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TodayRadio.lu@SD" tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/today-tv.webp" group-title="Aner Chaînen zu Lëtzebuerg",[EN] Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/today-tv.webp" group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] RTL Today Radio
 https://stream.rtl.lu/data/live/radio/rtltoday/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.lessentielradio.lu/upload/players/6ac8c557684752.43906836.png" group-title="Aner Radioen zu Lëtzebuerg",[FR RADIO] L'essentiel Radio
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[FR RADIO] L'essentiel Radio
 https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
-#EXTINF:-1 tvg-logo="https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg" group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] Luxembourg Global Radio
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[EN RADIO] Luxembourg Global Radio
 https://radio.globalradio.lu:8000/radio.mp3
 #EXTINF:-1 tvg-logo="https://chrisbotsarmy.github.io/kuckmol/img/logos/eldoradio.webp" group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Eldoradio Chill
 https://stream.eldo.lu/data/live/radio/eldochill/playlist.m3u8
@@ -67,5 +45,5 @@ https://stream.eldo.lu/data/live/radio/eldochill/playlist.m3u8
 https://stream.eldo.lu/data/live/radio/eldoalt/playlist.m3u8
 #EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Radio C Luxembourg
 https://edge01.streamonkey.net/radioc-live
-#EXTINF:-1 tvg-logo="https://generation.dance/logo_500x500.png" group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Generation Dance Radio
+#EXTINF:-1 group-title="Aner Radioen zu Lëtzebuerg",[Musique RADIO] Generation Dance Radio
 http://generationdance.lu/radio/8030/hd

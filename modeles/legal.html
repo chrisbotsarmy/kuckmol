@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--SEO-->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a1626">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=17">
+<script src="/i18n.js?v=17"></script>
+<!--JSONLD-->
+</head>
+<body class="page-res page-blog">
+
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:menu_label"><span></span><span></span><span></span></button>
+    <a class="logo" href="{{home}}" style="color:#fff">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#fff"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#fff"/><clipPath id="lg"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lg)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#0a1626"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg>
+      Kuck mol!
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu">
+      <a href="{{home}}" data-i18n="nav_tv">Télé et radio</a>
+      <a href="{{res}}" data-i18n="nav_learn">Apprendre</a>
+      <a href="{{blog}}" data-i18n="nav_blog">Blog</a>
+    </nav>
+    <div class="langues" role="group" data-i18n-attr="aria-label:lang_label">
+      <a data-lang="lb" hreflang="lb" href="{{url_lb}}" title="Lëtzebuergesch">LB</a>
+      <a data-lang="fr" hreflang="fr" href="{{url_fr}}" title="Français">FR</a>
+      <a data-lang="de" hreflang="de" href="{{url_de}}" title="Deutsch">DE</a>
+      <a data-lang="en" hreflang="en" href="{{url_en}}" title="English">EN</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="b-hero">
+  <div class="wrap">
+    <h1 data-i18n="legal_title"></h1>
+    <p class="lede" data-i18n="legal_lead"></p>
+  </div>
+</section>
+
+<article class="article">
+  <h2 data-i18n="legal_h_who"></h2>
+  <p><span data-i18n="legal_who"></span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>
+  <h2 data-i18n="legal_h_streams"></h2>
+  <p data-i18n="legal_streams"></p>
+  <h2 data-i18n="legal_h_marks"></h2>
+  <p data-i18n="legal_marks"></p>
+  <h2 data-i18n="legal_h_removal"></h2>
+  <p><span data-i18n="legal_removal"></span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>
+  <h2 data-i18n="legal_h_data"></h2>
+  <p data-i18n="legal_data"></p>
+  <h2 data-i18n="legal_h_store"></h2>
+  <p data-i18n="legal_store"></p>
+  <div class="tableau"><table>
+    <thead><tr><th scope="col" data-i18n="legal_th_name"></th><th scope="col" data-i18n="legal_th_type"></th><th scope="col" data-i18n="legal_th_role"></th><th scope="col" data-i18n="legal_th_time"></th></tr></thead>
+    <tbody>
+      <tr><td data-i18n="legal_td_c_name"></td><td data-i18n="legal_td_c_type"></td><td data-i18n="legal_td_c_role"></td><td data-i18n="legal_td_none"></td></tr>
+      <tr><td><code>km_lang</code></td><td data-i18n="legal_td_l_type"></td><td data-i18n="legal_td_l_role"></td><td data-i18n="legal_td_l_time"></td></tr>
+    </tbody>
+  </table></div>
+  <h2 data-i18n="legal_h_tech"></h2>
+  <p data-i18n="legal_tech"></p>
+  <h2 data-i18n="legal_h_rights"></h2>
+  <p data-i18n="legal_rights"></p>
+  <h2 data-i18n="legal_h_credits"></h2>
+  <p data-i18n="legal_credits"></p>
+</article>
+
+<section class="retour">
+  <div class="wrap">
+    <h2 data-i18n="res_back_tv"></h2>
+    <a class="btn btn-amber" href="{{home}}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i18n="nav_tv">Télé et radio</span></a>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied-marque"><a class="logo" href="{{home}}"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#fff"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#fff"/><clipPath id="lgp"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lgp)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#0a1626"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg><span>Kuck mol!</span></a><p data-i18n="tagline"></p></div>
+    <div>
+      <p class="pied-liens"><a href="{{home}}" data-i18n="nav_tv"></a><a href="{{res}}" data-i18n="nav_learn"></a><a href="{{blog}}" data-i18n="nav_blog"></a></p>
+      <p data-i18n="foot_about"></p>
+      <p class="pied-gratuit" data-i18n="foot_free"></p>
+      <p class="auteur contact"><span data-i18n="foot_contact"></span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>
+      <p data-i18n="foot_legal"></p>
+      <p><a class="lien-legal" href="{{legal}}" data-i18n="legal_title"></a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/mesure.js?v=17"></script>
+</body>
+</html>

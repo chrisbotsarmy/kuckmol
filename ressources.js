@@ -18,17 +18,10 @@
     return true;
   }
 
-  /* Icône : le favicon du site, ou l'initiale si elle ne charge pas */
+  /* Icône : l'initiale du nom (aucune image chargée depuis un autre site) */
   function icone(l){
-    var i = el('span', 'ico'), h = hote(l.url);
-    var lettre = (l.nom.replace(/^[^A-Za-zÀ-ÿ]+/, '')[0] || '?').toUpperCase();
-    if (h) {
-      var im = new Image(); im.alt = ''; im.decoding = 'async';
-      im.onerror = function(){ i.textContent = lettre; };
-      im.onload = function(){ if (im.naturalWidth < 20) i.textContent = lettre; };
-      im.src = 'https://www.google.com/s2/favicons?sz=64&domain=' + encodeURIComponent(h);
-      i.appendChild(im);
-    } else i.textContent = lettre;
+    var i = el('span', 'ico');
+    i.textContent = ((l.nom || '').replace(/^[^A-Za-zÀ-ÿ]+/, '').charAt(0) || '?').toUpperCase();
     return i;
   }
 

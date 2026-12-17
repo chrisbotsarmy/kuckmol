@@ -24,7 +24,7 @@ ainsi que `sitemap.xml`).
 
 - `robots.txt`, `sitemap.xml` : moteurs de recherche
 - `llms.txt` : présentation du site pour les assistants IA
-- `consent.js` : Google Analytics, chargé seulement après accord du visiteur. L'identifiant se règle dans `i18n.js` (`KM.GA_ID`).
+- `mesure.js` : mesure d'audience sans cookie (Umami), sans bandeau. L'identifiant du site se règle dans `i18n.js` (`KM.STATS_ID`). Vide = aucune mesure.
 
 ## Fichiers
 
