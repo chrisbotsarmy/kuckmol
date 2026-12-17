@@ -157,7 +157,7 @@ KM.T = {
 };
 
 /* Identifiant de mesure Google Analytics 4 (G-XXXXXXXXXX). Vide = aucune mesure, aucun bandeau. */
-KM.GA_ID = 'G-8239L6V9K4';
+KM.GA_ID = '';
 
 /* Chaque langue a sa page : / (luxembourgeois, langue par défaut), /fr/, /de/, /en/. La langue vient de la page elle-même. */
 KM.lang = (function(){
