@@ -9,11 +9,23 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0a1626">
 <style>
-html,body{height:100%;margin:0}
-body{background:#0a1626;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}
-main{padding:32px 24px;max-width:520px}
-img{width:112px;height:112px}
-h1{font-size:34px;line-height:1.15;margin:20px 0 10px}
+html,body{min-height:100%;margin:0}
+body{background:#0a1626;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;min-height:100vh}
+main{padding:32px 24px;max-width:560px}
+.tele{position:relative;width:min(320px,78vw);margin:0 auto 8px;padding-top:46px}
+.antenne{position:absolute;top:0;left:50%;width:120px;height:50px;margin-left:-60px}
+.antenne i{position:absolute;bottom:0;left:50%;width:4px;height:54px;background:#fff;border-radius:2px;transform-origin:50% 100%}
+.antenne i:first-child{transform:rotate(-32deg)}
+.antenne i:last-child{transform:rotate(32deg)}
+.boite{background:#fff;border-radius:26px;padding:14px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.ecran{position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/3}
+.ecran canvas{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:pixelated}
+.ecran span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(54px,17vw,82px);font-weight:900;letter-spacing:2px;color:#fff;text-shadow:0 3px 0 #0a1626,0 0 22px rgba(0,0,0,.75)}
+.pieds{display:flex;justify-content:space-between;padding:0 46px}
+.pieds i{width:14px;height:12px;background:#fff;border-radius:0 0 6px 6px}
+.bande{display:flex;height:6px;border-radius:3px;overflow:hidden;width:96px;margin:22px auto 0}
+.bande i{flex:1}
+h1{font-size:clamp(26px,6.4vw,34px);line-height:1.2;margin:18px 0 10px}
 p{color:#b9c4d2;font-size:17px;line-height:1.5;margin:0 0 26px}
 a{display:inline-block;background:#fff;color:#0a1626;font-weight:700;text-decoration:none;padding:13px 24px;border-radius:999px}
 a:focus-visible{outline:3px solid #00a3e0;outline-offset:3px}
@@ -21,25 +33,45 @@ a:focus-visible{outline:3px solid #00a3e0;outline-offset:3px}
 </head>
 <body>
 <main>
-  <img src="/favicon.svg" alt="Kuck mol!" width="112" height="112">
-  <h1 id="t">Dës Säit gëtt et net</h1>
-  <p id="p">D'Adress ass falsch oder d'Säit gouf geréckelt.</p>
+  <div class="tele" aria-hidden="true">
+    <div class="antenne"><i></i><i></i></div>
+    <div class="boite"><div class="ecran"><canvas id="neige" width="160" height="120"></canvas><span>404</span></div></div>
+    <div class="pieds"><i></i><i></i></div>
+  </div>
+  <div class="bande" aria-hidden="true"><i style="background:#ef3340"></i><i style="background:#fff"></i><i style="background:#00a3e0"></i></div>
+  <h1 id="t">Kuck mol... hei ass näischt!</h1>
+  <p id="p">Dëse Sender gëtt et net. D'Adress ass falsch oder d'Säit gouf geréckelt.</p>
   <a id="a" href="/">Zréck op d'Haaptsäit</a>
 </main>
 <script>
 (function(){
   var T = {
-    fr: ['Cette page n\'existe pas', 'L\'adresse est erronée ou la page a été déplacée.', 'Retour à l\'accueil', '/fr/'],
-    de: ['Diese Seite gibt es nicht', 'Die Adresse ist falsch oder die Seite wurde verschoben.', 'Zur Startseite', '/de/'],
-    en: ['This page does not exist', 'The address is wrong or the page has moved.', 'Back to the home page', '/en/']
+    fr: ['Kuck mol... il n\'y a rien ici !', 'Cette chaîne n\'existe pas. L\'adresse est erronée ou la page a été déplacée.', 'Retour à l\'accueil', '/fr/'],
+    de: ['Kuck mol... hier ist nichts!', 'Diesen Sender gibt es nicht. Die Adresse ist falsch oder die Seite wurde verschoben.', 'Zur Startseite', '/de/'],
+    en: ['Kuck mol... nothing to see here!', 'This channel does not exist. The address is wrong or the page has moved.', 'Back to the home page', '/en/']
   };
   var m = /^\/(fr|de|en)(\/|$)/.exec(location.pathname), l = m && m[1];
   if (!l) { try { l = localStorage.getItem('km_lang'); } catch (e) {} }
-  if (!T[l]) return;
-  document.documentElement.lang = l;
-  document.getElementById('t').textContent = T[l][0];
-  document.getElementById('p').textContent = T[l][1];
-  var a = document.getElementById('a'); a.textContent = T[l][2]; a.href = T[l][3];
+  if (T[l]) {
+    document.documentElement.lang = l;
+    document.getElementById('t').textContent = T[l][0];
+    document.getElementById('p').textContent = T[l][1];
+    var a = document.getElementById('a'); a.textContent = T[l][2]; a.href = T[l][3];
+  }
+
+  // Neige de télé : petit canvas agrandi, environ 12 images par seconde
+  var c = document.getElementById('neige'), x = c.getContext && c.getContext('2d');
+  if (!x) return;
+  var img = x.createImageData(c.width, c.height), d = img.data;
+  function image(){
+    for (var i = 0; i < d.length; i += 4) { var v = 40 + Math.random() * 190 | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
+    x.putImageData(img, 0, 0);
+  }
+  image();
+  var calme = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calme) return;
+  var dernier = 0;
+  (function boucle(t){ if (t - dernier > 80) { dernier = t; image(); } requestAnimationFrame(boucle); })(0);
 })();
 </script>
 </body>
