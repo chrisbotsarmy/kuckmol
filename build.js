@@ -3,7 +3,7 @@
 
    Lancer :  node build.js
    Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json
-   Produit : index.html, ressources.html, en/, de/, lb/, sitemap.xml  (ne pas modifier ces fichiers à la main) */
+   Produit : index.html, ressources.html (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main) */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const SITE = 'https://kuckmol.lu';
 const R = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
@@ -17,7 +17,8 @@ const t = (k, l) => { const e = KM.T[k]; if (!e) throw new Error('Texte manquant
 const pick = (o, l) => o ? (o[l] || o.fr) : '';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const att = s => esc(s).replace(/"/g, '&quot;');
-const url = (l, page) => (l === 'fr' ? '/' : '/' + l + '/') + (page === 'index.html' ? '' : page);
+const DEFAUT = LANGS[0];   /* langue servie à la racine du site */
+const url = (l, page) => (l === DEFAUT ? '/' : '/' + l + '/') + (page === 'index.html' ? '' : page);
 const LOCALE = { fr: 'fr_LU', en: 'en_GB', de: 'de_LU', lb: 'lb_LU' };
 
 /* Playlist : même lecture que tele.js */
@@ -91,7 +92,7 @@ function tete(l, page){
     '<meta name="description" content="' + att(desc) + '">',
     '<link rel="canonical" href="' + ici + '">']
     .concat(LANGS.map(x => '<link rel="alternate" hreflang="' + x + '" href="' + SITE + url(x, page) + '">'))
-    .concat(['<link rel="alternate" hreflang="x-default" href="' + SITE + url('fr', page) + '">',
+    .concat(['<link rel="alternate" hreflang="x-default" href="' + SITE + url(DEFAUT, page) + '">',
     '<meta property="og:type" content="website">', '<meta property="og:site_name" content="Kuck mol!">',
     '<meta property="og:url" content="' + ici + '">', '<meta property="og:locale" content="' + LOCALE[l] + '">',
     '<meta property="og:title" content="' + att(titre) + '">', '<meta property="og:description" content="' + att(og) + '">',
@@ -123,7 +124,7 @@ function page(l, nom){
   h = h.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, a, tag, k, vieux, z) => a + esc(t(k, l)) + z);
   h = nom === 'index.html' ? grilles(h, l) : ressources(h, l);
   if (/\{\{|<!--SEO|<!--JSONLD/.test(h)) throw new Error('Marqueur non remplacé dans ' + nom + ' (' + l + ')');
-  const dossier = l === 'fr' ? __dirname : path.join(__dirname, l);
+  const dossier = l === DEFAUT ? __dirname : path.join(__dirname, l);
   fs.mkdirSync(dossier, { recursive: true });
   fs.writeFileSync(path.join(dossier, nom), h.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n<!-- Page fabriquée par build.js : modifier modeles/' + nom + ' ou i18n.js, puis relancer "node build.js" -->'));
 }
@@ -131,10 +132,18 @@ function page(l, nom){
 const PAGES = ['index.html', 'ressources.html'];
 LANGS.forEach(l => PAGES.forEach(p => page(l, p)));
 
+/* L'adresse /lb/ renvoie vers la racine, où se trouve la version luxembourgeoise */
+PAGES.forEach(p => {
+  const cible = SITE + url(DEFAUT, p);
+  fs.mkdirSync(path.join(__dirname, DEFAUT), { recursive: true });
+  fs.writeFileSync(path.join(__dirname, DEFAUT, p), '<!DOCTYPE html>\n<html lang="' + DEFAUT + '"><head><meta charset="utf-8"><title>Kuck mol!</title><link rel="canonical" href="' + cible +
+    '"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=' + url(DEFAUT, p) + '"><script>location.replace("' + url(DEFAUT, p) + '" + location.hash)</script></head><body><a href="' + url(DEFAUT, p) + '">Kuck mol!</a></body></html>\n');
+});
+
 /* Plan du site, avec les équivalences entre langues */
 const jour = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   PAGES.map(p => LANGS.map(l => '  <url>\n    <loc>' + SITE + url(l, p) + '</loc>\n    <lastmod>' + jour + '</lastmod>\n' +
     LANGS.map(x => '    <xhtml:link rel="alternate" hreflang="' + x + '" href="' + SITE + url(x, p) + '"/>\n').join('') +
-    '    <xhtml:link rel="alternate" hreflang="x-default" href="' + SITE + url('fr', p) + '"/>\n  </url>\n').join('')).join('') + '</urlset>\n');
+    '    <xhtml:link rel="alternate" hreflang="x-default" href="' + SITE + url(DEFAUT, p) + '"/>\n  </url>\n').join('')).join('') + '</urlset>\n');
 console.log('OK : ' + LANGS.length * PAGES.length + ' pages, ' + chaines.length + ' chaînes, ' + data.rubriques.reduce((n, r) => n + r.liens.length, 0) + ' ressources.');

@@ -1,7 +1,7 @@
 # Kuck mol!
 
 Télé et radio luxembourgeoises en direct, et toutes les ressources pour apprendre le luxembourgeois.
-Site en 4 langues, une adresse par langue : https://kuckmol.lu/ (français), https://kuckmol.lu/en/, https://kuckmol.lu/de/, https://kuckmol.lu/lb/
+Site en 4 langues, une adresse par langue : https://kuckmol.lu/ (luxembourgeois, langue par défaut), https://kuckmol.lu/fr/, https://kuckmol.lu/de/, https://kuckmol.lu/en/
 
 ## Mettre à jour
 
@@ -15,7 +15,7 @@ Site en 4 langues, une adresse par langue : https://kuckmol.lu/ (français), htt
 
 ## Pages par langue (référencement)
 
-Les pages `index.html`, `ressources.html` et les dossiers `en/`, `de/`, `lb/` sont fabriqués par `build.js`
+Les pages `index.html`, `ressources.html` et les dossiers `fr/`, `de/`, `en/`, `lb/` sont fabriqués par `build.js`
 à partir de `modeles/`, `i18n.js`, `tele-letzebuerg.m3u` et `ressources.json`. Ne pas les modifier à la main.
 
 Après un changement de texte, de chaîne ou de ressource, relancer : `node build.js`

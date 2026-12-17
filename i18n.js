@@ -1,6 +1,6 @@
 /* Kuck mol! - textes de l'interface en 4 langues (fr, en, de, lb) */
 window.KM = window.KM || {};
-KM.LANGS = ['fr', 'en', 'de', 'lb'];
+KM.LANGS = ['lb', 'fr', 'de', 'en'];   /* ordre d'affichage ; la première est la langue par défaut du site */
 KM.LANG_LABELS = { fr: 'Français', en: 'English', de: 'Deutsch', lb: 'Lëtzebuergesch' };
 
 KM.T = {
@@ -159,16 +159,16 @@ KM.T = {
 /* Identifiant de mesure Google Analytics 4 (G-XXXXXXXXXX). Vide = aucune mesure, aucun bandeau. */
 KM.GA_ID = 'G-8239L6V9K4';
 
-/* Chaque langue a sa page : / (français), /en/, /de/, /lb/. La langue vient de la page elle-même. */
+/* Chaque langue a sa page : / (luxembourgeois, langue par défaut), /fr/, /de/, /en/. La langue vient de la page elle-même. */
 KM.lang = (function(){
   var h = (document.documentElement.lang || '').slice(0, 2).toLowerCase();
-  return KM.LANGS.indexOf(h) > -1 ? h : 'fr';
+  return KM.LANGS.indexOf(h) > -1 ? h : KM.LANGS[0];
 })();
 
 /* Adresse de la page courante dans une autre langue */
 KM.url = function(l){
   var page = /ressources\.html$/.test(location.pathname) ? 'ressources.html' : '';
-  return (l === 'fr' ? '/' : '/' + l + '/') + page;
+  return (l === KM.LANGS[0] ? '/' : '/' + l + '/') + page;
 };
 
 /* Anciens liens en ?lang=xx, et choix de langue déjà enregistré : on envoie vers la bonne page */
@@ -176,7 +176,7 @@ KM.url = function(l){
   var p = null, s = null, q = new URLSearchParams(location.search);
   if (q.has('lang')) p = q.get('lang');
   try { s = localStorage.getItem('km_lang'); } catch (e) {}
-  var racine = !/^\/(en|de|lb)\//.test(location.pathname);
+  var racine = !/^\/(fr|de|en)\//.test(location.pathname);
   var cible = (p && KM.LANGS.indexOf(p) > -1) ? p : (racine && !document.referrer && s && KM.LANGS.indexOf(s) > -1 ? s : null);
   if (cible && cible !== KM.lang) location.replace(KM.url(cible) + location.hash);
   else if (p) { q.delete('lang'); var r = q.toString(); history.replaceState(null, '', location.pathname + (r ? '?' + r : '') + location.hash); }

@@ -1,6 +1,6 @@
 # Kuck mol!
 
-> Kuck mol! (kuckmol.lu) is a free, volunteer-run website that gathers the live streams of Luxembourg's TV channels and radio stations in one place, plus a curated list of 76 resources for learning Luxembourgish. "Kuck mol!" is Luxembourgish for "Have a look!". The site exists in four languages: French, English, German and Luxembourgish.
+> Kuck mol! (kuckmol.lu) is a free, volunteer-run website that gathers the live streams of Luxembourg's TV channels and radio stations in one place, plus a curated list of 76 resources for learning Luxembourgish. "Kuck mol!" is Luxembourgish for "Have a look!". The site exists in four languages: Luxembourgish (default), French, German and English.
 
 Kuck mol! hosts no video or audio itself: it only links to the streams that broadcasters make freely available (sources: iptv-org, Radio Browser). It is independent and not affiliated with the channels or organisations it lists. No account, no payment, no advertising.
 
@@ -8,20 +8,20 @@ Who it is for: people learning Luxembourgish (for work, daily life or the Sprooc
 
 ## Live TV and radio
 
-- [Télé et radio en direct (français)](https://kuckmol.lu/): page principale, lecteur en direct et liste des chaînes
-- [Live TV and radio (English)](https://kuckmol.lu/en/): main page, live player and channel list
+- [Tele a Radio live (Lëtzebuergesch)](https://kuckmol.lu/): Haaptsäit, Live-Player a Lëscht vun de Sender
+- [Télé et radio en direct (français)](https://kuckmol.lu/fr/): page principale, lecteur en direct et liste des chaînes
 - [TV und Radio live (Deutsch)](https://kuckmol.lu/de/): Hauptseite, Live-Player und Senderliste
-- [Tele a Radio live (Lëtzebuergesch)](https://kuckmol.lu/lb/): Haaptsäit, Live-Player a Lëscht vun de Sender
+- [Live TV and radio (English)](https://kuckmol.lu/en/): main page, live player and channel list
 - [Playlist M3U](https://kuckmol.lu/tele-letzebuerg.m3u): the full channel list as an M3U playlist, to open in VLC on a phone, computer or TV
 
 Channels in Luxembourgish include RTL Tele Lëtzebuerg, RTL Zwee, RTL Gold, eldo.TV and local channels; radio stations in Luxembourgish include RTL Radio Lëtzebuerg, Radio 100,7, Eldoradio and Radio Gutt Laun. Other channels and stations received in Luxembourg (French, German, English) are listed separately.
 
 ## Resources for learning Luxembourgish
 
-- [Apprendre le luxembourgeois (français)](https://kuckmol.lu/ressources.html): cours officiels, aides de l'État, dictionnaires, podcasts, vidéos, comptes à suivre, applis
-- [Learn Luxembourgish (English)](https://kuckmol.lu/en/ressources.html): official courses, state support, dictionaries, podcasts, videos, accounts to follow, apps
+- [Lëtzebuergesch léieren (Lëtzebuergesch)](https://kuckmol.lu/ressources.html): offiziell Couren, Hëllefen, Dictionnairen, Podcasten, Videoen, Appen
+- [Apprendre le luxembourgeois (français)](https://kuckmol.lu/fr/ressources.html): cours officiels, aides de l'État, dictionnaires, podcasts, vidéos, comptes à suivre, applis
 - [Luxemburgisch lernen (Deutsch)](https://kuckmol.lu/de/ressources.html): offizielle Kurse, staatliche Förderung, Wörterbücher, Podcasts, Videos, Apps
-- [Lëtzebuergesch léieren (Lëtzebuergesch)](https://kuckmol.lu/lb/ressources.html): offiziell Couren, Hëllefen, Dictionnairen, Podcasten, Videoen, Appen
+- [Learn Luxembourgish (English)](https://kuckmol.lu/en/ressources.html): official courses, state support, dictionaries, podcasts, videos, accounts to follow, apps
 - [Resource list as data (JSON)](https://kuckmol.lu/ressources.json): every resource with its link, price type, explanation languages and a description in the four languages
 
 ## Optional
