@@ -206,7 +206,7 @@ KM.T = {
 };
 
 /* Mesure d'audience sans cookie (Umami). Identifiant du site (Website ID) fourni par Umami. Vide = aucune mesure. */
-KM.STATS_ID = '';
+KM.STATS_ID = '072e0dca-c37f-4c6a-a442-c09c1c9225fe';
 
 /* Chaque langue a sa page : / (luxembourgeois, langue par défaut), /fr/, /de/, /en/. La langue vient de la page elle-même. */
 KM.lang = (function(){
