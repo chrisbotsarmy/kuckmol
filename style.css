@@ -324,3 +324,7 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 .consent .actions{display:flex;gap:10px;flex-wrap:wrap}
 .consent .actions button{flex:1 1 140px;min-height:42px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--text)}
 .lien-cookies{border:0;background:none;padding:0;font:inherit;color:var(--text-2);text-decoration:underline;cursor:pointer}
+
+/* FAQ : liens de téléchargement */
+.faq .faq-liens{margin:-8px 0 22px;padding:0;list-style:none;display:grid;gap:8px;max-width:40em}
+.faq .faq-liens a{color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:3px}
