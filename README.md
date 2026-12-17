@@ -33,3 +33,15 @@ ainsi que `sitemap.xml`).
 - `tele.js` : page Télé et radio (lecteur et guide des chaînes)
 - `ressources.js` : page Apprendre
 - `style.css`, `logo.svg`, `favicon.svg`, `og-image.png`
+
+## Blog
+
+Un dossier par article dans `_articles/` (exemple : `_articles/2026-12-17-tele-radio/`), avec :
+
+- `meta.json` : `date` et `maj` (AAAA-MM-JJ), `categorie` (`apprendre`, `projet` ou `actu`)
+- un fichier par langue, obligatoire dans les 4 langues : `lb.txt`, `fr.txt`, `de.txt`, `en.txt`
+
+Chaque fichier commence par `titre:`, `description:`, `chapo:`, `slug:`, puis une ligne `---`, puis le texte en HTML (`<p>`, `<h2>`, `<h3>`, `<ul>`, `<div class="encadre">`).
+Dans le texte, `{{home}}`, `{{res}}` et `{{blog}}` donnent les liens vers l'accueil, la page Apprendre et le blog dans la bonne langue.
+
+`node build.js` fabrique ensuite `/blog/`, `/fr/blog/`, `/de/blog/`, `/en/blog/`, une page par article, les flux RSS et le plan du site.

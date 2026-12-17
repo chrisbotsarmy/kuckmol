@@ -1,0 +1,39 @@
+titre: Lëtzebuergesch léiere mat Tele a Radio
+description: Eng einfach Routine vu 15 Minutte pro Dag fir Lëtzebuergesch mat Tele a Radio ze léieren: wat lauschteren, wat kucken a wéi een dru bleift.
+chapo: D'Coure ginn Iech d'Grammaire. D'Ouer kënnt mat der Tele a mam Radio: eng Routine vu 15 Minutte pro Dag.
+slug: letzebuergesch-leiere-mat-tele-a-radio
+---
+<p>D'Coure ginn Iech d'Grammaire an de Vocabulaire. Wat dacks feelt, ass d'Ouer: d'Sprooch héieren, sou wéi se wierklech geschwat gëtt, all Dag. Dofir sinn d'Lëtzebuerger Tele an de Radio do, a se kaschten näischt.</p>
+<p>Hei ass eng einfach Routine, déi een op Dauer packt: fofzéng Minutte pro Dag, an dräi Schrëtt.</p>
+
+<h2>Firwat all Dag lauschteren esou vill bréngt</h2>
+<p>Eng Sprooch erkennt een, éier een se versteet. Wann ee vill lauschtert, mierkt d'Ouer d'Melodie vun de Sätz an d'Wierder, déi ëmmer erëm kommen. Wann dës Wierder dann am Cours kommen, kennt een se schonn.</p>
+<p>Reegelméisseg lauschteren ass méi wichteg wéi laang lauschteren. Fofzéng Minutten all Dag brénge méi wéi zwou Stonne sonndes.</p>
+
+<h2>D'Routine an dräi Schrëtt</h2>
+<h3>1. Fënnef Minutte Radio, ouni Effort</h3>
+<p>Moies, beim Kaffi oder ënnerwee, maacht e Radio op Lëtzebuergesch un: RTL Radio Lëtzebuerg, Radio 100,7 oder Eldoradio. Probéiert net, alles ze verstoen. D'Ouer soll sech just un de Rhythmus vun der Sprooch gewinnen.</p>
+<h3>2. Fënnef Minutten Tele, mat Opmierksamkeet</h3>
+<p>Méi spéit am Dag kuckt Dir fënnef Minutte vum Journal op RTL Tele Lëtzebuerg. D'Bild hëlleft vill: eng Kaart, e bekannt Gesiicht oder en Titel um Ecran weisen d'Thema, an d'Thema hëlleft, d'Wierder ze verstoen.</p>
+<h3>3. Fënnef Minutte fir dräi Wierder</h3>
+<p>Schreift dräi Wierder oder Ausdréck op, déi Dir e puer Mol héieren hutt. Sicht se am <a href="https://lod.lu/" target="_blank" rel="noopener">Lëtzebuerger Online Dictionnaire (LOD)</a>: do fannt Dir d'Iwwersetzung an d'Aussprooch. Dräi Wierder pro Dag, dat si méi wéi dausend Wierder an engem Joer.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Moies Radio fir d'Ouer, am Dag Tele fir de Sënn, owes dräi Wierder fir d'Gediechtnes.</p></div>
+
+<h2>Wat lauschteren, jee no Niveau</h2>
+<ul>
+<li><strong>Ufänger (A1-A2)</strong>: d'Wieder, d'Titele vum Journal an d'Reklamm. D'Sätz si kuerz a kommen all Dag erëm.</li>
+<li><strong>Mëttelstuf (B1)</strong>: de ganze Journal, Reportagen an Interviewen. D'Theme wiesselen, an de Vocabulaire gëtt méi grouss.</li>
+<li><strong>Fir de Spaass, op all Niveau</strong>: e Museksradio am Hannergrond. D'Moderatere schwätze wéi am Alldag.</li>
+</ul>
+
+<h2>Dräi Feeler, déi de Courage huelen</h2>
+<ul>
+<li><strong>Alles wëlle verstoen.</strong> Um Ufank ass et scho gutt, wann een d'Thema vun engem Reportage versteet.</li>
+<li><strong>Waarden, bis een „den Niveau“ huet.</strong> Fir ze lauschtere brauch een näischt ze kënnen. Am Géigendeel, et hëlleft fir d'Couren.</li>
+<li><strong>Vill lauschteren, an da guer net méi.</strong> Besser ass e kuerzen, feste Rendez-vous, ëmmer zur selwechter Zäit.</li>
+</ul>
+
+<h2>Wou haut ufänken</h2>
+<p>Op der <a href="{{home}}">Haaptsäit vu Kuck mol!</a> stinn d'Senderen op Lëtzebuergesch uewen an der Lëscht. Ee Klick geet duer fir de Live ze starten, ouni Kont. Ech hunn dëse Site gemaach, well ech selwer Lëtzebuergesch léieren an alles op enger Plaz wollt hunn.</p>
+<p>Fir méi wäit ze goen: op der Säit <a href="{{res}}">Lëtzebuergesch léieren</a> fannt Dir Couren, Dictionnairen an Appen, déi gutt bei dës Routine passen.</p>

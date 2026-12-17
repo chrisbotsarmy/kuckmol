@@ -24,6 +24,15 @@ Channels in Luxembourgish include RTL Tele Lëtzebuerg, RTL Zwee, RTL Gold, eldo
 - [Learn Luxembourgish (English)](https://kuckmol.lu/en/ressources.html): official courses, state support, dictionaries, podcasts, videos, accounts to follow, apps
 - [Resource list as data (JSON)](https://kuckmol.lu/ressources.json): every resource with its link, price type, explanation languages and a description in the four languages
 
+## Blog
+
+Articles on learning Luxembourgish with TV and radio, news from the project and from Luxembourg. Every article exists in the four languages.
+
+- [Blog (Lëtzebuergesch)](https://kuckmol.lu/blog/)
+- [Blog (français)](https://kuckmol.lu/fr/blog/)
+- [Blog (Deutsch)](https://kuckmol.lu/de/blog/)
+- [Blog (English)](https://kuckmol.lu/en/blog/)
+
 ## Optional
 
 - [Sitemap](https://kuckmol.lu/sitemap.xml)

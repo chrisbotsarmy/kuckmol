@@ -1,0 +1,39 @@
+titre: Luxemburgisch lernen mit TV und Radio
+description: Eine einfache Routine von 15 Minuten am Tag, um mit Fernsehen und Radio Luxemburgisch zu lernen: was hören, was schauen und wie man dranbleibt.
+chapo: Kurse liefern die Grammatik. Das Gehör kommt mit Fernsehen und Radio: eine Routine von 15 Minuten am Tag.
+slug: luxemburgisch-lernen-mit-tv-und-radio
+---
+<p>Kurse liefern Grammatik und Wortschatz. Was meistens fehlt, ist das Gehör: die Sprache so zu hören, wie sie wirklich gesprochen wird, in normalem Tempo, jeden Tag. Genau dafür sind das luxemburgische Fernsehen und Radio da, und sie kosten nichts.</p>
+<p>Hier ist eine einfache Routine, die sich auf Dauer durchhalten lässt: fünfzehn Minuten am Tag, in drei Schritten.</p>
+
+<h2>Warum tägliches Zuhören so viel bringt</h2>
+<p>Eine Sprache erkennt man, bevor man sie versteht. Wer viel zuhört, nimmt die Satzmelodie wahr und die Wörter, die ständig wiederkommen. Tauchen diese Wörter dann im Kurs auf, sind sie schon vertraut.</p>
+<p>Regelmäßigkeit zählt mehr als Dauer. Fünfzehn Minuten jeden Tag bringen mehr als zwei Stunden am Sonntag, weil das Ohr keine Zeit hat zu vergessen.</p>
+
+<h2>Die Routine in drei Schritten</h2>
+<h3>1. Fünf Minuten Radio, ganz ohne Anstrengung</h3>
+<p>Schalten Sie morgens beim Kaffee oder unterwegs ein Radio auf Luxemburgisch ein: RTL Radio Lëtzebuerg, Radio 100,7 oder Eldoradio. Versuchen Sie nicht, alles zu verstehen. Das Ohr soll sich nur an den Rhythmus der Sprache gewöhnen.</p>
+<h3>2. Fünf Minuten Fernsehen, mit Aufmerksamkeit</h3>
+<p>Schauen Sie später am Tag fünf Minuten Nachrichten auf RTL Tele Lëtzebuerg. Das Bild hilft enorm: Eine Karte, ein bekanntes Gesicht oder eine Schlagzeile auf dem Bildschirm verraten das Thema, und das Thema hilft, die Wörter zu verstehen. Raten Sie, worum es geht, und prüfen Sie es am Bild.</p>
+<h3>3. Fünf Minuten für drei Wörter</h3>
+<p>Notieren Sie drei Wörter oder Ausdrücke, die Sie mehrmals gehört haben. Schlagen Sie sie im <a href="https://lod.lu/" target="_blank" rel="noopener">Lëtzebuerger Online Dictionnaire (LOD)</a> nach: Dort finden Sie die Übersetzung und die Aussprache. Drei Wörter am Tag, das sind mehr als tausend Wörter in einem Jahr.</p>
+
+<div class="encadre"><b>Kurz gesagt</b><p>Morgens Radio für das Ohr, tagsüber Fernsehen für den Sinn, abends drei Wörter für das Gedächtnis.</p></div>
+
+<h2>Was hören, je nach Niveau</h2>
+<ul>
+<li><strong>Anfänger (A1-A2)</strong>: das Wetter, die Schlagzeilen der Nachrichten und die Werbung. Die Sätze sind kurz und wiederholen sich von Tag zu Tag.</li>
+<li><strong>Mittelstufe (B1)</strong>: die ganze Nachrichtensendung, Reportagen und Interviews. Die Themen wechseln, der Wortschatz wächst.</li>
+<li><strong>Zum Vergnügen, auf jedem Niveau</strong>: ein Musiksender im Hintergrund. Die Moderatoren sprechen so, wie man im Alltag spricht.</li>
+</ul>
+
+<h2>Drei Fehler, die entmutigen</h2>
+<ul>
+<li><strong>Alles verstehen wollen.</strong> Am Anfang ist es schon ein Erfolg, das Thema einer Reportage zu erfassen.</li>
+<li><strong>Warten, bis man „gut genug“ ist.</strong> Zuhören setzt nichts voraus. Im Gegenteil, es bereitet den Kurs vor.</li>
+<li><strong>Viel hören und dann gar nicht mehr.</strong> Besser ist ein kurzer, fester Termin, immer zur gleichen Tageszeit.</li>
+</ul>
+
+<h2>Wo Sie heute anfangen</h2>
+<p>Auf <a href="{{home}}">der Startseite von Kuck mol!</a> stehen die Sender auf Luxemburgisch ganz oben in der Liste. Ein Klick genügt, um den Livestream zu starten, ohne Konto. Ich habe diese Seite gebaut, um als Lernender alles gesprochene Luxemburgisch an einem Ort zu haben.</p>
+<p>Wer mehr möchte: Die Seite <a href="{{res}}">Luxemburgisch lernen</a> versammelt Kurse, Wörterbücher und Apps, die gut zu dieser Routine passen.</p>

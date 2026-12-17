@@ -1,5 +1,7 @@
 # Kuck mol! - tout le site est ouvert aux moteurs de recherche et aux assistants IA
 User-agent: *
 Allow: /
+Disallow: /_articles/
+Disallow: /modeles/
 
 Sitemap: https://kuckmol.lu/sitemap.xml

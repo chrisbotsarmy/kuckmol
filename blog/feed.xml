@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Kuck mol! - Blog</title>
+<link>https://kuckmol.lu/blog/</link>
+<description>Tipps fir Lëtzebuergesch ze léieren, Neiegkeeten aus dem Projet an aus Lëtzebuerg.</description>
+<language>lb</language>
+<atom:link href="https://kuckmol.lu/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Lëtzebuergesch léiere mat Tele a Radio</title><link>https://kuckmol.lu/blog/letzebuergesch-leiere-mat-tele-a-radio/</link><guid>https://kuckmol.lu/blog/letzebuergesch-leiere-mat-tele-a-radio/</guid><pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate><description>D'Coure ginn Iech d'Grammaire. D'Ouer kënnt mat der Tele a mam Radio: eng Routine vu 15 Minutte pro Dag.</description></item>
+</channel></rss>

@@ -1,0 +1,39 @@
+titre: Learn Luxembourgish with TV and radio
+description: A simple 15-minute daily routine for learning Luxembourgish with TV and radio: what to listen to, what to watch and how to keep going.
+chapo: Classes give you the grammar. Your ear comes from TV and radio: a routine of 15 minutes a day.
+slug: learn-luxembourgish-with-tv-and-radio
+---
+<p>Classes give you grammar and vocabulary. What is usually missing is the ear: hearing the language as it is really spoken, at full speed, every day. Luxembourg's TV and radio do exactly that, and they are free.</p>
+<p>Here is a simple routine, built to last: fifteen minutes a day, in three steps.</p>
+
+<h2>Why daily listening changes everything</h2>
+<p>You recognise a language before you understand it. With enough listening, your ear picks up the melody of the sentences and the words that keep coming back. When those words turn up in class, they already feel familiar.</p>
+<p>Regularity matters more than length. Fifteen minutes every day does more than two hours on a Sunday, because your ear has no time to forget.</p>
+
+<h2>The routine in three steps</h2>
+<h3>1. Five minutes of radio, no effort</h3>
+<p>In the morning, put on a radio station in Luxembourgish over coffee or on your commute: RTL Radio Lëtzebuerg, Radio 100,7 or Eldoradio. Do not try to understand everything. The only goal is to get your ear used to the rhythm of the language.</p>
+<h3>2. Five minutes of TV, paying attention</h3>
+<p>Later in the day, watch five minutes of the news on RTL Tele Lëtzebuerg. The picture helps a lot: a map, a familiar face or a headline on screen gives you the topic, and the topic helps you understand the words. Try to guess what the story is about, then check against the picture.</p>
+<h3>3. Five minutes for three words</h3>
+<p>Write down three words or phrases you heard several times. Look them up in the <a href="https://lod.lu/" target="_blank" rel="noopener">Lëtzebuerger Online Dictionnaire (LOD)</a>, where you will find the translation and the pronunciation. Three words a day adds up to more than a thousand words in a year.</p>
+
+<div class="encadre"><b>In short</b><p>Radio in the morning for your ear, TV during the day for meaning, three words in the evening for memory.</p></div>
+
+<h2>What to listen to at your level</h2>
+<ul>
+<li><strong>Beginner (A1-A2)</strong>: the weather, the news headlines and the adverts. The sentences are short and come back day after day.</li>
+<li><strong>Intermediate (B1)</strong>: the full news programme, reports and interviews. The topics change and your vocabulary grows.</li>
+<li><strong>For fun, at any level</strong>: a music station in the background. The presenters talk the way people do in everyday life.</li>
+</ul>
+
+<h2>Three mistakes that put people off</h2>
+<ul>
+<li><strong>Wanting to understand everything.</strong> At the start, catching the topic of a report is already a win.</li>
+<li><strong>Waiting until you are "good enough".</strong> Listening needs no prior level. On the contrary, it prepares the ground for your classes.</li>
+<li><strong>Listening a lot, then not at all.</strong> A short, fixed slot at the same time every day works better.</li>
+</ul>
+
+<h2>Where to start today</h2>
+<p>On <a href="{{home}}">the Kuck mol! home page</a>, the channels and stations in Luxembourgish are grouped at the top of the list. One click starts the live stream, with no account to create. I built this site because, as a learner, I wanted all the spoken Luxembourgish in one place.</p>
+<p>To go further, the <a href="{{res}}">Learn Luxembourgish</a> page gathers the courses, dictionaries and apps that go well with this routine.</p>
