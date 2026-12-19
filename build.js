@@ -152,6 +152,12 @@ const MOIS = { fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juil
   lb: ['Januar', 'Februar', 'Mäerz', 'Abrëll', 'Mee', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'] };
 const dateTexte = (iso, l) => { const p = iso.split('-').map(Number), m = MOIS[l][p[1] - 1]; return l === 'fr' || l === 'en' ? p[2] + ' ' + m + ' ' + p[0] : p[2] + '. ' + m + ' ' + p[0]; };
 
+/* Décalage horaire du Luxembourg à une date donnée : +01:00 en hiver, +02:00 en été. */
+function decalage(jourIso){
+  const d = new Date(jourIso + 'T12:00:00Z');
+  const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Luxembourg', hour: '2-digit', hour12: false }).format(d));
+  return '+0' + (h - 12) + ':00';
+}
 function lireArticles(){
   const base = path.join(__dirname, '_articles');
   if (!fs.existsSync(base)) return [];
@@ -159,7 +165,9 @@ function lireArticles(){
     const meta = JSON.parse(R('_articles/' + id + '/meta.json'));
     if (!/^\d{4}-\d\d-\d\d$/.test(meta.date || '')) throw new Error('Date manquante ou mal écrite (AAAA-MM-JJ) : _articles/' + id + '/meta.json');
     if (!KM.T['cat_' + meta.categorie]) throw new Error('Catégorie inconnue dans _articles/' + id + '/meta.json : ' + meta.categorie);
-    const a = { id, date: meta.date, maj: meta.maj || meta.date, categorie: meta.categorie };
+    if (meta.heure && !/^\d\d:\d\d$/.test(meta.heure)) throw new Error('Heure mal écrite (HH:MM) : _articles/' + id + '/meta.json');
+    const a = { id, date: meta.date, heure: meta.heure || '08:00', maj: meta.maj || meta.date, categorie: meta.categorie };
+    a.quand = a.date + 'T' + a.heure + ':00' + decalage(a.date);   /* date et heure de publication, heure du Luxembourg */
     LANGS.forEach(l => {
       const f = '_articles/' + id + '/' + l + '.txt';
       if (!fs.existsSync(path.join(__dirname, f))) throw new Error('Il manque la version "' + l + '" de l\'article : ' + f);
@@ -173,7 +181,8 @@ function lireArticles(){
       a[l] = v;
     });
     return a;
-  }).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : (x.id < y.id ? -1 : 1));
+  }).filter(a => process.env.KM_TOUT === '1' || new Date(a.quand) <= new Date())   /* un article daté dans le futur attend son heure */
+    .sort((x, y) => x.quand < y.quand ? 1 : x.quand > y.quand ? -1 : (x.id < y.id ? -1 : 1));
 }
 const articles = lireArticles();
 const artUrl = (a, l) => blogUrl(l) + a[l].slug + '/';
@@ -190,7 +199,7 @@ function teteBlog(l, o){
     '<meta property="og:url" content="' + ici + '">', '<meta property="og:locale" content="' + LOCALE[l] + '">',
     '<meta property="og:title" content="' + att(o.titre) + '">', '<meta property="og:description" content="' + att(o.desc) + '">',
     '<meta property="og:image" content="' + SITE + '/og-image.png">'])
-    .concat(o.article ? ['<meta property="article:published_time" content="' + o.article.date + '">', '<meta property="article:modified_time" content="' + o.article.maj + '">'] : [])
+    .concat(o.article ? ['<meta property="article:published_time" content="' + o.article.quand + '">', '<meta property="article:modified_time" content="' + o.article.maj + '">'] : [])
     .concat(['<meta name="twitter:card" content="summary_large_image">']).join('\n');
 }
 const jsonld = g => '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c') + '</script>';
@@ -209,7 +218,7 @@ function pagesBlog(l){
     .replace('<!--SEO-->', teteBlog(l, { titre: t('blog_title_doc', l) + ' - Kuck mol!', desc: t('meta_desc_blog', l), autres }))
     .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD, { '@type': 'Blog', '@id': ici, url: ici, name: t('blog_title_doc', l), description: t('meta_desc_blog', l), inLanguage: l,
       isPartOf: { '@id': SITE + '/#site' }, publisher: { '@id': SITE + '/#editeur' },
-      blogPost: articles.map(a => ({ '@type': 'BlogPosting', headline: a[l].titre, url: SITE + artUrl(a, l), datePublished: a.date, dateModified: a.maj })) }]));
+      blogPost: articles.map(a => ({ '@type': 'BlogPosting', headline: a[l].titre, url: SITE + artUrl(a, l), datePublished: a.quand, dateModified: a.maj })) }]));
   h = remplir(habiller(h, l, autres), 'b-liste', articles.map(a => carte(a, l)).join(''));
   ecrire(blogUrl(l), 'index.html', h, 'modeles/blog.html ou i18n.js');
 
@@ -221,7 +230,7 @@ function pagesBlog(l){
       .replace('<!--SEO-->', teteBlog(l, { titre: (v.titre + ' - Kuck mol!').length <= 60 ? v.titre + ' - Kuck mol!' : v.titre, desc: v.description, autres: alt, article: a }))
       .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD,
         { '@type': 'BlogPosting', '@id': adr + '#article', mainEntityOfPage: adr, url: adr, headline: v.titre, description: v.description, inLanguage: l,
-          datePublished: a.date, dateModified: a.maj, author: { '@id': SITE + '/#editeur' }, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
+          datePublished: a.quand, dateModified: a.maj, author: { '@id': SITE + '/#editeur' }, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
           articleSection: t('cat_' + a.categorie, l), isPartOf: { '@id': SITE + blogUrl(l) } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
           { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
@@ -239,7 +248,7 @@ function pagesBlog(l){
   fs.writeFileSync(path.join(__dirname, blogUrl(l), 'feed.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n<title>Kuck mol! - ' +
     esc(t('nav_blog', l)) + '</title>\n<link>' + ici + '</link>\n<description>' + esc(t('blog_lead', l)) + '</description>\n<language>' + l + '</language>\n<atom:link href="' + ici +
     'feed.xml" rel="self" type="application/rss+xml"/>\n' + articles.map(a => '<item><title>' + esc(a[l].titre) + '</title><link>' + SITE + artUrl(a, l) + '</link><guid>' + SITE + artUrl(a, l) +
-    '</guid><pubDate>' + d(a.date) + '</pubDate><description>' + esc(a[l].chapo) + '</description></item>\n').join('') + '</channel></rss>\n');
+    '</guid><pubDate>' + new Date(a.quand).toUTCString() + '</pubDate><description>' + esc(a[l].chapo) + '</description></item>\n').join('') + '</channel></rss>\n');
 }
 
 const PAGES = ['index.html', 'ressources.html', 'legal.html'];
