@@ -264,7 +264,11 @@ PAGES.forEach(p => {
 });
 
 /* Plan du site, avec les équivalences entre langues */
-const jour = new Date().toISOString().slice(0, 10);
+/* Date de mise à jour des pages fixes dans le plan du site : stable d'une construction à l'autre
+   (sinon la publication programmée modifierait le site chaque jour pour rien).
+   MAJ_SITE est à avancer à la main quand on modifie les pages ou les modèles. */
+const MAJ_SITE = '2026-12-19';
+const jour = [MAJ_SITE].concat(articles.map(a => a.maj)).sort().pop();
 const entrees = PAGES.map(p => { const e = { maj: jour, u: {} }; LANGS.forEach(l => { e.u[l] = url(l, p); }); return e; })
   .concat([{ maj: articles.length ? articles.map(a => a.maj).sort().pop() : jour, u: LANGS.reduce((o, l) => (o[l] = blogUrl(l), o), {}) }])
   .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })));
