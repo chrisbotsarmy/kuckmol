@@ -1,0 +1,31 @@
+titre: Dräikinneksdag : la galette des rois à la luxembourgeoise
+description: Le 6 janvier, le Luxembourg fête le Dräikinneksdag avec le Dräikinnekskuch. Ce que c'est, comment ça se passe et les mots luxembourgeois à connaître.
+chapo: Le 6 janvier, on partage un gâteau, on cherche la fève et quelqu'un devient roi ou reine pour la journée.
+slug: draikinneksdag-galette-des-rois-luxembourg
+---
+<p>Le 6 janvier, c'est le <strong>Dräikinneksdag</strong>. Mot à mot : le jour des trois rois. C'est l'Épiphanie, la fête des Rois mages. Au Luxembourg, ce n'est pas un jour férié : on travaille, les écoles sont ouvertes. Mais on mange un gâteau.</p>
+
+<h2>Le Dräikinnekskuch</h2>
+<p>Le gâteau s'appelle <strong>Dräikinnekskuch</strong>, le gâteau des trois rois. Beaucoup de gens disent aussi galette des rois, en français. C'est un gâteau rond et doré, en pâte feuilletée, garni de frangipane. On en trouve dans les boulangeries dès la fin du mois de décembre.</p>
+<p>Dans le gâteau, il y a une surprise. Autrefois, c'était un haricot sec, <em>eng Boun</em>. Aujourd'hui, c'est souvent une petite figurine en porcelaine. La personne qui la trouve dans sa part devient roi ou reine pour la journée et porte une couronne dorée en carton.</p>
+
+<div class="encadre"><b>À retenir</b><p>6 janvier, pas férié. Un gâteau à la frangipane, une fève cachée, une couronne. Beaucoup de familles gardent le sapin de Noël jusqu'à ce jour-là.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>déi dräi Kinneken</strong> : les trois rois</li>
+<li><strong>de Kuch</strong> : le gâteau</li>
+<li><strong>d'Stéck</strong> : la part, le morceau</li>
+<li><strong>d'Boun</strong> : le haricot, la fève</li>
+<li><strong>de Kinnek, d'Kinnigin</strong> : le roi, la reine</li>
+<li><strong>d'Kroun</strong> : la couronne</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wien huet d'Boun?</em> Qui a la fève ?</li>
+<li><em>Ech sinn haut d'Kinnigin!</em> Aujourd'hui, c'est moi la reine !</li>
+<li><em>Wëlls du nach e Stéck Kuch?</em> Tu veux encore une part de gâteau ?</li>
+</ul>
+
+<p>Au bureau ou en famille, c'est une bonne occasion de placer une phrase en luxembourgeois. Pour entendre la langue tous les jours, la télé et les radios sont <a href="{{home}}">en direct ici</a>.</p>

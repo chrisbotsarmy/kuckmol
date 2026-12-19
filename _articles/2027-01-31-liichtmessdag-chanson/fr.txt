@@ -1,0 +1,38 @@
+titre: Léiwer Härgottsblieschen : la chanson du Liichtmëssdag et son vocabulaire
+description: Le 2 février, les enfants du Luxembourg chantent Léiwer Härgottsblieschen. Ce que veut dire le titre, ce que demande la chanson et les mots luxembourgeois à retenir.
+chapo: Tous les enfants du pays la connaissent. Elle parle d'un saint, de lard et de petits pois.
+slug: leiwer-hargottsblieschen-chanson-liichtmessdag
+---
+<p>Le soir du 2 février, vous entendrez la même chanson devant toutes les portes : <strong>« Léiwer Härgottsblieschen »</strong>. C'est la chanson du Liichtmëssdag, la soirée des lampions (l'article qui l'explique est <a href="{{blog}}">sur le blog</a>). Elle est courte, et son vocabulaire est très utile.</p>
+
+<h2>Que veut dire le titre ?</h2>
+<ul>
+<li><strong>léif</strong> : cher, gentil. <em>Léiwer</em> est la forme au masculin.</li>
+<li><strong>den Härgott</strong> : le bon Dieu.</li>
+<li><strong>Blieschen</strong> : le petit Blaise. C'est saint Blaise, fêté le 3 février, le lendemain du Liichtmëssdag.</li>
+</ul>
+<p>Le <em>-chen</em> à la fin est un diminutif, comme « petit » en français. Vous le connaissez déjà : <em>Kleeschen</em>, <em>Liichtebengelchen</em>, <em>Chrëschtkëndchen</em>.</p>
+
+<h2>Que demande la chanson ?</h2>
+<p>Les enfants demandent à manger : du lard et des petits pois. Autrefois, ils passaient de maison en maison pour recevoir de la nourriture. Aujourd'hui, ils reçoivent des bonbons ou quelques pièces, mais la chanson est restée la même.</p>
+
+<div class="encadre"><b>À retenir</b><p>Nous ne recopions pas les paroles ici. Pour les entendre, elles sont sur <a href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/candlemas-day.html" target="_blank" rel="noopener">la page officielle de luxembourg.public.lu</a>. Le plus simple reste d'ouvrir votre porte le 2 février au soir.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Lidd</strong> : la chanson</li>
+<li><strong>de Speck</strong> : le lard</li>
+<li><strong>d'Ierbessen</strong> : les petits pois</li>
+<li><strong>ginn</strong> : donner</li>
+<li><strong>léif</strong> : cher, gentil</li>
+<li><strong>kleng</strong> : petit</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Kenns du dat Lidd?</em> Tu connais cette chanson ?</li>
+<li><em>D'Kanner sangen um Liichtmëssdag.</em> Les enfants chantent le jour du Liichtmëssdag.</li>
+<li><em>Gëff mir w.e.g. d'Ierbessen.</em> Donne-moi les petits pois, s'il te plaît.</li>
+</ul>
+
+<p>Le 2 février, suivez les reportages du jour en luxembourgeois : la télé et les radios sont <a href="{{home}}">en direct ici</a>.</p>

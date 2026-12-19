@@ -1,0 +1,38 @@
+titre: E gudde Rutsch! New Year's Eve and New Year's Day in Luxembourg
+description: Silvester and Neijoerschdag in Luxembourg: what to say before midnight, what to say after, what is closed on 1 January and the Luxembourgish words to know.
+chapo: Two days, two phrases. Before midnight you wish people a good slide, after midnight you wish them luck.
+slug: new-years-eve-and-new-year-in-luxembourg
+---
+<p>31 December is called <strong>Silvester</strong>. 1 January is called <strong>Neijoerschdag</strong>, New Year's Day. Midnight sits between the two, and midnight decides what you say.</p>
+
+<h2>Before midnight, after midnight</h2>
+<ul>
+<li><strong>Until 31 December</strong>: <em>E gudde Rutsch!</em> Word for word: a good slide. You say it to colleagues, neighbours and the baker, all through the last week of the year.</li>
+<li><strong>From 1 January</strong>: <em>Vill Gléck am Neie Joer!</em> Lots of luck in the new year. You say it all through January, the first time you see someone again.</li>
+</ul>
+
+<h2>How the evening goes</h2>
+<p>People spend the evening of the 31st with family or friends, around a good meal. At midnight they raise a glass and wish each other a happy new year. Fireworks are part of the night, but their use is regulated in Luxembourg: read the guidance on the Grand Ducal Police website before you buy any.</p>
+<p>1 January is a legal public holiday: shops, banks and public offices are closed. Many families keep the Christmas tree up until 6 January, Dräikinneksdag.</p>
+
+<div class="encadre"><b>Remember</b><p>Before midnight: <em>E gudde Rutsch!</em> After midnight: <em>Vill Gléck am Neie Joer!</em> The reply works both times: <em>Merci, gläichfalls!</em> (thanks, same to you).</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>Silvester</strong>: 31 December, New Year's Eve</li>
+<li><strong>den Neijoerschdag</strong>: New Year's Day</li>
+<li><strong>d'Mëtternuecht</strong>: midnight</li>
+<li><strong>ustoussen</strong>: to clink glasses</li>
+<li><strong>d'Freedefeier</strong>: the fireworks</li>
+<li><strong>de Virsaz</strong>: the resolution</li>
+<li><strong>gläichfalls</strong>: same to you</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wat méchs du op Silvester?</em> What are you doing on New Year's Eve?</li>
+<li><em>Mir feieren doheem mat Frënn.</em> We are celebrating at home with friends.</li>
+<li><em>Mäi Virsaz fir d'neit Joer: all Dag e bësse Lëtzebuergesch.</em> My resolution for the new year: a little Luxembourgish every day.</li>
+</ul>
+
+<p>On the evening of the 31st, listen to the wishes and the countdown in Luxembourgish: TV and radio are live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

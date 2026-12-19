@@ -1,0 +1,32 @@
+titre: Liichtmëssdag: Firwat d'Kanner mat Liichtebengelcher vun Haus zu Haus ginn
+description: Den 2. Februar owes gi d'Kanner zu Lëtzebuerg liichten: Si schellen, sangen a kréie Kamellen. Wat ass Liichtmëssdag, a wat soll een doheem hunn?
+chapo: Den 2. Februar schellt et bei Iech, wann et däischter gëtt. Et si Kanner mat Luuchten. Hei steet, wat Dir maache kënnt.
+slug: liichtmessdag-kanner-gi-liichten
+---
+<p>Den 2. Februar ass <strong>Liichtmëssdag</strong>. D'Wuert huet dräi Deeler: <em>Liicht</em>, <em>Mëss</em>, <em>Dag</em>. Zu Lëtzebuerg ass dat virun allem den Owend vun de Kanner.</p>
+
+<h2>Wat geschitt deen Owend?</h2>
+<p>Wann et däischter gëtt, ginn d'Kanner duerch d'Stroosse vun hirem Quartier, zesumme mat Erwuessenen oder mat méi grousse Kanner. Si hu faarweg Luuchten dobäi, déi dacks extra fir deen Owend gebastelt ginn: d'<strong>Liichtebengelcher</strong>. Si schellen un den Dieren a sangen e Lidd: „Léiwer Härgottsblieschen“. Dofir kréie si Kamellen oder e puer Mënzen. Dat heescht <em>liichte goen</em>.</p>
+<p>D'Traditioun ass eng vun den eelsten am Land. Si kënnt aus der Zäit virum Chrëschtentum an huet haut mam hellege Blasius ze dinn; säin Dag ass den 3. Februar. Zënter Oktober 2025 steet si am nationalen Inventar vum immaterielle Kulturierwen.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Den 2. Februar owes: Leet Kamellen oder kleng Mënze bei d'Dier. D'Kanner schellen, sangen, Dir gitt hinnen eppes, si soe Merci. Et ass kee Feierdag.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Liicht</strong>: dat, wat eng Luucht oder eng Käerz mécht</li>
+<li><strong>de Liichtebengelchen</strong>: e Bengel mat enger Luucht drun, fir d'Kanner</li>
+<li><strong>d'Kanner</strong>: kleng Jongen a Meedercher</li>
+<li><strong>sangen</strong>: e Lidd mat der Stëmm maachen</li>
+<li><strong>schellen</strong>: op de Knäppchen bei der Dier drécken</li>
+<li><strong>d'Kamellen</strong>: kleng séiss Saachen, déi d'Kanner gär hunn</li>
+<li><strong>vun Haus zu Haus</strong>: fir d'éischt bei een Noper, duerno bei deen nächsten</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>D'Kanner gi vun Haus zu Haus.</em></li>
+<li><em>Dir hutt schéi gesongen!</em></li>
+<li><em>Hei sinn e puer Kamelle fir iech.</em></li>
+</ul>
+
+<p>Den 2. Februar owes kënnt Dir d'Reportagë vum Dag op Lëtzebuergesch kucken: Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> lafen d'Tele an d'Radioe live.</p>

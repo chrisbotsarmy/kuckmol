@@ -1,0 +1,38 @@
+titre: E gudde Rutsch! Silvester an Neijoerschdag zu Lëtzebuerg
+description: Silvester an Neijoerschdag zu Lëtzebuerg: Wat seet ee viru Mëtternuecht, wat duerno? Wat ass den 1. Januar zou? Mat de wichtegste Wierder.
+chapo: Zwee Deeg, zwee Sätz. Viru Mëtternuecht wënscht een e gudde Rutsch, no Mëtternuecht vill Gléck.
+slug: e-gudde-rutsch-silvester-an-neijoerschdag
+---
+<p>Den 31. Dezember heescht <strong>Silvester</strong>. Den 1. Januar heescht <strong>Neijoerschdag</strong>. Tëschent deenen zwee Deeg ass Mëtternuecht, an d'Mëtternuecht entscheet, wat Dir sot.</p>
+
+<h2>Viru Mëtternuecht, no Mëtternuecht</h2>
+<ul>
+<li><strong>Bis den 31. Dezember</strong>: <em>E gudde Rutsch!</em> Dat seet een de Kolleegen, den Noperen an am Geschäft, déi ganz lescht Woch vum Joer.</li>
+<li><strong>Vum 1. Januar un</strong>: <em>Vill Gléck am Neie Joer!</em> Dat seet een de ganze Januar, wann een ee fir d'éischt erëmgesäit.</li>
+</ul>
+
+<h2>Wéi ass den Owend?</h2>
+<p>Den Owend vum 31. feiert ee mat der Famill oder mat Frënn, bei engem gudden Iessen. Um Mëtternuecht stéisst een un a wënscht sech e gutt neit Joer. D'Freedefeier gehéiert zum Fest, mee zu Lëtzebuerg gëtt et Reegelen dofir: Kuckt virum Kafen op de Site vun der Police.</p>
+<p>Den 1. Januar ass e gesetzleche Feierdag: Geschäfter, Banken a Verwaltunge sinn zou. Vill Famille loossen de Chrëschtbeemche bis de 6. Januar stoen, bis Dräikinneksdag.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Viru Mëtternuecht: <em>E gudde Rutsch!</em> No Mëtternuecht: <em>Vill Gléck am Neie Joer!</em> D'Äntwert ass ëmmer déi selwecht: <em>Merci, gläichfalls!</em></p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>Silvester</strong>: den 31. Dezember, de leschten Dag vum Joer</li>
+<li><strong>den Neijoerschdag</strong>: den 1. Januar, den éischten Dag vum Joer</li>
+<li><strong>d'Mëtternuecht</strong>: zwielef Auer an der Nuecht</li>
+<li><strong>ustoussen</strong>: mat de Glieser klénken a „Prost“ soen</li>
+<li><strong>d'Freedefeier</strong>: faarweg Luuchten um Himmel, mat vill Kaméidi</li>
+<li><strong>de Virsaz</strong>: dat, wat ee sech fir dat neit Joer virhëlt</li>
+<li><strong>gläichfalls</strong>: dat selwecht fir dech, dat selwecht fir Iech</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wat méchs du op Silvester?</em></li>
+<li><em>Mir feieren doheem mat Frënn.</em></li>
+<li><em>Mäi Virsaz fir d'neit Joer: all Dag e bësse Lëtzebuergesch.</em></li>
+</ul>
+
+<p>Den 31. owes kënnt Dir d'Wënsch an de Countdown op Lëtzebuergesch héieren: Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> lafen d'Tele an d'Radioe live.</p>

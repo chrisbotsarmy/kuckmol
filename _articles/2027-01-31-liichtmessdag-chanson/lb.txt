@@ -1,0 +1,38 @@
+titre: Léiwer Härgottsblieschen: d'Lidd vum Liichtmëssdag a seng Wierder
+description: Den 2. Februar sangen d'Kanner zu Lëtzebuerg „Léiwer Härgottsblieschen“. Wat heescht den Titel, wat froen d'Kanner, a wéi eng Wierder soll ee verhalen?
+chapo: All Kand am Land kennt et. Et geet ëm en Hellegen, ëm Speck an ëm Ierbessen.
+slug: leiwer-hargottsblieschen-d-lidd-vum-liichtmessdag
+---
+<p>Den 2. Februar owes héiert Dir virun all Dier dat selwecht Lidd: <strong>„Léiwer Härgottsblieschen“</strong>. Et ass d'Lidd vum Liichtmëssdag, dem Owend vun de Liichtebengelcher (den Artikel doriwwer steet <a href="{{blog}}">um Blog</a>). D'Lidd ass kuerz, a seng Wierder sinn nëtzlech.</p>
+
+<h2>Wat heescht den Titel?</h2>
+<ul>
+<li><strong>léif</strong>: fein, gär gehat. <em>Léiwer</em> ass d'Form fir e Mann oder e Jong.</li>
+<li><strong>den Härgott</strong>: Gott.</li>
+<li><strong>Blieschen</strong>: de klenge Blasius. Dat ass den hellege Blasius; säin Dag ass den 3. Februar, den Dag nom Liichtmëssdag.</li>
+</ul>
+<p>Den <em>-chen</em> um Enn mécht e Wuert kleng. Dir kennt dat schonn: <em>Kleeschen</em>, <em>Liichtebengelchen</em>, <em>Chrëschtkëndchen</em>.</p>
+
+<h2>Wat froen d'Kanner am Lidd?</h2>
+<p>D'Kanner froen eppes z'iessen: Speck an Ierbessen. Fréier si si vun Haus zu Haus gaangen, fir Iesswueren ze kréien. Haut kréie si Kamellen oder e puer Mënzen, mee d'Lidd ass dat selwecht bliwwen.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Mir schreiwen den Text vum Lidd hei net of. Dir fannt en op <a href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/candlemas-day.html" target="_blank" rel="noopener">der offizieller Säit vu luxembourg.public.lu</a>. Nach méi einfach: Maacht den 2. Februar owes d'Dier op.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Lidd</strong>: dat, wat ee séngt</li>
+<li><strong>de Speck</strong>: fetteg Fleesch vum Schwäin</li>
+<li><strong>d'Ierbessen</strong>: kleng, ronn, gréng Geméis</li>
+<li><strong>ginn</strong>: eppes an d'Hand vun engem aneren leeën</li>
+<li><strong>léif</strong>: fein, gär gehat</li>
+<li><strong>kleng</strong>: net grouss</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Kenns du dat Lidd?</em></li>
+<li><em>D'Kanner sangen um Liichtmëssdag.</em></li>
+<li><em>Gëff mir w.e.g. d'Ierbessen.</em></li>
+</ul>
+
+<p>Den 2. Februar kënnt Dir d'Reportagë vum Dag op Lëtzebuergesch kucken: Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> lafen d'Tele an d'Radioe live.</p>

@@ -1,0 +1,41 @@
+titre: New Year's resolution 2027: learn Luxembourgish in 15 minutes a day
+description: A simple plan to learn Luxembourgish in 15 minutes a day: listen to the radio, watch TV, write down words, repeat. Day by day, with free tools.
+chapo: Nobody needs two hours a day. Fifteen minutes are enough, as long as you do them every day.
+slug: learn-luxembourgish-15-minutes-a-day
+---
+<p>A good resolution for January: learn Luxembourgish. Starting is not the hard part. The hard part is keeping going in February. This plan takes fifteen minutes a day and costs nothing.</p>
+
+<h2>The 15 minutes, always in the same order</h2>
+<ul>
+<li><strong>5 minutes: listen.</strong> Turn on a radio station in Luxembourgish in the morning, over coffee. You will not understand everything, and that is normal. Your ear gets used to it.</li>
+<li><strong>5 minutes: learn.</strong> One short lesson from a free online course. You will find some on the <a href="{{res}}">Learning</a> page.</li>
+<li><strong>5 minutes: write and repeat.</strong> Three new words a day in a notebook. Say them out loud. The next day, read the words from the day before again.</li>
+</ul>
+
+<h2>A typical week</h2>
+<ul>
+<li><strong>Monday to Friday</strong>: the 15 minutes above.</li>
+<li><strong>Saturday</strong>: watch the TV news in Luxembourgish. The pictures help you understand.</li>
+<li><strong>Sunday</strong>: read the words of the week again. Fifteen words already make a small conversation.</li>
+</ul>
+
+<div class="encadre"><b>Remember</b><p>Three words a day make more than a thousand words in a year. Fifteen minutes every day beat two hours on Sunday.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>léieren</strong>: to learn</li>
+<li><strong>lauschteren</strong>: to listen</li>
+<li><strong>kucken</strong>: to watch, to look</li>
+<li><strong>widderhuelen</strong>: to repeat</li>
+<li><strong>d'Wuert</strong>: the word</li>
+<li><strong>all Dag</strong>: every day</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech léiere Lëtzebuergesch.</em> I am learning Luxembourgish.</li>
+<li><em>Ech lauschteren all Dag Radio.</em> I listen to the radio every day.</li>
+<li><em>Kënnt Dir dat w.e.g. widderhuelen?</em> Could you repeat that, please?</li>
+</ul>
+
+<p>To start today: TV and radio in Luxembourgish are live and free on <a href="{{home}}">the Kuck mol! home page</a>.</p>

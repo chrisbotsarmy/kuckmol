@@ -1,0 +1,38 @@
+titre: Léiwer Härgottsblieschen: the Liichtmëssdag song and its vocabulary
+description: On 2 February, children in Luxembourg sing "Léiwer Härgottsblieschen". What the title means, what the song asks for and the Luxembourgish words to remember.
+chapo: Every child in the country knows it. It is about a saint, bacon and peas.
+slug: leiwer-hargottsblieschen-liichtmessdag-song
+---
+<p>On the evening of 2 February you will hear the same song at every door: <strong>"Léiwer Härgottsblieschen"</strong>. It is the song of Liichtmëssdag, the lantern evening (the article about it is <a href="{{blog}}">on the blog</a>). It is short, and its vocabulary is very useful.</p>
+
+<h2>What does the title mean?</h2>
+<ul>
+<li><strong>léif</strong>: dear, kind. <em>Léiwer</em> is the masculine form.</li>
+<li><strong>den Härgott</strong>: the good Lord.</li>
+<li><strong>Blieschen</strong>: little Blaise. This is Saint Blaise, whose feast day is 3 February, the day after Liichtmëssdag.</li>
+</ul>
+<p>The <em>-chen</em> at the end makes a word small, like "little" in English. You have seen it before: <em>Kleeschen</em>, <em>Liichtebengelchen</em>, <em>Chrëschtkëndchen</em>.</p>
+
+<h2>What does the song ask for?</h2>
+<p>The children ask for food: bacon and peas. In the past they went from house to house to be given food. Today they get sweets or a few coins, but the song has stayed the same.</p>
+
+<div class="encadre"><b>Remember</b><p>We do not copy the lyrics here. You will find them on <a href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/candlemas-day.html" target="_blank" rel="noopener">the official luxembourg.public.lu page</a>. Easier still: open your door on the evening of 2 February.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Lidd</strong>: the song</li>
+<li><strong>de Speck</strong>: the bacon</li>
+<li><strong>d'Ierbessen</strong>: the peas</li>
+<li><strong>ginn</strong>: to give</li>
+<li><strong>léif</strong>: dear, kind</li>
+<li><strong>kleng</strong>: small</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Kenns du dat Lidd?</em> Do you know this song?</li>
+<li><em>D'Kanner sangen um Liichtmëssdag.</em> The children sing on Liichtmëssdag.</li>
+<li><em>Gëff mir w.e.g. d'Ierbessen.</em> Pass me the peas, please.</li>
+</ul>
+
+<p>On 2 February, watch the day's reports in Luxembourgish: TV and radio are live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

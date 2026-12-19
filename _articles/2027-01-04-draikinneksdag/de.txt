@@ -1,0 +1,31 @@
+titre: Dräikinneksdag: der Dreikönigskuchen auf Luxemburgisch
+description: Am 6. Januar feiert Luxemburg den Dräikinneksdag mit dem Dräikinnekskuch. Was das ist, wie es abläuft und welche luxemburgischen Wörter man kennen sollte.
+chapo: Am 6. Januar teilt man einen Kuchen, sucht die Bohne, und jemand ist König oder Königin für einen Tag.
+slug: draikinneksdag-dreikoenigskuchen-luxemburg
+---
+<p>Der 6. Januar ist der <strong>Dräikinneksdag</strong>, wörtlich der Dreikönigstag. In Luxemburg ist das kein Feiertag: Man arbeitet, die Schulen sind offen. Aber es gibt Kuchen.</p>
+
+<h2>Der Dräikinnekskuch</h2>
+<p>Der Kuchen heißt <strong>Dräikinnekskuch</strong>, Dreikönigskuchen. Viele sagen auch „Galette des rois“, auf Französisch. Er ist rund und goldgelb, aus Blätterteig, gefüllt mit Frangipane, einer Mandelcreme. In den Bäckereien gibt es ihn schon ab Ende Dezember.</p>
+<p>Im Kuchen ist eine Überraschung versteckt. Früher war es eine getrocknete Bohne, <em>eng Boun</em>. Heute ist es oft eine kleine Porzellanfigur. Wer sie in seinem Stück findet, ist König oder Königin für einen Tag und trägt eine goldene Krone aus Karton.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>6. Januar, kein Feiertag. Ein Kuchen mit Frangipane, eine versteckte Bohne, eine Krone. Viele Familien lassen den Weihnachtsbaum bis zu diesem Tag stehen.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>déi dräi Kinneken</strong>: die drei Könige</li>
+<li><strong>de Kuch</strong>: der Kuchen</li>
+<li><strong>d'Stéck</strong>: das Stück</li>
+<li><strong>d'Boun</strong>: die Bohne</li>
+<li><strong>de Kinnek, d'Kinnigin</strong>: der König, die Königin</li>
+<li><strong>d'Kroun</strong>: die Krone</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wien huet d'Boun?</em> Wer hat die Bohne?</li>
+<li><em>Ech sinn haut d'Kinnigin!</em> Heute bin ich die Königin!</li>
+<li><em>Wëlls du nach e Stéck Kuch?</em> Willst du noch ein Stück Kuchen?</li>
+</ul>
+
+<p>Im Büro oder zu Hause ist das eine gute Gelegenheit für einen Satz auf Luxemburgisch. Um die Sprache jeden Tag zu hören: Fernsehen und Radios laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
