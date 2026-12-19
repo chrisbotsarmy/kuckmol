@@ -1,0 +1,54 @@
+titre: Schéi Chrëschtdeeg! Wat seet een op Chrëschtdag a fir d'neit Joer?
+description: Wat seet een op Lëtzebuergesch fir d'Feierdeeg? Schéi Chrëschtdeeg, E gudde Rutsch, Vill Gléck am Neie Joer: wéini seet ee wat, a wéi äntwert een?
+chapo: Dräi Sätz ginn duer fir all d'Feierdeeg. Opgepasst: Den 1. Januar ännert de richtege Saz.
+slug: schei-chreschtdeeg-wat-seet-een
+---
+<p>Am Dezember wënschen sech all d'Leit schéi Feierdeeg: op der Aarbecht, beim Bäcker, am Lift. Dat ass e gudde Moment, fir e puer Wierder op Lëtzebuergesch ze soen. Dräi Sätz ginn duer.</p>
+
+<h2>Déi dräi Sätz</h2>
+<ul>
+<li><strong>Schéi Feierdeeg!</strong> Dëse Saz passt ëmmer, de ganzen Dezember.</li>
+<li><strong>Schéi Chrëschtdeeg!</strong> Dat seet ee fir Chrëschtdag.</li>
+<li><strong>E gudde Rutsch!</strong> Dat seet ee fir Silvester.</li>
+</ul>
+
+<h2>Virum oder nom 1. Januar?</h2>
+<p>Dat ass wichteg. „E gudde Rutsch!“ seet ee <strong>virum</strong> 1. Januar. Wann dat neit Joer ugefaangen huet, passt et net méi.</p>
+<p>Vum 1. Januar u seet een: <strong>Vill Gléck am Neie Joer!</strong></p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Bis den 31. Dezember: E gudde Rutsch! Vum 1. Januar un: Vill Gléck am Neie Joer!</p></div>
+
+<h2>Wéi äntwert een?</h2>
+<ul>
+<li><strong>Merci, gläichfalls!</strong></li>
+<li><strong>Merci, Iech och!</strong> Dat seet een zu engem, deen ee mat „Dir“ urieft.</li>
+<li><strong>Merci, dir och!</strong> Dat seet een zu engem Frënd.</li>
+</ul>
+
+<h2>Schrëftlech: Kaarten, E-Mailen, Messagen</h2>
+<p>Um Enn vun enger E-Mail virun der Vakanz oder op enger Kaart schreift een dacks zwee Sätz zesummen:</p>
+<ul>
+<li><strong>Schéi Feierdeeg an e gudde Rutsch!</strong></li>
+<li><strong>Ech wënschen Iech schéi Chrëschtdeeg.</strong></li>
+</ul>
+
+<h2>E klengen Dialog</h2>
+<ul>
+<li><strong>Wat maacht Dir op Silvester?</strong></li>
+<li><strong>Mir bleiwen doheem a feiere mat Frënn.</strong></li>
+<li><strong>Dann e gudde Rutsch!</strong></li>
+<li><strong>Merci, gläichfalls!</strong></li>
+</ul>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>schéin</strong>: flott, gutt fir ze kucken</li>
+<li><strong>wënschen</strong>: soen, datt een engem eppes Guddes wëllt</li>
+<li><strong>d'Gléck</strong>: wann alles gutt geet</li>
+<li><strong>nei</strong>: net al</li>
+<li><strong>doheem</strong>: bei sech am Haus</li>
+<li><strong>d'Frënn</strong>: Leit, déi ee gär huet</li>
+</ul>
+
+<h2>Fir d'Ouer</h2>
+<p>Dës Sätz héiert een elo iwwerall um Radio: D'Moderatere soen se um Enn vun all Sendung. Start e Radio op Lëtzebuergesch op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> a lauschtert, wéi „E gudde Rutsch!“ kléngt. Sot et dann haart, eemol den Dag, bis den 31.</p>

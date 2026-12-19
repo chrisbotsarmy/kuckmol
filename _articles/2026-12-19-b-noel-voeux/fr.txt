@@ -1,0 +1,54 @@
+titre: Schéi Chrëschtdeeg ! Souhaiter joyeux Noël et bonne année en luxembourgeois
+description: Comment dire joyeux Noël et bonne année en luxembourgeois : Schéi Chrëschtdeeg, E gudde Rutsch, Vill Gléck am Neie Joer. Quand dire quoi, et comment répondre.
+chapo: Trois formules suffisent pour toutes les fêtes. Le piège : la bonne formule change le 1er janvier.
+slug: joyeux-noel-bonne-annee-en-luxembourgeois
+---
+<p>En décembre, tout le monde se souhaite de bonnes fêtes : au travail, chez le boulanger, dans l'ascenseur. C'est l'occasion idéale de dire quelques mots en luxembourgeois. Trois formules suffisent.</p>
+
+<h2>Les trois formules à connaître</h2>
+<ul>
+<li><strong>Schéi Feierdeeg!</strong> Bonnes fêtes ! La formule passe-partout, pour tout le mois de décembre.</li>
+<li><strong>Schéi Chrëschtdeeg!</strong> Joyeux Noël ! Mot à mot : de beaux jours de Noël.</li>
+<li><strong>E gudde Rutsch!</strong> Bon passage à la nouvelle année ! Mot à mot : une bonne glissade.</li>
+</ul>
+
+<h2>Avant ou après le 1er janvier ?</h2>
+<p>C'est le point à retenir. « E gudde Rutsch! » se dit <strong>avant</strong> le 1er janvier : on souhaite à l'autre de bien « glisser » dans la nouvelle année. Une fois l'année commencée, on ne peut plus le dire.</p>
+<p>À partir du 1er janvier, on dit : <strong>Vill Gléck am Neie Joer!</strong> Beaucoup de bonheur pour la nouvelle année !</p>
+
+<div class="encadre"><b>À retenir</b><p>Jusqu'au 31 décembre : E gudde Rutsch! À partir du 1er janvier : Vill Gléck am Neie Joer!</p></div>
+
+<h2>Comment répondre</h2>
+<ul>
+<li><strong>Merci, gläichfalls!</strong> Merci, pareillement !</li>
+<li><strong>Merci, Iech och!</strong> Merci, à vous aussi !</li>
+<li><strong>Merci, dir och!</strong> Merci, à toi aussi !</li>
+</ul>
+
+<h2>À l'écrit : cartes, emails, messages</h2>
+<p>Pour terminer un email avant les congés ou écrire une carte, on combine souvent deux formules :</p>
+<ul>
+<li><strong>Schéi Feierdeeg an e gudde Rutsch!</strong> Bonnes fêtes et bon passage à la nouvelle année !</li>
+<li><strong>Ech wënschen Iech schéi Chrëschtdeeg.</strong> Je vous souhaite un joyeux Noël.</li>
+</ul>
+
+<h2>Un petit dialogue</h2>
+<ul>
+<li><strong>Wat maacht Dir op Silvester?</strong> Que faites-vous pour le réveillon ?</li>
+<li><strong>Mir bleiwen doheem a feiere mat Frënn.</strong> Nous restons à la maison et nous fêtons avec des amis.</li>
+<li><strong>Dann e gudde Rutsch!</strong> Alors bon passage à la nouvelle année !</li>
+<li><strong>Merci, gläichfalls!</strong> Merci, pareillement !</li>
+</ul>
+
+<h2>Les mots à connaître</h2>
+<ul>
+<li><strong>schéin</strong> : beau, belle</li>
+<li><strong>wënschen</strong> : souhaiter</li>
+<li><strong>d'Gléck</strong> : le bonheur, la chance</li>
+<li><strong>nei</strong> : nouveau, nouvelle</li>
+<li><strong>doheem</strong> : à la maison</li>
+<li><strong>d'Frënn</strong> : les amis</li>
+</ul>
+
+<h2>Pour l'oreille</h2>
+<p>Ces formules s'entendent partout à la radio en ce moment : les animateurs les répètent à chaque fin d'émission. Lancez une radio en luxembourgeois depuis <a href="{{home}}">la page d'accueil de Kuck mol!</a> et écoutez la mélodie de « E gudde Rutsch! ». Puis dites-le à voix haute, une fois par jour, jusqu'au 31.</p>

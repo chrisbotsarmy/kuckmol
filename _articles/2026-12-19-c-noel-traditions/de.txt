@@ -1,0 +1,49 @@
+titre: Hellegowend, Chrëschtdag, Stiefesdag: Wie feiert man Weihnachten in Luxemburg?
+description: Weihnachten in Luxemburg einfach erklärt: Wer bringt die Geschenke, der Kleeschen oder das Chrëschtkëndchen, was isst man, die Mitternachtsmesse und wichtige Wörter.
+chapo: Wer bringt die Geschenke, was isst man, was passiert am Abend des 24.? Weihnachten in Luxemburg in ein paar Bräuchen und ein paar Wörtern.
+slug: wie-feiert-man-weihnachten-in-luxemburg
+---
+<p>In Luxemburg ist Weihnachten vor allem ein Familienfest, das drei Tage dauert: den 24. (Hellegowend), den 25. (Chrëschtdag) und den 26. Dezember (Stiefesdag). Jede Familie hat ihre Gewohnheiten, aber einige Bräuche gibt es überall.</p>
+
+<h2>Wer bringt die Geschenke?</h2>
+<p>Die Kinder haben Glück: Sie bekommen zweimal Geschenke. Am 6. Dezember kommt der <strong>Kleeschen</strong> (Nikolaus). An Weihnachten legt das <strong>Chrëschtkëndchen</strong>, das Christkind, die Geschenke unter den Baum. Je nach Familie packt man sie am Abend des 24. oder am Morgen des 25. aus.</p>
+
+<h2>Hellegowend, der Abend des 24.</h2>
+<p>Am Nachmittag des 24. schließen die meisten Geschäfte. Am Abend kommt die Familie zu einem guten Essen zusammen. Gläubige Familien gehen danach in die Mitternachtsmesse, <strong>d'Metten</strong>.</p>
+
+<h2>Was isst man?</h2>
+<p>Früher aß man nach der Mitternachtsmesse <strong>Träipen</strong>: Blutwurst mit Kartoffelpüree und Apfelmus. Heute sind die Menüs sehr verschieden, aber diese Spezialitäten gehören zum Winter:</p>
+<ul>
+<li><strong>Glühwäin</strong>: der Glühwein der Weihnachtsmärkte</li>
+<li><strong>Gromperekichelcher</strong>: Kartoffelpuffer, die es auf jedem Weihnachtsmarkt gibt</li>
+<li><strong>Boxemännercher</strong>: kleine Männchen aus Hefeteig, im Dezember in den Bäckereien</li>
+</ul>
+
+<h2>Vor Weihnachten: der Advent</h2>
+<p>Die vier Wochen vor Weihnachten heißen Advent. Zwei Dinge gibt es in fast jedem Haus:</p>
+<ul>
+<li><strong>den Adventskranz</strong>: der Adventskranz mit vier Kerzen. Jeden Sonntag zündet man eine mehr an.</li>
+<li><strong>den Adventskalenner</strong>: der Adventskalender, vom 1. bis zum 24. Dezember.</li>
+</ul>
+
+<div class="encadre"><b>Zum Merken</b><p>Der Kleeschen kommt am 6. Dezember, das Chrëschtkëndchen an Weihnachten. Das sind zwei verschiedene Bräuche.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Chrëschtbeemchen</strong>: der Weihnachtsbaum</li>
+<li><strong>d'Käerz</strong>: die Kerze</li>
+<li><strong>d'Krëppchen</strong>: die Krippe</li>
+<li><strong>de Chrëschtmaart</strong>: der Weihnachtsmarkt</li>
+<li><strong>schenken</strong>: schenken</li>
+<li><strong>zesummen iessen</strong>: zusammen essen</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><strong>Op Hellegowend iesse mir zesummen.</strong> An Heiligabend essen wir zusammen.</li>
+<li><strong>D'Chrëschtkëndchen bréngt d'Cadeauen.</strong> Das Christkind bringt die Geschenke.</li>
+<li><strong>Ech hunn e Cadeau fir dech.</strong> Ich habe ein Geschenk für dich.</li>
+</ul>
+
+<h2>Was man an den Festtagen sehen kann</h2>
+<p>Das luxemburgische Fernsehen begleitet all diese Bräuche: Reportagen von den Weihnachtsmärkten, Sondersendungen am 24. und 25. So sieht man die Wörter dieses Artikels in Bildern. Alles läuft live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

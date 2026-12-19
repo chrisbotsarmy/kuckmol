@@ -1,0 +1,43 @@
+titre: Christmas in Luxembourg: the key dates, from Kleeserchersdag to Dräikinneksdag
+description: The dates of the festive season in Luxembourg, their Luxembourgish names and the public holidays: Hellegowend, Chrëschtdag, Stiefesdag, Silvester, Neijoerschdag.
+chapo: Seven dates, seven words to know: the festive calendar in Luxembourg, with the public holidays.
+slug: christmas-in-luxembourg-key-dates
+---
+<p>In Luxembourg, the festive season is more than 25 December. It starts in early December with the Kleeschen and ends on 6 January with the kings' cake. Here are the seven dates to know, with their names in Luxembourgish.</p>
+
+<h2>The festive calendar</h2>
+<ul>
+<li><strong>6 December: de Kleeserchersdag.</strong> The Kleeschen (Saint Nicholas) brings presents to well-behaved children. The Houseker comes with him. Primary school children have the day off.</li>
+<li><strong>24 December: den Hellegowend.</strong> Christmas Eve. In the evening, the Chrëschtkëndchen brings the presents.</li>
+<li><strong>25 December: de Chrëschtdag.</strong> Christmas Day, spent with the family.</li>
+<li><strong>26 December: de Stiefesdag.</strong> St Stephen's Day, the second day of Christmas.</li>
+<li><strong>31 December: Silvester.</strong> New Year's Eve.</li>
+<li><strong>1 January: den Neijoerschdag.</strong> New Year's Day.</li>
+<li><strong>6 January: den Dräikinneksdag.</strong> Epiphany. People share the Dräikinnekskuch, the kings' cake.</li>
+</ul>
+
+<h2>Which days are public holidays?</h2>
+<p>Three of these dates are legal public holidays: 25 December, 26 December and 1 January. 24 and 31 December are not, but most shops close on the afternoon of the 24th. 6 December and 6 January are ordinary working days.</p>
+<p>In 2026, 26 December falls on a Saturday. In Luxembourg, a public holiday that falls at the weekend is not lost: it gives you a day off to take later.</p>
+
+<div class="encadre"><b>Remember</b><p>Hellegowend on the 24th, Chrëschtdag on the 25th, Stiefesdag on the 26th: in Luxembourg, Christmas lasts three days.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Feierdag, d'Feierdeeg</strong>: the holiday, the holidays</li>
+<li><strong>de Chrëschtdag</strong>: Christmas</li>
+<li><strong>den Owend</strong>: the evening</li>
+<li><strong>d'Joer</strong>: the year</li>
+<li><strong>de Cadeau</strong>: the present</li>
+<li><strong>d'Famill</strong>: the family</li>
+<li><strong>feieren</strong>: to celebrate</li>
+</ul>
+
+<h2>Two sentences to practise</h2>
+<ul>
+<li><strong>De 25. Dezember ass e Feierdag.</strong> 25 December is a public holiday.</li>
+<li><strong>Mir feiere Chrëschtdag mat der Famill.</strong> We celebrate Christmas with the family.</li>
+</ul>
+
+<h2>What to listen to over the holidays</h2>
+<p>During these days, TV and radio talk about Christmas from morning to night: it is the right time to hear these words in real use. On <a href="{{home}}">the Kuck mol! home page</a>, start RTL Tele Lëtzebuerg or a radio station in Luxembourgish and count how many times you hear "Chrëschtdag".</p>

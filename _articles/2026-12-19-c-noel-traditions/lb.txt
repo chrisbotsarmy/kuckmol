@@ -1,0 +1,49 @@
+titre: Hellegowend, Chrëschtdag, Stiefesdag: Wéi feiert ee Chrëschtdag zu Lëtzebuerg?
+description: Chrëschtdag zu Lëtzebuerg einfach erkläert: Wie bréngt d'Cadeauen, de Kleeschen oder d'Chrëschtkëndchen? Wat ësst een? A wéi eng Wierder soll ee kennen?
+chapo: Wie bréngt d'Cadeauen? Wat ësst een? Wat mécht een de 24. owes? Chrëschtdag zu Lëtzebuerg an e puer Wierder.
+slug: wei-feiert-ee-chreschtdag-zu-letzebuerg
+---
+<p>Zu Lëtzebuerg ass Chrëschtdag virun allem e Fest fir d'Famill. Et dauert dräi Deeg: de 24. (Hellegowend), de 25. (Chrëschtdag) an de 26. Dezember (Stiefesdag). All Famill feiert e bëssen anescht. Mee e puer Saache sinn iwwerall d'selwecht.</p>
+
+<h2>Wie bréngt d'Cadeauen?</h2>
+<p>D'Kanner hu Gléck: Si kréien zweemol Cadeauen. De 6. Dezember kënnt de <strong>Kleeschen</strong>. Op Chrëschtdag leet d'<strong>Chrëschtkëndchen</strong> d'Cadeauen ënnert de Beemchen. A verschiddene Famille mécht een se de 24. owes op, an aneren de 25. moies.</p>
+
+<h2>Hellegowend, de 24. owes</h2>
+<p>De 24. nomëttes maachen déi meescht Geschäfter zou. Owes ësst d'Famill zesummen. Duerno gi vill Leit an d'Mass. Dës Mass an der Nuecht heescht <strong>d'Metten</strong>.</p>
+
+<h2>Wat ësst een?</h2>
+<p>Fréier huet een no der Metten <strong>Träipen</strong> giess, mat Gromperepüree an Äppelkompott. Haut ësst all Famill eppes anescht. Mee dës Saache gehéieren zum Wanter:</p>
+<ul>
+<li><strong>Glühwäin</strong>: waarme Wäin, deen een um Chrëschtmaart drénkt</li>
+<li><strong>Gromperekichelcher</strong>: déi kritt een op all Chrëschtmaart</li>
+<li><strong>Boxemännercher</strong>: déi kritt een am Dezember beim Bäcker</li>
+</ul>
+
+<h2>Viru Chrëschtdag: den Advent</h2>
+<p>Déi véier Woche viru Chrëschtdag heeschen Advent. Zwou Saache gëtt et a bal all Haus:</p>
+<ul>
+<li><strong>den Adventskranz</strong>: e Kranz mat véier Käerzen. All Sonndeg mécht een eng Käerz méi un.</li>
+<li><strong>den Adventskalenner</strong>: e Kalenner vum 1. bis de 24. Dezember.</li>
+</ul>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>De Kleeschen kënnt de 6. Dezember, d'Chrëschtkëndchen op Chrëschtdag. Dat sinn zwou verschidden Traditiounen.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Chrëschtbeemchen</strong>: de Bam, deen ee fir Chrëschtdag am Haus huet</li>
+<li><strong>d'Käerz</strong>: si mécht e klengt Liicht</li>
+<li><strong>d'Krëppchen</strong>: e klenge Stall mat dem Jesuskand</li>
+<li><strong>de Chrëschtmaart</strong>: e Maart am Dezember</li>
+<li><strong>schenken</strong>: engem e Cadeau ginn</li>
+<li><strong>zesummen iessen</strong>: mat anere Leit um Dësch sëtzen an iessen</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><strong>Op Hellegowend iesse mir zesummen.</strong></li>
+<li><strong>D'Chrëschtkëndchen bréngt d'Cadeauen.</strong></li>
+<li><strong>Ech hunn e Cadeau fir dech.</strong></li>
+</ul>
+
+<h2>Wat een an de Feierdeeg kucke kann</h2>
+<p>D'Lëtzebuerger Tele weist all dës Traditiounen: Reportagen iwwer d'Chrëschtmäert a speziell Sendungen de 24. an de 25. Dezember. Sou gesäit een d'Wierder vun dësem Artikel a Biller. Alles leeft live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

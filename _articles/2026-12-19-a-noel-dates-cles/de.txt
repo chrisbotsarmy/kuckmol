@@ -1,0 +1,43 @@
+titre: Weihnachten in Luxemburg: die wichtigsten Daten, vom Kleeserchersdag bis Dräikinneksdag
+description: Die Daten der Festtage in Luxemburg, ihre luxemburgischen Namen und die Feiertage: Hellegowend, Chrëschtdag, Stiefesdag, Silvester, Neijoerschdag.
+chapo: Sieben Daten, sieben Wörter: der Kalender der Festtage in Luxemburg, mit den gesetzlichen Feiertagen.
+slug: weihnachten-in-luxemburg-wichtige-daten
+---
+<p>In Luxemburg sind die Festtage mehr als der 25. Dezember. Sie beginnen Anfang Dezember mit dem Kleeschen und enden am 6. Januar mit dem Dreikönigskuchen. Hier sind die sieben Daten, die man kennen sollte, mit ihren Namen auf Luxemburgisch.</p>
+
+<h2>Der Kalender der Festtage</h2>
+<ul>
+<li><strong>6. Dezember: de Kleeserchersdag.</strong> Der Kleeschen (Nikolaus) bringt den braven Kindern Geschenke. Der Houseker begleitet ihn. Die Kinder der Grundschule haben an diesem Tag schulfrei.</li>
+<li><strong>24. Dezember: den Hellegowend.</strong> Heiligabend. Am Abend bringt das Chrëschtkëndchen die Geschenke.</li>
+<li><strong>25. Dezember: de Chrëschtdag.</strong> Der Weihnachtstag, den man mit der Familie verbringt.</li>
+<li><strong>26. Dezember: de Stiefesdag.</strong> Stephanstag, der zweite Weihnachtstag.</li>
+<li><strong>31. Dezember: Silvester.</strong></li>
+<li><strong>1. Januar: den Neijoerschdag.</strong> Neujahr.</li>
+<li><strong>6. Januar: den Dräikinneksdag.</strong> Dreikönigstag. Man teilt den Dräikinnekskuch, den Dreikönigskuchen.</li>
+</ul>
+
+<h2>Welche Tage sind Feiertage?</h2>
+<p>Drei dieser Daten sind gesetzliche Feiertage: der 25. Dezember, der 26. Dezember und der 1. Januar. Der 24. und der 31. Dezember sind es nicht, aber die meisten Geschäfte schließen am Nachmittag des 24. Der 6. Dezember und der 6. Januar sind normale Arbeitstage.</p>
+<p>2026 fällt der 26. Dezember auf einen Samstag. In Luxemburg geht ein Feiertag am Wochenende nicht verloren: Er gibt Anspruch auf einen freien Tag, den man später nimmt.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Hellegowend am 24., Chrëschtdag am 25., Stiefesdag am 26.: In Luxemburg dauert Weihnachten drei Tage.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Feierdag, d'Feierdeeg</strong>: der Feiertag, die Feiertage</li>
+<li><strong>de Chrëschtdag</strong>: Weihnachten</li>
+<li><strong>den Owend</strong>: der Abend</li>
+<li><strong>d'Joer</strong>: das Jahr</li>
+<li><strong>de Cadeau</strong>: das Geschenk</li>
+<li><strong>d'Famill</strong>: die Familie</li>
+<li><strong>feieren</strong>: feiern</li>
+</ul>
+
+<h2>Zwei Sätze zum Üben</h2>
+<ul>
+<li><strong>De 25. Dezember ass e Feierdag.</strong> Der 25. Dezember ist ein Feiertag.</li>
+<li><strong>Mir feiere Chrëschtdag mat der Famill.</strong> Wir feiern Weihnachten mit der Familie.</li>
+</ul>
+
+<h2>Was man an den Festtagen hören kann</h2>
+<p>An diesen Tagen sprechen Fernsehen und Radio von morgens bis abends über Weihnachten: der richtige Moment, um diese Wörter im echten Gebrauch zu hören. Auf <a href="{{home}}">der Startseite von Kuck mol!</a> starten Sie RTL Tele Lëtzebuerg oder ein Radio auf Luxemburgisch und zählen, wie oft Sie „Chrëschtdag“ hören.</p>

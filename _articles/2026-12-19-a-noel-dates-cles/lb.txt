@@ -1,0 +1,42 @@
+titre: Chrëschtdag zu Lëtzebuerg: déi wichtegst Datumer, vum Kleeserchersdag bis Dräikinneksdag
+description: D'Datumer vun de Feierdeeg zu Lëtzebuerg an hir Nimm: Hellegowend, Chrëschtdag, Stiefesdag, Silvester, Neijoerschdag. A wéi eng Deeg sinn e Feierdag?
+chapo: Siwen Datumer, siwe Wierder: de Kalenner vun de Feierdeeg zu Lëtzebuerg.
+slug: chreschtdag-zu-letzebuerg-wichteg-datumer
+---
+<p>Zu Lëtzebuerg sinn d'Feierdeeg méi wéi just de 25. Dezember. Si fänken Ufank Dezember mam Kleeschen un. Si sinn de 6. Januar mam Dräikinnekskuch eriwwer. Hei sinn déi siwen Datumer, déi ee kenne soll.</p>
+
+<h2>De Kalenner vun de Feierdeeg</h2>
+<ul>
+<li><strong>6. Dezember: de Kleeserchersdag.</strong> De Kleeschen bréngt de brave Kanner Cadeauen. Den Houseker kënnt mat. D'Kanner an der Grondschoul hu schoulfräi.</li>
+<li><strong>24. Dezember: den Hellegowend.</strong> Owes bréngt d'Chrëschtkëndchen d'Cadeauen.</li>
+<li><strong>25. Dezember: de Chrëschtdag.</strong> Dësen Dag feiert ee mat der Famill.</li>
+<li><strong>26. Dezember: de Stiefesdag.</strong> Dat ass den zweeten Chrëschtdag.</li>
+<li><strong>31. Dezember: Silvester.</strong> Dat ass de leschten Dag vum Joer.</li>
+<li><strong>1. Januar: den Neijoerschdag.</strong> Dat ass den éischten Dag vum neie Joer.</li>
+<li><strong>6. Januar: den Dräikinneksdag.</strong> Et ësst een zesummen den Dräikinnekskuch.</li>
+</ul>
+
+<h2>Wéi eng Deeg sinn e Feierdag?</h2>
+<p>Dräi Deeg si gesetzlech Feierdeeg: de 25. Dezember, de 26. Dezember an den 1. Januar. De 24. an den 31. Dezember si keng Feierdeeg. Mee de 24. Dezember maachen déi meescht Geschäfter nomëttes zou. De 6. Dezember an de 6. Januar si normal Aarbechtsdeeg.</p>
+<p>2026 ass de 26. Dezember e Samschdeg. Zu Lëtzebuerg ass e Feierdag um Weekend net verluer: Et kritt een dofir e fräien Dag, deen ee méi spéit hëlt.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Hellegowend de 24., Chrëschtdag de 25., Stiefesdag de 26.: Zu Lëtzebuerg dauert Chrëschtdag dräi Deeg.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Feierdag, d'Feierdeeg</strong>: en Dag, wou ee feiert an net schafft</li>
+<li><strong>den Owend</strong>: d'Enn vum Dag</li>
+<li><strong>d'Joer</strong>: zwielef Méint</li>
+<li><strong>de Cadeau</strong>: eppes, wat ee geschenkt kritt</li>
+<li><strong>d'Famill</strong>: d'Elteren, d'Kanner, d'Grousselteren</li>
+<li><strong>feieren</strong>: e Fest maachen</li>
+</ul>
+
+<h2>Zwee Sätz fir ze üben</h2>
+<ul>
+<li><strong>De 25. Dezember ass e Feierdag.</strong></li>
+<li><strong>Mir feiere Chrëschtdag mat der Famill.</strong></li>
+</ul>
+
+<h2>Wat een an de Feierdeeg lauschtere kann</h2>
+<p>An dësen Deeg schwätzen d'Tele an de Radio vu moies bis owes iwwer Chrëschtdag. Dat ass e gudde Moment, fir dës Wierder ze héieren. Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> kënnt Dir RTL Tele Lëtzebuerg oder e Radio op Lëtzebuergesch starten. Zielt, wéi dacks Dir „Chrëschtdag“ héiert!</p>

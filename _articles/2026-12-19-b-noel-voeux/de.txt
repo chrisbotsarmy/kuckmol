@@ -1,0 +1,54 @@
+titre: Schéi Chrëschtdeeg! Frohe Weihnachten und ein gutes neues Jahr auf Luxemburgisch
+description: Frohe Weihnachten und guten Rutsch auf Luxemburgisch: Schéi Chrëschtdeeg, E gudde Rutsch, Vill Gléck am Neie Joer. Wann sagt man was, und wie antwortet man?
+chapo: Drei Formeln reichen für die ganzen Festtage. Die Falle: Am 1. Januar ändert sich die richtige Formel.
+slug: frohe-weihnachten-gutes-neues-jahr-auf-luxemburgisch
+---
+<p>Im Dezember wünschen sich alle schöne Festtage: bei der Arbeit, beim Bäcker, im Aufzug. Das ist die beste Gelegenheit, ein paar Worte auf Luxemburgisch zu sagen. Drei Formeln reichen.</p>
+
+<h2>Die drei Formeln</h2>
+<ul>
+<li><strong>Schéi Feierdeeg!</strong> Schöne Feiertage! Passt immer, den ganzen Dezember über.</li>
+<li><strong>Schéi Chrëschtdeeg!</strong> Frohe Weihnachten! Wörtlich: schöne Weihnachtstage.</li>
+<li><strong>E gudde Rutsch!</strong> Guten Rutsch!</li>
+</ul>
+
+<h2>Vor oder nach dem 1. Januar?</h2>
+<p>Das ist der wichtige Punkt. „E gudde Rutsch!“ sagt man <strong>vor</strong> dem 1. Januar, genau wie im Deutschen. Hat das Jahr begonnen, passt es nicht mehr.</p>
+<p>Ab dem 1. Januar sagt man: <strong>Vill Gléck am Neie Joer!</strong> Viel Glück im neuen Jahr!</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Bis zum 31. Dezember: E gudde Rutsch! Ab dem 1. Januar: Vill Gléck am Neie Joer!</p></div>
+
+<h2>So antwortet man</h2>
+<ul>
+<li><strong>Merci, gläichfalls!</strong> Danke, gleichfalls!</li>
+<li><strong>Merci, Iech och!</strong> Danke, Ihnen auch!</li>
+<li><strong>Merci, dir och!</strong> Danke, dir auch!</li>
+</ul>
+
+<h2>Schriftlich: Karten, E-Mails, Nachrichten</h2>
+<p>Am Ende einer E-Mail vor dem Urlaub oder auf einer Karte verbindet man oft zwei Formeln:</p>
+<ul>
+<li><strong>Schéi Feierdeeg an e gudde Rutsch!</strong> Schöne Feiertage und einen guten Rutsch!</li>
+<li><strong>Ech wënschen Iech schéi Chrëschtdeeg.</strong> Ich wünsche Ihnen frohe Weihnachten.</li>
+</ul>
+
+<h2>Ein kurzer Dialog</h2>
+<ul>
+<li><strong>Wat maacht Dir op Silvester?</strong> Was machen Sie an Silvester?</li>
+<li><strong>Mir bleiwen doheem a feiere mat Frënn.</strong> Wir bleiben zu Hause und feiern mit Freunden.</li>
+<li><strong>Dann e gudde Rutsch!</strong> Dann einen guten Rutsch!</li>
+<li><strong>Merci, gläichfalls!</strong> Danke, gleichfalls!</li>
+</ul>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>schéin</strong>: schön</li>
+<li><strong>wënschen</strong>: wünschen</li>
+<li><strong>d'Gléck</strong>: das Glück</li>
+<li><strong>nei</strong>: neu</li>
+<li><strong>doheem</strong>: zu Hause</li>
+<li><strong>d'Frënn</strong>: die Freunde</li>
+</ul>
+
+<h2>Fürs Ohr</h2>
+<p>Diese Formeln hört man zurzeit überall im Radio: Die Moderatoren wiederholen sie am Ende jeder Sendung. Starten Sie ein Radio auf Luxemburgisch auf <a href="{{home}}">der Startseite von Kuck mol!</a> und achten Sie auf die Melodie von „E gudde Rutsch!“. Sagen Sie es dann laut, einmal am Tag, bis zum 31.</p>
