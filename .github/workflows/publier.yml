@@ -1,0 +1,36 @@
+# Publication programmée du blog Kuck mol!
+# Reconstruit le site quatre fois par heure. Un article de _articles/ dont la date
+# et l'heure (meta.json) sont passées est alors mis en ligne. S'il n'y a rien de
+# nouveau, rien n'est modifié.
+name: Publication programmée
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruire le site
+        run: node build.js
+      - name: Mettre en ligne s'il y a du nouveau
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git config user.name "kuckmol-publication"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publication programmée du blog"
+            git push
+          fi
