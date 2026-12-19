@@ -1,0 +1,49 @@
+titre: Hellegowend, Chrëschtdag, Stiefesdag: how is Christmas celebrated in Luxembourg?
+description: Christmas in Luxembourg made simple: who brings the presents, the Kleeschen or the Chrëschtkëndchen, what people eat, midnight mass and the words to know.
+chapo: Who brings the presents, what do people eat, what happens on the evening of the 24th? Christmas in Luxembourg in a few traditions and a few words.
+slug: how-christmas-is-celebrated-in-luxembourg
+---
+<p>In Luxembourg, Christmas is above all a family celebration that lasts three days: 24 (Hellegowend), 25 (Chrëschtdag) and 26 December (Stiefesdag). Every family has its own habits, but a few traditions are found everywhere.</p>
+
+<h2>Who brings the presents?</h2>
+<p>Children are lucky: they get presents twice. On 6 December, the <strong>Kleeschen</strong> (Saint Nicholas) comes by. At Christmas, it is the <strong>Chrëschtkëndchen</strong>, the Christ Child, who leaves the presents under the tree. Depending on the family, they are opened on the evening of the 24th or on the morning of the 25th.</p>
+
+<h2>Hellegowend, the evening of the 24th</h2>
+<p>On the afternoon of the 24th, most shops close. In the evening, the family gets together for a good meal. Churchgoing families then go to midnight mass, <strong>d'Metten</strong>.</p>
+
+<h2>What do people eat?</h2>
+<p>In the past, after midnight mass, people ate <strong>Träipen</strong>: black pudding, served with mashed potatoes and apple sauce. Today menus vary a lot, but these specialities are common in winter:</p>
+<ul>
+<li><strong>Glühwäin</strong>: the mulled wine of the Christmas markets</li>
+<li><strong>Gromperekichelcher</strong>: potato fritters, served at every Christmas market</li>
+<li><strong>Boxemännercher</strong>: little brioche men, sold in bakeries in December</li>
+</ul>
+
+<h2>Before Christmas: Advent</h2>
+<p>The four weeks before Christmas are called Advent. Two things are found in almost every home:</p>
+<ul>
+<li><strong>den Adventskranz</strong>: the Advent wreath, with four candles. One more is lit each Sunday.</li>
+<li><strong>den Adventskalenner</strong>: the Advent calendar, from 1 to 24 December.</li>
+</ul>
+
+<div class="encadre"><b>Remember</b><p>The Kleeschen comes on 6 December, the Chrëschtkëndchen at Christmas. They are two different traditions.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Chrëschtbeemchen</strong>: the Christmas tree</li>
+<li><strong>d'Käerz</strong>: the candle</li>
+<li><strong>d'Krëppchen</strong>: the nativity scene</li>
+<li><strong>de Chrëschtmaart</strong>: the Christmas market</li>
+<li><strong>schenken</strong>: to give (a present)</li>
+<li><strong>zesummen iessen</strong>: to eat together</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><strong>Op Hellegowend iesse mir zesummen.</strong> On Christmas Eve, we eat together.</li>
+<li><strong>D'Chrëschtkëndchen bréngt d'Cadeauen.</strong> The Christ Child brings the presents.</li>
+<li><strong>Ech hunn e Cadeau fir dech.</strong> I have a present for you.</li>
+</ul>
+
+<h2>What to watch over the holidays</h2>
+<p>Luxembourg TV follows all these traditions: reports from the Christmas markets, special programmes on the 24th and 25th. It is a good way to see the words of this article in pictures. Everything is live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

@@ -1,0 +1,43 @@
+titre: Noël au Luxembourg : les dates clés, du Kleeserchersdag au Dräikinneksdag
+description: Les dates des fêtes de fin d'année au Luxembourg, leurs noms en luxembourgeois et les jours fériés : Hellegowend, Chrëschtdag, Stiefesdag, Silvester, Neijoerschdag.
+chapo: Sept dates, sept mots à connaître : le calendrier des fêtes de fin d'année au Luxembourg, avec les jours fériés.
+slug: noel-au-luxembourg-dates-cles
+---
+<p>Au Luxembourg, les fêtes de fin d'année ne se résument pas au 25 décembre. Elles commencent début décembre avec le Kleeschen et se terminent le 6 janvier avec la galette des rois. Voici les sept dates à connaître, avec leur nom en luxembourgeois.</p>
+
+<h2>Le calendrier des fêtes</h2>
+<ul>
+<li><strong>6 décembre : de Kleeserchersdag.</strong> Le Kleeschen (saint Nicolas) apporte des cadeaux aux enfants sages. Il est accompagné du Houseker. Les enfants de l'école fondamentale n'ont pas classe ce jour-là.</li>
+<li><strong>24 décembre : den Hellegowend.</strong> C'est le réveillon de Noël. Le soir, le Chrëschtkëndchen apporte les cadeaux.</li>
+<li><strong>25 décembre : de Chrëschtdag.</strong> Le jour de Noël, que l'on passe en famille.</li>
+<li><strong>26 décembre : de Stiefesdag.</strong> La Saint-Étienne, le deuxième jour de Noël.</li>
+<li><strong>31 décembre : Silvester.</strong> Le réveillon du Nouvel An.</li>
+<li><strong>1er janvier : den Neijoerschdag.</strong> Le jour de l'An.</li>
+<li><strong>6 janvier : den Dräikinneksdag.</strong> L'Épiphanie. On partage le Dräikinnekskuch, la galette des rois.</li>
+</ul>
+
+<h2>Quels jours sont fériés ?</h2>
+<p>Trois de ces dates sont des jours fériés légaux : le 25 décembre, le 26 décembre et le 1er janvier. Le 24 et le 31 décembre ne sont pas fériés, mais la plupart des magasins ferment l'après-midi du 24. Le 6 décembre et le 6 janvier sont des jours de travail ordinaires.</p>
+<p>En 2026, le 26 décembre tombe un samedi. Au Luxembourg, un jour férié qui tombe le week-end n'est pas perdu : il donne droit à un jour de congé à prendre plus tard.</p>
+
+<div class="encadre"><b>À retenir</b><p>Hellegowend le 24, Chrëschtdag le 25, Stiefesdag le 26 : au Luxembourg, Noël dure trois jours.</p></div>
+
+<h2>Les mots à connaître</h2>
+<ul>
+<li><strong>de Feierdag, d'Feierdeeg</strong> : le jour de fête, les fêtes</li>
+<li><strong>de Chrëschtdag</strong> : Noël</li>
+<li><strong>den Owend</strong> : le soir</li>
+<li><strong>d'Joer</strong> : l'année</li>
+<li><strong>de Cadeau</strong> : le cadeau</li>
+<li><strong>d'Famill</strong> : la famille</li>
+<li><strong>feieren</strong> : fêter</li>
+</ul>
+
+<h2>Deux phrases pour s'entraîner</h2>
+<ul>
+<li><strong>De 25. Dezember ass e Feierdag.</strong> Le 25 décembre est un jour férié.</li>
+<li><strong>Mir feiere Chrëschtdag mat der Famill.</strong> Nous fêtons Noël en famille.</li>
+</ul>
+
+<h2>À écouter pendant les fêtes</h2>
+<p>Pendant ces jours-là, la télé et la radio parlent de Noël du matin au soir : c'est le bon moment pour entendre ces mots en situation. Sur <a href="{{home}}">la page d'accueil de Kuck mol!</a>, lancez RTL Tele Lëtzebuerg ou une radio en luxembourgeois et comptez combien de fois vous entendez « Chrëschtdag ».</p>

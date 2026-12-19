@@ -1,0 +1,54 @@
+titre: Schéi Chrëschtdeeg! How to say Merry Christmas and Happy New Year in Luxembourgish
+description: How to say Merry Christmas and Happy New Year in Luxembourgish: Schéi Chrëschtdeeg, E gudde Rutsch, Vill Gléck am Neie Joer. When to say which, and how to answer.
+chapo: Three phrases cover the whole festive season. The catch: the right one changes on 1 January.
+slug: merry-christmas-happy-new-year-in-luxembourgish
+---
+<p>In December, everyone wishes everyone happy holidays: at work, at the bakery, in the lift. It is the perfect chance to say a few words in Luxembourgish. Three phrases are enough.</p>
+
+<h2>The three phrases to know</h2>
+<ul>
+<li><strong>Schéi Feierdeeg!</strong> Happy holidays! The all-purpose phrase, for the whole of December.</li>
+<li><strong>Schéi Chrëschtdeeg!</strong> Merry Christmas! Word for word: beautiful Christmas days.</li>
+<li><strong>E gudde Rutsch!</strong> Have a good start to the new year! Word for word: a good slide.</li>
+</ul>
+
+<h2>Before or after 1 January?</h2>
+<p>This is the point to remember. "E gudde Rutsch!" is said <strong>before</strong> 1 January: you wish the other person a good "slide" into the new year. Once the year has started, you can no longer say it.</p>
+<p>From 1 January, you say: <strong>Vill Gléck am Neie Joer!</strong> Lots of happiness in the new year!</p>
+
+<div class="encadre"><b>Remember</b><p>Until 31 December: E gudde Rutsch! From 1 January: Vill Gléck am Neie Joer!</p></div>
+
+<h2>How to answer</h2>
+<ul>
+<li><strong>Merci, gläichfalls!</strong> Thank you, same to you!</li>
+<li><strong>Merci, Iech och!</strong> Thank you, you too! (formal)</li>
+<li><strong>Merci, dir och!</strong> Thank you, you too! (informal)</li>
+</ul>
+
+<h2>In writing: cards, emails, messages</h2>
+<p>To end an email before the holidays or to write a card, people often combine two phrases:</p>
+<ul>
+<li><strong>Schéi Feierdeeg an e gudde Rutsch!</strong> Happy holidays and a good start to the new year!</li>
+<li><strong>Ech wënschen Iech schéi Chrëschtdeeg.</strong> I wish you a merry Christmas.</li>
+</ul>
+
+<h2>A short dialogue</h2>
+<ul>
+<li><strong>Wat maacht Dir op Silvester?</strong> What are you doing on New Year's Eve?</li>
+<li><strong>Mir bleiwen doheem a feiere mat Frënn.</strong> We are staying at home and celebrating with friends.</li>
+<li><strong>Dann e gudde Rutsch!</strong> Then have a good start to the new year!</li>
+<li><strong>Merci, gläichfalls!</strong> Thank you, same to you!</li>
+</ul>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>schéin</strong>: beautiful, nice</li>
+<li><strong>wënschen</strong>: to wish</li>
+<li><strong>d'Gléck</strong>: happiness, luck</li>
+<li><strong>nei</strong>: new</li>
+<li><strong>doheem</strong>: at home</li>
+<li><strong>d'Frënn</strong>: friends</li>
+</ul>
+
+<h2>For your ear</h2>
+<p>You can hear these phrases all over the radio right now: presenters repeat them at the end of every show. Start a radio station in Luxembourgish from <a href="{{home}}">the Kuck mol! home page</a> and listen to the melody of "E gudde Rutsch!". Then say it out loud, once a day, until the 31st.</p>
