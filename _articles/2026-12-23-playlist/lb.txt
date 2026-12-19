@@ -1,0 +1,49 @@
+titre: Playlist: d'Lidder fir de Kleeschen a fir Chrëschtdag
+description: Eng Playlist fir am Dezember Lëtzebuergesch ze léieren: den Album „Mir waarden op een...“ vun Zinglabumm, seng 10 Lidder, déi am meeschte gelauschtert ginn, an d'Wierder fir ze verhalen.
+chapo: Kannerlidder si perfekt fir ze léieren: kuerz Sätz, einfach Wierder a Refrainen, déi am Kapp bleiwen.
+slug: playlist-lidder-fir-de-kleeschen-a-chreschtdag
+---
+<p>Am Dezember sangen all d'Kanner zu Lëtzebuerg déi selwecht Lidder: fir d'éischt déi fir de <strong>Kleeschen</strong>, deen de 6. Dezember kënnt, an duerno déi fir Chrëschtdag. Fir ze léieren ass dat ideal: D'Sätz si kuerz, d'Wierder sinn einfach, an d'Refraine bleiwen am Kapp.</p>
+
+<h2>Den Album fir ze lauschteren</h2>
+<p>Déi komplettst Lëscht ass den Album <strong>„Mir waarden op een...“</strong> vum Grupp <strong>Zinglabumm</strong>, erauskomm 2008: 37 Titelen, Lidder a Sprëchelcher. Op wien d'Kanner waarden, kënnt Dir roden.</p>
+<ul>
+<li><a href="https://open.spotify.com/intl-fr/album/6s2w7bdEjej9QOoy6F4mZA" target="_blank" rel="noopener">Den Album op Spotify lauschteren</a></li>
+<li><a href="https://open.spotify.com/intl-fr/artist/2UiViuT2OFJFbuIfUT1jKf" target="_blank" rel="noopener">D'Säit vun Zinglabumm op Spotify</a></li>
+</ul>
+
+<h2>Déi 10 Lidder, déi am meeschte gelauschtert ginn</h2>
+<ul>
+<li><strong><a href="https://open.spotify.com/intl-fr/track/7qHppUdqhCV1XqikW8xC5g" target="_blank" rel="noopener">Léiwe Kleeschen, gudde Kleeschen</a></strong>: dat bekanntst vun allen.</li>
+<li><strong>Kanner, loosst mer lëschteg sinn</strong>: <em>lëschteg</em> heescht frou, gutt gelaunt.</li>
+<li><strong>Am Uewe potert d'Feier</strong>: Den Uewen ass waarm, d'Feier mécht Kaméidi.</li>
+<li><strong>Nach eemol ginn ech schlofen</strong>: nach eng Nuecht, da kënnt de Kleeschen.</li>
+<li><strong>Ei, de Kleeschen kënnt geschwënn</strong>: <em>geschwënn</em> heescht an e puer Deeg.</li>
+<li><strong>Houséckerlidd</strong>: d'Lidd vum Houseker, dem däischtere Begleeder vum Kleeschen.</li>
+<li><strong>Zinniklos, vergiess mech net</strong>: <em>Zinniklos</em> ass en anert Wuert fir de Kleeschen.</li>
+<li><strong>Wat rabbelt bei eis an der Strooss?</strong>: <em>rabbelen</em> heescht Kaméidi maachen.</li>
+<li><strong>Ech setzen de Schong</strong>: D'Kanner stellen e Schong eraus.</li>
+<li><strong>Lu-lu-lu-lu-luussen</strong>: <em>luussen</em> heescht heemlech kucken.</li>
+</ul>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Lauschtert e Lidd dräimol. Déi éischte Kéier fir d'Musek, déi zweet fir d'Wierder ze fannen, déi Dir kennt, déi drëtt fir de Refrain matzesangen. Mir schreiwen d'Texter hei net of: Lauschteren geet duer.</p></div>
+
+<h2>D'Wierder aus den Titelen</h2>
+<ul>
+<li><strong>de Kleeschen</strong>: den hellegen Néckel, deen de Kanner de 6. Dezember Kaddoe bréngt</li>
+<li><strong>den Houseker</strong>: de Mann a Schwaarz, dee mam Kleeschen ënnerwee ass</li>
+<li><strong>waarden</strong>: do bleiwen, bis een oder eppes kënnt</li>
+<li><strong>geschwënn</strong>: an e puer Minutten oder Deeg</li>
+<li><strong>lëschteg</strong>: frou, gutt gelaunt</li>
+<li><strong>de Schong</strong>: dat, wat een um Fouss unhuet</li>
+<li><strong>schlofen</strong>: dat, wat een nuets am Bett mécht</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Mir waarden op de Kleeschen.</em></li>
+<li><em>De Kleeschen kënnt geschwënn.</em></li>
+<li><em>Ech lauschteren dat Lidd nach eng Kéier.</em></li>
+</ul>
+
+<p>A fir an de Feierdeeg de ganzen Dag Lëtzebuergesch ze héieren: Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> lafen d'Tele an d'Radioe live.</p>

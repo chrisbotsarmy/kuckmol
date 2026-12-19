@@ -1,0 +1,49 @@
+titre: Playlist : les chansons du Kleeschen et de Noël en luxembourgeois
+description: Une playlist pour apprendre le luxembourgeois en décembre : l'album « Mir waarden op een... » de Zinglabumm, ses 10 chansons les plus écoutées, leurs titres traduits et le vocabulaire à retenir.
+chapo: Les chansons pour enfants sont parfaites pour apprendre : phrases courtes, mots simples, refrains qu'on retient sans effort.
+slug: playlist-chansons-kleeschen-noel-luxembourgeois
+---
+<p>En décembre, tous les enfants du Luxembourg chantent les mêmes chansons : celles du <strong>Kleeschen</strong>, saint Nicolas, qui passe le 6 décembre, puis celles de Noël. Pour un apprenant, c'est une mine : les phrases sont courtes, les mots simples, et les refrains restent en tête.</p>
+
+<h2>L'album à écouter</h2>
+<p>La liste la plus complète est l'album <strong>« Mir waarden op een... »</strong> du groupe <strong>Zinglabumm</strong>, sorti en 2008 : 37 titres, des chansons et des comptines. Le titre veut dire « Nous attendons quelqu'un... ». Vous devinez qui.</p>
+<ul>
+<li><a href="https://open.spotify.com/intl-fr/album/6s2w7bdEjej9QOoy6F4mZA" target="_blank" rel="noopener">Écouter l'album sur Spotify</a></li>
+<li><a href="https://open.spotify.com/intl-fr/artist/2UiViuT2OFJFbuIfUT1jKf" target="_blank" rel="noopener">La page de Zinglabumm sur Spotify</a></li>
+</ul>
+
+<h2>Les 10 chansons les plus écoutées</h2>
+<ul>
+<li><strong><a href="https://open.spotify.com/intl-fr/track/7qHppUdqhCV1XqikW8xC5g" target="_blank" rel="noopener">Léiwe Kleeschen, gudde Kleeschen</a></strong> : cher saint Nicolas, bon saint Nicolas. La plus connue de toutes.</li>
+<li><strong>Kanner, loosst mer lëschteg sinn</strong> : les enfants, soyons joyeux.</li>
+<li><strong>Am Uewe potert d'Feier</strong> : dans le poêle, le feu crépite.</li>
+<li><strong>Nach eemol ginn ech schlofen</strong> : je vais dormir encore une fois.</li>
+<li><strong>Ei, de Kleeschen kënnt geschwënn</strong> : saint Nicolas arrive bientôt.</li>
+<li><strong>Houséckerlidd</strong> : la chanson du Houseker, le compagnon sombre de saint Nicolas.</li>
+<li><strong>Zinniklos, vergiess mech net</strong> : saint Nicolas, ne m'oublie pas.</li>
+<li><strong>Wat rabbelt bei eis an der Strooss?</strong> : qu'est-ce qui fait ce bruit dans notre rue ?</li>
+<li><strong>Ech setzen de Schong</strong> : je pose ma chaussure.</li>
+<li><strong>Lu-lu-lu-lu-luussen</strong> : <em>luussen</em> veut dire guetter, regarder en cachette.</li>
+</ul>
+
+<div class="encadre"><b>À retenir</b><p>Écoutez une chanson trois fois. La première pour la musique, la deuxième pour repérer les mots que vous connaissez, la troisième pour chanter le refrain. Nous ne recopions pas les paroles ici : l'écoute suffit.</p></div>
+
+<h2>Le vocabulaire des titres</h2>
+<ul>
+<li><strong>de Kleeschen</strong> : saint Nicolas (on dit aussi <em>Zinniklos</em>)</li>
+<li><strong>den Houseker</strong> : le père Fouettard</li>
+<li><strong>waarden</strong> : attendre</li>
+<li><strong>geschwënn</strong> : bientôt</li>
+<li><strong>lëschteg</strong> : joyeux, gai</li>
+<li><strong>de Schong</strong> : la chaussure</li>
+<li><strong>schlofen</strong> : dormir</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Mir waarden op de Kleeschen.</em> Nous attendons saint Nicolas.</li>
+<li><em>De Kleeschen kënnt geschwënn.</em> Saint Nicolas arrive bientôt.</li>
+<li><em>Ech lauschteren dat Lidd nach eng Kéier.</em> J'écoute cette chanson encore une fois.</li>
+</ul>
+
+<p>Et pour entendre du luxembourgeois toute la journée pendant les fêtes : la télé et les radios sont <a href="{{home}}">en direct ici</a>.</p>

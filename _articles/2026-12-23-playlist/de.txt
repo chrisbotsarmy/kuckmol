@@ -1,0 +1,49 @@
+titre: Playlist: die Lieder zum Kleeschen und zu Weihnachten auf Luxemburgisch
+description: Eine Playlist, um im Dezember Luxemburgisch zu lernen: das Album „Mir waarden op een...“ von Zinglabumm, seine 10 meistgehörten Lieder, die Titel erklärt und der Wortschatz zum Merken.
+chapo: Kinderlieder sind ideal zum Lernen: kurze Sätze, einfache Wörter und Refrains, die im Ohr bleiben.
+slug: playlist-lieder-kleeschen-weihnachten-luxemburgisch
+---
+<p>Im Dezember singen alle Kinder in Luxemburg dieselben Lieder: zuerst die für den <strong>Kleeschen</strong>, den Nikolaus, der am 6. Dezember kommt, dann die Weihnachtslieder. Für Lernende ist das eine Fundgrube: Die Sätze sind kurz, die Wörter einfach, und die Refrains bleiben im Ohr.</p>
+
+<h2>Das Album zum Anhören</h2>
+<p>Die vollständigste Sammlung ist das Album <strong>„Mir waarden op een...“</strong> der Gruppe <strong>Zinglabumm</strong>, erschienen 2008: 37 Titel, Lieder und Verse. Der Titel bedeutet „Wir warten auf jemanden...“. Sie ahnen, auf wen.</p>
+<ul>
+<li><a href="https://open.spotify.com/intl-fr/album/6s2w7bdEjej9QOoy6F4mZA" target="_blank" rel="noopener">Das Album auf Spotify anhören</a></li>
+<li><a href="https://open.spotify.com/intl-fr/artist/2UiViuT2OFJFbuIfUT1jKf" target="_blank" rel="noopener">Die Seite von Zinglabumm auf Spotify</a></li>
+</ul>
+
+<h2>Die 10 meistgehörten Lieder</h2>
+<ul>
+<li><strong><a href="https://open.spotify.com/intl-fr/track/7qHppUdqhCV1XqikW8xC5g" target="_blank" rel="noopener">Léiwe Kleeschen, gudde Kleeschen</a></strong>: lieber Nikolaus, guter Nikolaus. Das bekannteste von allen.</li>
+<li><strong>Kanner, loosst mer lëschteg sinn</strong>: Kinder, lasst uns fröhlich sein.</li>
+<li><strong>Am Uewe potert d'Feier</strong>: im Ofen knistert das Feuer.</li>
+<li><strong>Nach eemol ginn ech schlofen</strong>: noch einmal gehe ich schlafen.</li>
+<li><strong>Ei, de Kleeschen kënnt geschwënn</strong>: der Nikolaus kommt bald.</li>
+<li><strong>Houséckerlidd</strong>: das Lied vom Houseker, dem dunklen Begleiter des Nikolaus.</li>
+<li><strong>Zinniklos, vergiess mech net</strong>: Nikolaus, vergiss mich nicht.</li>
+<li><strong>Wat rabbelt bei eis an der Strooss?</strong>: Was rumpelt da in unserer Straße?</li>
+<li><strong>Ech setzen de Schong</strong>: ich stelle den Schuh hinaus.</li>
+<li><strong>Lu-lu-lu-lu-luussen</strong>: <em>luussen</em> heißt heimlich gucken, spähen.</li>
+</ul>
+
+<div class="encadre"><b>Zum Merken</b><p>Hören Sie ein Lied dreimal. Beim ersten Mal für die Musik, beim zweiten Mal, um bekannte Wörter zu erkennen, beim dritten Mal, um den Refrain mitzusingen. Die Liedtexte drucken wir hier nicht ab: Zuhören genügt.</p></div>
+
+<h2>Der Wortschatz der Titel</h2>
+<ul>
+<li><strong>de Kleeschen</strong>: der Nikolaus (man sagt auch <em>Zinniklos</em>)</li>
+<li><strong>den Houseker</strong>: Knecht Ruprecht</li>
+<li><strong>waarden</strong>: warten</li>
+<li><strong>geschwënn</strong>: bald</li>
+<li><strong>lëschteg</strong>: lustig, fröhlich</li>
+<li><strong>de Schong</strong>: der Schuh</li>
+<li><strong>schlofen</strong>: schlafen</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Mir waarden op de Kleeschen.</em> Wir warten auf den Nikolaus.</li>
+<li><em>De Kleeschen kënnt geschwënn.</em> Der Nikolaus kommt bald.</li>
+<li><em>Ech lauschteren dat Lidd nach eng Kéier.</em> Ich höre das Lied noch einmal.</li>
+</ul>
+
+<p>Und um über die Feiertage den ganzen Tag Luxemburgisch zu hören: Fernsehen und Radios laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
