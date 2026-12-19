@@ -1,0 +1,38 @@
+titre: E gudde Rutsch ! Le réveillon et le Nouvel An au Luxembourg
+description: Silvester et Neijoerschdag au Luxembourg : que dit-on avant minuit, que dit-on après, ce qui est fermé le 1er janvier et les mots luxembourgeois à connaître.
+chapo: Deux jours, deux formules. Avant minuit on souhaite une bonne glissade, après minuit on souhaite beaucoup de bonheur.
+slug: reveillon-nouvel-an-au-luxembourg
+---
+<p>Le 31 décembre s'appelle <strong>Silvester</strong>. Le 1er janvier s'appelle <strong>Neijoerschdag</strong>, le jour du Nouvel An. Entre les deux, il y a minuit, et c'est minuit qui décide de ce que vous dites.</p>
+
+<h2>Avant minuit, après minuit</h2>
+<ul>
+<li><strong>Jusqu'au 31 décembre</strong> : <em>E gudde Rutsch!</em> Mot à mot : une bonne glissade. On le dit aux collègues, aux voisins, à la boulangère, pendant toute la dernière semaine de l'année.</li>
+<li><strong>À partir du 1er janvier</strong> : <em>Vill Gléck am Neie Joer!</em> Beaucoup de bonheur dans la nouvelle année. On le dit pendant tout le mois de janvier, la première fois qu'on revoit quelqu'un.</li>
+</ul>
+
+<h2>Comment se passe la soirée</h2>
+<p>La soirée du 31 se passe en famille ou entre amis, autour d'un bon repas. À minuit, on trinque et on se souhaite la bonne année. Les feux d'artifice font partie de la fête, mais leur usage est réglementé au Luxembourg : consultez les consignes sur le site de la Police grand-ducale avant d'en acheter.</p>
+<p>Le 1er janvier est un jour férié légal : les magasins, les banques et les administrations sont fermés. Beaucoup de familles gardent le sapin jusqu'au 6 janvier, le Dräikinneksdag.</p>
+
+<div class="encadre"><b>À retenir</b><p>Avant minuit : <em>E gudde Rutsch!</em> Après minuit : <em>Vill Gléck am Neie Joer!</em> Pour répondre dans les deux cas : <em>Merci, gläichfalls!</em> (merci, pareillement).</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>Silvester</strong> : le 31 décembre</li>
+<li><strong>den Neijoerschdag</strong> : le jour du Nouvel An</li>
+<li><strong>d'Mëtternuecht</strong> : minuit</li>
+<li><strong>ustoussen</strong> : trinquer</li>
+<li><strong>d'Freedefeier</strong> : le feu d'artifice</li>
+<li><strong>de Virsaz</strong> : la bonne résolution</li>
+<li><strong>gläichfalls</strong> : pareillement</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wat méchs du op Silvester?</em> Que fais-tu le 31 ?</li>
+<li><em>Mir feieren doheem mat Frënn.</em> Nous fêtons à la maison avec des amis.</li>
+<li><em>Mäi Virsaz fir d'neit Joer: all Dag e bësse Lëtzebuergesch.</em> Ma résolution pour la nouvelle année : un peu de luxembourgeois chaque jour.</li>
+</ul>
+
+<p>Le soir du 31, écoutez les vœux et le compte à rebours en luxembourgeois : la télé et les radios sont <a href="{{home}}">en direct ici</a>.</p>

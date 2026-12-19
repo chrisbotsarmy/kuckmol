@@ -1,0 +1,38 @@
+titre: E gudde Rutsch! Silvester und Neujahr in Luxemburg
+description: Silvester und Neijoerschdag in Luxemburg: Was sagt man vor Mitternacht, was danach? Was am 1. Januar geschlossen ist und welche luxemburgischen Wörter man kennen sollte.
+chapo: Zwei Tage, zwei Formeln. Vor Mitternacht wünscht man einen guten Rutsch, nach Mitternacht viel Glück.
+slug: silvester-und-neujahr-in-luxemburg
+---
+<p>Der 31. Dezember heißt <strong>Silvester</strong>, wie im Deutschen. Der 1. Januar heißt <strong>Neijoerschdag</strong>, der Neujahrstag. Dazwischen liegt Mitternacht, und Mitternacht entscheidet, was Sie sagen.</p>
+
+<h2>Vor Mitternacht, nach Mitternacht</h2>
+<ul>
+<li><strong>Bis zum 31. Dezember</strong>: <em>E gudde Rutsch!</em> Einen guten Rutsch! Das sagt man zu Kollegen, Nachbarn und beim Bäcker, die ganze letzte Woche des Jahres.</li>
+<li><strong>Ab dem 1. Januar</strong>: <em>Vill Gléck am Neie Joer!</em> Viel Glück im neuen Jahr! Das sagt man den ganzen Januar, wenn man jemanden zum ersten Mal wiedersieht.</li>
+</ul>
+
+<h2>So läuft der Abend ab</h2>
+<p>Den Abend des 31. verbringt man mit der Familie oder mit Freunden, bei einem guten Essen. Um Mitternacht stößt man an und wünscht sich ein gutes neues Jahr. Feuerwerk gehört zum Fest, ist in Luxemburg aber geregelt: Lesen Sie vor dem Kauf die Hinweise auf der Website der Police grand-ducale.</p>
+<p>Der 1. Januar ist ein gesetzlicher Feiertag: Geschäfte, Banken und Verwaltungen sind geschlossen. Viele Familien lassen den Weihnachtsbaum bis zum 6. Januar stehen, dem Dräikinneksdag.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Vor Mitternacht: <em>E gudde Rutsch!</em> Nach Mitternacht: <em>Vill Gléck am Neie Joer!</em> Die Antwort passt immer: <em>Merci, gläichfalls!</em> (Danke, gleichfalls).</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>Silvester</strong>: Silvester, der 31. Dezember</li>
+<li><strong>den Neijoerschdag</strong>: der Neujahrstag</li>
+<li><strong>d'Mëtternuecht</strong>: die Mitternacht</li>
+<li><strong>ustoussen</strong>: anstoßen</li>
+<li><strong>d'Freedefeier</strong>: das Feuerwerk</li>
+<li><strong>de Virsaz</strong>: der Vorsatz</li>
+<li><strong>gläichfalls</strong>: gleichfalls</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wat méchs du op Silvester?</em> Was machst du an Silvester?</li>
+<li><em>Mir feieren doheem mat Frënn.</em> Wir feiern zu Hause mit Freunden.</li>
+<li><em>Mäi Virsaz fir d'neit Joer: all Dag e bësse Lëtzebuergesch.</em> Mein Vorsatz fürs neue Jahr: jeden Tag ein bisschen Luxemburgisch.</li>
+</ul>
+
+<p>Am Abend des 31. hören Sie die Wünsche und den Countdown auf Luxemburgisch: Fernsehen und Radios laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

@@ -1,0 +1,31 @@
+titre: Dräikinneksdag: the Three Kings cake, Luxembourg style
+description: On 6 January, Luxembourg celebrates Dräikinneksdag with the Dräikinnekskuch. What it is, how it works and the Luxembourgish words to know.
+chapo: On 6 January people share a cake, look for the bean, and someone becomes king or queen for the day.
+slug: draikinneksdag-three-kings-cake-luxembourg
+---
+<p>6 January is <strong>Dräikinneksdag</strong>. Word for word: Three Kings Day. It is Epiphany. In Luxembourg it is not a public holiday: people work and schools are open. But there is cake.</p>
+
+<h2>The Dräikinnekskuch</h2>
+<p>The cake is called <strong>Dräikinnekskuch</strong>, Three Kings cake. Many people also use the French name, galette des rois. It is round and golden, made of puff pastry and filled with frangipane, an almond cream. Bakeries start selling it at the end of December.</p>
+<p>A surprise is hidden inside. It used to be a dried bean, <em>eng Boun</em>. Today it is often a small porcelain figurine. Whoever finds it in their slice is king or queen for the day and wears a golden cardboard crown.</p>
+
+<div class="encadre"><b>Remember</b><p>6 January, not a public holiday. A frangipane cake, a hidden bean, a crown. Many families keep the Christmas tree up until that day.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>déi dräi Kinneken</strong>: the three kings</li>
+<li><strong>de Kuch</strong>: the cake</li>
+<li><strong>d'Stéck</strong>: the slice, the piece</li>
+<li><strong>d'Boun</strong>: the bean</li>
+<li><strong>de Kinnek, d'Kinnigin</strong>: the king, the queen</li>
+<li><strong>d'Kroun</strong>: the crown</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wien huet d'Boun?</em> Who has the bean?</li>
+<li><em>Ech sinn haut d'Kinnigin!</em> I am the queen today!</li>
+<li><em>Wëlls du nach e Stéck Kuch?</em> Would you like another slice of cake?</li>
+</ul>
+
+<p>At the office or at home, it is a good moment to try a sentence in Luxembourgish. To hear the language every day, TV and radio are live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

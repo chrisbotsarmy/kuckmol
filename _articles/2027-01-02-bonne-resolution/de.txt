@@ -1,0 +1,41 @@
+titre: Guter Vorsatz 2027: Luxemburgisch lernen in 15 Minuten am Tag
+description: Ein einfacher Plan, um in 15 Minuten am Tag Luxemburgisch zu lernen: Radio hören, fernsehen, Wörter notieren, wiederholen. Tag für Tag, mit kostenlosen Mitteln.
+chapo: Zwei Stunden am Tag braucht niemand. Fünfzehn Minuten reichen, wenn man sie jeden Tag macht.
+slug: luxemburgisch-lernen-15-minuten-am-tag
+---
+<p>Guter Vorsatz für den Januar: Luxemburgisch lernen. Anfangen ist nicht das Schwierige. Schwierig ist, im Februar weiterzumachen. Dieser Plan dauert fünfzehn Minuten am Tag und kostet nichts.</p>
+
+<h2>Die 15 Minuten, immer in derselben Reihenfolge</h2>
+<ul>
+<li><strong>5 Minuten: hören.</strong> Schalten Sie morgens beim Kaffee ein Radio auf Luxemburgisch ein. Sie verstehen nicht alles, das ist normal. Das Ohr gewöhnt sich daran.</li>
+<li><strong>5 Minuten: lernen.</strong> Eine kurze Lektion in einem kostenlosen Onlinekurs. Kurse finden Sie auf der Seite <a href="{{res}}">Lernen</a>.</li>
+<li><strong>5 Minuten: notieren und wiederholen.</strong> Drei neue Wörter pro Tag in ein Heft. Sprechen Sie sie laut aus. Am nächsten Tag lesen Sie die Wörter vom Vortag noch einmal.</li>
+</ul>
+
+<h2>Eine typische Woche</h2>
+<ul>
+<li><strong>Montag bis Freitag</strong>: die 15 Minuten von oben.</li>
+<li><strong>Samstag</strong>: Sehen Sie die Fernsehnachrichten auf Luxemburgisch. Die Bilder helfen beim Verstehen.</li>
+<li><strong>Sonntag</strong>: Lesen Sie die Wörter der Woche noch einmal. Fünfzehn Wörter sind schon ein kleines Gespräch.</li>
+</ul>
+
+<div class="encadre"><b>Zum Merken</b><p>Drei Wörter am Tag ergeben mehr als tausend Wörter im Jahr. Lieber 15 Minuten jeden Tag als zwei Stunden am Sonntag.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>léieren</strong>: lernen</li>
+<li><strong>lauschteren</strong>: zuhören</li>
+<li><strong>kucken</strong>: schauen</li>
+<li><strong>widderhuelen</strong>: wiederholen</li>
+<li><strong>d'Wuert</strong>: das Wort</li>
+<li><strong>all Dag</strong>: jeden Tag</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech léiere Lëtzebuergesch.</em> Ich lerne Luxemburgisch.</li>
+<li><em>Ech lauschteren all Dag Radio.</em> Ich höre jeden Tag Radio.</li>
+<li><em>Kënnt Dir dat w.e.g. widderhuelen?</em> Können Sie das bitte wiederholen?</li>
+</ul>
+
+<p>Um heute anzufangen: Fernsehen und Radios auf Luxemburgisch laufen kostenlos und live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

@@ -1,0 +1,31 @@
+titre: Dräikinneksdag: den Dräikinnekskuch a wien d'Boun fënnt
+description: De 6. Januar ass Dräikinneksdag zu Lëtzebuerg. Wat ass den Dräikinnekskuch, wat ass d'Boun, a wéi eng Wierder soll ee kennen?
+chapo: De 6. Januar deelt een e Kuch, sicht d'Boun, an ee gëtt Kinnek oder Kinnigin fir een Dag.
+slug: draikinneksdag-den-draikinnekskuch
+---
+<p>De 6. Januar ass <strong>Dräikinneksdag</strong>: den Dag vun den dräi Kinneken. Zu Lëtzebuerg ass dat kee Feierdag: Et gëtt geschafft, an d'Schoule sinn op. Mee et gëtt Kuch giess.</p>
+
+<h2>Den Dräikinnekskuch</h2>
+<p>De Kuch heescht <strong>Dräikinnekskuch</strong>. Vill Leit soen och „Galette des rois“, op Franséisch. Hien ass ronn a gëllen, aus Bliederdeeg, a mat Frangipane gefëllt. Et fënnt een e schonn Enn Dezember beim Bäcker.</p>
+<p>Am Kuch ass eng Iwwerraschung verstoppt. Fréier war dat eng dréche Boun. Haut ass et dacks eng kleng Figur aus Porzeläin. Wien se a sengem Stéck fënnt, ass Kinnek oder Kinnigin fir een Dag a kritt eng gëlle Kroun aus Kartong.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>De 6. Januar, kee Feierdag. E Kuch mat Frangipane, eng verstoppte Boun, eng Kroun. Vill Famille loossen de Chrëschtbeemche bis deen Dag stoen.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>déi dräi Kinneken</strong>: dräi Männer, déi dem Jesuskand Kaddoe bruecht hunn</li>
+<li><strong>de Kuch</strong>: eppes Séisses, dat ee bäckt</li>
+<li><strong>d'Stéck</strong>: en Deel vum Kuch</li>
+<li><strong>d'Boun</strong>: e klengt Geméis; am Kuch ass et d'Iwwerraschung</li>
+<li><strong>de Kinnek, d'Kinnigin</strong>: de Chef an d'Chefin vun engem Kinnekräich</li>
+<li><strong>d'Kroun</strong>: dat, wat de Kinnek um Kapp huet</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wien huet d'Boun?</em></li>
+<li><em>Ech sinn haut d'Kinnigin!</em></li>
+<li><em>Wëlls du nach e Stéck Kuch?</em></li>
+</ul>
+
+<p>Am Büro oder doheem ass dat e gudde Moment fir e Saz op Lëtzebuergesch. Fir d'Sprooch all Dag ze héieren: Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> lafen d'Tele an d'Radioe live.</p>

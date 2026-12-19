@@ -1,0 +1,41 @@
+titre: Virsaz fir 2027: Lëtzebuergesch léieren a 15 Minutten den Dag
+description: En einfache Plang, fir a 15 Minutten den Dag Lëtzebuergesch ze léieren: Radio lauschteren, Tele kucken, Wierder opschreiwen a widderhuelen. Gratis.
+chapo: Et brauch een net zwou Stonnen den Dag. Fofzéng Minutte geet duer, wann een et all Dag mécht.
+slug: letzebuergesch-leieren-15-minutten-den-dag
+---
+<p>E gudde Virsaz fir de Januar: Lëtzebuergesch léieren. Ufänken ass net schwéier. Schwéier ass et, am Februar weiderzemaachen. Dëse Plang dauert fofzéng Minutten den Dag a kascht näischt.</p>
+
+<h2>Déi 15 Minutten, ëmmer an där selwechter Reiefolleg</h2>
+<ul>
+<li><strong>5 Minutten: lauschteren.</strong> Maacht moies beim Kaffi e Radio op Lëtzebuergesch un. Dir verstitt net alles, dat ass normal. D'Ouer gewinnt sech drun.</li>
+<li><strong>5 Minutten: léieren.</strong> Eng kuerz Lektioun an engem gratis Online-Cours. Dir fannt der op der Säit <a href="{{res}}">Léieren</a>.</li>
+<li><strong>5 Minutten: opschreiwen a widderhuelen.</strong> Dräi nei Wierder den Dag an engem Heft. Sot se haart. Den Dag duerno liest Dir d'Wierder vu gëschter nach eng Kéier.</li>
+</ul>
+
+<h2>Eng normal Woch</h2>
+<ul>
+<li><strong>Vu méindes bis freides</strong>: déi 15 Minutte vun uewen.</li>
+<li><strong>Samschdes</strong>: Kuckt d'Noriichten op Lëtzebuergesch op der Tele. D'Biller hëllefen ze verstoen.</li>
+<li><strong>Sonndes</strong>: Liest d'Wierder vun der Woch nach eng Kéier. Fofzéng Wierder, dat ass schonn e klengt Gespréich.</li>
+</ul>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Dräi Wierder den Dag, dat si méi wéi dausend Wierder an engem Joer. Besser 15 Minutten all Dag wéi zwou Stonne sonndes.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>léieren</strong>: eppes Neies an de Kapp kréien</li>
+<li><strong>lauschteren</strong>: mat den Ouere gutt oppassen</li>
+<li><strong>kucken</strong>: mat den Ae gutt oppassen</li>
+<li><strong>widderhuelen</strong>: eppes nach eng Kéier soen oder maachen</li>
+<li><strong>d'Wuert</strong>: „Haus“ ass e Wuert, „Kaffi“ ass e Wuert</li>
+<li><strong>all Dag</strong>: méindes, dënschdes, mëttwochs… ouni Paus</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech léiere Lëtzebuergesch.</em></li>
+<li><em>Ech lauschteren all Dag Radio.</em></li>
+<li><em>Kënnt Dir dat w.e.g. widderhuelen?</em></li>
+</ul>
+
+<p>Fir haut unzefänken: D'Tele an d'Radioen op Lëtzebuergesch lafe gratis a live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

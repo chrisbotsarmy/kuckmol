@@ -1,0 +1,32 @@
+titre: Liichtmëssdag: why children go from house to house with lanterns
+description: On the evening of 2 February, children in Luxembourg go from door to door with lanterns and sing. What Liichtmëssdag is, what to have ready and the words to know.
+chapo: On 2 February your doorbell rings at nightfall. It is children with lanterns. Here is what to do.
+slug: liichtmessdag-2-february-lanterns-luxembourg
+---
+<p>2 February is <strong>Liichtmëssdag</strong>. The word has three parts: <em>Liicht</em> (light), <em>Mëss</em> (mass), <em>Dag</em> (day). In English: Candlemas. In Luxembourg it is above all the children's evening.</p>
+
+<h2>What happens</h2>
+<p>At nightfall, children walk through the streets of their neighbourhood, with adults or older children. They carry colourful lanterns, often made specially for the evening: the <strong>Liichtebengelcher</strong>. They ring doorbells and sing a song, "Léiwer Härgottsblieschen". In return they get sweets or a few coins. This is called <em>liichte goen</em>.</p>
+<p>The custom is one of the oldest in the country. It goes back to pre-Christian times and is linked today to Saint Blaise, whose feast day is 3 February. Since October 2025 it has been on the national inventory of intangible cultural heritage.</p>
+
+<div class="encadre"><b>Remember</b><p>On the evening of 2 February, keep sweets or small coins by the door. The children ring, sing, you give, they say thank you. It is not a public holiday.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Liicht</strong>: the light</li>
+<li><strong>de Liichtebengelchen</strong>: the lantern on a stick</li>
+<li><strong>d'Kanner</strong>: the children</li>
+<li><strong>sangen</strong>: to sing</li>
+<li><strong>schellen</strong>: to ring the doorbell</li>
+<li><strong>d'Kamellen</strong>: the sweets</li>
+<li><strong>vun Haus zu Haus</strong>: from house to house</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>D'Kanner gi vun Haus zu Haus.</em> The children go from house to house.</li>
+<li><em>Dir hutt schéi gesongen!</em> You sang beautifully!</li>
+<li><em>Hei sinn e puer Kamelle fir iech.</em> Here are a few sweets for you.</li>
+</ul>
+
+<p>On the evening of 2 February, watch the day's reports in Luxembourgish: TV and radio are live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

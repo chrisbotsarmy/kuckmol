@@ -1,0 +1,38 @@
+titre: Léiwer Härgottsblieschen: das Lied zum Liichtmëssdag und sein Wortschatz
+description: Am 2. Februar singen die Kinder in Luxemburg „Léiwer Härgottsblieschen“. Was der Titel bedeutet, worum das Lied bittet und welche luxemburgischen Wörter man sich merken sollte.
+chapo: Jedes Kind im Land kennt es. Es geht um einen Heiligen, um Speck und um Erbsen.
+slug: leiwer-hargottsblieschen-lied-liichtmessdag
+---
+<p>Am Abend des 2. Februar hören Sie vor jeder Tür dasselbe Lied: <strong>„Léiwer Härgottsblieschen“</strong>. Es ist das Lied zum Liichtmëssdag, dem Abend der Laternen (der Artikel dazu steht <a href="{{blog}}">im Blog</a>). Es ist kurz, und sein Wortschatz ist sehr nützlich.</p>
+
+<h2>Was bedeutet der Titel?</h2>
+<ul>
+<li><strong>léif</strong>: lieb. <em>Léiwer</em> ist die männliche Form.</li>
+<li><strong>den Härgott</strong>: der Herrgott.</li>
+<li><strong>Blieschen</strong>: der kleine Blasius. Gemeint ist der heilige Blasius, dessen Tag der 3. Februar ist, der Tag nach dem Liichtmëssdag.</li>
+</ul>
+<p>Das <em>-chen</em> am Ende ist eine Verkleinerung, wie im Deutschen. Sie kennen es schon: <em>Kleeschen</em>, <em>Liichtebengelchen</em>, <em>Chrëschtkëndchen</em>.</p>
+
+<h2>Worum bittet das Lied?</h2>
+<p>Die Kinder bitten um Essen: um Speck und Erbsen. Früher zogen sie von Haus zu Haus, um Lebensmittel zu bekommen. Heute bekommen sie Süßigkeiten oder ein paar Münzen, aber das Lied ist dasselbe geblieben.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Den Liedtext drucken wir hier nicht ab. Sie finden ihn auf <a href="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/candlemas-day.html" target="_blank" rel="noopener">der offiziellen Seite von luxembourg.public.lu</a>. Noch einfacher: am Abend des 2. Februar die Tür öffnen.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Lidd</strong>: das Lied</li>
+<li><strong>de Speck</strong>: der Speck</li>
+<li><strong>d'Ierbessen</strong>: die Erbsen</li>
+<li><strong>ginn</strong>: geben</li>
+<li><strong>léif</strong>: lieb</li>
+<li><strong>kleng</strong>: klein</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Kenns du dat Lidd?</em> Kennst du das Lied?</li>
+<li><em>D'Kanner sangen um Liichtmëssdag.</em> Die Kinder singen am Liichtmëssdag.</li>
+<li><em>Gëff mir w.e.g. d'Ierbessen.</em> Gib mir bitte die Erbsen.</li>
+</ul>
+
+<p>Am 2. Februar sehen Sie die Reportagen des Tages auf Luxemburgisch: Fernsehen und Radios laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

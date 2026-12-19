@@ -1,0 +1,32 @@
+titre: Liichtmëssdag: Warum die Kinder mit Laternen von Haus zu Haus ziehen
+description: Am Abend des 2. Februar ziehen die Kinder in Luxemburg mit Laternen von Tür zu Tür und singen. Was der Liichtmëssdag ist, was man bereithalten sollte und die wichtigsten Wörter.
+chapo: Am 2. Februar klingelt es bei Ihnen, sobald es dunkel wird. Es sind Kinder mit Laternen. So reagieren Sie richtig.
+slug: liichtmessdag-2-februar-laternen-luxemburg
+---
+<p>Der 2. Februar ist der <strong>Liichtmëssdag</strong>. Das Wort hat drei Teile: <em>Liicht</em> (Licht), <em>Mëss</em> (Messe), <em>Dag</em> (Tag). Auf Deutsch: Lichtmess. In Luxemburg ist es vor allem der Abend der Kinder.</p>
+
+<h2>Was an diesem Abend passiert</h2>
+<p>Sobald es dunkel wird, ziehen die Kinder durch die Straßen ihres Viertels, begleitet von Erwachsenen oder von größeren Kindern. Sie tragen bunte Laternen, die oft eigens für diesen Abend gebastelt werden: die <strong>Liichtebengelcher</strong>. Sie klingeln an den Türen und singen ein Lied, „Léiwer Härgottsblieschen“. Dafür bekommen sie Süßigkeiten oder ein paar Münzen. Das nennt man <em>liichte goen</em>.</p>
+<p>Der Brauch gehört zu den ältesten des Landes. Er stammt aus vorchristlicher Zeit und ist heute mit dem heiligen Blasius verbunden, dessen Tag der 3. Februar ist. Seit Oktober 2025 steht er im nationalen Inventar des immateriellen Kulturerbes.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Am Abend des 2. Februar: Süßigkeiten oder Kleingeld an die Tür legen. Die Kinder klingeln, singen, Sie geben etwas, sie sagen Danke. Es ist kein Feiertag.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Liicht</strong>: das Licht</li>
+<li><strong>de Liichtebengelchen</strong>: die Laterne am Stab</li>
+<li><strong>d'Kanner</strong>: die Kinder</li>
+<li><strong>sangen</strong>: singen</li>
+<li><strong>schellen</strong>: klingeln</li>
+<li><strong>d'Kamellen</strong>: die Bonbons</li>
+<li><strong>vun Haus zu Haus</strong>: von Haus zu Haus</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>D'Kanner gi vun Haus zu Haus.</em> Die Kinder gehen von Haus zu Haus.</li>
+<li><em>Dir hutt schéi gesongen!</em> Ihr habt schön gesungen!</li>
+<li><em>Hei sinn e puer Kamelle fir iech.</em> Hier sind ein paar Bonbons für euch.</li>
+</ul>
+
+<p>Am Abend des 2. Februar sehen Sie die Reportagen des Tages auf Luxemburgisch: Fernsehen und Radios laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

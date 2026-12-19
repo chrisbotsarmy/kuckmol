@@ -1,0 +1,32 @@
+titre: Liichtmëssdag : pourquoi les enfants passent de maison en maison avec des lampions
+description: Le 2 février au soir, les enfants du Luxembourg vont de porte en porte avec des lampions et chantent. Ce qu'est le Liichtmëssdag, quoi préparer et les mots à connaître.
+chapo: Le 2 février, on sonne chez vous à la tombée de la nuit. Ce sont des enfants avec des lampions. Voici quoi faire.
+slug: liichtmessdag-2-fevrier-lampions-luxembourg
+---
+<p>Le 2 février, c'est le <strong>Liichtmëssdag</strong>. Le mot se découpe en trois : <em>Liicht</em> (lumière), <em>Mëss</em> (messe), <em>Dag</em> (jour). En français, c'est la Chandeleur. Au Luxembourg, c'est surtout la soirée des enfants.</p>
+
+<h2>Ce qui se passe</h2>
+<p>À la tombée de la nuit, les enfants parcourent les rues de leur quartier, accompagnés par des adultes ou par des plus grands. Ils portent des lampions colorés, souvent fabriqués exprès pour ce soir-là : les <strong>Liichtebengelcher</strong>. Ils sonnent aux portes et chantent une chanson, « Léiwer Härgottsblieschen ». En échange, ils reçoivent des bonbons ou quelques pièces. On appelle cela <em>liichte goen</em>.</p>
+<p>La tradition est une des plus anciennes du pays. Elle remonte à l'époque préchrétienne et elle est liée aujourd'hui à saint Blaise, fêté le lendemain, le 3 février. Depuis octobre 2025, elle figure à l'inventaire national du patrimoine culturel immatériel.</p>
+
+<div class="encadre"><b>À retenir</b><p>Le 2 février au soir, gardez des bonbons ou des petites pièces près de la porte. Les enfants sonnent, chantent, vous donnez, ils disent merci. Ce n'est pas un jour férié.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Liicht</strong> : la lumière</li>
+<li><strong>de Liichtebengelchen</strong> : le lampion</li>
+<li><strong>d'Kanner</strong> : les enfants</li>
+<li><strong>sangen</strong> : chanter</li>
+<li><strong>schellen</strong> : sonner (à la porte)</li>
+<li><strong>d'Kamellen</strong> : les bonbons</li>
+<li><strong>vun Haus zu Haus</strong> : de maison en maison</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>D'Kanner gi vun Haus zu Haus.</em> Les enfants vont de maison en maison.</li>
+<li><em>Dir hutt schéi gesongen!</em> Vous avez bien chanté !</li>
+<li><em>Hei sinn e puer Kamelle fir iech.</em> Voici quelques bonbons pour vous.</li>
+</ul>
+
+<p>Le soir du 2 février, regardez les reportages du jour en luxembourgeois : la télé et les radios sont <a href="{{home}}">en direct ici</a>.</p>

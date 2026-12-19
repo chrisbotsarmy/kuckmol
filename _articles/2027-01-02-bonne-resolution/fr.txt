@@ -1,0 +1,41 @@
+titre: Bonne résolution 2027 : apprendre le luxembourgeois en 15 minutes par jour
+description: Un plan simple pour apprendre le luxembourgeois en 15 minutes par jour : écouter la radio, regarder la télé, noter des mots, répéter. Jour par jour, avec des outils gratuits.
+chapo: Pas besoin de deux heures par jour. Quinze minutes suffisent, à condition de le faire tous les jours.
+slug: apprendre-le-luxembourgeois-15-minutes-par-jour
+---
+<p>Bonne résolution de janvier : apprendre le luxembourgeois. Le plus dur n'est pas de commencer, c'est de continuer en février. Ce plan tient en quinze minutes par jour et ne coûte rien.</p>
+
+<h2>Les 15 minutes, toujours dans le même ordre</h2>
+<ul>
+<li><strong>5 minutes : écouter.</strong> Mettez une radio en luxembourgeois, le matin, pendant le café. Vous ne comprenez pas tout, c'est normal. L'oreille s'habitue.</li>
+<li><strong>5 minutes : apprendre.</strong> Une leçon courte sur un cours en ligne gratuit. Vous en trouverez sur la page <a href="{{res}}">Apprendre</a>.</li>
+<li><strong>5 minutes : noter et répéter.</strong> Trois mots nouveaux par jour dans un carnet. Dites-les à voix haute. Le lendemain, relisez les mots de la veille.</li>
+</ul>
+
+<h2>La semaine type</h2>
+<ul>
+<li><strong>Du lundi au vendredi</strong> : les 15 minutes ci-dessus.</li>
+<li><strong>Le samedi</strong> : regardez le journal télévisé en luxembourgeois. Les images aident à comprendre.</li>
+<li><strong>Le dimanche</strong> : relisez les mots de la semaine. Quinze mots, c'est déjà une petite conversation.</li>
+</ul>
+
+<div class="encadre"><b>À retenir</b><p>Trois mots par jour, cela fait plus de mille mots en un an. Mieux vaut 15 minutes tous les jours que deux heures le dimanche.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>léieren</strong> : apprendre</li>
+<li><strong>lauschteren</strong> : écouter</li>
+<li><strong>kucken</strong> : regarder</li>
+<li><strong>widderhuelen</strong> : répéter</li>
+<li><strong>d'Wuert</strong> : le mot</li>
+<li><strong>all Dag</strong> : tous les jours</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech léiere Lëtzebuergesch.</em> J'apprends le luxembourgeois.</li>
+<li><em>Ech lauschteren all Dag Radio.</em> J'écoute la radio tous les jours.</li>
+<li><em>Kënnt Dir dat w.e.g. widderhuelen?</em> Pouvez-vous répéter, s'il vous plaît ?</li>
+</ul>
+
+<p>Pour commencer aujourd'hui : la télé et les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement.</p>
