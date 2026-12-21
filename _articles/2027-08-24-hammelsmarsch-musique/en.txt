@@ -1,0 +1,29 @@
+titre: Hämmelsmarsch: the music that opens the funfair
+description: Discover the tradition of Luxembourg's sheep march, its links with village fairs and the Schueberfouer, and learn six useful words for listening and speaking.
+chapo: Find out why a tune played by local musicians is associated with sheep and the annual funfair.
+slug: hammelsmarsch-music-funfair
+---
+<p>When a local music society plays the Hämmelsmarsch in the streets of a Luxembourgish village, it can signal the beginning of the fair. The musicians are inviting their neighbours to join the festivities. Hammel means a castrated male sheep, and Marsch is a musical march here.</p>
+<h2>From sheep to marching bands</h2>
+<p>Luxembourg's official information portal traces the custom back to shooting competitions associated with the Schueberfouer. A sheep was offered as a prize to the winner. Before the competition, shepherds showed off their animals in a procession followed by musicians. The march survived the disappearance of these competitions.</p>
+<p>In the nineteenth century, the Luxembourgish poet Michel Lentz wrote words to accompany the existing folk tune. The original composer is unknown. The song also appeared in some publications under the title Schuebermëss. The Schueberfouer and the Hämmelsmarsch have been included in Luxembourg's national inventory of intangible cultural heritage since 2008.</p>
+<p>Today, village music societies parade without sheep and collect donations to support their activities. At the opening of the Fouer in the capital, however, sheep traditionally still accompany the musicians.</p>
+<h2>Practical information</h2>
+<p>The Schueberfouer is scheduled for 20 August to 8 September 2027 on the Glacis. Check the city's programme for the timing of the procession. A video of the Walfer Musek on the <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/kermesse-haemmelsmarsch.html" target="_blank" rel="noopener">official Luxembourg portal</a> lets you hear the march as the musicians walk through a village. Listen for the rhythm and notice how it matches their steps.</p>
+<div class="encadre"><b>Remember</b><p>Michel Lentz wrote the words for the Hämmelsmarsch. Local musicians use the traditional tune to announce fairs and sometimes collect donations for their societies.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>den Hammel</strong>: the castrated male sheep</li>
+<li><strong>de Marsch</strong>: the march</li>
+<li><strong>d'Musek</strong>: the music</li>
+<li><strong>d'Kiermes</strong>: the parish fair</li>
+<li><strong>d'Duerf</strong>: the village</li>
+<li><strong>de Museksveräin</strong>: the music society</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech héieren d'Musek.</em> I can hear the music.</li>
+<li><em>Haut ass Kiermes.</em> Today is the fair.</li>
+<li><em>Mir ginn an d'Duerf.</em> We are going to the village.</li>
+</ul>
+<p>Follow reports about the Fouer on <a href="{{home}}">the Kuck mol! home page</a> and listen for the word Hämmelsmarsch on the radio.</p>

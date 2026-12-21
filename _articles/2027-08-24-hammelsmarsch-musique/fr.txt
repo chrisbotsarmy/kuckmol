@@ -1,0 +1,29 @@
+titre: Hämmelsmarsch : la musique qui ouvre la kermesse
+description: Découvrez la marche des moutons, la tradition musicale des kermesses au Luxembourg et son lien avec la Schueberfouer. Apprenez six mots luxembourgeois utiles.
+chapo: Pourquoi des moutons accompagnaient-ils autrefois les musiciens ? Une marche populaire raconte l'histoire des kermesses luxembourgeoises.
+slug: hammelsmarsch-musique-kermesse
+---
+<p>Dans une commune luxembourgeoise, entendre le Hämmelsmarsch dans la rue peut annoncer la kermesse. La société musicale locale joue cette marche pour inviter les habitants à la fête. Le nom vient du mot Hammel, qui désigne un mouton mâle castré, et de Marsch, une marche musicale.</p>
+<h2>Des moutons aux fanfares</h2>
+<p>Selon le portail officiel du Luxembourg, la coutume remonte aux concours de tir associés à la Schueberfouer. Un mouton servait de prix. Avant le concours, les bergers présentaient leurs animaux dans un cortège accompagné des musiciens. La marche a survécu à ces concours.</p>
+<p>Au XIXe siècle, le poète Michel Lentz a écrit un texte sur la mélodie populaire, dont le compositeur n'est pas connu. La chanson porte également le titre Schuebermëss dans certaines publications. Depuis 2008, la Schueberfouer et le Hämmelsmarsch figurent dans l'inventaire national du patrimoine culturel immatériel.</p>
+<p>Dans les villages, les sociétés musicales passent dans les rues sans les moutons d'autrefois et recueillent des dons pour financer leurs activités. Dans la capitale, des moutons accompagnent encore traditionnellement les musiciens lors de l'ouverture de la Fouer.</p>
+<h2>En pratique</h2>
+<p>La Schueberfouer a lieu du 20 août au 8 septembre 2027 sur le champ du Glacis. Pour connaître les horaires du cortège, consultez le programme de la Ville. Sur le <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/kermesse-haemmelsmarsch.html" target="_blank" rel="noopener">portail officiel</a>, une vidéo de la Walfer Musek permet d'écouter la marche jouée dans les rues. Essayez de repérer le rythme des pas des musiciens.</p>
+<div class="encadre"><b>À retenir</b><p>Le Hämmelsmarsch est un air populaire dont Michel Lentz a écrit le texte. Les musiciens annoncent les kermesses et collectent parfois des dons.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>den Hammel</strong> : le mouton mâle castré</li>
+<li><strong>de Marsch</strong> : la marche</li>
+<li><strong>d'Musek</strong> : la musique</li>
+<li><strong>d'Kiermes</strong> : la kermesse</li>
+<li><strong>d'Duerf</strong> : le village</li>
+<li><strong>de Museksveräin</strong> : la société musicale</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech héieren d'Musek.</em> J'entends la musique.</li>
+<li><em>Haut ass Kiermes.</em> Aujourd'hui, c'est la kermesse.</li>
+<li><em>Mir ginn an d'Duerf.</em> Nous allons au village.</li>
+</ul>
+<p>Écoutez les reportages sur la Fouer à la radio et à la télévision <a href="{{home}}">en direct ici</a>. Cherchez le mot Hämmelsmarsch.</p>

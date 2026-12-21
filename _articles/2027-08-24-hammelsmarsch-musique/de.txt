@@ -1,0 +1,29 @@
+titre: Hämmelsmarsch: die Musik zum Beginn der Kirmes
+description: Entdecken Sie den traditionellen Hämmelsmarsch in Luxemburg, seine Verbindung mit Schafen und der Schueberfouer sowie sechs nützliche luxemburgische Wörter.
+chapo: Was haben Schafe mit dem Musikstück gemeinsam, das bis heute in Luxemburg die Kirmes ankündigt?
+slug: hammelsmarsch-musik-kirmes
+---
+<p>Wenn in einer luxemburgischen Gemeinde der Hämmelsmarsch erklingt, kann das ein Zeichen für den Beginn der Kirmes sein. Der örtliche Musikverein zieht durch die Straßen und lädt die Menschen zum Fest ein. Ein Hammel ist ein kastriertes männliches Schaf, Marsch steht hier für ein Musikstück.</p>
+<h2>Vom Schaf zur Musikkapelle</h2>
+<p>Das offizielle luxemburgische Informationsportal führt den Brauch auf frühere Schießwettbewerbe im Rahmen der Schueberfouer zurück. Wer gewann, erhielt einen Hammel. Die Schäfer zeigten ihre schönsten Tiere zuvor bei einem Umzug, dem die Musiker folgten. Dieser Umzug blieb auch nach dem Ende der Wettbewerbe erhalten.</p>
+<p>Im 19. Jahrhundert verfasste der luxemburgische Dichter Michel Lentz einen Liedtext für die bereits bekannte Melodie. Wer diese ursprünglich komponiert hat, ist nicht geklärt. Das Stück wurde teilweise auch unter dem Titel Schuebermëss veröffentlicht. Seit 2008 stehen die Schueberfouer und der Hämmelsmarsch im nationalen Verzeichnis des immateriellen Kulturerbes.</p>
+<p>In den Dörfern ziehen die Mitglieder der Musikvereine heute ohne Schafe durch die Straßen. Dabei sammeln sie Spenden für ihre Vereine. Bei der Eröffnung der Fouer in der Hauptstadt werden die Musiker traditionell noch immer von Schafen begleitet.</p>
+<h2>Praktische Hinweise</h2>
+<p>Die Schueberfouer findet vom 20. August bis zum 8. September 2027 auf dem Glacis statt. Die Zeiten der Umzüge entnehmen Sie dem Programm der Stadt. Auf dem <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/kermesse-haemmelsmarsch.html" target="_blank" rel="noopener">offiziellen Informationsportal</a> sehen und hören Sie die Walfer Musek bei einem Marsch durch die Straßen. Achten Sie beim Zuhören auf den Rhythmus und beobachten Sie die Schritte der Musiker.</p>
+<div class="encadre"><b>Zum Merken</b><p>Michel Lentz schrieb den Text des Hämmelsmarsches. Mit dem Musikstück kündigen die Musiker die Kirmes an und sammeln oftmals Spenden.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>den Hammel</strong>: der Hammel</li>
+<li><strong>de Marsch</strong>: der Marsch</li>
+<li><strong>d'Musek</strong>: die Musik</li>
+<li><strong>d'Kiermes</strong>: die Kirmes</li>
+<li><strong>d'Duerf</strong>: das Dorf</li>
+<li><strong>de Museksveräin</strong>: der Musikverein</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech héieren d'Musek.</em> Ich höre die Musik.</li>
+<li><em>Haut ass Kiermes.</em> Heute ist Kirmes.</li>
+<li><em>Mir ginn an d'Duerf.</em> Wir gehen ins Dorf.</li>
+</ul>
+<p>Hören Sie auf <a href="{{home}}">der Startseite von Kuck mol!</a> Radio- und Fernsehberichte über die Fouer und achten Sie auf das Wort Hämmelsmarsch.</p>
