@@ -1,0 +1,29 @@
+titre: Sprangpressessioun: die Echternacher Springprozession
+description: Warum hüpfen Pilger durch Echternach? Entdecken Sie die Springprozession am Pfingstdienstag, 18. Mai 2027, ihre Bedeutung und luxemburgische Wörter dazu.
+chapo: In Echternach wird auch mit Bewegung gebetet. Lernen Sie einen Brauch kennen, der zum immateriellen Kulturerbe der UNESCO gehört.
+slug: echternacher-springprozession
+---
+<p>An jedem Pfingstdienstag versammeln sich Pilger in Echternach zur Springprozession, auf Luxemburgisch Sprangpressessioun. Für 2027 ist die Veranstaltung am Dienstag, 18. Mai, angekündigt. Musik und gemeinsames Hüpfen prägen diesen religiösen Brauch.</p>
+<h2>Eine Prozession zu Ehren des heiligen Willibrord</h2>
+<p>Der Mönch Willibrord gründete im Jahr 698 die Abtei von Echternach. Ihm zu Ehren beten die Teilnehmer der Prozession auf besondere Weise. Sie beziehen ihren ganzen Körper ein. Jeweils fünf oder sechs Personen bilden eine Reihe und halten sich über weiße Tücher miteinander verbunden. Begleitet von Musikgruppen setzen sie kleine Sprünge nach links und rechts. Die Musiker spielen dabei wiederholt dieselbe Polka-Melodie.</p>
+<p>Die Prozession führt durch die Stadt zur Basilika. In deren Krypta befindet sich das Grab des heiligen Willibrord, das die Pilger traditionell aufsuchen. Zum Abschluss findet ein Gottesdienst statt. Im Jahr 2010 wurde die Springprozession in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit der UNESCO aufgenommen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Planen Sie am 18. Mai ausreichend Zeit für die Anreise ins Echternacher Zentrum ein. Erkundigen Sie sich vorher beim Veranstalter nach Ablauf, Uhrzeiten und Zugang. Wenn Sie zuschauen, lassen Sie den Reihen genügend Platz. Achten Sie auf die Tücher und die Bewegungen der Pilger. Beschreiben Sie danach auf Luxemburgisch, wie sich die einzelnen Gruppen fortbewegen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Springprozession findet am Dienstag nach Pfingsten statt. 2027 ist für den 18. Mai ein Gedenken an den heiligen Willibrord angekündigt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Sprangpressessioun</strong>: die Springprozession</li>
+<li><strong>de Päischtdënschdeg</strong>: der Pfingstdienstag</li>
+<li><strong>de Pilger</strong>: der Pilger</li>
+<li><strong>de Grupp</strong>: die Gruppe</li>
+<li><strong>d'Musek</strong>: die Musik</li>
+<li><strong>d'Basilika</strong>: die Basilika</li>
+<li><strong>de Foulard</strong>: das Tuch</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>D'Sprangpressessioun ass zu Iechternach.</em> Die Springprozession findet in Echternach statt.</li>
+<li><em>Mir gi mat der Musek duerch d'Stad.</em> Wir gehen mit Musik durch die Stadt.</li>
+<li><em>Wéini fänkt d'Pressessioun un?</em> Wann beginnt die Prozession?</li>
+</ul>
+<p>Verfolgen Sie einen Bericht über Echternach im luxemburgischen Radio oder Fernsehen auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Versuchen Sie, wenigstens drei Wörter aus der Liste wiederzuerkennen.</p>
