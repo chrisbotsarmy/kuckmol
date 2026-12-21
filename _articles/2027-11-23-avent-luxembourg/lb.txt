@@ -1,0 +1,30 @@
+titre: D'Adventszäit zu Lëtzebuerg: Adventskranz an Adventskalenner
+description: Wat bedeiten den Adventskranz an den Adventskalenner? Entdeckt hir Geschicht, déi véier Käerzen a siwe nëtzlech Wierder fir d'Chrëschtzäit op Lëtzebuergesch.
+chapo: Mat véier Käerzen an engem Kalenner kann een d'Zäit bis Chrëschtdag zielen.
+slug: advent-letzebuerg-adventskranz-adventskalenner
+---
+<p>An der Adventszäit héiert een zu Lëtzebuerg dacks zwee Wierder: Adventskranz an Adventskalenner. Den Adventskranz ass eng Krounche mat véier Käerzen. Um Adventskalenner kann ee bis Hellegowend d'Deeg zielen. </p>
+<h2>Véier Sonndeger an e Kalenner</h2>
+<p>Laut dem Äerzbistum Lëtzebuerg kënnt d'Wuert Advent aus dem Latäin a bedeit Ukommen. D'Chrëschte waarden an där Zäit op d'Fest vun der Gebuert vum Jesus. Den éischten Adventssonndeg ass den Ufank vum Kierchejoer.</p>
+<p>Um Adventskranz fänkt een all Sonndeg eng Käerz méi un. Um leschten Adventssonndeg brennen also all véier Käerzen. Den éischte beliichten Adventskranz hat vill méi Käerzen. De Paschtouer Johann Hinrich Wichern hat 1839 zu Hamburg e grousst Rad mat Käerzen dekoréiert. Sou konnten d'Kanner d'Deeg bis Chrëschtdag zielen. Méi spéit huet ee just déi véier Käerze fir d'Sonndeger bäibehalen.</p>
+<p>Den Adventskalenner ass am 19. Joerhonnert an Däitschland entstanen. Hannert all Dierche kann een eppes verstoppen. All Dag vum 1. bis de 24. Dezember kann een eng aner kleng Dier opmaachen. An der Stad gouf et 2026 um Knuedler d'Adventskalennerhaus. D'Fassad vun deem Chalet huet ausgesi wéi e groussen Adventskalenner.</p>
+<h2>An der Praxis</h2>
+<p>Bereet véier Käerze fir d'Adventssonndeger vir. Den Adventskalenner kënnt Dir vum 1. Dezember u benotzen. Fir en Ausfluch an d'Stad Lëtzebuerg, kuckt de Programm vun de Winterlights 2027 no. D'Plaze vun den Animatiounen an d'Ëffnungszäite vun 2026 gëllen net automatesch fir 2027.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>De Kranz huet véier Käerze fir déi véier Sonndeger viru Chrëschtdag. De Kalenner huet eng kleng Dierche fir all Dag vum Dezember bis Hellegowend.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>den Adventskranz</strong>: eng Krounche mat véier Käerzen</li>
+<li><strong>den Adventskalenner</strong>: e Kalenner fir d'Deeg bis Hellegowend</li>
+<li><strong>den Adventssonndeg</strong>: ee vun de véier Sonndeger viru Chrëschtdag</li>
+<li><strong>d'Käerz</strong>: eppes, wat brennt a Luucht mécht</li>
+<li><strong>d'Dierchen</strong>: eng kleng Dier</li>
+<li><strong>d'Krëppchen</strong>: eng Duerstellung vun der Gebuert vum Jesus</li>
+<li><strong>de Chrëschtmaart</strong>: e Maart mat Saache fir Chrëschtdag</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Mir fänken eng Käerz un.</em></li>
+<li><em>Wou ass den Adventskalenner?</em></li>
+<li><em>Haut ass Adventssonndeg.</em></li>
+</ul>
+<p>Lauschtert <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> d'Televisioun an de Radio, fir déi Wierder an de Chrëschtemissiounen neeszeerkennen.</p>
