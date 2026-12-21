@@ -1,0 +1,31 @@
+titre: Schéin Ouschteren ! Le vocabulaire de Pâques
+description: Comment souhaiter de joyeuses Pâques en luxembourgeois ? Apprenez les mots pour les œufs, le lapin et les fêtes, avec des phrases simples à pratiquer.
+chapo: Souhaitez de bonnes fêtes de Pâques à vos proches. Enrichissez votre vocabulaire autour des œufs, du chocolat et des vacances.
+slug: vocabulaire-paques-luxembourgeois
+---
+<p>Pâques est une occasion de parler luxembourgeois même lorsque vous ne maîtrisez que quelques mots. La formule Schéin Ouschteren ! signifie Joyeuses Pâques ! Vous pouvez déjà l'utiliser pour saluer vos voisins à l'approche du week-end.</p>
+<h2>Une formule et des objets à nommer</h2>
+<p>Ouschteren désigne la fête de Pâques. Ouschteree signifie œuf de Pâques et Ouschtereeër est sa forme plurielle. Si vous entendez Ouschterhues, il s'agit du lapin de Pâques. Vous reconnaîtrez ces mots en regardant les décorations des vitrines ou en observant les préparatifs en famille.</p>
+<p>Au Luxembourg, les enfants participent à des chasses aux œufs. La tradition du Bretzelsonndeg prévoit aussi un échange particulier entre amoureux : un œuf est offert en retour du bretzel reçu le dimanche des bretzels. L'œuf peut donc avoir une autre signification que celle d'une friandise.</p>
+<h2>Faire varier les mots</h2>
+<p>Dans une conversation, d'Ouschtereeër désigne plusieurs œufs de Pâques. Utilisez eeër pour parler d'œufs en général. L'Ouschtervakanz est la période où les enfants sont en vacances à l'occasion de Pâques. En 2027, celle-ci va du 27 mars au 11 avril dans les écoles luxembourgeoises.</p>
+<h2>En pratique</h2>
+<p>Préparez deux expressions avant de rendre visite à des proches : Schéin Ouschteren ! et villmools Merci (merci beaucoup). Puis amusez-vous à repérer les noms de Pâques dans les conversations et à les prononcer à voix haute.</p>
+<div class="encadre"><b>À retenir</b><p>Schéin Ouschteren ! sert à souhaiter de bonnes fêtes. Retenez un objet nouveau, l'Ouschteree, puis son pluriel Ouschtereeër.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Ouschteren</strong> : Pâques</li>
+<li><strong>d'Ouschteree</strong> : l'œuf de Pâques</li>
+<li><strong>den Ouschterhues</strong> : le lapin de Pâques</li>
+<li><strong>de Schockela</strong> : le chocolat</li>
+<li><strong>de Kaddo</strong> : le cadeau</li>
+<li><strong>d'Famill</strong> : la famille</li>
+<li><strong>d'Ouschtervakanz</strong> : les vacances de Pâques</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Schéin Ouschteren!</em> Joyeuses Pâques !</li>
+<li><em>Wëllt Dir e Stéck Schockela?</em> Voulez-vous un morceau de chocolat ?</li>
+<li><em>D'Kanner sichen d'Ouschtereeër.</em> Les enfants cherchent les œufs de Pâques.</li>
+</ul>
+<p>Pour réentendre les mots de saison, écoutez les émissions de Pâques à la télévision ou à la radio <a href="{{home}}">en direct ici</a>.</p>
