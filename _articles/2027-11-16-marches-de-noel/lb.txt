@@ -1,0 +1,29 @@
+titre: Chrëschtmäert: Datumer, Glüwäin a Gromperekichelcher
+description: Entdeckt d'Chrëschtmäert zu Lëtzebuerg mat de geplangten Datumer fir 2027, de bekannte Plazen, gratis Transport an nëtzleche Wierder fir bei engem Stand.
+chapo: Vum 19. November 2027 bis den 2. Januar 2028 sinn d'Chrëschtmäert an der Stad geplangt. D'Datumer kënne geännert ginn.
+slug: chreschtmaert-letzebuerg-2027
+---
+<p>An der Stad Lëtzebuerg sinn d'Chrëschtmäert an d'Animatioune fir d'Enn vum Joer vum Freideg, 19. November 2027, bis e Sonndeg, 2. Januar 2028, geplangt. Dat steet am offizielle Formulaire fir d'Leit, déi do e Stand wëllen hunn. D'Stad kann d'Datumer nach änneren.</p>
+<h2>Wou sinn d'Chrëschtmäert? Wat gëtt et do z'iessen?</h2>
+<p>Zanter 1984 gëtt et de Chrëschtmaart op der Plëss. 2026 stoungen um Lëtzebuerger Chrëschtmaart vill Chaletë ronderëm de Chrëschtbeemchen an d'Krëppchen. Op der Place de la Constitution war de Wantermaart. Vum grousse Rad aus konnt een den Dall vun der Péitruss gesinn.</p>
+<p>Op der Place de Paris am Garer Quartier war den Niklosmaart, mat Iessen an Animatioune ronderëm de Kleeschen. Och zu Esch gëtt et e Chrëschtmaart. Den Escher Krëschtmoart war 2026 op der Gemengeplaz. Kuckt fir all Maart no, wéi de Programm fir 2027 ausgesäit. D'Plaze vun de Stänn an d'Animatioune kënnen nämlech geännert ginn.</p>
+<p>De Glüwäin, wéi en am Lëtzebuerger Dictionnaire heescht, ass waarme Wäin. Et ginn awer och Gedrénks ouni Alkohol. Gromperekichelcher si kleng Kichelcher aus Gromperen, déi am Ueleg gebak a waarm giess ginn. Dobäi kann ee Kompott aus Äppel iessen.</p>
+<h2>An der Praxis</h2>
+<p>Fir bei d'Chrëschtmäert an der Stad ze kommen, kënnt Dir den Tram huelen. Deen ass gratis, grad wéi d'Bussen an déi zweet Klass am Zuch bannent Lëtzebuerg. Kuckt de Plang an d'Ëffnungszäite vun de Winterlights no, besonnesch ronderëm d'Feierdeeg. 2026 waren e puer Mäert de 25. Dezember zou.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Mierkt Iech den Numm vum Maart an d'Plaz, wou en ass. Kuckt d'Ëffnungszäite fir 2027 no a probéiert, op Lëtzebuergesch eppes ze bestellen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Chrëschtmaart</strong>: e Maart mat Saache fir Chrëschtdag</li>
+<li><strong>de Glüwäin</strong>: waarme Wäin mat Gewierzer</li>
+<li><strong>d'Gromperekichelcher</strong>: kleng gebake Kichelcher aus Gromperen</li>
+<li><strong>de Becher</strong>: e Gefääss fir ze drénken</li>
+<li><strong>de Chrëschtkaddo</strong>: e Kaddo fir Chrëschtdag</li>
+<li><strong>de Wanter</strong>: déi kal Joreszäit</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wou ass de Chrëschtmaart?</em></li>
+<li><em>Hutt Dir Gromperekichelcher?</em></li>
+<li><em>Wat kascht e Glüwäin?</em></li>
+</ul>
+<p>Lauschtert <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> d'Televisioun an de Radio, fir déi Wierder an de Chrëschtemissiounen neeszeerkennen.</p>

@@ -1,0 +1,29 @@
+titre: Christmas markets: dates, Glüwäin and Gromperekichelcher
+description: Plan your visit to Luxembourg's Christmas markets with the proposed 2027 dates, familiar market locations, free public transport and useful words for ordering.
+chapo: Luxembourg City's Christmas markets are planned to run from 19 November 2027 to 2 January 2028, subject to change.
+slug: christmas-markets-luxembourg-2027
+---
+<p>Luxembourg City's Christmas markets and seasonal events are planned to run from Friday, 19 November 2027, until Sunday, 2 January 2028. These dates appear in the city's official application form for traders wishing to take part. The city may still change the dates or locations if necessary.</p>
+<h2>Familiar markets and local treats</h2>
+<p>Place d'Armes has been the historic location of the capital's Christmas market since 1984. At the 2026 Lëtzebuerger Chrëschtmaart, wooden stalls stood around the Christmas tree and nativity scene. The Wantermaart took place on Place de la Constitution, where a Ferris wheel offered views across the Pétrusse valley.</p>
+<p>In the railway station district, Place de Paris hosted the Niklosmaart, with food stalls and events related to St Nicholas. Outside the capital, look out for the Escher Krëschtmoart in Esch-sur-Alzette, which took place in the town hall square in 2026. Check the programme for the new season before visiting any of these locations.</p>
+<p>The Luxembourgish dictionary spells the name for mulled wine Glüwäin. The stalls have also offered alcohol-free hot drinks. Gromperekichelcher are small potato pancakes fried in oil and eaten hot, sometimes with apple compote. They also feature at other festivals.</p>
+<h2>In practice</h2>
+<p>Take the free tram to reach the Christmas markets in the capital. Buses and second-class train journeys are also free throughout the country. Check the Winterlights map and opening times, particularly around Christmas and the New Year. In 2026, some of the markets closed on 25 December.</p>
+<div class="encadre"><b>Remember</b><p>Learn the market names and their locations. Check their opening times for 2027 and try placing an order in Luxembourgish at a stall.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Chrëschtmaart</strong>: the Christmas market</li>
+<li><strong>de Glüwäin</strong>: the mulled wine</li>
+<li><strong>d'Gromperekichelcher</strong>: the potato pancakes</li>
+<li><strong>de Becher</strong>: the cup</li>
+<li><strong>de Chrëschtkaddo</strong>: the Christmas present</li>
+<li><strong>de Wanter</strong>: the winter</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wou ass de Chrëschtmaart?</em> Where is the Christmas market?</li>
+<li><em>Hutt Dir Gromperekichelcher?</em> Do you have potato pancakes?</li>
+<li><em>Wat kascht e Glüwäin?</em> How much is a mulled wine?</li>
+</ul>
+<p>Look out for the vocabulary of winter celebrations in the seasonal television and radio programmes on <a href="{{home}}">the Kuck mol! home page</a>.</p>
