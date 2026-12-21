@@ -1,0 +1,29 @@
+titre: Fête nationale : le programme, du Fakelzuch au feu d'artifice
+description: Découvrez les traditions de la fête nationale au Luxembourg, les rendez-vous des 22 et 23 juin, le programme confirmé des City Sounds 2027 et le vocabulaire.
+chapo: La fête nationale s'étend sur deux jours, les 22 et 23 juin. Voici ce qui distingue les deux journées et ce qui est déjà annoncé pour 2027.
+slug: fete-nationale-programme
+---
+<p>Les festivités de la fête nationale commencent dès le 22 juin au Luxembourg. Le lendemain, mercredi 23 juin 2027, est le jour férié légal. Dans la capitale, deux journées de manifestations mêlent traditions populaires, cérémonies officielles et musique.</p>
+<h2>Du Fakelzuch au Te Deum</h2>
+<p>La veille, le cortège aux flambeaux se nomme Fakelzuch. Les associations participent traditionnellement à cette retraite. Le couple grand-ducal effectue aussi une visite dans une commune en dehors de la capitale. Le feu d'artifice est traditionnellement tiré depuis le pont Adolphe. Les horaires et les lieux exacts à retenir pour 2027 restent à vérifier.</p>
+<p>Le 23 juin, les cérémonies habituelles comprennent une séance officielle à la Philharmonie, un défilé civil et militaire et le Te Deum, célébré à la cathédrale Notre-Dame. Pour 2027, la Ville de Luxembourg a déjà annoncé les concerts City Sounds au champ du Glacis les 22 et 23 juin. Le groupe Bastille est annoncé en tête d'affiche le 23 juin.</p>
+<h2>En pratique</h2>
+<p>Avant de partir, vérifiez les programmes de la Ville et de la commune qui vous intéresse. Suivez les avis de mobilité pour les déviations et les arrêts déplacés pendant les festivités. Prévoyez votre retour et allez chercher votre place suffisamment tôt si vous voulez assister à une manifestation populaire. Le programme complet de 2027 ne doit pas être confondu avec celui de 2026.</p>
+<div class="encadre"><b>À retenir</b><p>Le Fakelzuch appartient aux festivités du 22 juin. La fête nationale légale est le 23 juin. Les City Sounds sont annoncés aux deux dates en 2027.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Nationalfeierdag</strong> : la fête nationale</li>
+<li><strong>de Fakelzuch</strong> : le cortège aux flambeaux</li>
+<li><strong>d'Freedefeier</strong> : le feu d'artifice</li>
+<li><strong>de Concert</strong> : le concert</li>
+<li><strong>d'Parad</strong> : le défilé</li>
+<li><strong>de Fändel</strong> : le drapeau</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini fänkt de Fakelzuch un?</em> Quand commence le cortège aux flambeaux ?</li>
+<li><em>Wou ass d'Freedefeier?</em> Où se trouve le feu d'artifice ?</li>
+<li><em>Mir ginn op e Concert.</em> Nous allons à un concert.</li>
+</ul>
+<p>Suivez l'actualité de la fête nationale <a href="{{home}}">en direct ici</a> pour reconnaître les noms des cérémonies et comprendre les annonces.</p>

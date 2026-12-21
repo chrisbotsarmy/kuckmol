@@ -1,0 +1,29 @@
+titre: National Day: the programme from the torchlight procession to the fireworks
+description: Discover Luxembourg's National Day traditions, events on 22 and 23 June, the confirmed City Sounds concerts for 2027 and useful vocabulary for the celebrations.
+chapo: Luxembourg celebrates on 22 and 23 June. Here is what traditionally happens and what has already been announced for 2027.
+slug: national-day-programme
+---
+<p>Luxembourg's National Day celebrations start on 22 June. The next day, Wednesday 23 June 2027, is the statutory public holiday. In the capital the two days combine public festivities, official ceremonies and music.</p>
+<h2>From the torchlight procession to the Te Deum</h2>
+<p>The procession on the evening before National Day is known as the Fakelzuch. Local associations traditionally take part in the torchlight procession. The grand ducal couple also usually visit a municipality outside the capital. The fireworks display is traditionally launched from the Adolphe Bridge. Precise details and times for 2027 still need to be checked.</p>
+<p>On 23 June, the customary ceremonies include an official event at the Philharmonie, a civilian and military parade and the Te Deum service at Notre-Dame Cathedral. For 2027, the City of Luxembourg has already announced the City Sounds concerts at the Glacis on 22 and 23 June. The band Bastille has been announced as the headline act on 23 June.</p>
+<h2>Practical information</h2>
+<p>Before travelling, check the event programme for the City or the municipality you plan to visit. Look for transport announcements about diversions and any relocated stops. Plan your journey home in advance and allow additional time if you want to attend a popular event. Do not rely on the 2026 programme for the exact timings of the 2027 celebrations.</p>
+<div class="encadre"><b>Remember</b><p>The torchlight procession belongs to the celebrations on 22 June. National Day itself is 23 June. The City Sounds concerts have been announced for both days in 2027.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Nationalfeierdag</strong>: National Day</li>
+<li><strong>de Fakelzuch</strong>: the torchlight procession</li>
+<li><strong>d'Freedefeier</strong>: the fireworks display</li>
+<li><strong>de Concert</strong>: the concert</li>
+<li><strong>d'Parad</strong>: the parade</li>
+<li><strong>de Fändel</strong>: the flag</li>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini fänkt de Fakelzuch un?</em> When does the torchlight procession start?</li>
+<li><em>Wou ass d'Freedefeier?</em> Where is the fireworks display?</li>
+<li><em>Mir ginn op e Concert.</em> We are going to a concert.</li>
+</ul>
+<p>Follow National Day coverage on <a href="{{home}}">the Kuck mol! home page</a> to recognise the names of the events and understand announcements about the planned times.</p>
