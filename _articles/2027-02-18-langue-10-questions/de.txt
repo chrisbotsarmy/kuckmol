@@ -1,0 +1,38 @@
+titre: Die luxemburgische Sprache in 10 Fragen
+description: Woher kommt Luxemburgisch, wo wird es gesprochen und welchen Status hat die Sprache? Zehn konkrete Antworten zu Geschichte, Alltag und Bedeutung der Sprache.
+chapo: Vom Moselfränkischen zur Nationalsprache: Hier erfahren Sie in zehn Fragen mehr über das Luxemburgische.
+slug: luxemburgische-sprache-10-fragen
+---
+<p>Woher stammt Luxemburgisch, und weshalb begegnen Ihnen im Großherzogtum mehrere andere Sprachen? Diese zehn Fragen geben einen Einblick in die Geschichte, den heutigen Status und die Verwendung der luxemburgischen Sprache.</p>
+<h2>Herkunft und Anerkennung</h2>
+<p><strong>1. Wo liegen ihre Wurzeln?</strong> Luxemburgisch gehört zum Moselfränkischen, das mit den westdeutschen Dialekten verwandt ist.</p>
+<p><strong>2. Welche Einflüsse gibt es?</strong> Das Französische hat den Wortschatz im Laufe der Geschichte mitgeprägt.</p>
+<p><strong>3. Wo spricht man Luxemburgisch?</strong> Vor allem in Luxemburg und im belgischen Areler Land.</p>
+<p><strong>4. Wann wird es erstmals gesetzlich erwähnt?</strong> Im Jahr 1912.</p>
+<p><strong>5. Seit wann ist es Nationalsprache?</strong> Diesen Status erhielt es durch das Sprachengesetz von 1984.</p>
+<h2>Die Sprache heute</h2>
+<p><strong>6. Steht Luxemburgisch in der Verfassung?</strong> Ja, seit dem 1. Juli 2023. Artikel 4 nennt Luxemburgisch als Sprache des Großherzogtums.</p>
+<p><strong>7. Gibt es eine luxemburgische Literatur?</strong> De Reenert erschien 1872 und zählt zu den frühen bekannten Werken der luxemburgischen Literatur.</p>
+<p><strong>8. Wird Luxemburgisch im Parlament gesprochen?</strong> Ja, inzwischen ist es die übliche Sprache der Debatten.</p>
+<p><strong>9. Sind Französisch und Deutsch verschwunden?</strong> Nein, beide werden ebenfalls in der Verwaltung verwendet. Welche Sprache man benutzt, hängt vom jeweiligen Kontext ab.</p>
+<p><strong>10. Wer unterstützt die Sprache?</strong> Der Zenter fir d'Lëtzebuerger Sprooch wurde im Rahmen des Gesetzes von 2018 zur Förderung der luxemburgischen Sprache geschaffen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Suchen Sie unbekannte Wörter im <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>. Das Wörterbuch erklärt die Bedeutung und Schreibweise, bietet Übersetzungen in andere Sprachen und stellt auch Tonaufnahmen für die Aussprache bereit.</p>
+<div class="encadre"><b>Zum Merken</b><p>Luxemburgisch gehört zur moselfränkischen Sprachgruppe. Als Nationalsprache wird es zusammen mit anderen Sprachen im Großherzogtum genutzt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Sprooch</strong>: die Sprache</li>
+<li><strong>d'Wuert</strong>: das Wort</li>
+<li><strong>de Saz</strong>: der Satz</li>
+<li><strong>d'Geschicht</strong>: die Geschichte</li>
+<li><strong>d'Gesetz</strong>: das Gesetz</li>
+<li><strong>d'Lëtzebuerger Sprooch</strong>: das Luxemburgische</li>
+<li><strong>den Dictionnaire</strong>: das Wörterbuch</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Sprechen Sie Luxemburgisch?</li>
+<li><em>Wéi schreift een dat?</em> Wie schreibt man das?</li>
+<li><em>Ech verstinn de Saz.</em> Ich verstehe den Satz.</li>
+</ul>
+<p>Hören Sie, wie Luxemburgisch im Hörfunk und im Fernsehen verwendet wird, live auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie auf wiederkehrende Ausdrücke.</p>

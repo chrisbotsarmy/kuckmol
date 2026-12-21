@@ -1,0 +1,38 @@
+titre: La langue luxembourgeoise en 10 questions
+description: D'où vient la langue luxembourgeoise, où est-elle parlée et quel est son statut ? Dix réponses concrètes sur son histoire, ses usages et son apprentissage.
+chapo: Une langue francique mosellane, une littérature et une place dans la Constitution : découvrez le luxembourgeois en dix questions.
+slug: langue-luxembourgeoise-10-questions
+---
+<p>D'où vient le luxembourgeois et pourquoi l'entend-on aux côtés de plusieurs autres langues ? Voici dix questions sur son histoire, son statut et son usage quotidien.</p>
+<h2>Les origines et la reconnaissance</h2>
+<p><strong>1. Quelle est son origine ?</strong> Le luxembourgeois appartient au groupe linguistique du francique mosellan, apparenté aux dialectes de l'ouest de l'Allemagne.</p>
+<p><strong>2. A-t-il subi des influences ?</strong> Le français a notamment enrichi son vocabulaire au fil de l'histoire.</p>
+<p><strong>3. Où est-il parlé ?</strong> Principalement au Luxembourg et dans le pays d'Arlon, en Belgique.</p>
+<p><strong>4. Quand apparaît-il dans la législation ?</strong> Une loi le mentionne pour la première fois en 1912.</p>
+<p><strong>5. Depuis quand est-il langue nationale ?</strong> Son statut de langue nationale a été établi par une loi de 1984.</p>
+<h2>La langue aujourd'hui</h2>
+<p><strong>6. Figure-t-il dans la Constitution ?</strong> Oui, depuis le 1er juillet 2023. L'article 4 désigne le luxembourgeois comme langue du Grand-Duché.</p>
+<p><strong>7. Quelle littérature existe ?</strong> De Reenert, publié en 1872, figure parmi les premiers grands textes littéraires luxembourgeois.</p>
+<p><strong>8. Est-il utilisé au Parlement ?</strong> Oui, c'est aujourd'hui la langue usuelle des débats.</p>
+<p><strong>9. Le français et l'allemand ont-ils disparu ?</strong> Non, ils sont également employés dans l'administration ; les langues varient selon le contexte.</p>
+<p><strong>10. Qui accompagne son développement ?</strong> Le Zenter fir d'Lëtzebuerger Sprooch a été créé dans le cadre de la loi de 2018 sur la promotion du luxembourgeois.</p>
+<h2>En pratique</h2>
+<p>Pour vérifier un mot écrit ou son équivalent dans une autre langue, consultez le <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>, qui fournit également des enregistrements de prononciations.</p>
+<div class="encadre"><b>À retenir</b><p>Le luxembourgeois est une langue nationale, issue du francique mosellan. Il coexiste avec d'autres langues au Grand-Duché.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Sprooch</strong> : la langue</li>
+<li><strong>d'Wuert</strong> : le mot</li>
+<li><strong>de Saz</strong> : la phrase</li>
+<li><strong>d'Geschicht</strong> : l'histoire</li>
+<li><strong>d'Gesetz</strong> : la loi</li>
+<li><strong>d'Lëtzebuerger Sprooch</strong> : le luxembourgeois</li>
+<li><strong>den Dictionnaire</strong> : le dictionnaire</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Parlez-vous luxembourgeois ?</li>
+<li><em>Wéi schreift een dat?</em> Comment écrit-on cela ?</li>
+<li><em>Ech verstinn de Saz.</em> Je comprends la phrase.</li>
+</ul>
+<p>Écoutez le luxembourgeois tel qu'il est parlé à la radio et à la télévision <a href="{{home}}">en direct ici</a>.</p>
