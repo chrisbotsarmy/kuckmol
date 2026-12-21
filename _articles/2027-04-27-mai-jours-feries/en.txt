@@ -1,0 +1,31 @@
+titre: May, the month of public holidays: 1 May, Ascension, Europe Day, Pentecost
+description: Which days are public holidays in Luxembourg in May 2027? Discover the four key dates, compensatory leave rules and useful Luxembourgish vocabulary for May.
+chapo: Luxembourg has four public holidays in May 2027. Two fall at the weekend, so check the calendar to see what the dates mean for you.
+slug: may-public-holidays-luxembourg
+---
+<p>Luxembourg has four legal public holidays in May 2027. They do not all fall during the working week. Check the official calendar before making plans.</p>
+<h2>Four dates to remember</h2>
+<p>Saturday 1 May is Labour Day. The date remains the same every year. Thursday 6 May is Ascension Day, a Christian festival. Its date depends on Easter and it always falls on a Thursday.</p>
+<p>Sunday 9 May is Europe Day, commemorating the Schuman Declaration of 1950. Luxembourg made it a public holiday in 2019. Monday 17 May is Whit Monday, known as Päischtméindeg in Luxembourgish. Its date also depends on Easter.</p>
+<h2>What happens when a holiday falls at the weekend?</h2>
+<p>Labour Day falls on Saturday this year and Europe Day on Sunday. Employees are entitled to a compensatory day off if a legal public holiday falls on a working day when they would not normally work under their contract, or if it falls on a Sunday. The details depend on their work arrangements. Read the official guidance from Guichet.lu and check with your employer.</p>
+<h2>Practical information</h2>
+<p>Check the opening hours announced by shops before going shopping on any of the public holidays. For families, the education ministry distinguishes Whit Monday, on 17 May, from the school Whitsun holidays, which run from 29 May to 6 June in 2027. They are separate dates.</p>
+<div class="encadre"><b>Remember</b><p>There are four legal public holidays in May 2027. Two fall at the weekend, 1 May and 9 May.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+<li><strong>den Dag vun der Aarbecht</strong>: Labour Day</li>
+<li><strong>den Häraffertendag</strong>: Ascension Day</li>
+<li><strong>den Europadag</strong>: Europe Day</li>
+<li><strong>de Päischtméindeg</strong>: Whit Monday</li>
+<li><strong>de Weekend</strong>: the weekend</li>
+<li><strong>de Congé</strong>: leave from work</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Den éischte Mee ass e Feierdag.</em> The first of May is a public holiday.</li>
+<li><em>Hutt Dir de 6. Mee fräi?</em> Are you off on 6 May?</li>
+<li><em>Wat maacht Dir um Weekend?</em> What are you doing at the weekend?</li>
+</ul>
+<p>Listen for the calendar dates in local news and announcements on Luxembourgish radio and television, available live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

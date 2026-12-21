@@ -1,0 +1,31 @@
+titre: Mai, der Monat der Feiertage: 1. Mai, Christi Himmelfahrt, Europatag, Pfingsten
+description: Welche Tage sind im Mai 2027 in Luxemburg gesetzliche Feiertage? Lernen Sie die vier Termine, die Regelung für Ausgleichstage und den passenden Wortschatz.
+chapo: Vier gesetzliche Feiertage stehen im Mai 2027 in Luxemburg im Kalender. Zwei davon fallen dieses Jahr auf ein Wochenende.
+slug: mai-feiertage-luxemburg
+---
+<p>Im Mai 2027 gibt es in Luxemburg vier gesetzliche Feiertage. Nicht alle liegen auf einem üblichen Arbeitstag. Ein Blick auf den offiziellen Feiertagskalender hilft Ihnen bei der Planung von Urlaub, Arbeit und freien Tagen.</p>
+<h2>Diese vier Termine sollten Sie kennen</h2>
+<p>Samstag, der 1. Mai, ist der Tag der Arbeit. Sein Datum ist jedes Jahr gleich. Am Donnerstag, dem 6. Mai, ist Christi Himmelfahrt. Das christliche Fest richtet sich nach dem Osterdatum und fällt stets auf einen Donnerstag.</p>
+<p>Am Sonntag, dem 9. Mai, erinnert der Europatag an die Schuman-Erklärung von 1950. In Luxemburg ist dieser Tag seit 2019 ein gesetzlicher Feiertag. Am Montag, dem 17. Mai, ist Pfingstmontag, auf Luxemburgisch Päischtméindeg. Auch sein Datum richtet sich nach Ostern.</p>
+<h2>Was gilt bei einem Feiertag am Wochenende?</h2>
+<p>Der 1. Mai fällt auf einen Samstag, der Europatag auf einen Sonntag. Fällt ein gesetzlicher Feiertag auf einen Werktag, an dem ein Arbeitnehmer laut Vertrag normalerweise nicht arbeitet, oder auf einen Sonntag, hat der Arbeitnehmer Anspruch auf einen Ausgleichstag. Die genaue Regelung hängt unter anderem von seinem Arbeitsplan ab. Informieren Sie sich bei Guichet.lu und fragen Sie beim Arbeitgeber nach.</p>
+<h2>Praktische Hinweise</h2>
+<p>Schauen Sie vor einem Einkauf an einem Feiertag auf die tatsächlich angekündigten Öffnungszeiten. Für Familien ist noch ein Datum wichtig: Pfingstmontag ist am 17. Mai, die schulfreien Pfingstferien hingegen dauern 2027 vom 29. Mai bis zum 6. Juni.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Mai 2027 hat in Luxemburg vier gesetzliche Feiertage. Der 1. und der 9. Mai fallen auf das Wochenende.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+<li><strong>den Dag vun der Aarbecht</strong>: der Tag der Arbeit</li>
+<li><strong>den Häraffertendag</strong>: Christi Himmelfahrt</li>
+<li><strong>den Europadag</strong>: der Europatag</li>
+<li><strong>de Päischtméindeg</strong>: der Pfingstmontag</li>
+<li><strong>de Weekend</strong>: das Wochenende</li>
+<li><strong>de Congé</strong>: der Urlaub</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Den éischte Mee ass e Feierdag.</em> Der erste Mai ist ein Feiertag.</li>
+<li><em>Hutt Dir de 6. Mee fräi?</em> Haben Sie am 6. Mai frei?</li>
+<li><em>Wat maacht Dir um Weekend?</em> Was machen Sie am Wochenende?</li>
+</ul>
+<p>Hören Sie die Ankündigungen und Nachrichten über Feiertage in den luxemburgischen Medien live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
