@@ -1,0 +1,29 @@
+titre: Allerhellegen et Allerséilen : la Toussaint au Luxembourg
+description: Distinguez la Toussaint du jour des Morts au Luxembourg, découvrez les traditions au cimetière, les horaires du 1er novembre et six mots en luxembourgeois.
+chapo: Le 1er et le 2 novembre ne désignent pas la même fête. Découvrez ce que ces dates signifient au Luxembourg.
+slug: toussaint-luxembourg-jour-des-morts
+---
+<p>Au Luxembourg, le 1er novembre s'appelle Allerhellegen, la Toussaint. En 2027, il tombe un lundi. Le 2 novembre, Allerséilen, correspond au jour des Morts. Seul le premier des deux jours est un jour férié légal.</p>
+<h2>Deux fêtes, des gestes de mémoire</h2>
+<p>Dans la tradition chrétienne, la Toussaint honore l'ensemble des saints, y compris ceux qui ne sont pas officiellement reconnus par une canonisation. Le lendemain, l'Église catholique prie pour les défunts. Ces deux fêtes sont donc liées, mais leur signification religieuse est différente.</p>
+<p>Au Luxembourg, les familles se rendent dans les cimetières à la Toussaint pour se souvenir de leurs proches disparus. Elles y déposent des fleurs, des gerbes et des bougies. Le portail officiel du Grand-Duché mentionne également les cérémonies religieuses et la bénédiction des tombes.</p>
+<p>La capitale compte quatorze cimetières, répartis entre ses différents quartiers. Parmi eux figure le cimetière Notre-Dame au Limpertsberg, appelé Nikloskierfecht en luxembourgeois. Il existe aussi un cimetière forestier à Cessange, créé en 2014. La carte officielle de la Ville permet de localiser ces lieux sans confondre les différents cimetières du Limpertsberg.</p>
+<h2>En pratique</h2>
+<p>Les cimetières municipaux de Luxembourg-ville suivent normalement leur horaire d'hiver, de 8 heures à 18 heures. Vérifiez les éventuelles dispositions spéciales de la Toussaint auprès de la commune. Le 1er novembre, un commerce peut ouvrir pendant les heures autorisées pour un jour férié, sauf régime particulier. Ne présumez pas de son ouverture : consultez ses horaires avant de partir.</p>
+<div class="encadre"><b>À retenir</b><p>Le 1er novembre est férié, le 2 novembre ne l'est pas. Les bougies et les fleurs déposées sur les tombes sont des signes de souvenir.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>Allerhellegen</strong> : la Toussaint</li>
+<li><strong>Allerséilen</strong> : le jour des Morts</li>
+<li><strong>de Kierfecht</strong> : le cimetière</li>
+<li><strong>d'Graf</strong> : la tombe</li>
+<li><strong>d'Käerz</strong> : la bougie</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wou ass de Kierfecht?</em> Où est le cimetière ?</li>
+<li><em>Mir brénge Blummen.</em> Nous apportons des fleurs.</li>
+<li><em>Ass muer e Feierdag?</em> Demain est-il férié ?</li>
+</ul>
+<p>Repérez ces mots dans les nouvelles locales de novembre, à la télévision ou à la radio <a href="{{home}}">en direct ici</a>.</p>

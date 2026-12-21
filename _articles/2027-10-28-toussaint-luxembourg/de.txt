@@ -1,0 +1,29 @@
+titre: Allerhellegen und Allerséilen: Allerheiligen in Luxemburg
+description: Erfahren Sie, was Allerheiligen und Allerseelen in Luxemburg unterscheidet, wann die Friedhöfe öffnen und welche luxemburgischen Wörter dabei nützlich sind.
+chapo: Der 1. und der 2. November sind zwei unterschiedliche Gedenktage mit verschiedenen Bedeutungen.
+slug: allerheiligen-allerseelen-luxemburg
+---
+<p>In Luxemburg heißt der 1. November Allerhellegen, Allerheiligen. 2027 fällt der Feiertag auf einen Montag. Am 2. November folgt Allerséilen, Allerseelen. Nur der erste dieser beiden Tage ist ein gesetzlicher Feiertag.</p>
+<h2>Zwei Gedenktage und das Erinnern</h2>
+<p>In der christlichen Tradition werden an Allerheiligen sämtliche Heilige verehrt. Dazu zählen auch diejenigen, die nicht offiziell heiliggesprochen wurden. An Allerseelen betet die katholische Kirche für die Verstorbenen. Die beiden Feste stehen also miteinander in Verbindung, haben aber jeweils eine eigene religiöse Bedeutung.</p>
+<p>In Luxemburg besuchen Familien an Allerheiligen die Friedhöfe, um an ihre verstorbenen Angehörigen zu denken. Sie schmücken die Gräber mit Blumen, Kränzen und Kerzen. Das offizielle Informationsportal des Großherzogtums nennt außerdem kirchliche Feiern und die Segnung der Gräber als Teil dieses Brauchs.</p>
+<p>Die Hauptstadt hat insgesamt vierzehn Friedhöfe in mehreren Stadtvierteln. Der Friedhof Notre-Dame auf dem Limpertsberg heißt auf Luxemburgisch Nikloskierfecht. In Cessingen gibt es seit 2014 auch einen Waldfriedhof. Auf der offiziellen Karte der Stadt lassen sich die Friedhöfe mit ihren Adressen finden. Wer einen Friedhof auf dem Limpertsberg sucht, sollte auf den genauen Namen achten, denn dort gibt es mehrere.</p>
+<h2>Praktische Hinweise</h2>
+<p>Die städtischen Friedhöfe öffnen im Winter in der Regel von 8 bis 18 Uhr. Erkundigen Sie sich bei der Gemeinde nach möglichen Sonderregelungen für Allerheiligen. Am 1. November können Geschäfte innerhalb der für Feiertage zulässigen Öffnungszeiten öffnen, sofern keine Sondervorschriften gelten. Planen Sie Ihre Einkäufe trotzdem vorab, denn ein Laden muss nicht geöffnet sein.</p>
+<div class="encadre"><b>Zum Merken</b><p>Allerheiligen am 1. November ist ein Feiertag, Allerseelen am 2. November nicht. Blumen und Kerzen auf den Gräbern sind Zeichen des Gedenkens.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>Allerhellegen</strong>: Allerheiligen</li>
+<li><strong>Allerséilen</strong>: Allerseelen</li>
+<li><strong>de Kierfecht</strong>: der Friedhof</li>
+<li><strong>d'Graf</strong>: das Grab</li>
+<li><strong>d'Käerz</strong>: die Kerze</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wou ass de Kierfecht?</em> Wo ist der Friedhof?</li>
+<li><em>Mir brénge Blummen.</em> Wir bringen Blumen.</li>
+<li><em>Ass muer e Feierdag?</em> Ist morgen ein Feiertag?</li>
+</ul>
+<p>Achten Sie in den Novembernachrichten auf diese Wörter: Radio und Fernsehen laufen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

@@ -1,0 +1,29 @@
+titre: Allerhellegen and Allerséilen: All Saints' Day in Luxembourg
+description: Learn how All Saints' Day differs from All Souls' Day in Luxembourg, when the cemeteries open, and six useful Luxembourgish words for this November tradition.
+chapo: The two November commemorations are closely connected but have different meanings. Only one is a public holiday.
+slug: all-saints-day-all-souls-day-luxembourg
+---
+<p>In Luxembourg, 1 November is called Allerhellegen, or All Saints' Day. In 2027, it falls on a Monday. The following day is Allerséilen, or All Souls' Day. Only the first of these two dates is a statutory public holiday.</p>
+<h2>Two days of remembrance</h2>
+<p>In the Christian tradition, All Saints' Day honours all the saints, including those who have never been formally canonised. The following day, the Catholic Church prays for the dead. Although the occasions are linked, they have different meanings in the religious calendar.</p>
+<p>Families in Luxembourg visit cemeteries around All Saints' Day to remember loved ones who have died. They place flowers, wreaths and candles on graves. Luxembourg's official information portal also describes religious services and the blessing of graves as part of this tradition.</p>
+<p>Luxembourg City has fourteen cemeteries across its different districts. Notre-Dame cemetery in Limpertsberg is known as Nikloskierfecht in Luxembourgish. A woodland cemetery has also existed in Cessange since 2014. The city's official map helps visitors locate the cemeteries and find their addresses. Take particular care to identify the right cemetery in Limpertsberg, as the district contains more than one.</p>
+<h2>In practice</h2>
+<p>Municipal cemeteries in Luxembourg City normally observe winter opening hours from 8 am to 6 pm. Ask the local authority whether special arrangements apply on All Saints' Day. On 1 November, shops may open during the permitted public holiday hours, subject to special regulations. However, a shop is not obliged to open. Check its actual hours and plan essential purchases in advance.</p>
+<div class="encadre"><b>Remember</b><p>All Saints' Day on 1 November is a public holiday, unlike All Souls' Day. Flowers and candles on graves are signs of remembrance.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>Allerhellegen</strong>: All Saints' Day</li>
+<li><strong>Allerséilen</strong>: All Souls' Day</li>
+<li><strong>de Kierfecht</strong>: the cemetery</li>
+<li><strong>d'Graf</strong>: the grave</li>
+<li><strong>d'Käerz</strong>: the candle</li>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wou ass de Kierfecht?</em> Where is the cemetery?</li>
+<li><em>Mir brénge Blummen.</em> We are bringing flowers.</li>
+<li><em>Ass muer e Feierdag?</em> Is tomorrow a public holiday?</li>
+</ul>
+<p>Listen for these words in November's local news on live radio and television, available on <a href="{{home}}">the Kuck mol! home page</a>.</p>
