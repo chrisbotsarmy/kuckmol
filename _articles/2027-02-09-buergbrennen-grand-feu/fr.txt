@@ -1,0 +1,31 @@
+titre: Buergbrennen : le grand feu qui chasse l'hiver
+description: Découvrez le Buergbrennen au Luxembourg, les grands feux allumés après le carnaval, les rendez-vous de février 2027 et le vocabulaire utile pour y assister.
+chapo: Le dimanche après le carnaval, des bûchers éclairent le Luxembourg. Découvrez le sens de cette tradition.
+slug: buergbrennen-feu-hiver
+---
+<p>Après le carnaval, de grands feux s'élèvent aux abords des villes et villages luxembourgeois. Cette coutume s'appelle Buergbrennen. Elle symbolise la fin de l'hiver et le retour de la lumière. Le dimanche traditionnel est le premier après le carnaval.</p>
+<h2>Pourquoi allumer une Buerg ?</h2>
+<p>Le mot Buerg désigne ici le bûcher et non simplement un château. Les constructions ont parfois la forme d'un château, mais elles comportent souvent une croix centrale. Selon le portail officiel du Luxembourg, des branchages, du bois, de la paille et même d'anciens sapins de Noël sont traditionnellement employés.</p>
+<p>Les associations locales, notamment les clubs de jeunes, participent fréquemment aux préparatifs. Le rassemblement se déroule en plein air. Dans la capitale, l'office de tourisme cite la Bouneschlupp, soupe aux haricots verts, et l'Ierzebulli, soupe aux pois, parmi les spécialités servies à cette occasion.</p>
+<h2>Où en voir en 2027 ?</h2>
+<p>Le dimanche traditionnel, le 14 février, tombe cette année une semaine après le dimanche de carnaval. La commune de Redange annonce un Buergbrennen à Ospern ce jour-là. Le bulletin communal de Schuttrange annonce le feu à la Crosspist le samedi 13 février à 19 h.</p>
+<h2>En pratique</h2>
+<p>Les dates et lieux varient selon les organisateurs. Consultez le calendrier communal. Portez des chaussures adaptées au terrain et des vêtements chauds. Restez dans les zones autorisées pour les spectateurs, loin des flammes, et respectez les consignes des responsables.</p>
+<div class="encadre"><b>À retenir</b><p>Le Buergbrennen symbolise le passage de l'hiver au printemps. Les communes peuvent allumer leur feu dès le samedi.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Buerg</strong> : le bûcher de la tradition</li>
+<li><strong>d'Feier</strong> : le feu</li>
+<li><strong>de Buergsonndeg</strong> : le dimanche des brandons</li>
+<li><strong>de Wanter</strong> : l'hiver</li>
+<li><strong>d'Fréijoer</strong> : le printemps</li>
+<li><strong>d'Bouneschlupp</strong> : la soupe aux haricots verts</li>
+<li><strong>den Ierzebulli</strong> : la soupe aux pois</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass d'Buergbrennen?</em> Quand a lieu le Buergbrennen ?</li>
+<li><em>Mir gi bei d'Buerg.</em> Nous allons près du bûcher.</li>
+<li><em>Et gëtt Bouneschlupp.</em> Il y a de la soupe aux haricots verts.</li>
+</ul>
+<p>Retrouvez les reportages sur les feux du Buergbrennen à la télévision et à la radio <a href="{{home}}">en direct ici</a>. Écoutez notamment les noms des lieux.</p>

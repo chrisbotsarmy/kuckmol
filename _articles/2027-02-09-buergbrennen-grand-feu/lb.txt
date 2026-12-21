@@ -1,0 +1,31 @@
+titre: Buergbrennen: dat grousst Feier, dat de Wanter verdreift
+description: Wat ass d'Buergbrennen zu Lëtzebuerg? Entdeckt d'Feier nom Fuesweekend, wou 2027 eng Buerg brennt a wéi eng Wierder Dir fir deen Owend op Lëtzebuergesch léiert.
+chapo: Nom Fuesweekend brennen d'Buergen zu Lëtzebuerg. D'Traditioun soll de Wanter verdreiwen.
+slug: buergbrennen-wanter-freijoer
+---
+<p>Nom Fuesweekend ginn a ville Stied an Dierfer vu Lëtzebuerg grouss Feier ugestach. Dës Traditioun nennt een d'Buergbrennen. D'Feier steet fir d'Enn vum Wanter an den Ufank vum Fréijoer. De Buergsonndeg ass den éischte Sonndeg no der Fuesent.</p>
+<h2>Firwat brennt d'Buerg?</h2>
+<p>Mat der Buerg ass hei net einfach e Schlass gemengt, mee dat grousst Feier. Verschidde Buergen hunn d'Form vun engem Schlass. Anerer hunn e Kräiz an der Mëtt. Branchë, Holz, Stréi an heiansdo al Chrëschtbeemercher gehéieren zur Traditioun.</p>
+<p>Lokal Veräiner, besonnesch d'Jugendveräiner, hëllefen dacks bei de Preparatiounen. D'Leit kommen dobaussen zesummen. Den Touristebüro vun der Stad Lëtzebuerg nennt d'Bouneschlupp an den Ierzebulli als typesch Iessen. Dat si waarm Zoppen aus Bounen oder Ierbessen.</p>
+<h2>Wou brennt 2027 eng Buerg?</h2>
+<p>De Buergsonndeg ass de 14. Februar, eng Woch nom Fuessonndeg. D'Gemeng Réiden huet fir dësen Dag e Buergbrennen zu Osper annoncéiert. An der Gemeng Schëtter ass d'Buergbrennen de Samschdeg, 13. Februar, um 19 Auer op der Crosspist geplangt.</p>
+<h2>Fir den Alldag</h2>
+<p>D'Traditioun ass net an all Duerf zur selwechter Zäit. Kuckt am Kalenner vun Ärer Gemeng no, op wéi enger Plaz d'Leit sech treffen. Huelt waarm Kleeder a gutt Schong mat, well Dir dobausse sidd. Bleift op de Plaze fir d'Spectateuren a lauschtert op d'Consignë vun den Organisateuren.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Buergbrenne soll de Wanter verdreiwen. Verschidde Gemenge maachen d'Feier schonn de Samschdeg.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Buerg</strong>: dat grousst Feier fir d'Traditioun</li>
+<li><strong>d'Feier</strong>: eppes wat brennt</li>
+<li><strong>de Buergsonndeg</strong>: den éischte Sonndeg no der Fuesent</li>
+<li><strong>de Wanter</strong>: déi kal Joreszäit</li>
+<li><strong>d'Fréijoer</strong>: d'Joreszäit nom Wanter</li>
+<li><strong>d'Bouneschlupp</strong>: eng Zopp mat grénge Bounen</li>
+<li><strong>den Ierzebulli</strong>: eng Zopp mat Ierbessen</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass d'Buergbrennen?</em></li>
+<li><em>Mir gi bei d'Buerg.</em></li>
+<li><em>Et gëtt Bouneschlupp.</em></li>
+</ul>
+<p>Kuckt Reportagen iwwer d'Buergbrennen a lauschtert live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi verschidden Nimm vun den Uertschaften ze verstoen.</p>
