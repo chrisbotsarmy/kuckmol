@@ -1,0 +1,29 @@
+titre: Meekranz : la couronne de mai et les sorties en forêt
+description: Que signifie le Meekranz au Luxembourg ? Découvrez la couronne du 1er mai, les sorties en forêt et les mots luxembourgeois pour parler du début du printemps.
+chapo: Le 1er mai, les couronnes vertes décorent les villages. Apprenez à reconnaître cette tradition de printemps.
+slug: meekranz-couronne-mai
+---
+<p>Le 1er mai est un jour férié au Luxembourg. C'est la fête du Travail, mais aussi l'occasion de célébrer le retour du printemps. La couronne de feuillage, appelée Meekranz, en est un symbole visible.</p>
+<h2>Une couronne pour accueillir le printemps</h2>
+<p>Les habitants et les associations locales confectionnent des couronnes avec de jeunes branches. Ils les suspendent aux maisons, aux bâtiments communaux ou dans les espaces publics. Autrefois, on dressait aussi des arbres de mai. Aujourd'hui, les couronnes sont un moyen de perpétuer cette coutume. En observant ces décorations, vous pouvez apprendre à distinguer le singulier de Meekranz et son sens concret.</p>
+<p>Le jour férié est également associé aux promenades et aux rencontres. Des rassemblements syndicaux rappellent en parallèle l'origine de la fête du Travail. On peut aussi entendre parler du Maitrank, une boisson traditionnellement associée au mois de mai. Ne confondez donc pas ce nom avec celui de la couronne.</p>
+<h2>En pratique</h2>
+<p>En 2027, le 1er mai tombe un samedi. Consultez le programme de votre commune pour trouver une fête locale. Si vous vous promenez, cherchez une couronne sur la façade d'un bâtiment. Admirez les plantes sans cueillir de branches sans autorisation. Vous pouvez aussi fabriquer votre couronne avec des matériaux que vous possédez déjà.</p>
+<div class="encadre"><b>À retenir</b><p>Le Meekranz est une couronne verte liée au printemps. Le 1er mai est un jour férié légal et une fête du Travail.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Meekranz</strong> : la couronne de mai</li>
+<li><strong>d'Fréijoer</strong> : le printemps</li>
+<li><strong>de Bësch</strong> : la forêt</li>
+<li><strong>de Bam</strong> : l'arbre</li>
+<li><strong>d'Blat</strong> : la feuille</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+<li><strong>de Maitrank</strong> : la boisson de mai</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wou hänkt de Meekranz?</em> Où est suspendue la couronne de mai ?</li>
+<li><em>Mir ginn an de Bësch.</em> Nous allons en forêt.</li>
+<li><em>Den éischte Mee ass e Feierdag.</em> Le premier mai est un jour férié.</li>
+</ul>
+<p>Écoutez les reportages consacrés au 1er mai <a href="{{home}}">en direct ici</a>. Repérez les mots relatifs à la forêt et au printemps, puis essayez de les réutiliser dans une conversation.</p>

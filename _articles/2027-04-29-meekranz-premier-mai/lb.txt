@@ -1,0 +1,29 @@
+titre: Meekranz: de Kranz fir den éischte Mee an den Ausfluch an de Bësch
+description: Wat ass de Meekranz zu Lëtzebuerg? Entdeckt de Kranz fir den éischte Mee, d'Traditioun vun de Spadséiergäng am Bësch an déi nëtzlech Wierder fir d'Fréijoer.
+chapo: Den éischte Mee gesäit een a ville Gemengen e grénge Kranz. Hei gitt Dir méi iwwer dës Traditioun gewuer.
+slug: meekranz-eischte-mee
+---
+<p>Den éischte Mee ass zu Lëtzebuerg e gesetzleche Feierdag. Et ass den Dag vun der Aarbecht, mee och eng Geleeënheet, d'Fréijoer ze feieren. De Meekranz aus grénge Blieder ass e Symbol vun dëser Traditioun.</p>
+<h2>E Kranz fir d'Fréijoer</h2>
+<p>Veräiner an Awunner maachen e Kranz aus jonken Äscht. Si hänken en un hir Haiser, un d'Gemengenhaus oder op aner ëffentlech Plazen. Fréier huet een och e Meebam opgeriicht. Haut maache vill Leit léiwer e Kranz. Kuckt déi gréng Dekoratiounen an Ärem Duerf oder an Ärer Stad. Sou kënnt Dir Iech dat Wuert Meekranz besser verhalen.</p>
+<p>Vill Leit notzen de fräien Dag, fir mat anere Leit zesummen ze sinn oder dobaussen ze spadséieren. D'Gewerkschaften organiséieren och Manifestatioune fir den Dag vun der Aarbecht. Et gëtt nach en anere Begrëff, deen zum Mee gehéiert: de Maitrank. Dat ass e Gedrénks. E Meekranz hänkt dogéint un enger Mauer oder enger Dier.</p>
+<h2>An der Praxis</h2>
+<p>2027 fält den éischte Mee op e Samschdeg. Kuckt am Programm vun Ärer Gemeng, ob eng lokal Feier geplangt ass. Wann Dir an de Bësch gitt, bleift op de Weeër a respektéiert d'Natur. Huelt keng Äscht ouni Erlabnis mat. Dir kënnt Iech och doheem e Kranz mat Material maachen, dat Dir schonn hutt.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>De Meekranz ass e grénge Kranz fir d'Fréijoer. Den éischte Mee ass zu Lëtzebuerg och den Dag vun der Aarbecht.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Meekranz</strong>: e Kranz mat grénge Blieder am Mee</li>
+<li><strong>d'Fréijoer</strong>: d'Joreszäit nom Wanter</li>
+<li><strong>de Bësch</strong>: eng Plaz mat ville Beem</li>
+<li><strong>de Bam</strong>: eng grouss Planz mat engem Stamm</li>
+<li><strong>d'Blat</strong>: e gréngen Deel vun enger Planz</li>
+<li><strong>de Feierdag</strong>: en Dag, deen am Gesetz fräi ass</li>
+<li><strong>de Maitrank</strong>: e Gedrénks fir de Mee</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wou hänkt de Meekranz?</em></li>
+<li><em>Mir ginn an de Bësch.</em></li>
+<li><em>Den éischte Mee ass e Feierdag.</em></li>
+</ul>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir Televisioun a Radio am direkten Empfang. Lauschtert op Wierder iwwer de Bësch, d'Feierdeeg an d'Fréijoer a widderhëlt se duerno laut.</p>

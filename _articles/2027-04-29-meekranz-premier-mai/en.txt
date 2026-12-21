@@ -1,0 +1,29 @@
+titre: Meekranz: the May wreath and walks in the woods
+description: What does the Meekranz mean in Luxembourg? Explore the traditional May wreath, outdoor gatherings on 1 May and useful Luxembourgish vocabulary for spring.
+chapo: Green wreaths decorate towns and villages in May. Discover the custom and learn the words associated with it.
+slug: may-wreath-luxembourg
+---
+<p>1 May is a statutory public holiday in Luxembourg. Alongside Labour Day, people celebrate the arrival of spring. The Meekranz, a wreath made of green leaves, is a visible sign of this seasonal tradition.</p>
+<h2>A wreath to welcome spring</h2>
+<p>Residents and local associations make wreaths from young branches. They hang them on homes, municipal buildings and other public places. In the past, people also put up May trees. The woven wreath keeps this custom alive today. Look closely at these decorations during a walk around your neighbourhood. This is a practical way to associate a new Luxembourgish word with a real object.</p>
+<p>The day is also an opportunity to meet other people or spend time outdoors. Trade union gatherings mark Labour Day itself. Another seasonal word that may come up in conversation is Maitrank, which refers to a drink associated with May. The Meekranz is the leafy decoration, not a drink.</p>
+<h2>Practical information</h2>
+<p>In 2027, 1 May falls on a Saturday. Check your municipality's calendar for any local celebrations. If you are walking in the woods, take care of the plants and do not collect branches without permission. You could make a wreath with materials you already have at home. Try describing the leaves or branches aloud in Luxembourgish.</p>
+<div class="encadre"><b>Remember</b><p>The Meekranz is a green wreath that celebrates spring. The first of May is also Luxembourg's statutory Labour Day holiday.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Meekranz</strong>: the May wreath</li>
+<li><strong>d'Fréijoer</strong>: spring</li>
+<li><strong>de Bësch</strong>: the forest</li>
+<li><strong>de Bam</strong>: the tree</li>
+<li><strong>d'Blat</strong>: the leaf</li>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+<li><strong>de Maitrank</strong>: the May drink</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wou hänkt de Meekranz?</em> Where is the May wreath hanging?</li>
+<li><em>Mir ginn an de Bësch.</em> We are going into the woods.</li>
+<li><em>Den éischte Mee ass e Feierdag.</em> The first of May is a public holiday.</li>
+</ul>
+<p>Listen to reports about 1 May on <a href="{{home}}">the Kuck mol! home page</a>. Pick out a few words about the countryside and the season and practise saying them at home.</p>
