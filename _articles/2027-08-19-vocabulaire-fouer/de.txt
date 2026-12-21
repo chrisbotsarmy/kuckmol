@@ -1,0 +1,29 @@
+titre: Gebakene Fësch, Gromperekichelcher: Wörter rund um die Fouer
+description: Was gibt es auf der Schueberfouer zu essen? Lernen Sie die Namen luxemburgischer Spezialitäten, von Backfisch bis Kartoffelpuffern, und bestellen Sie vor Ort.
+chapo: Mit diesem Wortschatz erkennen Sie die Spezialitäten der Schueberfouer und können auf Luxemburgisch bestellen.
+slug: fouer-backfisch-kartoffelpuffer
+---
+<p>Auf der Schueberfouer lässt sich Luxemburgisch direkt an den Essensständen üben. Zwei Spezialitäten haben dort besonders einprägsame Namen: gebakene Fësch und Gromperekichelcher. Das Volksfest findet auf dem Glacis in der Stadt Luxemburg statt.</p>
+<h2>Zwei Spezialitäten auf der Speisekarte</h2>
+<p>Der klassische Fouerfësch besteht aus einem Wittling, der in einem Teig mit Bierhefe zubereitet wird. Als Beilage gibt es beispielsweise Pommes frites. Fësch bedeutet Fisch, gebakene weist hier auf die Zubereitung in heißem Fett hin. Fragen Sie das Personal, welche Fischart heute auf der Karte steht, wenn Sie den Unterschied wissen möchten.</p>
+<p>Gromperekichelcher sind kleine, in Fett gebackene Puffer aus geriebenen Kartoffeln. Das lange Wort lässt sich in zwei Teile zerlegen: Gromperen bedeutet Kartoffeln und Kichelcher bezeichnet kleine Kuchen oder Puffer. Das offizielle Informationsportal Luxemburgs nennt Apfelkompott als traditionelle Beilage. Auch gebrannte Mandeln und Nougat werden an den Ständen in der Allée Scheffer angeboten.</p>
+<h2>Praktische Hinweise</h2>
+<p>Die Stadt hat die Fouer vom 20. August bis zum 8. September 2027 angekündigt. Gastronomiebetriebe dürfen bereits ab 11 Uhr öffnen, die Fahrgeschäfte sind laut veröffentlichtem Zeitplan ab 12 Uhr vorgesehen. Prüfen Sie vor Ihrem Besuch das offizielle Programm der Stadt. Wenn Sie am Stand bestellen, geben Sie die gewünschte Anzahl der Portionen an. Achten Sie auf die ausgewiesenen Preise und fragen Sie bei Bedarf nach den Zutaten. So können Sie auch mit einfachen Sätzen eine ganze Bestellung bewältigen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Fouerfësch bezeichnet eine Spezialität mit Backfisch. Gromperekichelcher steht im Plural, wenn mehrere Kartoffelpuffer gemeint sind.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Fouer</strong>: das Volksfest</li>
+<li><strong>de Fësch</strong>: der Fisch</li>
+<li><strong>d'Gromperen</strong>: die Kartoffeln</li>
+<li><strong>d'Gromperekichelcher</strong>: die Kartoffelpuffer</li>
+<li><strong>d'Fritten</strong>: die Pommes frites</li>
+<li><strong>den Äppelkompott</strong>: das Apfelkompott</li>
+<li><strong>de Präis</strong>: der Preis</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech hätt gär Fritten.</em> Ich hätte gerne Pommes frites.</li>
+<li><em>Ass dat mat Fësch?</em> Ist das mit Fisch?</li>
+<li><em>Wat kascht eng Portioun?</em> Was kostet eine Portion?</li>
+</ul>
+<p>Verfolgen Sie auf <a href="{{home}}">der Startseite von Kuck mol!</a> aktuelle Berichte über die Fouer und hören Sie gezielt auf die Namen der Gerichte.</p>
