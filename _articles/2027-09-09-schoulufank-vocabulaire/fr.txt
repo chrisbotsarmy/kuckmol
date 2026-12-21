@@ -1,0 +1,30 @@
+titre: Schoulufank : le vocabulaire de l'école
+description: La rentrée scolaire 2027 au Luxembourg est fixée au 15 septembre. Apprenez six mots luxembourgeois de l'école et découvrez les cycles et les dates de congé.
+chapo: Cartable, crayon et récréation : préparez la rentrée et les premiers échanges avec l'école en luxembourgeois.
+slug: schoulufank-vocabulaire-ecole
+---
+<p>Au Luxembourg, la rentrée scolaire se dit <em>de Schoulufank</em>. L'année scolaire 2027-2028 débute le mercredi 15 septembre, selon le calendrier du ministère de l'Éducation nationale. Pour les parents comme pour les apprenants adultes, c'est l'occasion de retenir des mots qui servent en classe et au quotidien.</p>
+<h2>Comprendre le système scolaire</h2>
+<p>L'enseignement fondamental est organisé en quatre cycles. Le premier comprend l'éducation précoce facultative et le préscolaire. La fréquentation scolaire devient obligatoire pour les enfants qui ont quatre ans révolus avant le 1er septembre. Les trois cycles suivants correspondent au primaire.</p>
+<p>À partir de la rentrée 2027-2028, les élèves du cycle 2.1 doivent apprendre à lire et à écrire en allemand ou en français selon le choix fait par leurs parents. C'est l'une des étapes de la réforme ALPHA. Son déploiement est prévu jusqu'à la rentrée 2032-2033. Le luxembourgeois jouera toujours un rôle dans les activités communes et les échanges entre élèves.</p>
+<h2>Que dire à l'école ?</h2>
+<p>Pour demander dans quelle classe se trouve votre enfant, pensez au mot <em>d'Klass</em>. Le cartable, <em>de Schoulsak</em>, se distingue du crayon, <em>de Bläistëft</em>. Vous pouvez utiliser ces noms en montrant les objets plutôt qu'en essayant de traduire une longue phrase.</p>
+<h2>En pratique</h2>
+<p>Notez le congé de la Toussaint, du 30 octobre au 7 novembre. Le lundi 6 décembre, jour de Saint-Nicolas, seuls les élèves de l'enseignement fondamental bénéficient d'un congé scolaire spécifique. Pour les horaires et le matériel demandé, consultez les informations reçues de votre école.</p>
+<div class="encadre"><b>À retenir</b><p>Le 15 septembre 2027 marque la rentrée. Les cycles 1 à 4 constituent l'enseignement fondamental. Retenez surtout les mots <em>Schoulsak</em> et <em>Paus</em>.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Schoulufank</strong> : la rentrée scolaire</li>
+<li><strong>de Schoulsak</strong> : le cartable</li>
+<li><strong>de Bläistëft</strong> : le crayon à papier</li>
+<li><strong>d'Klass</strong> : la classe</li>
+<li><strong>d'Paus</strong> : la récréation</li>
+<li><strong>d'Léierin</strong> : l'institutrice</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wou ass meng Klass?</em> Où est ma classe ?</li>
+<li><em>Ech hunn e Bläistëft.</em> J'ai un crayon à papier.</li>
+<li><em>Wéini ass d'Paus?</em> Quand est la récréation ?</li>
+</ul>
+<p>Suivez les reportages de rentrée <a href="{{home}}">en direct ici</a> pour entendre comment enseignants et parents s'expriment en luxembourgeois.</p>
