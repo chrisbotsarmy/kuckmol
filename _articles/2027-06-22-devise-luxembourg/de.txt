@@ -1,0 +1,21 @@
+titre: Mir wëlle bleiwe wat mir sinn: Die Geschichte des Wahlspruchs
+description: Verstehen Sie Luxemburgs Wahlspruch und seinen Ursprung im Feierwon von Michel Lentz. Erfahren Sie mehr über die Eisenbahn und lernen Sie passende Wörter.
+chapo: Ein Wahlspruch aus der Zeit der ersten Eisenbahn: Entdecken Sie den historischen Zusammenhang und die Bedeutung der Wörter.
+slug: luxemburg-wahlspruch-geschichte
+---
+<p>Der Wahlspruch, den man an manchen Gebäuden der Stadt Luxemburg lesen kann, bedeutet „Wir wollen bleiben, was wir sind“. Er geht auf den Dichter Michel Lentz zurück und steht im Zusammenhang mit der Einführung der Eisenbahn im Land.</p>
+<h2>Ein Lied aus dem Jahr 1859</h2>
+<p>Michel Lentz schrieb 1859 das Lied <em>De Feierwon</em>. Am 4. und 5. Oktober desselben Jahres eröffnete Luxemburg seine ersten beiden Eisenbahnlinien. Eine führte nach Arlon in Belgien, die andere nach Thionville in Frankreich. Die Regierung wollte den Anschluss an die benachbarten Bahnnetze herstellen, damit die neuen Verkehrswege das Land nicht wirtschaftlich isolierten. Der Titel des Liedes bezeichnet die Dampflokomotive.</p>
+<p>Der Wahlspruch drückt den Wunsch aus, die eigene Identität und Unabhängigkeit zu erhalten. Der historische Zusammenhang verdeutlicht zugleich, dass ein solcher Wunsch mit der Offenheit gegenüber Nachbarländern vereinbar ist.</p>
+<h2>In der Praxis: die Wörter erkennen</h2>
+<p>Im Titel dieses Artikels steht <em>mir</em> für „wir“, <em>wëllen</em> für „wollen“, <em>bleiwen</em> bedeutet „bleiben“ und <em>sinn</em> heißt „sein“. Das abschließende n bestimmter Wörter entfällt je nach Anfangslaut des folgenden Wortes. Die Stadt Luxemburg stellt auf ihrer Seite über Michel Lentz eine Audioaufnahme des Liedes zur Verfügung. Am Mittwoch, dem 23. Juni, ist Feiertag. Bei einem Besuch nahe der Place d'Armes können Sie nach dem Denkmal für die Dichter Lentz und Dicks Ausschau halten.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Wahlspruch stammt aus einem Lied von 1859, dem Jahr der ersten Eisenbahnverbindungen. Er ist nicht der Titel der Nationalhymne.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul><li><strong>d'Heemecht</strong>: die Heimat</li><li><strong>d'Onofhängegkeet</strong>: die Unabhängigkeit</li><li><strong>d'Sprooch</strong>: die Sprache</li><li><strong>de Noper</strong>: der Nachbar</li><li><strong>d'Gare</strong>: der Bahnhof</li><li><strong>den Zuch</strong>: der Zug</li></ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Mir wëllen doheem bleiwen.</em> Wir wollen zu Hause bleiben.</li>
+<li><em>Mir sinn op der Gare.</em> Wir sind am Bahnhof.</li>
+<li><em>D'Sprooch ass wichteg fir eis.</em> Die Sprache ist uns wichtig.</li>
+</ul>
+<p>Verfolgen Sie rund um den Nationalfeiertag die Reportagen in Fernsehen und Radio auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Versuchen Sie, die Formen des Verbs <em>sinn</em> in drei unterschiedlichen Sätzen herauszuhören.</p>
