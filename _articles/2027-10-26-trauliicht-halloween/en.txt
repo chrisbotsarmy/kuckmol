@@ -1,0 +1,29 @@
+titre: Trauliicht: Luxembourg's Halloween tradition carved from beetroot
+description: Discover the Luxembourgish Trauliicht: a carved beet lantern from the north of the country, its autumn history and useful words to discuss the tradition.
+chapo: Before Halloween pumpkins became popular, villagers in northern Luxembourg made their own lanterns from beets.
+slug: trauliicht-halloween-beet-lantern
+---
+<p>As All Saints' Day approaches in Luxembourg, Halloween pumpkins appear alongside an older type of lantern called a Trauliicht. Traditionally, people used a large beet rather than a pumpkin. The Luxembourgish plural is <em>Trauliichter</em>.</p>
+<h2>Lanterns to keep evil spirits away</h2>
+<p>The official portal of the Grand Duchy describes a custom particularly associated with the Luxembourg Ardennes, in the north of the country. People hollowed out a beet and carved a frightening face. A flame inside lit up its features. Lanterns placed on village walls and in windows were meant to ward off evil spirits. In the past, people also used Trauliichter to bring cattle back into the barn. Lanterns hanging near the stable entrance were supposed to protect animals from illness.</p>
+<p>The tradition was still widespread in the area up to the 1970s. According to the government portal, it experienced a revival during the 1990s as Halloween gained popularity. All Saints' Day itself is a statutory public holiday on 1 November.</p>
+<h2>In practice</h2>
+<p>The Robbesscheier nature centre in Munshausen organises beet-carving workshops. Check the organiser's programme for the dates of the 2027 sessions. The <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/toussaint-tradition-luxembourg.html" target="_blank" rel="noopener">official portal</a> also provides a tutorial made with the centre. If you want to make a lantern yourself, get a large beet and let an adult handle sharp tools. A small electrical light can replace an open flame.</p>
+<p>If you need to shop around All Saints' Day, check individual shop opening hours beforehand: Monday 1 November 2027 is a public holiday.</p>
+<div class="encadre"><b>Remember</b><p>The traditional Trauliicht is a hollowed-out beet lantern, not a pumpkin. The custom is particularly associated with northern Luxembourg.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Trauliicht</strong>: traditional beet lantern</li>
+<li><strong>d'Rommel</strong>: beet</li>
+<li><strong>d'Liicht</strong>: light</li>
+<li><strong>d'Fënster</strong>: window</li>
+<li><strong>d'Gesiicht</strong>: face</li>
+<li><strong>d'Séil</strong>: soul</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Mir maachen eng Luucht aus enger Rommel.</em> We are making a lantern from a beet.</li>
+<li><em>D'Trauliicht steet an der Fënster.</em> The lantern is in the window.</li>
+<li><em>Allerhellegen ass den éischten November.</em> All Saints' Day is on the first of November.</li>
+</ul>
+<p>Listen out for autumn reports on local traditions on radio and television, available on <a href="{{home}}">the Kuck mol! home page</a>.</p>
