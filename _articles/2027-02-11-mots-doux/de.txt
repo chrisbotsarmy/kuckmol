@@ -1,0 +1,31 @@
+titre: Ech hunn dech gär: liebe Worte auf Luxemburgisch
+description: Lernen Sie, wie Sie auf Luxemburgisch Ich liebe dich sagen, über Zuneigung sprechen und eine Karte zum Valentinstag schreiben: sieben Wörter und drei Sätze.
+chapo: Lernen Sie zum Valentinstag, wie Sie Zuneigung auf Luxemburgisch mit wenigen Worten ausdrücken können.
+slug: liebe-worte-luxemburgisch
+---
+<p>Um Zuneigung auf Luxemburgisch zu zeigen, genügt ein kurzer Satz: Ech hunn dech gär. Er lässt sich je nach Situation zu einer nahestehenden Person sagen. Für eine persönliche Karte eignen sich außerdem Wörter, die von Liebe und Freundschaft handeln.</p>
+<h2>Wie formuliert man eine liebe Nachricht?</h2>
+<p>Das Lëtzebuerger Online Dictionnaire führt Ech hunn dech gär als Beispiel für die Wendung gär hunn auf. Dieselbe Konstruktion kann auch ausdrücken, dass man etwas mag. Mit dech wendet man sich an die geliebte Person. Ech entspricht dem deutschen ich, während dech hier dich bedeutet.</p>
+<p>Das Adjektiv léif bedeutet unter anderem lieb oder nett. Sie können damit zum Beispiel eine Karte beschreiben: eng léif Kaart. Das weibliche Hauptwort d'Léift bezeichnet dagegen die Liebe selbst. Beide Wörter sind deshalb in einem Satz nicht beliebig austauschbar.</p>
+<h2>Wörter für persönliche Beziehungen</h2>
+<p>Ein Frënd kann je nach Kontext ein Freund oder der Partner sein. Entsprechend kann d'Frëndin eine Freundin oder die Partnerin bezeichnen. Möchten Sie ausdrücklich von Freundschaft sprechen, verwenden Sie d'Frëndschaft. Bei einer Dankesnachricht können Sie außerdem das Adjektiv léif verwenden, beispielsweise für eine nette Karte.</p>
+<h2>Praktische Hinweise</h2>
+<p>Schreiben Sie zunächst einen einzigen Satz auf Luxemburgisch auf eine Karte, auch wenn der restliche Text auf Deutsch ist. Um einer Person mitzuteilen, was sie Ihnen bedeutet, können Sie Du bass mir wichteg verwenden. Hören Sie das Beispiel für gär hunn im Wörterbuch an und sprechen es anschließend laut nach.</p>
+<div class="encadre"><b>Zum Merken</b><p>Mit dech sprechen Sie jemanden an, den Sie duzen. D'Léift ist das Hauptwort für Liebe, léif hingegen ist ein Adjektiv.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Léift</strong>: die Liebe</li>
+<li><strong>d'Häerz</strong>: das Herz</li>
+<li><strong>de Frënd</strong>: der Freund oder Partner</li>
+<li><strong>d'Frëndin</strong>: die Freundin oder Partnerin</li>
+<li><strong>d'Frëndschaft</strong>: die Freundschaft</li>
+<li><strong>d'Bees</strong>: der Kuss</li>
+<li><strong>d'Kaart</strong>: die Karte</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech hunn dech gär.</em> Ich liebe dich.</li>
+<li><em>Du bass mir wichteg.</em> Du bist mir wichtig.</li>
+<li><em>Merci fir deng léif Kaart.</em> Danke für deine liebe Karte.</li>
+</ul>
+<p>Hören Sie in Gesprächen und Interviews in Radio und Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a> aufmerksam auf Wörter für Gefühle.</p>

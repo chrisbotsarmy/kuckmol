@@ -1,0 +1,31 @@
+titre: Ech hunn dech gär : les mots doux en luxembourgeois
+description: Découvrez comment dire je t'aime, parler d'une personne chère et écrire un message pour la Saint-Valentin en luxembourgeois, avec sept mots et trois phrases.
+chapo: À l'approche de la Saint-Valentin, apprenez des expressions pour dire votre affection en luxembourgeois.
+slug: mots-doux-luxembourgeois
+---
+<p>Pour exprimer son affection en luxembourgeois, une phrase suffit : Ech hunn dech gär. Elle convient à une personne proche, selon le contexte. Pour écrire une carte ou parler à quelqu'un que l'on aime, apprenez aussi les mots du cœur et de l'amitié.</p>
+<h2>Comment construire un message tendre ?</h2>
+<p>Le Lëtzebuerger Online Dictionnaire donne Ech hunn dech gär comme exemple de la construction gär hunn. Cette construction exprime aussi le fait d'apprécier quelque chose : avec dech, c'est la personne que l'on aime. Dans cette phrase, ech signifie je, tandis que dech correspond au pronom te.</p>
+<p>L'adjectif léif signifie notamment gentil ou cher. Il peut aussi qualifier une carte, comme dans eng léif Kaart. Le mot féminin d'Léift, en revanche, est un nom : il désigne l'amour. Ces deux mots ne sont donc pas interchangeables.</p>
+<h2>Les mots des relations affectives</h2>
+<p>Le Frënd peut être un ami ou un petit ami selon le contexte. De la même manière, d'Frëndin peut désigner une amie ou une petite amie. Si vous voulez parler d'amitié sans laisser place à l'ambiguïté, utilisez d'Frëndschaft. Pour une formule de remerciement, une carte reste l'occasion d'employer le mot léif.</p>
+<h2>En pratique</h2>
+<p>Écrivez d'abord une seule phrase en luxembourgeois, même si le reste de votre carte est en français. Si vous souhaitez dire ce que la personne représente pour vous, essayez Du bass mir wichteg. Écoutez l'exemple de gär hunn dans le dictionnaire avant de prononcer les mots à voix haute.</p>
+<div class="encadre"><b>À retenir</b><p>Dech s'adresse directement à la personne que l'on tutoie. D'Léift est l'amour, alors que léif est un adjectif.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Léift</strong> : l'amour</li>
+<li><strong>d'Häerz</strong> : le cœur</li>
+<li><strong>de Frënd</strong> : l'ami ou le petit ami</li>
+<li><strong>d'Frëndin</strong> : l'amie ou la petite amie</li>
+<li><strong>d'Frëndschaft</strong> : l'amitié</li>
+<li><strong>d'Bees</strong> : le baiser</li>
+<li><strong>d'Kaart</strong> : la carte</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech hunn dech gär.</em> Je t'aime.</li>
+<li><em>Du bass mir wichteg.</em> Tu comptes pour moi.</li>
+<li><em>Merci fir deng léif Kaart.</em> Merci pour ta gentille carte.</li>
+</ul>
+<p>Retrouvez ces mots dans les conversations et témoignages diffusés à la radio et à la télévision <a href="{{home}}">en direct ici</a>.</p>

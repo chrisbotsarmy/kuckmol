@@ -1,0 +1,31 @@
+titre: Ech hunn dech gär: words of affection in Luxembourgish
+description: Learn how to say I love you in Luxembourgish, talk about someone dear to you and write a Valentine's Day card, with seven useful words and three phrases.
+chapo: For Valentine's Day, learn a few Luxembourgish expressions for talking about love, affection and friendship.
+slug: words-affection-luxembourgish
+---
+<p>One short sentence in Luxembourgish can express affection: Ech hunn dech gär. Depending on the context, you can say it to someone close to you. If writing a personal card, you can also learn some words about the heart and friendship.</p>
+<h2>How to put a loving message together</h2>
+<p>The Lëtzebuerger Online Dictionnaire gives Ech hunn dech gär as an example of the expression gär hunn. This construction may also express liking something. In this phrase, the pronoun dech refers to the person you love. Ech corresponds to the English I, and dech here means you.</p>
+<p>The adjective léif can mean kind or dear. It can describe a card, as in eng léif Kaart. The feminine noun d'Léift, on the other hand, means love itself. The two words therefore have different grammatical uses.</p>
+<h2>Words for personal relationships</h2>
+<p>Frënd may mean a friend or a boyfriend, depending on context. Similarly, Frëndin may refer to a female friend or a girlfriend. If you mean friendship rather than a romantic relationship, use the word d'Frëndschaft. When thanking someone for a card, the adjective léif is useful again.</p>
+<h2>Practical information</h2>
+<p>Start with a single Luxembourgish sentence on your card, even if the rest is in English. If you want to tell someone how much they matter, try Du bass mir wichteg. Listen to the dictionary's example of gär hunn and then practise saying it aloud.</p>
+<div class="encadre"><b>Remember</b><p>Dech addresses someone you know well enough to use the familiar form. D'Léift means love, whereas léif is an adjective.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Léift</strong>: love</li>
+<li><strong>d'Häerz</strong>: the heart</li>
+<li><strong>de Frënd</strong>: a friend or boyfriend</li>
+<li><strong>d'Frëndin</strong>: a friend or girlfriend</li>
+<li><strong>d'Frëndschaft</strong>: friendship</li>
+<li><strong>d'Bees</strong>: the kiss</li>
+<li><strong>d'Kaart</strong>: the card</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech hunn dech gär.</em> I love you.</li>
+<li><em>Du bass mir wichteg.</em> You are important to me.</li>
+<li><em>Merci fir deng léif Kaart.</em> Thank you for your lovely card.</li>
+</ul>
+<p>Listen for the words for feelings and personal relationships in television and radio interviews, live on <a href="{{home}}">the Kuck mol! home page</a>.</p>
