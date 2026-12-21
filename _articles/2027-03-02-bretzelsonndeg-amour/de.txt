@@ -1,0 +1,31 @@
+titre: Bretzelsonndeg: Warum man seiner geliebten Person eine Brezel schenkt
+description: Warum schenkt man in Luxemburg am vierten Fastensonntag eine süße Brezel? Entdecken Sie den Brauch, das Osterei, den leeren Korb und sieben nützliche Wörter.
+chapo: Eine süße Brezel, gefolgt von einem Osterei oder einem leeren Korb: Das ist der luxemburgische Brezelsonntag.
+slug: bretzelsonndeg-tradition-liebe
+---
+<p>Am vierten Sonntag der Fastenzeit feiert man in Luxemburg den Bretzelsonndeg, den Brezelsonntag. Zu dieser Gelegenheit lässt sich mit einem Gebäckstück Zuneigung ausdrücken. Die beschenkte Person antwortet nach dem überlieferten Brauch an Ostern.</p>
+<h2>Welche Brezel schenkt man?</h2>
+<p>Die für diesen Brauch typische Luxemburger Brezel ist gewöhnlich nicht die salzige Variante. Sie besteht aus einem blättrigen Hefeteig und ist mit süßem Zuckerguss und Mandeln überzogen. Laut dem offiziellen Portal Luxemburgs erinnert ihre Form an die verschlungenen Arme zweier Liebender.</p>
+<p>Traditionell schenkt der Mann seiner geliebten Person die Brezel. In einem Schaltjahr funktioniert der Brauch genau umgekehrt: Dann verschenkt die Frau das Gebäck. 2027 ist kein Schaltjahr. Es lohnt sich also, bei dieser Tradition auf den Kalender zu achten.</p>
+<h2>Ein Ei oder ein leerer Korb</h2>
+<p>Werden die Gefühle erwidert, erhält die Person, die die Brezel verschenkt hat, am Ostersonntag ein Ei. Früher handelte es sich um ein Hühnerei. Heutzutage sind Schokoladeneier beliebt, manchmal mit Pralinen gefüllt. Werden die Gefühle nicht erwidert, erhält man symbolisch einen leeren Korb. Darauf bezieht sich die luxemburgische Redewendung de Kuerf kréien, einen Korb bekommen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Fragen Sie in der Bäckerei nach, wann die Brezeln für den Bretzelsonndeg gebacken werden, und erkundigen Sie sich nach den sonntäglichen Öffnungszeiten. Lernen Sie das Wort für das Gebäck, um es auf Luxemburgisch zu bestellen. Der vierte Fastensonntag ist Ihr Anhaltspunkt für die Suche im Kalender.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Brezel ist das erste Geschenk, an Ostern folgt das Ei oder der Korb. Im Schaltjahr werden die traditionellen Rollen vertauscht.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Bretzelsonndeg</strong>: der Brezelsonntag</li>
+<li><strong>d'Bretzel</strong>: die Brezel</li>
+<li><strong>de Kuerf</strong>: der Korb</li>
+<li><strong>d'Ee</strong>: das Ei</li>
+<li><strong>d'Ouschteren</strong>: das Osterfest</li>
+<li><strong>d'Léift</strong>: die Liebe</li>
+<li><strong>d'Bäckerei</strong>: die Bäckerei</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech hätt gär eng Bretzel.</em> Ich hätte gern eine Brezel.</li>
+<li><em>Dat ass fir dech.</em> Das ist für dich.</li>
+<li><em>Wéini ass Bretzelsonndeg?</em> Wann ist Brezelsonntag?</li>
+</ul>
+<p>Verfolgen Sie Reportagen rund um den Bretzelsonndeg im Hörfunk und Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

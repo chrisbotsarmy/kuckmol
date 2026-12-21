@@ -1,0 +1,31 @@
+titre: Bretzelsonndeg: why give a pretzel to someone you love
+description: Why offer a sweet pretzel on Luxembourg's fourth Sunday of Lent? Discover the tradition, the Easter egg, the empty basket and seven useful Luxembourgish words.
+chapo: A sweet pretzel followed by an Easter egg or an empty basket: discover Luxembourg's Pretzel Sunday tradition.
+slug: pretzel-sunday-bretzelsonndeg
+---
+<p>The fourth Sunday of Lent is known as Bretzelsonndeg in Luxembourg, or Pretzel Sunday. On that day, a pastry can be a token of affection. According to the custom, the recipient replies at Easter.</p>
+<h2>Which pretzel is given?</h2>
+<p>The Luxembourgish pretzel for this occasion is not generally the familiar savoury kind. It is made with a flaky, yeast-based pastry dough and covered with fondant icing and almonds. According to Luxembourg's official portal, the shape represents the intertwined arms of two lovers.</p>
+<p>Traditionally, the man gives the pretzel to the person he loves. In a leap year the custom is reversed and the woman offers the pastry. It is therefore useful to check whether the current year is a leap year. 2027 is not a leap year.</p>
+<h2>An egg or an empty basket</h2>
+<p>If the feelings are returned, the recipient gives an egg back on Easter Sunday. The traditional present was once a hen's egg, whereas chocolate eggs are now popular, sometimes filled with pralines. If the feelings are not mutual, the symbolic reply is an empty basket. This is the origin of the Luxembourgish expression de Kuerf kréien, meaning to be turned down.</p>
+<h2>Practical information</h2>
+<p>Ask at your local bakery when it makes the special pretzels and check its Sunday opening hours before you visit. Memorise the name of the pastry so you can order in Luxembourgish. The fourth Sunday of Lent is the reference point when looking for the occasion in the calendar.</p>
+<div class="encadre"><b>Remember</b><p>The first gift is the sweet pretzel. The egg or basket is the reply at Easter. In leap years the traditional roles are reversed.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Bretzelsonndeg</strong>: Pretzel Sunday</li>
+<li><strong>d'Bretzel</strong>: the pretzel</li>
+<li><strong>de Kuerf</strong>: the basket</li>
+<li><strong>d'Ee</strong>: the egg</li>
+<li><strong>d'Ouschteren</strong>: Easter</li>
+<li><strong>d'Léift</strong>: love</li>
+<li><strong>d'Bäckerei</strong>: the bakery</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech hätt gär eng Bretzel.</em> I would like a pretzel.</li>
+<li><em>Dat ass fir dech.</em> This is for you.</li>
+<li><em>Wéini ass Bretzelsonndeg?</em> When is Pretzel Sunday?</li>
+</ul>
+<p>Follow Pretzel Sunday reports live on Luxembourgish television and radio on <a href="{{home}}">the Kuck mol! home page</a>.</p>

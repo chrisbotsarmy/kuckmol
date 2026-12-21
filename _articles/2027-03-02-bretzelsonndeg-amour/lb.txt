@@ -1,0 +1,31 @@
+titre: Bretzelsonndeg: Firwat schenkt een enger Persoun eng Bretzel?
+description: Firwat schenkt een um véierte Faaschtesonndeg eng séiss Bretzel? Léiert d'Lëtzebuerger Traditioun kennen, vum Ouschteree bis bei de Kuerf an déi Wierder.
+chapo: Eng séiss Bretzel, en Ee oder en eidele Kuerf: dat gehéiert zur Traditioun vum Bretzelsonndeg.
+slug: bretzelsonndeg-bretzel-leift
+---
+<p>Zu Lëtzebuerg nennt een de véierte Sonndeg an de Faaschten de Bretzelsonndeg. Op deem Dag kann een enger Persoun eng Bretzel ginn, fir hir ze weisen, datt een se gär huet. D'Äntwert op de Kaddo kënnt der Traditioun no op Ouschteren.</p>
+<h2>Wéi eng Bretzel schenkt een?</h2>
+<p>Déi Lëtzebuerger Bretzel, déi ee fir dës Traditioun keeft, ass normalerweis net salzeg. Si ass aus Hiefbliederdeeg. Drop kënnt séisse Fondant mat Mandelen. D'Form soll un d'Äerm vun zwou Persounen erënneren, déi sech an den Äerm hunn.</p>
+<p>Normalerweis schenkt de Mann der Persoun, déi hie gär huet, d'Bretzel. An engem Schaltjoer ass d'Traditioun ëmgedréint. Dann ass et d'Fra, déi d'Bretzel schenkt. 2027 ass kee Schaltjoer.</p>
+<h2>En Ee oder en eidele Kuerf</h2>
+<p>Wann déi aner Persoun déiselwecht Gefiller huet, schenkt si dem Mann um Ouschtersonndeg en Ee. Fréier war dat en Hongeree. Haut si Schockelaeeër populär. Wann d'Gefiller net géigesäiteg sinn, ass d'Äntwert en eidele Kuerf. Dofir gëtt et den Ausdrock de Kuerf kréien, wann een eng Ofso kritt, well déi aner Persoun keng Léift fir een empfindt.</p>
+<h2>Fir den Alldag</h2>
+<p>Frot an der Bäckerei, wéini se d'Bretzele fir de Bretzelsonndeg preparéieren, a kuckt no, wéi laang se sonndes op ass. Léiert och, wéi een eng Bretzel op Lëtzebuergesch bestellt. Am Kalenner erkennt Dir dës Traditioun dorun, datt et de véierte Sonndeg an de Faaschten ass.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Um Bretzelsonndeg gëtt et d'Bretzel. Op Ouschtere kënnt en Ee oder e Kuerf zeréck. An engem Schaltjoer gëtt d'Traditioun ëmgedréint.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Bretzelsonndeg</strong>: de véierte Sonndeg an de Faaschten</li>
+<li><strong>d'Bretzel</strong>: eng séiss Pâtisserie an dëser Traditioun</li>
+<li><strong>de Kuerf</strong>: e geflochtene Behälter</li>
+<li><strong>d'Ee</strong>: dat, wat en Hong leet</li>
+<li><strong>d'Ouschteren</strong>: d'Feier am Fréijoer</li>
+<li><strong>d'Léift</strong>: dat staarkt Gefill fir eng Persoun</li>
+<li><strong>d'Bäckerei</strong>: de Buttek, an deem ee Brout a Bretzele kaaft</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech hätt gär eng Bretzel.</em></li>
+<li><em>Dat ass fir dech.</em></li>
+<li><em>Wéini ass Bretzelsonndeg?</em></li>
+</ul>
+<p>Lauschtert Reportagen iwwer de Bretzelsonndeg um Radio a kuckt se op der Tëlee live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

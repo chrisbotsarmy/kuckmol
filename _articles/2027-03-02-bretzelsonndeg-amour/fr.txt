@@ -1,0 +1,31 @@
+titre: Bretzelsonndeg : pourquoi offrir un bretzel à la personne qu'on aime
+description: Pourquoi offre-t-on un bretzel sucré au Luxembourg au quatrième dimanche de Carême ? Découvrez la coutume, l'œuf de Pâques, le panier vide et sept mots utiles.
+chapo: Un bretzel sucré, puis un œuf ou un panier vide : découvrez une tradition luxembourgeoise à la mi-Carême.
+slug: bretzelsonndeg-tradition-amour
+---
+<p>Au Luxembourg, le quatrième dimanche de Carême s'appelle Bretzelsonndeg, le dimanche des bretzels. À cette occasion, offrir une pâtisserie peut être une façon de déclarer ses sentiments. Son destinataire répond selon la tradition à Pâques.</p>
+<h2>Quel bretzel faut-il offrir ?</h2>
+<p>Le bretzel luxembourgeois de cette fête n'est généralement pas la version salée. Il est préparé à partir d'une pâte levée feuilletée. Il est recouvert de fondant sucré et d'amandes. D'après la tradition présentée sur le portail officiel du Luxembourg, sa forme rappelle les bras enlacés de deux amoureux.</p>
+<p>L'homme offre traditionnellement le bretzel à la personne qu'il aime. Lors d'une année bissextile, la coutume s'inverse : c'est la femme qui offre la pâtisserie. Il faut donc distinguer le calendrier ordinaire du calendrier bissextile. En 2027, l'année n'est pas bissextile.</p>
+<h2>Un œuf ou un panier vide</h2>
+<p>Lorsque les sentiments sont partagés, la personne qui a reçu le bretzel offre en retour un œuf le dimanche de Pâques. Les œufs en chocolat sont aujourd'hui populaires, alors qu'autrefois c'était un œuf de poule. Si les sentiments ne sont pas réciproques, la réponse symbolique est un panier vide. De là vient l'expression de Kuerf kréien, qui signifie être éconduit.</p>
+<h2>En pratique</h2>
+<p>Demandez à votre boulangerie quand elle prépare les bretzels du Bretzelsonndeg et vérifiez ses horaires dominicaux. Apprenez le nom de la pâtisserie avant de commander. Si vous connaissez le quatrième dimanche de Carême, vous pouvez repérer cette fête dans le calendrier de l'année.</p>
+<div class="encadre"><b>À retenir</b><p>Le bretzel est le cadeau de départ ; l'œuf ou le panier est la réponse à Pâques. Les années bissextiles inversent les rôles traditionnels.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Bretzelsonndeg</strong> : le dimanche des bretzels</li>
+<li><strong>d'Bretzel</strong> : le bretzel</li>
+<li><strong>de Kuerf</strong> : le panier</li>
+<li><strong>d'Ee</strong> : l'œuf</li>
+<li><strong>d'Ouschteren</strong> : Pâques</li>
+<li><strong>d'Léift</strong> : l'amour</li>
+<li><strong>d'Bäckerei</strong> : la boulangerie</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech hätt gär eng Bretzel.</em> Je voudrais un bretzel.</li>
+<li><em>Dat ass fir dech.</em> C'est pour toi.</li>
+<li><em>Wéini ass Bretzelsonndeg?</em> Quand a lieu le Bretzelsonndeg ?</li>
+</ul>
+<p>Écoutez les reportages sur le Bretzelsonndeg à la télévision et à la radio <a href="{{home}}">en direct ici</a>.</p>
