@@ -26,4 +26,4 @@ slug: meekranz-eischte-mee
 <li><em>Mir ginn an de Bësch.</em></li>
 <li><em>Den éischte Mee ass e Feierdag.</em></li>
 </ul>
-<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir Televisioun a Radio am direkten Empfang. Lauschtert op Wierder iwwer de Bësch, d'Feierdeeg an d'Fréijoer a widderhëlt se duerno laut.</p>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir Televisioun a Radio live. Lauschtert op Wierder iwwer de Bësch, d'Feierdeeg an d'Fréijoer a widderhuelt se duerno laut.</p>

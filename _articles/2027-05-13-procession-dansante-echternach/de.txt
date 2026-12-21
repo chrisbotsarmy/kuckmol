@@ -15,7 +15,7 @@ slug: echternacher-springprozession
 <li><strong>d'Sprangpressessioun</strong>: die Springprozession</li>
 <li><strong>de Päischtdënschdeg</strong>: der Pfingstdienstag</li>
 <li><strong>de Pilger</strong>: der Pilger</li>
-<li><strong>de Grupp</strong>: die Gruppe</li>
+<li><strong>d'Grupp</strong>: die Gruppe</li>
 <li><strong>d'Musek</strong>: die Musik</li>
 <li><strong>d'Basilika</strong>: die Basilika</li>
 <li><strong>de Foulard</strong>: das Tuch</li>

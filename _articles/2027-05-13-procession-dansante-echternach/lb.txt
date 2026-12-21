@@ -15,7 +15,7 @@ slug: iechternacher-sprangpressessioun
 <li><strong>d'Sprangpressessioun</strong>: d'Pressessioun, bei där d'Leit sprangen</li>
 <li><strong>de Päischtdënschdeg</strong>: den Dënschdeg no Päischten</li>
 <li><strong>de Pilger</strong>: eng Persoun op engem reliéise Wee</li>
-<li><strong>de Grupp</strong>: e puer Leit zesummen</li>
+<li><strong>d'Grupp</strong>: e puer Leit zesummen</li>
 <li><strong>d'Musek</strong>: Téin, déi zesumme gespillt ginn</li>
 <li><strong>d'Basilika</strong>: eng grouss, wichteg Kierch</li>
 <li><strong>de Foulard</strong>: e Stéck Stoff, dat een an der Hand hält</li>

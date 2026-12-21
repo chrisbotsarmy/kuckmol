@@ -4,9 +4,9 @@ chapo: An der Zäit virun Ouschtere ginn d'Kanner mat de Klibberen duerch d'Duer
 slug: klibberen-letzebuerg
 ---
 <p>An den Deeg virun Ouschteren héiert een a verschiddenen Dierfer e spezielle Kaméidi op der Strooss. D'Kanner gi klibberen. Mat hirem Instrument ersetzen si de Klang vun de Kiercheklacken.</p>
-<h2>Firwat si Klacke roueg?</h2>
-<p>Eng Legend erzielt, datt d'Klacken no der Mass um Gréngendonneschdeg op Roum fléien. Si sollen do de Poopst säi Segen kréien. An där Zäit iwwerhuelen d'Kanner hir Aufgab. Si ginn duerch d'Stroossen a maache mat de Klibbere Kaméidi. Si erënneren d'Leit un d'Zäite fir ze bieden.</p>
-<p>2027 ass Gréngendonneschdeg de 25. Mäerz. Ouschterdag ass dräi Deeg méi spéit, de 28. Mäerz. Well den Datum vun Ouschteren ännert, ass dat net all Joer de selwechten Datum.</p>
+<h2>Firwat sinn d'Klacke roueg?</h2>
+<p>Eng Legend erzielt, datt d'Klacken no der Mass um Gréngendonneschdeg op Roum fléien. Si sollen do dem Poopst säi Segen kréien. An där Zäit iwwerhuelen d'Kanner hir Aufgab. Si ginn duerch d'Stroossen a maache mat de Klibbere Kaméidi. Si erënneren d'Leit un d'Zäite fir ze bieden.</p>
+<p>2027 ass Gréngendonneschdeg de 25. Mäerz. Ouschterdag ass dräi Deeg méi spéit, den 28. Mäerz. Well den Datum vun Ouschteren ännert, ass dat net all Joer de selwechten Datum.</p>
 <h2>Wéi funktionéiert de Klibber?</h2>
 <p>De Klibber ass en Instrument aus Holz. E Rad mat Zänn schléit géint eng dënn, flexibel Zong, wann et gedréint gëtt. Sou entsteet ëmmer nees dee selwechte Klang. Beim Klibbere kënnen d'Kanner och dat traditionellt Klibberlidd sangen. Ouschtermuer kënne si als Belounung Eeër an heiansdo Suen am Duerf kréien.</p>
 <h2>Fir den Alldag</h2>
@@ -28,4 +28,4 @@ slug: klibberen-letzebuerg
 <li><em>D'Klacke si roueg.</em></li>
 <li><em>Wéini komme si duerch d'Duerf?</em></li>
 </ul>
-<p>Kuckt d'Reportagen iwwer Ouschteren a lauschtert de Klibbere no. Dir fannt d'Televisioun an de Radio live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>
+<p>Kuckt d'Reportagen iwwer Ouschteren a lauschtert de Klibberen no. Dir fannt d'Televisioun an de Radio live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

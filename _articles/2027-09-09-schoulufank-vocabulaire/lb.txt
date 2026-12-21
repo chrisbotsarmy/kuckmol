@@ -3,14 +3,14 @@ description: De Schoulufank zu Lëtzebuerg ass de 15. September 2027. Léiert se
 chapo: Schoulsak, Bläistëft a Paus: prett fir eng nei Klass an déi éischt Gespréicher an der Schoul.
 slug: schoulufank-wierder-schoul
 ---
-<p>Zu Lëtzebuerg geet d'Schoul laut dem Kalenner vum Educatiounsministère e Mëttwoch, de 15. September 2027, un. Dat ass de Schoulufank. Mat e puer einfachen Nimm kënnt Dir an der Schoul Froe stellen. D'Wierder kënnen och nëtzlech sinn, wann Dir als Erwuessene Sprooche léiert.</p>
+<p>Zu Lëtzebuerg geet d'Schoul laut dem Kalenner vum Educatiounsministère Mëttwoch, de 15. September 2027, un. Dat ass de Schoulufank. Mat e puer einfachen Nimm kënnt Dir an der Schoul Froe stellen. D'Wierder kënnen och nëtzlech sinn, wann Dir als Erwuessene Sprooche léiert.</p>
 <h2>Wéi ass d'Schoul opgebaut?</h2>
 <p>D'Grondschoul huet véier Cyclen. Zum Cycle 1 gehéieren de fakultative Précoce an déi zwee Joer Spillschoul. Fir Kanner, déi virum 1. September véier Joer al sinn, ass d'Schoul obligatoresch. D'Cyclen 2, 3 a 4 entspriechen der Primärschoul.</p>
 <p>Vun der Rentrée 2027 un, am Cycle 2.1, sollen d'Kanner op Däitsch oder op Franséisch liesen a schreiwe léieren. D'Elteren hunn déi Sprooch fir hiert Kand erausgesicht. Dat ass en Deel vun der Reform ALPHA. D'Reform soll bis zum Schoulufank 2032/2033 an all Cycle ëmgesat ginn. Lëtzebuergesch bleift och eng wichteg Sprooch, wann d'Kanner zesumme schaffen a schwätzen.</p>
 <h2>Wat kann ee soen?</h2>
 <p>Wann Dir wësse wëllt, a wéi enger Klass Äert Kand ass, benotzt d'Wuert Klass. Wann Dir eppes opschreiwe wëllt, braucht Dir vläicht e Bläistëft. De Schoulsak hëlleft Iech, d'Bicher an d'Schoul ze droen. Fir d'Wierder ze üben, kënnt Dir op en Objet weisen a säin Numm soen.</p>
 <h2>An der Praxis</h2>
-<p>D'Kanner hunn den Allerhellgecongé vum 30. Oktober bis de 7. November. Um Kleeserchersdag, de Méindeg, 6. Dezember, hunn nëmmen d'Schüler aus der Grondschoul en extra fräien Dag. Kuckt och, wéini genee d'Schoul fir Äert Kand ufänkt a wat et matbrénge soll.</p>
+<p>D'Kanner hunn den Allerhellegecongé vum 30. Oktober bis de 7. November. Um Kleeserchersdag, de Méindeg, 6. Dezember, hunn nëmmen d'Schüler aus der Grondschoul en extra fräien Dag. Kuckt och, wéini genee d'Schoul fir Äert Kand ufänkt a wat et matbrénge soll.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>De 15. September geet d'Schoul un. D'Grondschoul huet véier Cyclen. De Schoulsak an de Bläistëft hëllefen Iech, iwwer d'Schoul ze schwätzen.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
@@ -27,4 +27,4 @@ slug: schoulufank-wierder-schoul
 <li><em>Ech hunn e Bläistëft.</em></li>
 <li><em>Wéini ass d'Paus?</em></li>
 </ul>
-<p>Lauschtert Reportagen iwwer de Schoulufank op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert d'Wierder am Radio ze erkennen.</p>
+<p>Lauschtert Reportagen iwwer de Schoulufank op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert d'Wierder um Radio ze erkennen.</p>

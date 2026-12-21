@@ -15,7 +15,7 @@ slug: procession-dansante-echternach
 <li><strong>d'Sprangpressessioun</strong> : la procession dansante</li>
 <li><strong>de Päischtdënschdeg</strong> : le mardi de Pentecôte</li>
 <li><strong>de Pilger</strong> : le pèlerin</li>
-<li><strong>de Grupp</strong> : le groupe</li>
+<li><strong>d'Grupp</strong> : le groupe</li>
 <li><strong>d'Musek</strong> : la musique</li>
 <li><strong>d'Basilika</strong> : la basilique</li>
 <li><strong>de Foulard</strong> : le foulard</li>

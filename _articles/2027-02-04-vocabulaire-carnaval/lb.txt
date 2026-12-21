@@ -10,7 +10,7 @@ slug: fuesent-wierder-letzebuergesch
 <h2>An der Bäckerei</h2>
 <p>E Fueskichelchen ass een eenzelt Kichelche fir d'Fuesent. Fueskichelcher ass d'Méizuel. Verwurrelter hunn d'Form vu Kniet oder verdréinte Stécker Deeg. Et ass Pudderzocker drop. Nonnefäscht a Maisercher sinn aner Zorte Fueskichelcher. Kuckt, wéi d'Kichelcher ausgesinn. Dat kann Iech hëllefen, hir Nimm ze verhalen, wann Dir an der Bäckerei sidd.</p>
 <h2>Fir den Alldag</h2>
-<p>Preparéiert eng Fro fir e Verkeefer, eng fir eng Persoun, déi ee Fuesbal organiséiert, an eng fir e Frënd. Lauschtert d'Aussprooch am <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>. Wann Dir eppes net kennt, kënnt Dir drop weisen an no sengem Numm froen.</p>
+<p>Preparéiert eng Fro fir e Verkeefer, eng fir eng Persoun, déi e Fuesbal organiséiert, an eng fir e Frënd. Lauschtert d'Aussprooch am <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>. Wann Dir eppes net kennt, kënnt Dir drop weisen an no sengem Numm froen.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>E Fuesgeck huet e Fueskostüm un. E Fuesbal ass kee groussen Ëmzuch duerch d'Stroossen.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
@@ -28,4 +28,4 @@ slug: fuesent-wierder-letzebuergesch
 <li><em>Gi mir op de Fuesbal?</em></li>
 <li><em>Wéi heescht dat op Lëtzebuergesch?</em></li>
 </ul>
-<p>Kuckt Reportagen iwwer d'Fuesent live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi siwe Wierder erëmzëerkennen.</p>
+<p>Kuckt Reportagen iwwer d'Fuesent live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi siwe Wierder erëmzeerkennen.</p>

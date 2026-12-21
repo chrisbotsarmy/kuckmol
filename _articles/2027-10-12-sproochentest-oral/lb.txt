@@ -1,11 +1,11 @@
-titre: Sproochentest: mat der Tëlee an dem Radio fir de mëndlechen Test léieren
-description: Bereet Iech mat der Tëlee an dem Radio op de Sproochentest vir. Entdeckt den Niveau B1 beim Héierverstoen an d'Beispiller vum INLL fir Äert Training doheem.
+titre: Sproochentest: mat der Tëlee a mam Radio fir de mëndlechen Test léieren
+description: Bereet Iech mat der Tëlee a mam Radio op de Sproochentest vir. Entdeckt den Niveau B1 beim Héierverstoen an d'Beispiller vum INLL fir Äert Training doheem.
 chapo: Wéi kënnt Dir Iech mat de Medie virbereeden, fir d'Gespréicher beim Test besser ze verstoen?
 slug: sproochentest-mat-telee-a-radio
 ---
 <p>De Sproochentest besteet aus zwee Deeler. Wann Dir dësen Test fir d'Lëtzebuerger Nationalitéit maache wëllt, sollt Dir net nëmme schwätzen üben. Dir musst och vill Lëtzebuergesch héieren. Op der Tëlee an um Radio héiert Dir Lëtzebuergesch.</p>
 <h2>Wat freet den INLL?</h2>
-<p>Beim Institut national des langues Luxembourg gëtt mëndlechen Ausdrock um Niveau A2 getest. Beim Héierverstoen ass et den Niveau B1. De mëndlechen Test dauert zéng Minutten. Dir féiert e Gespréich a beschreift e Bild, mat fënnef Minutte fir all Deel. Beim Héierverstoen hutt Dir 35 Minutten an den Test leeft op enger Tablett. Dir héiert dräi Texter: e Message um Radio, e Gespréich aus dem Alldag an e Gespréich oder eng Presentatioun zu engem bestëmmte Sujet. Dir musst déi richteg Äntwerten ukräizen. Den INLL huet e Beispill um Site mat Audio, Froen, Äntwertblat a Léisungen.</p>
+<p>Beim Institut national des langues Luxembourg gëtt de mëndlechen Ausdrock um Niveau A2 getest. Beim Héierverstoen ass et den Niveau B1. De mëndlechen Test dauert zéng Minutten. Dir féiert e Gespréich a beschreift e Bild, mat fënnef Minutte fir all Deel. Beim Héierverstoen hutt Dir 35 Minutten an den Test leeft op enger Tablett. Dir héiert dräi Texter: e Message um Radio, e Gespréich aus dem Alldag an e Gespréich oder eng Presentatioun zu engem bestëmmte Sujet. Dir musst déi richteg Äntwerten ukräizen. Den INLL huet e Beispill um Site mat Audio, Froen, Äntwertblat a Léisungen.</p>
 <h2>An der Praxis</h2>
 <p>Sicht e kuerze Reportage op der Tëlee eraus. Kuckt d'Biller a probéiert ze verstoen, ëm wat et geet. Duerno lauschtert Dir eng Noriicht um Radio, ouni Biller. Schreift no all Kéier op, wie schwätzt, wou d'Situatioun ass a wat de Sujet ass. Faasst zesummen, wat Dir verstanen hutt.</p>
 <p>Maacht duerno dat <a href="https://www.inll.lu/fr/sproochentest/" target="_blank" rel="noopener">offiziellt Beispill vum INLL</a>. Passt op d'Zäit op. Fëllt d'Äntwertblat aus a kontrolléiert mat de Léisungen, wou Dir Feeler gemaach hutt. Huelt e Bild a beschreift et fënnef Minutten haart. Benotzt dobäi d'Wierder, déi Dir um Radio héieren hutt. Mellt Iech iwwer MyINL un a kuckt, wéini eng Plaz fräi ass.</p>

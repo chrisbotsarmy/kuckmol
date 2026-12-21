@@ -11,7 +11,7 @@ slug: devise-letzebuerg-geschicht
 <p>Am Titel vun dësem Artikel steet <em>mir</em> fir méi wéi eng Persoun. Mat <em>wëllen</em> dréckt een e Wonsch aus. <em>Bleiwen</em> ass de Contraire vu fortgoen. <em>Sinn</em> benotze mir, wa mir zum Beispill soen, wou mir grad sinn. Bei verschiddene Wierder fält den n um Enn ewech, jee nodeem wéi dat nächst Wuert ufänkt. Op der Internetsäit vun der Stad Lëtzebuerg iwwer de Michel Lentz fannt Dir eng Opnam vum Lidd. Mëttwoch, den 23. Juni, ass e Feierdag. Dir kënnt bei der Place d'Armes de Monument fir de Lentz an den Dicks kucke goen.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>D'Devise staamt aus engem Lidd vun 1859. Si ass net den Titel vun der Nationalhymn.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
-<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem een kënnt</li><li><strong>d'Onofhängegkeet</strong>: wann ee selwer decidéiere kann</li><li><strong>d'Sprooch</strong>: domat verständegen d'Mënsche sech</li><li><strong>de Noper</strong>: eng Persoun, déi niewendru wunnt</li><li><strong>d'Gare</strong>: d'Plaz, wou een den Zuch hëlt</li><li><strong>den Zuch</strong>: e Gefier op Schinnen</li></ul>
+<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem ee kënnt</li><li><strong>d'Onofhängegkeet</strong>: wann ee selwer decidéiere kann</li><li><strong>d'Sprooch</strong>: domat verständegen d'Mënsche sech</li><li><strong>den Noper</strong>: eng Persoun, déi niewendru wunnt</li><li><strong>d'Gare</strong>: d'Plaz, wou een den Zuch hëlt</li><li><strong>den Zuch</strong>: e Gefier op Schinnen</li></ul>
 <h2>Dräi Sätz fir ze üben</h2>
 <ul>
 <li><em>Mir wëllen doheem bleiwen.</em></li>
