@@ -1,0 +1,31 @@
+titre: D'Oktav an den Oktavmäertchen: zwou Woche Wallfaart a Maart
+description: Wat sinn d'Oktav an de Mäertchen? Léiert d'Roll vun der Wallfaart an der Kathedral, d'Geschicht vum Maart, seng Datumer 2027 an déi praktesch Wierder dozou.
+chapo: D'Oktav feiert d'Jongfra Maria an der Stad Lëtzebuerg. De Mäertche fënnt an där Zäit traditionell nieft der Wallfaart statt.
+slug: oktav-maertchen-letzebuerg
+---
+<p>Am Fréijoer ass d'Oktav an der Stad Lëtzebuerg. Dat ass eng kathoulesch Wallfaart fir d'Jongfra Maria, d'Patréinesch vun der Stad a vum Land. Wärend der Oktav gëtt et och en traditionelle Maart, de Mäertchen.</p>
+<h2>Firwat heescht dat d'Oktav?</h2>
+<p>Den Numm kënnt vun enger Zäit vun aacht Deeg. Haut dauert d'Wallfaart ongeféier zwou Wochen, tëschent Ouschteren a Päischten. Aus dem ganze Land an aus de Géigende ronderëm Lëtzebuerg komme Pilger an d'Stad. Si ginn an d'Kathedral Notre-Dame, fir do ze bieden an d'Jongfra Maria ze éieren. Um Enn vun der Oktav gëtt et traditionell eng grouss Pressessioun.</p>
+<h2>E Maart mat enger laanger Geschicht</h2>
+<p>Fréier koume vill Pilger vum Land an d'Stad. No der Mass konnte si sech eppes z'iesse kafen an hir Akeef an der Stad maachen. De Maart krut den Numm Mäertchen, also e klenge Maart. Haut gëtt et um Mäertchen och Spiller an Attraktiounen.</p>
+<p>D'Stad Lëtzebuerg huet d'Datumer vum Maart fir 2027 annoncéiert. De Mäertchen ass vum 17. Abrëll bis den 2. Mee op der Plaz Knuedler. Dat sinn d'Datumer vum Maart, net déi vun all eenzelner Mass oder Pressessioun. Kuckt och de Programm vun der Kierch no.</p>
+<h2>Fir den Alldag</h2>
+<p>Dir kënnt mam Tram T1 bis Hamilius fueren. De Mäertchen an d'Kathedral leien an der Géigend. Informéiert Iech iwwer d'Visitt, wann eng Mass an der Kathedral ass.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Oktav ass eng Wallfaart, de Mäertchen ass de Maart dozou. 2027 ass de Maart vum 17. Abrëll bis den 2. Mee annoncéiert.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Oktav</strong>: eng grouss reliéis Feier am Fréijoer</li>
+<li><strong>d'Wallfaart</strong>: eng Rees op eng helleg Plaz</li>
+<li><strong>d'Kathedral</strong>: eng grouss Kierch</li>
+<li><strong>d'Mass</strong>: eng reliéis Feier an der Kierch</li>
+<li><strong>de Pilger</strong>: eng Persoun, déi op eng Wallfaart geet</li>
+<li><strong>d'Pressessioun</strong>: eng Grupp vu Leit, déi zesummen e reliéise Wee ginn</li>
+<li><strong>de Mäertchen</strong>: e klenge Maart mat Stänn</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wou ass d'Kathedral?</em></li>
+<li><em>Mir ginn op de Mäertchen.</em></li>
+<li><em>Wéini fänkt d'Pressessioun un?</em></li>
+</ul>
+<p>Kuckt d'Reportagen iwwer d'Oktav a lauschtert op d'Wierder. Dir fannt d'Televisioun an de Radio live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

@@ -1,0 +1,31 @@
+titre: L'Oktav et l'Oktavmäertchen : deux semaines de pèlerinage et de marché
+description: Découvrez l'Oktav au Luxembourg, le pèlerinage à la cathédrale Notre-Dame, les origines du Mäertchen, les dates du marché 2027 et le vocabulaire associé.
+chapo: L'Octave est une tradition religieuse et populaire de Luxembourg-ville. Découvrez son lien avec le marché de la place Guillaume II.
+slug: oktav-maertchen-luxembourg
+---
+<p>Au printemps, l'Oktav (l'Octave) attire des pèlerins à Luxembourg-ville. Ce pèlerinage catholique rend hommage à la Vierge Marie, patronne de la ville et du Grand-Duché. Le Mäertchen, un marché traditionnel, accompagne la manifestation.</p>
+<h2>Pourquoi parle-t-on d'Octave ?</h2>
+<p>Le mot désigne à l'origine une période de huit jours. Aujourd'hui, le pèlerinage dure environ deux semaines au printemps, entre Pâques et Pentecôte. Des groupes de pèlerins viennent du Luxembourg et des régions frontalières. Ils rejoignent la cathédrale Notre-Dame pour les célébrations et la dévotion à Notre-Dame Consolatrice des affligés. Une procession solennelle clôt traditionnellement l'Octave.</p>
+<h2>Un marché lié au pèlerinage</h2>
+<p>Autrefois, les pèlerins qui arrivaient de villages pouvaient se restaurer après avoir assisté à la messe. Ils en profitaient pour faire des achats en ville. Ce marché, appelé Mäertchen, signifie littéralement petit marché. Aujourd'hui, le marché comporte également des jeux et des attractions foraines.</p>
+<p>La Ville de Luxembourg annonce que l'édition 2027 du Mäertchen se déroule du samedi 17 avril au dimanche 2 mai, sur la place Guillaume II. Ces dates concernent le marché. Vérifiez séparément le calendrier des messes et processions auprès de l'archevêché.</p>
+<h2>En pratique</h2>
+<p>Pour vous rendre au Mäertchen, la Ville indique notamment l'arrêt de tram Hamilius (T1). Une fois sur la place Guillaume II, écoutez les conversations autour des stands. La cathédrale se trouve à proximité. Consultez les horaires de visite si une célébration religieuse est en cours.</p>
+<div class="encadre"><b>À retenir</b><p>L'Oktav est le pèlerinage, tandis que le Mäertchen est le marché qui l'accompagne. En 2027, le marché est annoncé du 17 avril au 2 mai.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Oktav</strong> : l'Octave</li>
+<li><strong>d'Wallfaart</strong> : le pèlerinage</li>
+<li><strong>d'Kathedral</strong> : la cathédrale</li>
+<li><strong>d'Mass</strong> : la messe</li>
+<li><strong>de Pilger</strong> : le pèlerin</li>
+<li><strong>d'Pressessioun</strong> : la procession</li>
+<li><strong>de Mäertchen</strong> : le petit marché</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wou ass d'Kathedral?</em> Où est la cathédrale ?</li>
+<li><em>Mir ginn op de Mäertchen.</em> Nous allons au Mäertchen.</li>
+<li><em>Wéini fänkt d'Pressessioun un?</em> Quand commence la procession ?</li>
+</ul>
+<p>Pour comprendre les annonces et les sujets consacrés à l'Octave, suivez la télévision et la radio luxembourgeoises <a href="{{home}}">en direct ici</a>.</p>
