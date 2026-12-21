@@ -1,0 +1,21 @@
+titre: Ons Heemecht: Die Nationalhymne Wort für Wort verstehen
+description: Verstehen Sie die Wörter der luxemburgischen Nationalhymne, ihre Geschichte sowie ihre Bilder von Natur und Freiheit. Mit Hörtipps und praktischen Übungen.
+chapo: Die Hymne erzählt von drei Flüssen, der Heimat und der Freiheit. Lernen Sie die Wörter kennen, bevor Sie die Musik hören.
+slug: ons-heemecht-nationalhymne-verstehen
+---
+<p>Der Titel <em>Ons Heemecht</em> bedeutet „Unsere Heimat“. Das Lied beschreibt Luxemburg anhand von Bildern aus der Natur. In den Tagen vor dem Nationalfeiertag können Sie sich mit dem Wortschatz vertraut machen, ohne den gesamten Text auswendig zu lernen.</p>
+<h2>Wie aus einem Lied die Nationalhymne wurde</h2>
+<p>Der Dichter Michel Lentz schrieb den Text 1859. Jean-Antoine Zinnen komponierte die dazugehörige Musik. Vier Sänger trugen das Lied 1864 erstmals vor Publikum vor, bei einem Musikwettbewerb in Ettelbrück. Das Gesetz vom 27. Juli 1993 legt fest, dass die erste und die letzte Strophe die Nationalhymne bilden.</p>
+<p>In der ersten Strophe geht es um die Alzette, die Sauer und die Mosel. Auch Wiesen, Felsen und Weinreben kommen darin vor. Die letzte Strophe hat die Form eines Gebets. Sie drückt den Wunsch aus, dass Luxemburg und seine Freiheit geschützt werden.</p>
+<h2>In der Praxis: Hören und verstehen</h2>
+<p>Auf dem <a href="https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/luxembourg-hymne-national.html" target="_blank" rel="noopener">offiziellen Portal Luxemburgs</a> finden Sie eine Aufnahme der luxemburgischen Militärmusik sowie den Text mit seiner Übersetzung. Hören Sie das Lied zunächst, ohne mitzulesen. Suchen Sie die drei Flüsse auf einer Karte. Hören Sie die Melodie danach erneut und achten Sie auf Wörter, die Ihnen schon vertraut sind. Mittwoch, der 23. Juni 2027, ist ein gesetzlicher Feiertag. Informieren Sie sich vor einer Fahrt zu den Feierlichkeiten über das Programm Ihrer Gemeinde.</p>
+<div class="encadre"><b>Zum Merken</b><p>Text und Musik stammen von zwei verschiedenen Personen. Die Hymne verbindet die Verbundenheit mit der Heimat mit dem Wunsch nach Freiheit.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul><li><strong>d'Heemecht</strong>: die Heimat</li><li><strong>d'Rief</strong>: die Weinrebe</li><li><strong>d'Land</strong>: das Land</li><li><strong>de Wäin</strong>: der Wein</li><li><strong>d'Fräiheet</strong>: die Freiheit</li><li><strong>de Floss</strong>: der Fluss</li></ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Mir lauschteren d'Nationalhymn.</em> Wir hören die Nationalhymne.</li>
+<li><em>D'Musel ass e Floss.</em> Die Mosel ist ein Fluss.</li>
+<li><em>Fräiheet ass wichteg.</em> Freiheit ist wichtig.</li>
+</ul>
+<p>Verfolgen Sie am Nationalfeiertag die Berichterstattung im Fernsehen und im Radio auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Versuchen Sie dabei, die gelernten Wörter aus den gesprochenen Kommentaren herauszuhören, statt jeden Satz zu übersetzen.</p>

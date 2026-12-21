@@ -1,0 +1,21 @@
+titre: Ons Heemecht: d'Nationalhymn Wuert fir Wuert verstoen
+description: Léiert d'Wierder aus der Lëtzebuerger Nationalhymn kennen: hir Geschicht, d'Flëss an d'Fräiheet. Lauschtert d'Musek a benotzt déi nei Wierder am Alldag.
+chapo: Dräi Flëss, d'Natur an d'Fräiheet: entdeckt d'Biller an der Lëtzebuerger Nationalhymn.
+slug: ons-heemecht-nationalhymn
+---
+<p>Den Titel <em>Ons Heemecht</em> bedeit eist Heemechtsland. D'Lidd beschreift Lëtzebuerg mat Biller aus der Natur. Fir den Nationalfeierdag kënnt Dir e puer wichteg Wierder léieren, ouni de ganzen Text auswenneg ze léieren.</p>
+<h2>Vum Lidd zur Nationalhymn</h2>
+<p>De Michel Lentz huet den Text 1859 geschriwwen. De Jean-Antoine Zinnen huet d'Musek komponéiert. Am Joer 1864 gouf d'Lidd fir d'éischt viru Publikum gesongen. Dat war op engem Museksconcours zu Ettelbréck. Véier Sänger hunn deemools d'Lidd gesongen. Am Gesetz vum 27. Juli 1993 steet, datt déi éischt an déi lescht Strof d'Nationalhymn sinn.</p>
+<p>An der éischter Strof geet et ëm d'Uelzecht, d'Sauer an d'Musel. Et geet och ëm gréng Wisen, Fielsen an d'Riewen. Déi dräi Flëss hëllefen Iech, d'Biller am Lidd ze verstoen. Déi lescht Strof ass wéi e Gebiet. Si dréckt de Wonsch aus, datt Lëtzebuerg geschützt gëtt a fräi bleift.</p>
+<h2>An der Praxis: lauschteren a verstoen</h2>
+<p>Um <a href="https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/luxembourg-hymne-national.html" target="_blank" rel="noopener">offizielle Site vu Lëtzebuerg</a> fannt Dir eng Opnam vun der Militärmusek, den Text an eng Iwwersetzung. Lauschtert d'Lidd fir d'éischt ouni den Text ze liesen. Sicht déi dräi Flëss op enger Landkaart. Lauschtert d'Musek duerno nach eng Kéier a probéiert, déi Wierder ze erkennen. Mëttwoch, den 23. Juni 2027, ass e Feierdag. Ier Dir op eng Zeremonie gitt, kuckt am Programm vun Ärer Gemeng no.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Den Text an d'Musek si vun zwou verschiddene Persounen. An der Hymn geet et ëm d'Heemecht an de Wonsch, fräi ze bleiwen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem een kënnt</li><li><strong>d'Rief</strong>: eng Planz, op där Drauwe wuessen</li><li><strong>d'Land</strong>: hei ass domat Lëtzebuerg gemengt</li><li><strong>de Wäin</strong>: e Gedrénks aus Drauwen</li><li><strong>d'Fräiheet</strong>: d'Méiglechkeet, selwer ze entscheeden</li><li><strong>de Floss</strong>: Waasser, dat duerch d'Land leeft</li></ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Mir lauschteren d'Nationalhymn.</em></li>
+<li><em>D'Musel ass e Floss.</em></li>
+<li><em>Fräiheet ass wichteg.</em></li>
+</ul>
+<p>Um Nationalfeierdag kënnt Dir Radio an Televisioun op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> suivéieren. Probéiert, déi nei Wierder an de Commentairen ze erkennen, amplaz all Saz ze iwwersetzen.</p>
