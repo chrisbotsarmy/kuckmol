@@ -1,0 +1,31 @@
+titre: Fuesent: Karneval, Kavalkaden und Fastnachtsgebäck in Luxemburg
+description: Wann ist Karneval 2027 in Luxemburg? Entdecken Sie Kavalkaden in Diekirch, Schifflange und Wasserbillig, typisches Gebäck und den passenden Wortschatz.
+chapo: Planen Sie Ihren Karnevalsbesuch und lernen Sie die Namen der luxemburgischen Fastnachtsspezialitäten.
+slug: fuesent-karneval-luxemburg
+---
+<p>In Luxemburg beginnt die Fastnachtszeit, Fuesent genannt, um Mariä Lichtmess am 2. Februar. Sie reicht teilweise über Aschermittwoch hinaus. Örtliche Vereine veranstalten Umzüge und Maskenbälle für Kinder und Erwachsene.</p>
+<h2>Drei Termine für Ihren Kalender</h2>
+<p>Die Kavalkade in Diekirch ist 2027 für Sonntag, den 7. Februar, um 14 Uhr angekündigt. Musikgruppen und geschmückte Wagen ziehen durch die Stadt. In Schifflange ist der Umzug am 14. Februar in der Avenue de la Libération vorgesehen. Die Nachtkavalkade in Wasserbillig ist für Samstag, den 6. März, angekündigt.</p>
+<p>Der Karnevalssonntag heißt auf Luxemburgisch Fuessonndeg, der Rosenmontag Fuesméindeg. Rosenmontag ist kein landesweiter gesetzlicher Feiertag. Ob Beschäftigte in der Privatwirtschaft an diesem Tag frei haben, hängt unter anderem vom geltenden Tarifvertrag ab.</p>
+<h2>Welches Gebäck gehört zur Fuesent?</h2>
+<p>Das traditionelle Fastnachtsgebäck kommt in verschiedenen Formen daher. Verwurrelter sind frittierte Teigknoten mit Puderzucker. Nonnefäscht sind kleine Krapfen, während Maisercher wie Mäuse geformt sind. Fueskichelcher ist die übergeordnete Bezeichnung für das Fastnachtsgebäck. Damit können Sie in der Bäckerei nach dem aktuellen Angebot fragen, ohne sämtliche Sorten bereits zu kennen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Prüfen Sie vor der Abfahrt die Uhrzeit beim Veranstalter und die Verbindung mit Bus oder Zug. Nehmen Sie besonders für einen Umzug in der Nacht warme Kleidung mit. Fragen Sie in der Bäckerei nach den erhältlichen Fueskichelcher.</p>
+<div class="encadre"><b>Zum Merken</b><p>Auch nach Aschermittwoch finden in Luxemburg Karnevalsumzüge statt. Einige reichen bis in den März hinein.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Fuesent</strong>: die Fastnacht</li>
+<li><strong>d'Kavalkad</strong>: der Karnevalsumzug</li>
+<li><strong>de Fuesgeck</strong>: die verkleidete Person</li>
+<li><strong>de Fuessonndeg</strong>: der Karnevalssonntag</li>
+<li><strong>de Fuesméindeg</strong>: der Rosenmontag</li>
+<li><strong>déi Verwurrelter</strong>: die gezuckerten Teigknoten</li>
+<li><strong>d'Fueskichelcher</strong>: das Fastnachtsgebäck</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass d'Kavalkad?</em> Wann findet der Umzug statt?</li>
+<li><em>Mir ginn op Dikrech.</em> Wir fahren nach Diekirch.</li>
+<li><em>Ech hätt gär Fueskichelcher.</em> Ich hätte gern Fastnachtsgebäck.</li>
+</ul>
+<p>Verfolgen Sie Berichte über die Fuesent in Radio und Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie auf Ortsnamen und Datumsangaben.</p>

@@ -1,0 +1,31 @@
+titre: Fuesent: carnival, parades and carnival pastries in Luxembourg
+description: Find out when carnival takes place in Luxembourg in 2027, including parades in Diekirch and Wasserbillig, traditional pastries and useful Fuesent vocabulary.
+chapo: Plan your visit and discover the Luxembourgish words for carnival celebrations and traditional pastries.
+slug: fuesent-carnival-luxembourg
+---
+<p>In Luxembourg, the carnival season is called Fuesent. It starts around Candlemas, on 2 February, and some celebrations continue beyond Ash Wednesday. Local associations organise parades and fancy dress balls for both adults and children.</p>
+<h2>Three dates to put in your diary</h2>
+<p>Diekirch's carnival parade is announced for Sunday 7 February 2027 at 2 pm. Musical groups and floats take to the streets before Carnival Monday. Schifflange's parade is scheduled for 14 February on Avenue de la Libération. Wasserbillig's nighttime parade is announced for Saturday 6 March.</p>
+<p>Carnival Sunday is called Fuessonndeg, while the following Monday is Fuesméindeg. Carnival Monday is not a nationwide statutory public holiday. In the private sector, an employee's entitlement to a day off depends in particular on the applicable collective agreement.</p>
+<h2>What to eat during Fuesent</h2>
+<p>The traditional carnival pastries are not all round. Verwurrelter are fried knots of dough dusted with icing sugar. Nonnefäscht are fritters, while Maisercher are shaped like little mice. The broad term Fueskichelcher refers to carnival pastries. It is handy when asking what the bakery has in stock.</p>
+<h2>Practical information</h2>
+<p>Check the organiser's timetable and public transport information before travelling. Warm clothes are useful, especially for a parade at night. When visiting a bakery, ask about the available varieties of Fueskichelcher and practise their names.</p>
+<div class="encadre"><b>Remember</b><p>Fuesent is not over everywhere on Ash Wednesday. Some carnival parades still take place in March.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Fuesent</strong>: carnival</li>
+<li><strong>d'Kavalkad</strong>: the carnival parade</li>
+<li><strong>de Fuesgeck</strong>: a person in fancy dress</li>
+<li><strong>de Fuessonndeg</strong>: Carnival Sunday</li>
+<li><strong>de Fuesméindeg</strong>: Carnival Monday</li>
+<li><strong>déi Verwurrelter</strong>: sweet dough knots</li>
+<li><strong>d'Fueskichelcher</strong>: carnival pastries</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass d'Kavalkad?</em> When is the carnival parade?</li>
+<li><em>Mir ginn op Dikrech.</em> We are going to Diekirch.</li>
+<li><em>Ech hätt gär Fueskichelcher.</em> I would like some carnival pastries.</li>
+</ul>
+<p>Follow television and radio reports about Fuesent live on <a href="{{home}}">the Kuck mol! home page</a>. Listen for the names of towns and practise recognising the dates.</p>

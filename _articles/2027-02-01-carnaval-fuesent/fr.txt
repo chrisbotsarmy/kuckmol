@@ -1,0 +1,31 @@
+titre: La Fuesent : carnaval, cavalcades et beignets au Luxembourg
+description: Découvrez les dates du carnaval luxembourgeois en 2027, les cavalcades de Diekirch et de Wasserbillig, les beignets traditionnels et les mots de la Fuesent.
+chapo: Préparez vos sorties de carnaval et apprenez à reconnaître les spécialités de la Fuesent.
+slug: fuesent-carnaval-luxembourg
+---
+<p>Au Luxembourg, la période du carnaval, appelée Fuesent, commence autour de la Chandeleur, le 2 février, et se poursuit après le mercredi des Cendres. Les associations locales organisent des défilés, mais aussi des bals pour adultes et enfants.</p>
+<h2>Trois rendez-vous à noter</h2>
+<p>En 2027, la cavalcade de Diekirch est annoncée le dimanche 7 février à 14 h. Les chars et les groupes musicaux défilent avant le lundi de carnaval. À Schifflange, le rendez-vous est prévu le 14 février, avenue de la Libération. Le défilé nocturne de Wasserbillig est annoncé pour le samedi 6 mars.</p>
+<p>Le dimanche de carnaval et le lundi suivant portent deux noms distincts : Fuessonndeg et Fuesméindeg. Le lundi n'est pas un jour férié légal national. Dans le secteur privé, le congé dépend notamment de la convention collective applicable.</p>
+<h2>Que manger pendant la Fuesent ?</h2>
+<p>La pâtisserie traditionnelle n'est pas toujours ronde. Les Verwurrelter forment des nœuds de pâte frite recouverts de sucre glace. Les Nonnefäscht sont des beignets et les Maisercher ont la forme de petites souris. Le terme Fueskichelcher rassemble les beignets de carnaval.</p>
+<h2>En pratique</h2>
+<p>Consultez les horaires de l'organisateur avant votre départ, surtout pour les défilés nocturnes. Prévoyez des vêtements chauds et vérifiez les déviations des transports en commun le jour même. Si vous entrez dans une boulangerie, demandez quels Fueskichelcher sont disponibles.</p>
+<div class="encadre"><b>À retenir</b><p>La Fuesent ne s'arrête pas au mercredi des Cendres. Certaines cavalcades se déroulent encore en mars.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Fuesent</strong> : le carnaval</li>
+<li><strong>d'Kavalkad</strong> : le défilé de carnaval</li>
+<li><strong>de Fuesgeck</strong> : la personne déguisée</li>
+<li><strong>de Fuessonndeg</strong> : le dimanche de carnaval</li>
+<li><strong>de Fuesméindeg</strong> : le lundi de carnaval</li>
+<li><strong>déi Verwurrelter</strong> : les beignets en nœuds</li>
+<li><strong>d'Fueskichelcher</strong> : les beignets de carnaval</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass d'Kavalkad?</em> Quand a lieu la cavalcade ?</li>
+<li><em>Mir ginn op Dikrech.</em> Nous allons à Diekirch.</li>
+<li><em>Ech hätt gär Fueskichelcher.</em> Je voudrais des beignets de carnaval.</li>
+</ul>
+<p>Écoutez les reportages sur la Fuesent à la télévision et à la radio <a href="{{home}}">en direct ici</a>. Repérez le nom des villes et les dates.</p>
