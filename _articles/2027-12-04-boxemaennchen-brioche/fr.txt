@@ -1,0 +1,31 @@
+titre: Boxemännchen : la brioche du Kleeschen
+description: Le Boxemännchen est une brioche en forme de bonhomme offerte à la Saint-Nicolas. Découvrez sa tradition au Luxembourg, sa préparation et le vocabulaire utile.
+chapo: Reconnaissez la brioche traditionnelle de Saint-Nicolas dans les vitrines et apprenez à la commander en luxembourgeois.
+slug: boxemaennchen-brioche-kleeschen
+---
+<p>Pendant l'Avent, les boulangeries du Luxembourg proposent une brioche en forme de petit bonhomme. Son nom est Boxemännchen. Au pluriel, on parle de Boxemännercher. Elle fait partie des gourmandises traditionnellement offertes à la Saint-Nicolas.</p>
+<h2>Reconnaître le bonhomme de Saint-Nicolas</h2>
+<p>Vous pouvez trouver cette viennoiserie sur l'assiette préparée par les enfants pour le Kleeschen, traditionnellement remplie de surprises dans la nuit du 5 au 6 décembre. Les petits bonshommes peuvent aussi être mangés au petit-déjeuner ou offerts en cadeau.</p>
+<p>Leur taille habituelle est d'environ 10 à 30 centimètres. Les boulangers les décorent parfois de raisins secs, de bonbons ou d'une petite pipe. Certains sont recouverts d'un glaçage sucré, d'autres sont nappés de chocolat. Il existe aussi des modèles plus grands à partager.</p>
+<h2>Une pâte levée à préparer chez soi</h2>
+<p>La recette publiée par le portail du Luxembourg repose sur la farine, la levure, le lait, les œufs et le beurre, avec du sucre et du sel. La pâte repose à plusieurs reprises avant d'être façonnée en bonshommes. Avant la cuisson, on badigeonne les figurines d'œuf pour les dorer. Retrouvez les quantités et les temps de préparation dans la <a href="https://luxembourg.public.lu/fr/societe-et-culture/a-table/boxemannercher-brioche-bons-hommes-luxembourg.html" target="_blank" rel="noopener">recette officielle</a>.</p>
+<h2>En pratique</h2>
+<p>À la boulangerie, utilisez le singulier pour commander une brioche et le pluriel si vous en demandez plusieurs. Vous pouvez également demander si la pâte contient du lait ou si le bonhomme est décoré de chocolat. Vérifiez les ingrédients auprès du boulanger si vous avez une allergie.</p>
+<div class="encadre"><b>À retenir</b><p>Le Boxemännchen n'est pas un biscuit : c'est une brioche. Le pluriel Boxemännercher vous permettra d'en commander plusieurs.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Boxemännercher</strong> : les petits bonshommes briochés</li>
+<li><strong>d'Bäckerei</strong> : la boulangerie</li>
+<li><strong>den Deeg</strong> : la pâte</li>
+<li><strong>d'Miel</strong> : la farine</li>
+<li><strong>d'Mëllech</strong> : le lait</li>
+<li><strong>d'Séissegkeet</strong> : la friandise</li>
+<li><strong>den Teller</strong> : l'assiette</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech hätt gär e Boxemännchen, wannechgelift.</em> Je voudrais un bonhomme de Saint-Nicolas, s'il vous plaît.</li>
+<li><em>Ass Mëllech am Deeg?</em> Y a-t-il du lait dans la pâte ?</li>
+<li><em>Mir bake Boxemännercher.</em> Nous préparons des bonshommes de Saint-Nicolas.</li>
+</ul>
+<p>Écoutez les émissions et reportages culinaires de la saison <a href="{{home}}">en direct ici</a>. Essayez d'y reconnaître les mots du vocabulaire.</p>
