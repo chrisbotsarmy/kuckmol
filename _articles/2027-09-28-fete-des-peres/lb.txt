@@ -1,0 +1,29 @@
+titre: Pappendag zu Lëtzebuerg: firwat am Oktober
+description: Wéini ass Pappendag zu Lëtzebuerg? Hei fannt Dir den Datum, den Ënnerscheed zum Mammendag an nëtzlech Wierder fir Ärem Papp e schéinen Dag ze wënschen.
+chapo: Hei kënnt Dir léieren, wéini Pappendag ass a wéi Dir Ärem Papp Merci sot.
+slug: pappendag-letzebuerg-oktober
+---
+<p>Wann Dir nei zu Lëtzebuerg sidd, musst Dir op d'Datumer an Ärem Kalenner oppassen.  D'Fest ass den éischte Sonndeg am Oktober. Mat e puer einfache Wierder kënnt Dir Ärem Papp e schéinen Dag wënschen.</p>
+<h2>Zwee Festdeeg am Kalenner</h2>
+<p>Den Institut national des langues Luxembourg erkläert den Datum am Material fir Lëtzebuergesch ze léieren. Am selwechte Material steet, datt Mammendag den zweete Sonndeg am Juni ass. Tëscht deenen zwee Deeg leien also e puer Méint. Am Offallkalenner 2027 vun der Gemeng Fiels steet de geneeën Datum vum Pappendag: Sonndeg, den 3. Oktober. Pappendag ass awer kee gesetzleche Feierdag. Op der offizieller Lëscht vun der Inspection du travail et des mines steet dësen Dag net. Et kritt ee fir dës Feier also keen zousätzleche Congésdag.</p>
+<h2>An der Praxis</h2>
+<p>Schreift den 3. Oktober an Äre Kalenner. Fir eng Kaart kënnt Dir mat de Wierder <em>Alles Guddes fir Pappendag!</em> ufänken. Duerno kënnt Dir Ärem Papp Merci soe fir seng Hëllef. E Papp ass e Mann, dee Kanner huet. Meng Famill ass d'Famill, zu där ech gehéieren. Mat dem Wuert <em>Kaddo</em> kënnt Dir soen, datt Dir engem eppes schenkt.</p>
+<p>Wann Dir sonndes akafe wëllt, kuckt virdrun no, wéini de Buttek op ass. Och wann de Pappendag kee Feierdag ass, kann de Buttek aner Ëffnungszäiten hunn ewéi an der Woch. Fir Lëtzebuergesch ze üben, kënnt Dir eng Kaart mat der Hand schreiwen. Sicht zwee Wierder aus der Lëscht eraus a mécht selwer zwee Sätz domat. </p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Pappendag ass den éischte Sonndeg am Oktober. D'Gemeng Fiels huet den 3. Oktober 2027 an hirem Kalenner agedroen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Papp</strong>: e Mann, dee Kanner huet</li>
+<li><strong>de Pappendag</strong>: e speziellen Dag fir d'Pappen</li>
+<li><strong>de Sonndeg</strong>: de leschten Dag vun der Woch</li>
+<li><strong>d'Famill</strong>: d'Elteren an hir Kanner</li>
+<li><strong>de Kaddo</strong>: eppes, wat ee geschenkt kritt</li>
+<li><strong>d'Hëllef</strong>: wann een engem hëlleft</li>
+<li><strong>de Wonsch</strong>: eppes, wat ee sech wënscht</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Alles Guddes fir Pappendag!</em></li>
+<li><em>Merci, Papp, fir deng Hëllef.</em></li>
+<li><em>Mir hunn e Kaddo fir dech.</em></li>
+</ul>
+<p>Lauschtert Gespréicher iwwer d'Famill um Radio oder kuckt d'Tëlee op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

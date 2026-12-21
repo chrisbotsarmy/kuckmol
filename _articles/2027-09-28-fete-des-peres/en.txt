@@ -1,0 +1,29 @@
+titre: Father's Day in Luxembourg: why in October?
+description: When is Father's Day in Luxembourg? Learn when to celebrate Pappendag, how it differs from Mother's Day and which Luxembourgish words to use in your message.
+chapo: Father's Day is an autumn occasion in Luxembourg. Learn how to wish your father a happy day in Luxembourgish.
+slug: fathers-day-luxembourg-october
+---
+<p>If you have moved to Luxembourg recently, take care with the dates in your family calendar. Father's Day is called <em>Pappendag</em> and takes place on the first Sunday in October. It offers a chance to learn a greeting and to thank your father in Luxembourgish.</p>
+<h2>Two dates in the Luxembourg calendar</h2>
+<p>The Institut national des langues Luxembourg explains this date in its teaching materials for Luxembourgish learners. The same document places Mother's Day on the second Sunday in June. The two occasions are therefore several months apart. The municipality of Larochette lists Sunday 3 October as Father's Day in its 2027 calendar. This is not a statutory public holiday. The day does not appear on the list published by Luxembourg's Labour and Mines Inspectorate. It does not give employees an extra statutory day of leave.</p>
+<h2>In practice</h2>
+<p>Mark 3 October in your diary. You can start a handwritten card with <em>Alles Guddes fir Pappendag!</em> Then thank your father personally, perhaps for his help. The word <em>Papp</em> means father, while <em>meng Famill</em> means my family. You can use <em>Kaddo</em> when talking about a present.</p>
+<p>If you plan to do your shopping that Sunday, check the opening hours directly with the shop beforehand. Although it is not a public holiday, shops may operate their normal Sunday opening hours. Making a card by hand also provides a language exercise. Pick two words from the following list, and use them to compose a personal message in two sentences. Read your message out loud and check the pronunciation of the words you have learnt.</p>
+<div class="encadre"><b>Remember</b><p>In Luxembourg, Pappendag falls on the first Sunday in October. The municipal calendar confirms 3 October 2027.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Papp</strong>: father</li>
+<li><strong>de Pappendag</strong>: Father's Day</li>
+<li><strong>de Sonndeg</strong>: Sunday</li>
+<li><strong>d'Famill</strong>: family</li>
+<li><strong>de Kaddo</strong>: present</li>
+<li><strong>d'Hëllef</strong>: help</li>
+<li><strong>de Wonsch</strong>: wish</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Alles Guddes fir Pappendag!</em> Happy Father's Day!</li>
+<li><em>Merci, Papp, fir deng Hëllef.</em> Thank you, Dad, for your help.</li>
+<li><em>Mir hunn e Kaddo fir dech.</em> We have a present for you.</li>
+</ul>
+<p>Listen for everyday family vocabulary in television and radio conversations on <a href="{{home}}">the Kuck mol! home page</a>.</p>

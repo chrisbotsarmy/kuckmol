@@ -1,0 +1,29 @@
+titre: Fête des pères au Luxembourg : pourquoi en octobre
+description: Quand a lieu la fête des pères au Luxembourg ? Découvrez la date du Pappendag, la différence avec la fête des mères et les mots utiles pour remercier papa.
+chapo: Un rendez-vous d'automne à noter au calendrier. Apprenez à souhaiter une bonne fête en luxembourgeois.
+slug: fete-peres-luxembourg-octobre
+---
+<p>Si vous venez d'arriver au Luxembourg, attention à ne pas confondre les calendriers familiaux. La fête des pères s'appelle <em>Pappendag</em> et se célèbre à l'automne, le premier dimanche d'octobre. C'est l'occasion d'apprendre une formule de vœux et de remercier son père en luxembourgeois.</p>
+<h2>Une date propre au calendrier luxembourgeois</h2>
+<p>L'Institut national des langues Luxembourg rappelle cette règle dans son manuel d'apprentissage du luxembourgeois. Le même document situe la fête des mères au deuxième dimanche de juin. Les deux fêtes sont donc séparées de plusieurs mois. Le calendrier 2027 de la commune de Larochette mentionne précisément le Pappendag au dimanche 3 octobre. Il ne faut pas confondre cette journée avec un jour férié légal : elle ne figure pas dans la liste officielle de l'Inspection du travail et des mines. Aucun congé supplémentaire n'est prévu au titre de cette fête.</p>
+<h2>En pratique</h2>
+<p>Notez le 3 octobre dans votre agenda. Pour préparer une carte, commencez par <em>Alles Guddes fir Pappendag!</em> Vous pouvez ensuite ajouter un merci personnel, par exemple pour l'aide reçue. Le mot <em>Papp</em> désigne le père, tandis que <em>meng Famill</em> veut dire ma famille. Le mot <em>Kaddo</em> permet de parler d'un cadeau.</p>
+<p>Si vous prévoyez des courses ce dimanche, vérifiez directement les horaires des magasins. Le jour n'est pas férié, mais les commerces peuvent appliquer leur horaire dominical. Une carte écrite à la main constitue aussi un exercice de langue : choisissez deux mots dans la liste qui suit, puis composez un message de deux phrases.</p>
+<div class="encadre"><b>À retenir</b><p>Au Luxembourg, Pappendag tombe le premier dimanche d'octobre. Le 3 octobre 2027 est confirmé par le calendrier communal.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Papp</strong> : le père</li>
+<li><strong>de Pappendag</strong> : la fête des pères</li>
+<li><strong>de Sonndeg</strong> : le dimanche</li>
+<li><strong>d'Famill</strong> : la famille</li>
+<li><strong>de Kaddo</strong> : le cadeau</li>
+<li><strong>d'Hëllef</strong> : l'aide</li>
+<li><strong>de Wonsch</strong> : le souhait</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Alles Guddes fir Pappendag!</em> Bonne fête des pères !</li>
+<li><em>Merci, Papp, fir deng Hëllef.</em> Merci, papa, pour ton aide.</li>
+<li><em>Mir hunn e Kaddo fir dech.</em> Nous avons un cadeau pour toi.</li>
+</ul>
+<p>Pour entendre le vocabulaire familial en situation, suivez des conversations à la télé ou à la radio <a href="{{home}}">en direct ici</a>.</p>
