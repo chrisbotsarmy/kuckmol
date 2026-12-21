@@ -1,0 +1,31 @@
+titre: Klibberen : pourquoi les enfants parcourent les rues avec des crécelles
+description: Découvrez le Klibberen au Luxembourg : le rôle des crécelles entre le jeudi saint et Pâques, le geste des enfants et le vocabulaire pour les comprendre.
+chapo: Quand les cloches se taisent, les enfants prennent le relais avec des crécelles en bois. Découvrez cette tradition de Pâques.
+slug: klibberen-crecelles-luxembourg
+---
+<p>Si vous entendez un bruit particulier dans les rues à l'approche de Pâques, il peut s'agir des Klibberen. Cette tradition luxembourgeoise remplace le son des cloches par celui d'un instrument mécanique.</p>
+<h2>Pourquoi les cloches se taisent-elles ?</h2>
+<p>Une légende raconte qu'après la messe du jeudi saint les cloches partent à Rome pour recevoir la bénédiction du pape. Les jeunes prennent alors le relais. Ils signalent les heures de prière en faisant entendre leurs crécelles dans les rues du village. Le rôle initial est donc religieux.</p>
+<p>En 2027, le jeudi saint tombe le 25 mars, trois jours avant le dimanche de Pâques. Le calendrier du rite suit la date de Pâques, qui change chaque année.</p>
+<h2>Un instrument, un son, une récompense</h2>
+<p>Le Klibber est une crécelle en bois. Une roue dentée vient frapper une languette souple lorsque le mécanisme tourne. C'est ce mouvement qui produit le claquement répété. Les enfants accompagnent parfois leur passage d'un chant traditionnel, le Klibberlidd. Le dimanche matin de Pâques, les jeunes peuvent recevoir des œufs et parfois de l'argent collecté auprès des habitants.</p>
+<h2>En pratique</h2>
+<p>Les dates et les itinéraires locaux ne sont pas toujours les mêmes. Demandez à la paroisse ou à la commune si une tournée est prévue dans votre quartier. Si vous entendez des enfants, levez les yeux plutôt que de confondre ce bruit avec une alerte.</p>
+<div class="encadre"><b>À retenir</b><p>Le Klibberen prend le relais des cloches. Les jeunes utilisent une crécelle pour annoncer les moments de prière.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Klibber</strong> : la crécelle</li>
+<li><strong>d'Klack</strong> : la cloche</li>
+<li><strong>d'Kand</strong> : l'enfant</li>
+<li><strong>d'Duerf</strong> : le village</li>
+<li><strong>d'Kierch</strong> : l'église</li>
+<li><strong>d'Ouschteree</strong> : l'œuf de Pâques</li>
+<li><strong>d'Gebiet</strong> : la prière</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>D'Kanner gi klibberen.</em> Les enfants vont faire sonner les crécelles.</li>
+<li><em>D'Klacke si roueg.</em> Les cloches sont silencieuses.</li>
+<li><em>Wéini komme si duerch d'Duerf?</em> Quand traversent-ils le village ?</li>
+</ul>
+<p>Pour découvrir le son de cette coutume dans les reportages de Pâques, suivez les médias luxembourgeois <a href="{{home}}">en direct ici</a>.</p>

@@ -1,0 +1,31 @@
+titre: Klibberen: warum Kinder mit Holzratschen durch die Straßen ziehen
+description: Entdecken Sie den Osterbrauch Klibberen in Luxemburg, warum die Kirchenglocken schweigen und wie die Kinder mit ihren Ratschen durch das ganze Dorf ziehen.
+chapo: Vor Ostern hört man statt Kirchenglocken Holzratschen. Hier erfahren Sie, was hinter dem luxemburgischen Brauch steckt.
+slug: klibberen-osterratschen-luxemburg
+---
+<p>Wenn Sie kurz vor Ostern ein ungewöhnliches Klappern auf der Straße hören, kann es sich um das Klibberen handeln. Bei diesem luxemburgischen Brauch ersetzen Kinder den Klang der Kirchenglocken durch ein mechanisches Instrument.</p>
+<h2>Warum schweigen die Glocken?</h2>
+<p>Der Legende nach fliegen die Glocken nach der Messe am Gründonnerstag nach Rom, um vom Papst gesegnet zu werden. Die Kinder übernehmen in der Zwischenzeit ihre Aufgabe. Sie ziehen mit ihren Ratschen durch das Dorf und erinnern die Menschen an die Gebetszeiten. Der Ursprung des Brauchs ist also religiös.</p>
+<p>Der Gründonnerstag fällt 2027 auf den 25. März, drei Tage vor Ostersonntag. Weil Ostern beweglich ist, ändert sich auch das Datum des Brauchs jedes Jahr.</p>
+<h2>Ein Instrument mit besonderem Klang</h2>
+<p>Der Klibber ist eine Ratsche aus Holz. Bei der Drehung schlägt ein gezahntes Rad gegen eine biegsame Zunge. So entsteht der typische wiederholte Klapperton. Die Kinder können dazu ein traditionelles Lied, das Klibberlidd, singen. Am Ostersonntagmorgen bekommen sie von den Dorfbewohnern als Belohnung mitunter Eier und Geld.</p>
+<h2>Praktische Hinweise</h2>
+<p>Die genauen Uhrzeiten und Wege können örtlich unterschiedlich sein. Fragen Sie bei Ihrer Gemeinde oder Pfarrei nach, ob dieses Jahr ein Rundgang geplant ist und durch welche Straßen er führt. Wenn Sie das Klappern hören, können Sie den Mechanismus der hölzernen Ratschen genau beobachten.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Ratschen ersetzen das Läuten. Die Kinder erinnern mit ihrem Klibber an die Gebetszeiten.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Klibber</strong>: die Ratsche</li>
+<li><strong>d'Klack</strong>: die Glocke</li>
+<li><strong>d'Kand</strong>: das Kind</li>
+<li><strong>d'Duerf</strong>: das Dorf</li>
+<li><strong>d'Kierch</strong>: die Kirche</li>
+<li><strong>d'Ouschteree</strong>: das Osterei</li>
+<li><strong>d'Gebiet</strong>: das Gebet</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>D'Kanner gi klibberen.</em> Die Kinder gehen ratschen.</li>
+<li><em>D'Klacke si roueg.</em> Die Glocken schweigen.</li>
+<li><em>Wéini komme si duerch d'Duerf?</em> Wann kommen sie durchs Dorf?</li>
+</ul>
+<p>Hören Sie sich solche Osterberichte im luxemburgischen Radio an oder schauen Sie diese im Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
