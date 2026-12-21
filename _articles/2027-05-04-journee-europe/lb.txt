@@ -1,0 +1,30 @@
+titre: Firwat ass den 9. Mee zu Lëtzebuerg e Feierdag?
+description: Firwat ass den 9. Mee zu Lëtzebuerg e gesetzleche Feierdag? Entdeckt d'Schuman-Deklaratioun vun 1950, den Europadag a Wierder fir iwwer Europa ze schwätzen.
+chapo: Den Europadag erënnert un den Ufank vum europäesche Projet. Zu Lëtzebuerg ass en och e Feierdag.
+slug: europadag-nengte-mee
+---
+<p>Den 9. Mee feiert d'Europäesch Unioun den Europadag. Zu Lëtzebuerg ass dësen Dag zënter 2019 e gesetzleche Feierdag. 2027 fält en op e Sonndeg.</p>
+<h2>Eng wichteg Deklaratioun fir Europa</h2>
+<p>Den 9. Mee 1950 huet de Robert Schuman, deemools franséischen Ausseminister, e Plang virgestallt. Frankräich an Däitschland sollte bei der Produktioun vu Kuel a Stol zesummeschaffen. Aner europäesch Länner sollten och matmaache kënnen. D'Iddi war, duerch Zesummenaarbecht e weidere Krich ze verhënneren.</p>
+<p>Aus dësem Projet ass d'Europäesch Gemeinschaft fir Kuel a Stol entstanen. Sechs Länner hunn dës Gemeinschaft gegrënnt: Lëtzebuerg, d'Belsch, Frankräich, Westdäitschland, Italien an Holland. Fir den Europadag ass dat eng wichteg Etapp an der Geschicht vun Europa. Den Dag steet haut fir Fridden an Zesummenaarbecht.</p>
+<p>Mat engem Gesetz vum 25. Abrëll 2019 ass den Europadag zu Lëtzebuerg e Feierdag ginn. Net all Land huet awer déi nämmlecht Feierdeeg. Dofir steet dësen Datum net iwwerall op der Lëscht vun de gesetzleche Feierdeeg.</p>
+<h2>An der Praxis</h2>
+<p>2027 fält den 9. Mee op e Sonndeg. Salariéen, déi normalerweis sonndes net schaffen, kënnen no de Reegele vun der Aarbechtsinspektioun en Ausgläichsdag kréien. Kuckt d'Informatioune vun Ärer Gemeng oder vun den europäeschen Institutiounen, éier Dir op eng geplangten Aktivitéit gitt. Übt och, den Datum an engem ganze Saz ze soen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Den Europadag erënnert un d'Schuman-Deklaratioun vum 9. Mee 1950. Zu Lëtzebuerg ass en zënter 2019 e gesetzleche Feierdag.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>den Europadag</strong>: den Dag, wou Europa gefeiert gëtt</li>
+<li><strong>d'Europäesch Unioun</strong>: de Grupp vun de Länner, déi zesummeschaffen</li>
+<li><strong>de Fridden</strong>: eng Zäit ouni Krich</li>
+<li><strong>d'Zesummenaarbecht</strong>: zesumme mat anere schaffen</li>
+<li><strong>de Feierdag</strong>: en Dag, deen am Gesetz fräi ass</li>
+<li><strong>de Fändel</strong>: e Stéck Stoff mat de Faarwe vun engem Land</li>
+<li><strong>d'Deklaratioun</strong>: eng offiziell Ausso</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Den néngte Mee ass Europadag.</em></li>
+<li><em>Lëtzebuerg ass an der Europäescher Unioun.</em></li>
+<li><em>Wou ass d'Feier?</em></li>
+</ul>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir d'Televisioun an de Radio. Lauschtert an den Noriichten op Wierder iwwer Europa, de Fridden an d'Zesummenaarbecht.</p>

@@ -1,0 +1,30 @@
+titre: Warum der 9. Mai in Luxemburg ein Feiertag ist
+description: Warum ist der 9. Mai in Luxemburg Feiertag? Entdecken Sie die Schuman-Erklärung von 1950, die Bedeutung des Europatags und passende Wörter auf Luxemburgisch.
+chapo: Der Europatag erinnert an den Anfang des europäischen Einigungsprojekts. Luxemburg hat ihn in seinen Feiertagskalender aufgenommen.
+slug: europatag-neunter-mai
+---
+<p>Am 9. Mai begeht die Europäische Union den Europatag. Luxemburg hat ihn 2019 zum gesetzlichen Feiertag erklärt. Im Jahr 2027 fällt der Termin auf einen Sonntag.</p>
+<h2>Eine Erklärung für ein friedliches Europa</h2>
+<p>Am 9. Mai 1950 stellte der damalige französische Außenminister Robert Schuman seine Idee einer gemeinsamen Organisation der Kohle- und Stahlproduktion vor. Frankreich und Deutschland sollten in diesen Bereichen zusammenarbeiten. Auch andere europäische Länder sollten sich beteiligen können. Ein weiteres Ziel war, einen erneuten Krieg zu verhindern.</p>
+<p>Aus dem Vorhaben ging die Europäische Gemeinschaft für Kohle und Stahl hervor. Ihre sechs Gründungsstaaten waren Luxemburg, Belgien, Frankreich, Westdeutschland, Italien und die Niederlande. Dieser Schritt war ein wichtiger Anfang des europäischen Einigungsprojekts. Deshalb steht der 9. Mai heute für Frieden und Zusammenarbeit in Europa.</p>
+<p>Luxemburg machte den Europatag durch das Gesetz vom 25. April 2019 zu einem gesetzlichen Feiertag. Der Feiertagskalender ist jedoch nicht in allen EU-Mitgliedstaaten gleich.</p>
+<h2>Praktische Hinweise</h2>
+<p>Der 9. Mai 2027 fällt auf einen Sonntag. Arbeitnehmer, die normalerweise sonntags nicht arbeiten, können nach den Regeln der Arbeitsinspektion einen Ausgleichstag beanspruchen. Prüfen Sie vor einem Besuch die offiziellen Ankündigungen Ihrer Gemeinde oder der europäischen Institutionen, wenn Sie an Veranstaltungen oder Besichtigungen teilnehmen möchten. Üben Sie auch, das Datum auf Luxemburgisch auszusprechen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Europatag erinnert an die Schuman-Erklärung vom 9. Mai 1950. In Luxemburg ist er seit 2019 ein gesetzlicher Feiertag.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>den Europadag</strong>: der Europatag</li>
+<li><strong>d'Europäesch Unioun</strong>: die Europäische Union</li>
+<li><strong>de Fridden</strong>: der Frieden</li>
+<li><strong>d'Zesummenaarbecht</strong>: die Zusammenarbeit</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+<li><strong>de Fändel</strong>: die Flagge</li>
+<li><strong>d'Deklaratioun</strong>: die Erklärung</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Den néngte Mee ass Europadag.</em> Der neunte Mai ist Europatag.</li>
+<li><em>Lëtzebuerg ass an der Europäescher Unioun.</em> Luxemburg ist in der Europäischen Union.</li>
+<li><em>Wou ass d'Feier?</em> Wo findet das Fest statt?</li>
+</ul>
+<p>Hören Sie Berichte über den Europatag im luxemburgischen Radio oder Fernsehen auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Versuchen Sie, die Wörter für Frieden und Zusammenarbeit wiederzuerkennen.</p>

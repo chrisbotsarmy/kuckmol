@@ -1,0 +1,30 @@
+titre: Pourquoi le 9 mai est férié au Luxembourg
+description: Pourquoi le 9 mai est-il férié au Luxembourg ? Découvrez la déclaration Schuman de 1950, le statut de la Journée de l'Europe et son vocabulaire luxembourgeois.
+chapo: Le 9 mai commémore la naissance du projet européen. Comprendre cette journée permet aussi de mieux comprendre le calendrier luxembourgeois.
+slug: journee-europe-9-mai
+---
+<p>Le 9 mai, l'Union européenne célèbre la Journée de l'Europe. Au Grand-Duché, cette date est un jour férié légal depuis 2019. En 2027, elle tombe un dimanche.</p>
+<h2>Une déclaration qui a marqué l'histoire européenne</h2>
+<p>Le 9 mai 1950, Robert Schuman, alors ministre français des Affaires étrangères, propose de réunir la production française et allemande de charbon et d'acier sous une autorité commune. Son objectif est de favoriser la coopération et de prévenir un nouveau conflit. D'autres États européens peuvent rejoindre le projet.</p>
+<p>Cette initiative aboutit à la Communauté européenne du charbon et de l'acier. Le Luxembourg est l'un de ses six pays fondateurs, avec la Belgique, la France, l'Allemagne de l'Ouest, l'Italie et les Pays-Bas. Cette première étape explique pourquoi le 9 mai symbolise aujourd'hui la paix et la coopération européennes.</p>
+<p>Au Luxembourg, une loi du 25 avril 2019 a inscrit cette journée au calendrier des jours fériés légaux. Cela ne signifie pas que tous les pays de l'Union aient adopté le même calendrier.</p>
+<h2>En pratique</h2>
+<p>Le 9 mai 2027 tombant un dimanche, les salariés qui ne travaillent normalement pas le dimanche peuvent bénéficier d'un congé compensatoire conformément aux règles de l'ITM. Pour les animations et visites ouvertes au public, consultez les annonces officielles de la commune et des institutions européennes avant de vous déplacer.</p>
+<div class="encadre"><b>À retenir</b><p>Europadag désigne la Journée de l'Europe, qui commémore la déclaration Schuman du 9 mai 1950. Au Luxembourg, c'est un jour férié légal depuis 2019.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>den Europadag</strong> : la Journée de l'Europe</li>
+<li><strong>d'Europäesch Unioun</strong> : l'Union européenne</li>
+<li><strong>de Fridden</strong> : la paix</li>
+<li><strong>d'Zesummenaarbecht</strong> : la coopération</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+<li><strong>de Fändel</strong> : le drapeau</li>
+<li><strong>d'Deklaratioun</strong> : la déclaration</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Den néngte Mee ass Europadag.</em> Le neuf mai est la Journée de l'Europe.</li>
+<li><em>Lëtzebuerg ass an der Europäescher Unioun.</em> Le Luxembourg est dans l'Union européenne.</li>
+<li><em>Wou ass d'Feier?</em> Où a lieu la fête ?</li>
+</ul>
+<p>Suivez les sujets sur la Journée de l'Europe <a href="{{home}}">en direct ici</a>. Essayez de repérer des mots comme Europa et Fridden dans les journaux télévisés luxembourgeois.</p>
