@@ -1,0 +1,22 @@
+titre: Schéi Vakanz! Holiday vocabulary in Luxembourgish
+description: Get ready for your 2027 holidays with Luxembourgish vocabulary for travelling, railway stations and hotels. Learn the school holiday dates and practise phrases.
+chapo: Learn how to wish someone a lovely holiday, ask for the railway station and talk about your trip.
+slug: holiday-vocabulary-luxembourgish
+---
+<p>To wish a colleague or neighbour a lovely holiday, say <em>Schéi Vakanz!</em> In Luxembourgish, <em>Vakanz</em> is singular in this expression. If someone is setting off on a trip, you can also wish them a good journey by saying <em>Gutt Rees!</em></p>
+<h2>Talking about holidays and getting around</h2>
+<p>Summer holidays in Luxembourg's state schools begin on Friday 16 July 2027 and end on Tuesday 14 September. The next school year starts on Wednesday 15 September. As the end of term approaches, listen for the expression <em>Grouss Vakanz</em>, which refers to the summer holidays.</p>
+<p>If you want to explore other parts of the country, buses, trams and second-class trains are free within Luxembourg. This has been the case since 29 February 2020, and the arrangement also applies to visitors. Check the applicable fare for first-class railway journeys or journeys across national borders.</p>
+<p>At the railway station, practise asking where your train is standing. If you have booked a room, the word <em>Hotel</em> will look familiar. Listen to its pronunciation in the official LOD dictionary before using it.</p>
+<h2>In practice</h2>
+<p>Before leaving for another country, check that your identity documents are valid and check the entry requirements for your destination. Use Mobilitéit to plan journeys within Luxembourg and contact the relevant railway operator for international train services.</p>
+<div class="encadre"><b>Remember</b><p>School holidays do not mean that every employee automatically has time off work. Learn words you can use while travelling and check the travel documents you need.</p></div>
+<h2>Words to know</h2>
+<ul><li><strong>d'Vakanz</strong>: holiday</li><li><strong>d'Rees</strong>: journey</li><li><strong>den Zuch</strong>: train</li><li><strong>d'Gare</strong>: railway station</li><li><strong>den Hotel</strong>: hotel</li><li><strong>de Pass</strong>: passport</li><li><strong>de Summer</strong>: summer</li></ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Schéi Vakanz!</em> Have a lovely holiday!</li>
+<li><em>Wou ass d'Gare?</em> Where is the railway station?</li>
+<li><em>Mir hunn en Hotel reservéiert.</em> We have booked a hotel.</li>
+</ul>
+<p>Listen to live weather forecasts and transport updates on the radio via <a href="{{home}}">the Kuck mol! home page</a>. Before your outing, try to pick out place names and departure times.</p>
