@@ -12,7 +12,7 @@ slug: national-day-programme
 <div class="encadre"><b>Remember</b><p>The torchlight procession belongs to the celebrations on 22 June. National Day itself is 23 June. The City Sounds concerts have been announced for both days in 2027.</p></div>
 <h2>Words to know</h2>
 <ul>
-<li><strong>de Nationalfeierdag</strong>: National Day</li>
+<li><strong>den Nationalfeierdag</strong>: National Day</li>
 <li><strong>de Fakelzuch</strong>: the torchlight procession</li>
 <li><strong>d'Freedefeier</strong>: the fireworks display</li>
 <li><strong>de Concert</strong>: the concert</li>

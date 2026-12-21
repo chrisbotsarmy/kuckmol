@@ -12,7 +12,7 @@ slug: nationalfeiertag-programm
 <div class="encadre"><b>Zum Merken</b><p>Der Fackelzug gehört zu den Feierlichkeiten am 22. Juni. Der Nationalfeiertag selbst ist der 23. Juni. Die City Sounds sind 2027 für beide Tage angekündigt.</p></div>
 <h2>Wörter, die man kennen sollte</h2>
 <ul>
-<li><strong>de Nationalfeierdag</strong>: der Nationalfeiertag</li>
+<li><strong>den Nationalfeierdag</strong>: der Nationalfeiertag</li>
 <li><strong>de Fakelzuch</strong>: der Fackelzug</li>
 <li><strong>d'Freedefeier</strong>: das Feuerwerk</li>
 <li><strong>de Concert</strong>: das Konzert</li>

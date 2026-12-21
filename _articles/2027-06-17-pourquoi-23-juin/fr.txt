@@ -13,7 +13,7 @@ slug: pourquoi-fete-nationale-23-juin
 <h2>Le vocabulaire</h2>
 <ul>
 <li><strong>de Groussherzogsgebuertsdag</strong> : l'anniversaire du grand-duc</li>
-<li><strong>de Nationalfeierdag</strong> : la fête nationale</li>
+<li><strong>den Nationalfeierdag</strong> : la fête nationale</li>
 <li><strong>de Gebuertsdag</strong> : l'anniversaire</li>
 <li><strong>de Groussherzog</strong> : le grand-duc</li>
 <li><strong>d'Groussherzogin</strong> : la grande-duchesse</li>
