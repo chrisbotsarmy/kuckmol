@@ -1,0 +1,28 @@
+titre: S'inscrire à un cours de luxembourgeois : INL, communes, en ligne
+description: Comment s'inscrire à un cours de luxembourgeois à la rentrée ? Découvrez les démarches à l'INL, les cours des communes et l'apprentissage gratuit sur LLO.
+chapo: Préparez votre inscription à la rentrée : voici trois possibilités et les démarches à entreprendre pour chacune.
+slug: inscription-cours-luxembourgeois-inl
+---
+<p>Pour apprendre le luxembourgeois à la rentrée, vous pouvez suivre un cours de l'Institut national des langues Luxembourg (INLL), vous adresser à une commune ou étudier en ligne. Ces possibilités ne suivent pas le même calendrier ni les mêmes modalités d'inscription.</p>
+<h2>Choisir un cours à l'INLL ou dans une commune</h2>
+<p>À l'INLL, l'âge minimum pour s'inscrire est de 18 ans. Créez un compte sur <a href="https://myinl.inll.lu/fr_FR/language/luxembourgeois-85" target="_blank" rel="noopener">MyINL</a>. La rubrique Mes niveaux permet de demander une recommandation pour le cours adapté. Les non-débutants passent un pré-test en ligne et prennent rendez-vous. Les débutants peuvent sélectionner directement un niveau recommandé pour l'initiation.</p>
+<p>La Ville de Luxembourg propose des cours du niveau A1 au niveau B2. Chaque semestre comporte 55 heures de cours réparties en deux séances hebdomadaires de 1 h 40. Le calendrier municipal, modifié depuis 2026, prévoit des sessions de janvier à mai puis de juin à décembre. Tous les participants ayant suivi au moins 70 % des cours obtiennent un certificat ministériel. Renseignez-vous aussi auprès de votre commune sur ses propres cours.</p>
+<h2>En pratique</h2>
+<p>Vérifiez les places disponibles, l'horaire, le tarif et la date d'inscription auprès de chaque organisme. En attendant le début des cours, la plateforme publique gratuite <a href="https://llo.lu/project" target="_blank" rel="noopener">LLO.LU</a> permet d'étudier le vocabulaire et la grammaire sur ordinateur, quel que soit votre âge ou votre lieu de résidence. Notez deux nouveaux mots par séance et réutilisez-les à voix haute.</p>
+<div class="encadre"><b>À retenir</b><p>Le compte MyINL et le niveau recommandé précèdent l'inscription à l'INLL. Les communes définissent leur propre offre de cours. LLO.LU permet d'apprendre à son rythme.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Cours</strong> : le cours</li>
+<li><strong>d'Aschreiwung</strong> : l'inscription</li>
+<li><strong>den Niveau</strong> : le niveau</li>
+<li><strong>d'Gemeng</strong> : la commune</li>
+<li><strong>d'Sprooch</strong> : la langue</li>
+<li><strong>den Exercice</strong> : l'exercice</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech wëll Lëtzebuergesch léieren.</em> Je veux apprendre le luxembourgeois.</li>
+<li><em>Wéini fänkt de Cours un?</em> Quand commence le cours ?</li>
+<li><em>Gëtt et nach fräi Plazen?</em> Reste-t-il des places ?</li>
+</ul>
+<p>Entre les cours, entraînez votre oreille avec la télé et la radio <a href="{{home}}">en direct ici</a>.</p>
