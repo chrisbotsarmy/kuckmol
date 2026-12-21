@@ -13,7 +13,7 @@ slug: why-national-day-23-june
 <h2>Words to know</h2>
 <ul>
 <li><strong>de Groussherzogsgebuertsdag</strong>: the Grand Duke's birthday</li>
-<li><strong>de Nationalfeierdag</strong>: National Day</li>
+<li><strong>den Nationalfeierdag</strong>: National Day</li>
 <li><strong>de Gebuertsdag</strong>: the birthday</li>
 <li><strong>de Groussherzog</strong>: the Grand Duke</li>
 <li><strong>d'Groussherzogin</strong>: the Grand Duchess</li>

@@ -12,7 +12,7 @@ slug: fete-nationale-programme
 <div class="encadre"><b>À retenir</b><p>Le Fakelzuch appartient aux festivités du 22 juin. La fête nationale légale est le 23 juin. Les City Sounds sont annoncés aux deux dates en 2027.</p></div>
 <h2>Le vocabulaire</h2>
 <ul>
-<li><strong>de Nationalfeierdag</strong> : la fête nationale</li>
+<li><strong>den Nationalfeierdag</strong> : la fête nationale</li>
 <li><strong>de Fakelzuch</strong> : le cortège aux flambeaux</li>
 <li><strong>d'Freedefeier</strong> : le feu d'artifice</li>
 <li><strong>de Concert</strong> : le concert</li>

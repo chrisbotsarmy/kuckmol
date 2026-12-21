@@ -13,7 +13,7 @@ slug: warum-nationalfeiertag-23-juni
 <h2>Wörter, die man kennen sollte</h2>
 <ul>
 <li><strong>de Groussherzogsgebuertsdag</strong>: der Geburtstag des Großherzogs</li>
-<li><strong>de Nationalfeierdag</strong>: der Nationalfeiertag</li>
+<li><strong>den Nationalfeierdag</strong>: der Nationalfeiertag</li>
 <li><strong>de Gebuertsdag</strong>: der Geburtstag</li>
 <li><strong>de Groussherzog</strong>: der Großherzog</li>
 <li><strong>d'Groussherzogin</strong>: die Großherzogin</li>
