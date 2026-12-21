@@ -3,7 +3,7 @@ description: Entdeckt d'Roll vum Lëtzebuergeschen, Franséischen an Däitschen 
 chapo: Op der Gemeng, op der Aarbecht an am Buttek héiert een net ëmmer déi selwecht Sprooch.
 slug: letzebuerg-drai-sproochen-alldag
 ---
-<p>Moies héiert Dir vläicht Lëtzebuergesch, am Buttek Franséisch an am Radio Däitsch. Zu Lëtzebuerg sinn dräi Sproochen am Gesetz fir d'Administratioun virgesinn. Et hänkt awer vun der Situatioun of, wéi eng Sprooch eng Persoun am Alldag benotzt.</p>
+<p>Moies héiert Dir vläicht Lëtzebuergesch, am Buttek Franséisch an um Radio Däitsch. Zu Lëtzebuerg sinn dräi Sproochen am Gesetz fir d'Administratioun virgesinn. Et hänkt awer vun der Situatioun of, wéi eng Sprooch eng Persoun am Alldag benotzt.</p>
 <h2>Dräi Sprooche mat verschiddene Rollen</h2>
 <p>Am Gesetz vum 24. Februar 1984 steet, datt Lëtzebuergesch d'Nationalsprooch ass. D'Gesetzer an hir Reglementer ginn op Franséisch geschriwwen. Wa sou en Text och an enger anerer Sprooch do ass, ass déi franséisch Versioun déi, déi zielt.</p>
 <p>An Administratiounen a viru Geriicht kann een déi dräi Sprooche benotzen, ausser wann et speziell Reegelen dofir gëtt. Wann Dir op Lëtzebuergesch, Franséisch oder Däitsch un eng Administratioun schreift, soll si wa méiglech an där Sprooch äntweren. Dat heescht awer net, datt Dir all Kéier eng Äntwert an där Sprooch kritt.</p>
@@ -17,7 +17,7 @@ slug: letzebuerg-drai-sproochen-alldag
 <li><strong>d'Sprooch</strong>: Wierder, déi eng Grupp vu Leit benotzt, fir sech ze verstoen</li>
 <li><strong>d'Aarbecht</strong>: dat, wat ee schafft</li>
 <li><strong>d'Gemeng</strong>: eng lokal Administratioun</li>
-<li><strong>d'Fro</strong>: e Saz, mat deem een eppes wësse wëllt</li>
+<li><strong>d'Fro</strong>: e Saz, mat deem een eppes wësse wëll</li>
 <li><strong>d'Äntwert</strong>: dat, wat een op eng Fro seet</li>
 <li><strong>d'Gespréich</strong>: wann zwou oder méi Persoune matenee schwätzen</li>
 </ul>

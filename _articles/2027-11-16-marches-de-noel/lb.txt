@@ -3,7 +3,7 @@ description: Entdeckt d'Chrëschtmäert zu Lëtzebuerg mat de geplangten Datumer
 chapo: Vum 19. November 2027 bis den 2. Januar 2028 sinn d'Chrëschtmäert an der Stad geplangt. D'Datumer kënne geännert ginn.
 slug: chreschtmaert-letzebuerg-2027
 ---
-<p>An der Stad Lëtzebuerg sinn d'Chrëschtmäert an d'Animatioune fir d'Enn vum Joer vum Freideg, 19. November 2027, bis e Sonndeg, 2. Januar 2028, geplangt. Dat steet am offizielle Formulaire fir d'Leit, déi do e Stand wëllen hunn. D'Stad kann d'Datumer nach änneren.</p>
+<p>An der Stad Lëtzebuerg sinn d'Chrëschtmäert an d'Animatioune fir d'Enn vum Joer vum Freideg, 19. November 2027, bis Sonndeg, den 2. Januar 2028, geplangt. Dat steet am offizielle Formulaire fir d'Leit, déi do e Stand wëllen hunn. D'Stad kann d'Datumer nach änneren.</p>
 <h2>Wou sinn d'Chrëschtmäert? Wat gëtt et do z'iessen?</h2>
 <p>Zanter 1984 gëtt et de Chrëschtmaart op der Plëss. 2026 stoungen um Lëtzebuerger Chrëschtmaart vill Chaletë ronderëm de Chrëschtbeemchen an d'Krëppchen. Op der Place de la Constitution war de Wantermaart. Vum grousse Rad aus konnt een den Dall vun der Péitruss gesinn.</p>
 <p>Op der Place de Paris am Garer Quartier war den Niklosmaart, mat Iessen an Animatioune ronderëm de Kleeschen. Och zu Esch gëtt et e Chrëschtmaart. Den Escher Krëschtmoart war 2026 op der Gemengeplaz. Kuckt fir all Maart no, wéi de Programm fir 2027 ausgesäit. D'Plaze vun de Stänn an d'Animatioune kënnen nämlech geännert ginn.</p>
@@ -26,4 +26,4 @@ slug: chreschtmaert-letzebuerg-2027
 <li><em>Hutt Dir Gromperekichelcher?</em></li>
 <li><em>Wat kascht e Glüwäin?</em></li>
 </ul>
-<p>Lauschtert <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> d'Televisioun an de Radio, fir déi Wierder an de Chrëschtemissiounen neeszeerkennen.</p>
+<p>Lauschtert op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> d'Televisioun an de Radio, fir déi Wierder an de Chrëschtemissiounen erëmzeerkennen.</p>

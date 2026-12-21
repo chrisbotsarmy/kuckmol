@@ -10,7 +10,7 @@ slug: leif-wierder-letzebuergesch
 <h2>Wierder fir iwwer Leit ze schwätzen</h2>
 <p>E Frënd kann eng Persoun sinn, mat där ee sech gutt versteet. Et kann awer och de Partner sinn. Bei enger Frëndin ass et d'selwecht. Wann Dir kloer vun enger Frëndschaft schwätze wëllt, benotzt d'Wuert Frëndschaft. Eng léif Kaart kann ee senge Frënn ginn.</p>
 <h2>Fir den Alldag</h2>
-<p>Schreift e kuerze Saz op eng Kaart. Dir kënnt e Beispill aus dësem Artikel benotzen. Fir ze soen, wat d'Persoun Iech bedeit, kënnt Dir schreiwen: Du bass mir wichteg. Lauschtert d'Aussprooch vun gär hunn am Dictionnaire a sot de Saz duerno haart.</p>
+<p>Schreift e kuerze Saz op eng Kaart. Dir kënnt e Beispill aus dësem Artikel benotzen. Fir ze soen, wat d'Persoun Iech bedeit, kënnt Dir schreiwen: Du bass mir wichteg. Lauschtert d'Aussprooch vu gär hunn am Dictionnaire a sot de Saz duerno haart.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>Mat dech schwätzt Dir eng Persoun direkt un, déi Dir duzt. Léift a léif sinn net dat selwecht Wuert.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
@@ -28,4 +28,4 @@ slug: leif-wierder-letzebuergesch
 <li><em>Du bass mir wichteg.</em></li>
 <li><em>Merci fir deng léif Kaart.</em></li>
 </ul>
-<p>Lauschtert Gespréicher a Reportagen live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, Wierder iwwer Gefiller erëmzëerkennen.</p>
+<p>Lauschtert Gespréicher a Reportagen live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, Wierder iwwer Gefiller erëmzeerkennen.</p>

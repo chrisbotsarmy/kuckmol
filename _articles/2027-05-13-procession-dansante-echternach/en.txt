@@ -15,7 +15,7 @@ slug: echternach-hopping-procession
 <li><strong>d'Sprangpressessioun</strong>: the hopping procession</li>
 <li><strong>de Päischtdënschdeg</strong>: Whit Tuesday</li>
 <li><strong>de Pilger</strong>: the pilgrim</li>
-<li><strong>de Grupp</strong>: the group</li>
+<li><strong>d'Grupp</strong>: the group</li>
 <li><strong>d'Musek</strong>: music</li>
 <li><strong>d'Basilika</strong>: the basilica</li>
 <li><strong>de Foulard</strong>: the handkerchief</li>

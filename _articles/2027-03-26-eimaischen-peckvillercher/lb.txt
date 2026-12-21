@@ -11,7 +11,7 @@ slug: eimaischen-peckvillercher
 <p>An der Stad fënnt de Maart all Joer an de Stroosse vun der Alstad statt, zum Beispill ronderëm de Fëschmaart. De Maart zu Nouspelt heescht Nouspelter Emaischen. Op de Stänn kënnt Dir Iech d'Péckvillercher ukucken. Vergläicht d'Formen an d'Faarwen a lauschtert, wéi ënnerschiddlech si kléngen.</p>
 <h2>Fir den Alldag</h2>
 <p>Ouschterméindeg ass e gesetzleche Feierdag. Fir d'Ëffnungszäiten an den Accès 2027 sollt Dir de Programm vun der Stad oder vun der Gemeng Kielen nokucken. An der Stad kommen d'Sammler traditionell scho fréi moies op de Maart.</p>
-<div class="encadre"><b>Fir ze verhalen</b><p>D'Éimaischen ass op Ouschterméindeg. De Péckvillchen ass eng Päif a Form vun engem Villchen.</p></div>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Éimaischen ass op Ouschterméindeg. D'Péckvillchen ass eng Päif a Form vun engem Villchen.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
 <li><strong>d'Éimaischen</strong>: en traditionelle Maart an der Stad an zu Nouspelt</li>
@@ -19,7 +19,7 @@ slug: eimaischen-peckvillercher
 <li><strong>de Maart</strong>: eng Plaz mat Stänn, wou Saache verkaaft ginn</li>
 <li><strong>de Vull</strong>: en Déier mat Flilleken a Fiederen</li>
 <li><strong>de Leem</strong>: e Material aus dem Buedem, fir Keramik ze maachen</li>
-<li><strong>d'Päif</strong>: en Instrument, dat e Klang mécht, wann een drabliest</li>
+<li><strong>d'Päif</strong>: en Instrument, dat e Klang mécht, wann een dra bléist</li>
 <li><strong>den Ouschterméindeg</strong>: den Dag nom Ouschterdag</li>
 </ul>
 <h2>Dräi Sätz fir ze üben</h2>

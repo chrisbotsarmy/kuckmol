@@ -11,7 +11,7 @@ slug: ons-heemecht-nationalhymn
 <p>Um <a href="https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/luxembourg-hymne-national.html" target="_blank" rel="noopener">offizielle Site vu Lëtzebuerg</a> fannt Dir eng Opnam vun der Militärmusek, den Text an eng Iwwersetzung. Lauschtert d'Lidd fir d'éischt ouni den Text ze liesen. Sicht déi dräi Flëss op enger Landkaart. Lauschtert d'Musek duerno nach eng Kéier a probéiert, déi Wierder ze erkennen. Mëttwoch, den 23. Juni 2027, ass e Feierdag. Ier Dir op eng Zeremonie gitt, kuckt am Programm vun Ärer Gemeng no.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>Den Text an d'Musek si vun zwou verschiddene Persounen. An der Hymn geet et ëm d'Heemecht an de Wonsch, fräi ze bleiwen.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
-<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem een kënnt</li><li><strong>d'Rief</strong>: eng Planz, op där Drauwe wuessen</li><li><strong>d'Land</strong>: hei ass domat Lëtzebuerg gemengt</li><li><strong>de Wäin</strong>: e Gedrénks aus Drauwen</li><li><strong>d'Fräiheet</strong>: d'Méiglechkeet, selwer ze entscheeden</li><li><strong>de Floss</strong>: Waasser, dat duerch d'Land leeft</li></ul>
+<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem ee kënnt</li><li><strong>d'Rief</strong>: eng Planz, op där Drauwe wuessen</li><li><strong>d'Land</strong>: hei ass domat Lëtzebuerg gemengt</li><li><strong>de Wäin</strong>: e Gedrénks aus Drauwen</li><li><strong>d'Fräiheet</strong>: d'Méiglechkeet, selwer ze entscheeden</li><li><strong>de Floss</strong>: Waasser, dat duerch d'Land leeft</li></ul>
 <h2>Dräi Sätz fir ze üben</h2>
 <ul>
 <li><em>Mir lauschteren d'Nationalhymn.</em></li>

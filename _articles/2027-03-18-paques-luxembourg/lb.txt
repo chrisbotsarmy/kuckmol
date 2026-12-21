@@ -28,4 +28,4 @@ slug: ouschteren-letzebuerg-feierdeeg
 <li><em>Ass Ouschterméindeg e Feierdag?</em></li>
 <li><em>D'Kanner hunn Ouschtervakanz.</em></li>
 </ul>
-<p>Lauschtert de lokale Radio oder kuckt d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Passt op d'Datumer an de Noriichten op.</p>
+<p>Lauschtert de lokale Radio oder kuckt d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Passt op d'Datumer an den Noriichten op.</p>

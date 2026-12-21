@@ -28,4 +28,4 @@ slug: mee-feierdeeg-letzebuerg
 <li><em>Hutt Dir de 6. Mee fräi?</em></li>
 <li><em>Wat maacht Dir um Weekend?</em></li>
 </ul>
-<p>Lauschtert no, wéi d'Datumer an de Noriichte gesot ginn. Dir fannt d'Radioen an d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>
+<p>Lauschtert no, wéi d'Datumer an den Noriichte gesot ginn. Dir fannt d'Radioen an d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

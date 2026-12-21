@@ -5,14 +5,14 @@ slug: nationalfeierdag-programm
 ---
 <p>D'Festivitéite fir den Nationalfeierdag fänken zu Lëtzebuerg schonn den 22. Juni un. Mëttwochs, den 23. Juni 2027, ass de gesetzleche Feierdag. An der Stad ginn et op deenen zwee Deeg normalerweis Fester, offiziell Zeremonien a Musek.</p>
 <h2>Vum Fakelzuch bis zum Te Deum</h2>
-<p>D'Veräiner bedeelege sech traditionell um Fakelzuch den Owend virum Nationalfeierdag. Déi groussherzoglech Koppel besichen an der Reegel och eng Gemeng baussent der Haaptstad. D'Freedefeier gëtt traditionell vun der Adolphe-Bréck aus ofgeschoss. Déi genee Detailer, Auerzäiten a Plaze fir 2027 muss een nach iwwerpréiwen.</p>
+<p>D'Veräiner bedeelege sech traditionell um Fakelzuch den Owend virum Nationalfeierdag. Déi groussherzoglech Koppel besicht an der Reegel och eng Gemeng baussent der Haaptstad. D'Freedefeier gëtt traditionell vun der Adolphe-Bréck aus ofgeschoss. Déi genee Detailer, Auerzäiten a Plaze fir 2027 muss een nach iwwerpréiwen.</p>
 <p>Den 23. Juni gehéieren eng offiziell Zeremonie an der Philharmonie, eng zivil a militäresch Parad an den Te Deum an der Kathedral zu der Traditioun. Fir 2027 huet d'Stad Lëtzebuerg schonn d'Concerten ënnert dem Numm City Sounds ugekënnegt. Si fannen den 22. an 23. Juni um Glacis statt. D'Grupp Bastille soll den 23. Juni optrieden.</p>
 <h2>An der Praxis</h2>
 <p>Kuckt ier Dir fortgitt de Programm vun der Stad oder vun Ärer Gemeng. Informéiert Iech iwwer den Trafic an den ëffentlechen Transport, besonnesch wann den Zougang zu verschiddene Stroosse geännert gëtt. Plangt och, wéi Dir nom Fest heemkommt. Gitt fréi genuch op d'Plaz, wann Dir e grousst Evenement wëllt gesinn. De Programm vun 2026 gëllt net automatesch fir 2027.</p>
 <div class="encadre"><b>Fir ze verhalen</b><p>De Fakelzuch gehéiert zu den Traditioune vum 22. Juni. Den 23. Juni ass e gesetzleche Feierdag. D'City Sounds sinn 2027 fir déi zwee Deeg ugekënnegt.</p></div>
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
-<li><strong>de Nationalfeierdag</strong>: de Feierdag vum Land</li>
+<li><strong>den Nationalfeierdag</strong>: de Feierdag vum Land</li>
 <li><strong>de Fakelzuch</strong>: en Zuch mat Fakelen</li>
 <li><strong>d'Freedefeier</strong>: Liichter am Himmel</li>
 <li><strong>de Concert</strong>: eng musikalesch Virstellung</li>

@@ -14,7 +14,7 @@ slug: europadag-nengte-mee
 <h2>Wierder, déi ee kenne soll</h2>
 <ul>
 <li><strong>den Europadag</strong>: den Dag, wou Europa gefeiert gëtt</li>
-<li><strong>d'Europäesch Unioun</strong>: de Grupp vun de Länner, déi zesummeschaffen</li>
+<li><strong>d'Europäesch Unioun</strong>: d'Grupp vun de Länner, déi zesummeschaffen</li>
 <li><strong>de Fridden</strong>: eng Zäit ouni Krich</li>
 <li><strong>d'Zesummenaarbecht</strong>: zesumme mat anere schaffen</li>
 <li><strong>de Feierdag</strong>: en Dag, deen am Gesetz fräi ass</li>
