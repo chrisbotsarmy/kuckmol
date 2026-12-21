@@ -1,0 +1,22 @@
+titre: Schéi Vakanz! Wierder fir d'Vakanz
+description: Léiert nëtzlech Lëtzebuerger Wierder fir d'Vakanz am Joer 2027: op der Gare, am Hotel an op der Rees. Mat de Schoulvakanzdatumer an dräi Sätz fir ze üben.
+chapo: Wéi wënscht een enger Persoun eng schéi Vakanz? Léiert Wierder fir eng Rees a fir den Openthalt am Hotel.
+slug: wierder-fir-d-vakanz
+---
+<p>Wann Är Kolleegen oder Är Noperen an d'Vakanz ginn, kënnt Dir hinnen <em>Schéi Vakanz!</em> wënschen. D'Wuert <em>Vakanz</em> steet hei an der Eenzuel. Wann een eng gutt Rees wënsche wëllt, kann een och <em>Gutt Rees!</em> soen.</p>
+<h2>Iwwer d'Vakanz schwätzen an ënnerwee sinn</h2>
+<p>An den ëffentleche Schoulen zu Lëtzebuerg fänken d'Summervakanzen 2027 de Freideg, 16. Juli, un. Si dauere bis den Dënschdeg, 14. September. D'Schoul fänkt de Mëttwoch, 15. September, nees un. Wann d'Schoul am Juli ophält, kënnt Dir mat Äre Kanner iwwer d'Grouss Vakanz schwätzen.</p>
+<p>Fir aner Géigende vum Land ze entdecken, kënnt Dir gratis mam Bus, mam Tram a mam Zuch an der zweeter Klass fueren. Zënter dem 29. Februar 2020 gëllt dat op dem Lëtzebuerger Territoire och fir Touristen. Fir d'éischt Klass am Zuch a fir Reesen iwwer d'Grenz musst Dir kucken, ob Dir e Billjee braucht.</p>
+<p>Op der Gare kënnt Dir froen, wou Ären Zuch steet. Wann Dir en Zëmmer gebucht hutt, kennt Dir d'Wuert <em>Hotel</em> villäicht schonn aus enger anerer Sprooch. Lauschtert am LOD no, wéi een et op Lëtzebuergesch ausschwätzt.</p>
+<h2>An der Praxis</h2>
+<p>Ier Dir an d'Ausland fuert, kuckt, ob Är Identitéitspabeieren nach gülteg sinn. Informéiert Iech iwwer d'Reegele fir d'Land, an dat Dir reest. Op Mobilitéit kënnt Dir Är Trajeten zu Lëtzebuerg plangen. Fir eng international Rees mam Zuch kënnt Dir Iech bei der Eisebunn informéieren.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Schoulvakanz ass net fir all Salarié automatesch fräi Zäit. Léiert déi nei Wierder an denkt un Är Pabeieren.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul><li><strong>d'Vakanz</strong>: Zäit ouni Schoul oder Aarbecht</li><li><strong>d'Rees</strong>: vun enger Plaz op eng aner fueren</li><li><strong>den Zuch</strong>: e Gefier op Schinnen</li><li><strong>d'Gare</strong>: d'Plaz, wou een den Zuch hëlt</li><li><strong>den Hotel</strong>: en Haus, wou een iwwer Nuecht bleiwe kann</li><li><strong>de Pass</strong>: en Dokument fir ze reesen</li><li><strong>de Summer</strong>: d'Joreszäit nom Fréijoer</li></ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Schéi Vakanz!</em></li>
+<li><em>Wou ass d'Gare?</em></li>
+<li><em>Mir hunn en Hotel reservéiert.</em></li>
+</ul>
+<p>Lauschtert de Wiederbericht an d'Verkéiersnoriichten op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi verschidde Stied an Zäiten erauszehéieren.</p>

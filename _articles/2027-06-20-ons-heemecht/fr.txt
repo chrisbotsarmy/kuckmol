@@ -1,0 +1,21 @@
+titre: Ons Heemecht : comprendre l'hymne national mot à mot
+description: Comprenez les mots de l'hymne national luxembourgeois, son histoire, ses paysages et son message de liberté. Écoutez-le et entraînez-vous en luxembourgeois.
+chapo: L'hymne évoque trois rivières, le paysage et la liberté. Apprenez à reconnaître ces images lorsque vous l'entendez.
+slug: ons-heemecht-hymne-national
+---
+<p>Le titre <em>Ons Heemecht</em> signifie « notre patrie ». Derrière ces deux mots se cache une chanson qui raconte le pays à travers ses paysages. À l'approche du 23 juin, vous pouvez vous préparer à reconnaître son vocabulaire sans apprendre toutes les paroles par cœur.</p>
+<h2>Une chanson devenue hymne national</h2>
+<p>Le poète Michel Lentz a écrit le texte en 1859. Jean-Antoine Zinnen en a composé la musique. Quatre chanteurs l'ont interprété pour la première fois en public en 1864, lors d'un concours musical à Ettelbruck. La loi du 27 juillet 1993 précise que la première et la dernière strophes constituent l'hymne national.</p>
+<p>La première strophe évoque l'Alzette, la Sûre et la Moselle. On y retrouve les prairies, les rochers et la vigne. La dernière strophe prend la forme d'une prière. Elle demande de protéger le Luxembourg et sa liberté.</p>
+<h2>En pratique : écouter pour comprendre</h2>
+<p>Sur le <a href="https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/luxembourg-hymne-national.html" target="_blank" rel="noopener">portail officiel du Luxembourg</a>, une version enregistrée par la Musique militaire luxembourgeoise est disponible avec le texte et sa traduction. Écoutez une première fois sans lire. Repérez ensuite trois noms de rivières sur une carte, puis réécoutez la mélodie. Le mercredi 23 juin 2027 est férié. Vérifiez le programme de votre commune avant de vous déplacer pour les cérémonies.</p>
+<div class="encadre"><b>À retenir</b><p>Le texte et la musique sont l'œuvre de deux personnes différentes. L'hymne actuel associe l'attachement à la patrie et le désir de préserver la liberté.</p></div>
+<h2>Le vocabulaire</h2>
+<ul><li><strong>d'Heemecht</strong> : la patrie</li><li><strong>d'Rief</strong> : le pied de vigne</li><li><strong>d'Land</strong> : le pays</li><li><strong>de Wäin</strong> : le vin</li><li><strong>d'Fräiheet</strong> : la liberté</li><li><strong>de Floss</strong> : la rivière</li></ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Mir lauschteren d'Nationalhymn.</em> Nous écoutons l'hymne national.</li>
+<li><em>D'Musel ass e Floss.</em> La Moselle est une rivière.</li>
+<li><em>Fräiheet ass wichteg.</em> La liberté est importante.</li>
+</ul>
+<p>Le jour de la fête nationale, suivez les commentaires et les cérémonies à la télévision ou à la radio <a href="{{home}}">en direct ici</a>. Essayez de reconnaître les mots étudiés dans les commentaires plutôt que de traduire chaque phrase.</p>

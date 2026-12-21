@@ -1,0 +1,29 @@
+titre: Warum ist der Nationalfeiertag am 23. Juni?
+description: Warum feiert Luxemburg seinen Nationalfeiertag am 23. Juni? Lernen Sie die Geschichte von Charlottes Geburtstag bis zur Festlegung des Sommertermins 1961.
+chapo: Der Nationalfeiertag geht auf den Geburtstag des Staatsoberhaupts zurück. Die Festlegung des heutigen Datums erfolgte 1961.
+slug: warum-nationalfeiertag-23-juni
+---
+<p>Am 23. Juni begeht Luxemburg seinen Nationalfeiertag. Ein weiterer luxemburgischer Name dafür ist Groussherzogsgebuertsdag, wörtlich der Geburtstag des Großherzogs. Das Datum des Feiertags ändert sich jedoch nicht beim Wechsel des Staatsoberhaupts.</p>
+<h2>Vom Geburtstag des Staatsoberhaupts zum 23. Juni</h2>
+<p>Die öffentliche Feier des Geburtstags des Herrschers reicht bis ins 18. Jahrhundert zurück. Diese Tradition wurde nach 1815 weitergeführt. Als Großherzogin Charlotte 1919 den Thron bestieg, wurde der Feiertag an ihrem Geburtstag begangen: am 23. Januar, also mitten im Winter. 1947 erhielt der Tag den Status eines gesetzlichen Feiertags.</p>
+<p>Damit die Feiern in einer wärmeren Jahreszeit stattfinden konnten, legte ein großherzoglicher Erlass vom 23. Dezember 1961 den Termin auf den 23. Juni. Erstmals wurde das Fest 1962 am neuen Datum gefeiert. Der Termin wurde auch unter Jean und Henri beibehalten. Die Bezeichnung Groussherzogsgebuertsdag erinnert deshalb an die Herkunft des Feiertags, bezeichnet aber nicht das tatsächliche Geburtsdatum des jeweiligen Großherzogs. Der Tag wird auch Nationalfeierdag genannt.</p>
+<h2>Praktische Hinweise</h2>
+<p>Merken Sie sich Mittwoch, den 23. Juni 2027, im Kalender vor: Es ist ein gesetzlicher Feiertag. Planen Sie Einkäufe und Behördengänge entsprechend. In der Hauptstadt beginnen die Feierlichkeiten traditionell am Vorabend, also bereits am 22. Juni. Prüfen Sie vor einem Besuch die aktuellen Programme und Verkehrsmeldungen. Die beiden Bezeichnungen für den Feiertag werden Ihnen in den Berichten begegnen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Erlass von 1961 verlegte die Feier in den Sommer. Seit 1962 wird der Nationalfeiertag am 23. Juni statt am 23. Januar begangen.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Groussherzogsgebuertsdag</strong>: der Geburtstag des Großherzogs</li>
+<li><strong>de Nationalfeierdag</strong>: der Nationalfeiertag</li>
+<li><strong>de Gebuertsdag</strong>: der Geburtstag</li>
+<li><strong>de Groussherzog</strong>: der Großherzog</li>
+<li><strong>d'Groussherzogin</strong>: die Großherzogin</li>
+<li><strong>de Wanter</strong>: der Winter</li>
+<li><strong>de Summer</strong>: der Sommer</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Den 23. Juni ass Nationalfeierdag.</em> Der 23. Juni ist Nationalfeiertag.</li>
+<li><em>Wéini ass de Groussherzogsgebuertsdag?</em> Wann ist der offizielle Geburtstag des Großherzogs?</li>
+<li><em>Am Summer ass et méi waarm.</em> Im Sommer ist es wärmer.</li>
+</ul>
+<p>Verfolgen Sie Reportagen zum Nationalfeiertag auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie darauf, welche der beiden luxemburgischen Bezeichnungen verwendet wird.</p>

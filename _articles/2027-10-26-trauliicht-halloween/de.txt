@@ -1,0 +1,29 @@
+titre: Trauliicht: Das Luxemburger Halloween mit geschnitzten Rüben
+description: Entdecken Sie das Trauliicht aus dem Norden Luxemburgs: die geschnitzte Rübenlaterne, ihre Geschichte und den Wortschatz für die Zeit um Allerheiligen.
+chapo: Im Norden Luxemburgs wurden schon vor der Verbreitung von Halloween Laternen aus Rüben hergestellt.
+slug: trauliicht-halloween-ruebenlaterne
+---
+<p>In Luxemburg sieht man vor Allerheiligen nicht nur Halloween-Kürbisse, sondern auch eine ältere Form der Laterne: das Trauliicht. Traditionell dient kein Kürbis als Material, sondern eine große Rübe. Der luxemburgische Plural lautet <em>Trauliichter</em>.</p>
+<h2>Laternen gegen böse Geister</h2>
+<p>Das offizielle Portal des Großherzogtums verortet diesen Brauch vor allem in den luxemburgischen Ardennen im Norden des Landes. Aus einer ausgehöhlten Rübe wurde ein abschreckendes Gesicht geschnitzt. Eine Flamme im Inneren beleuchtete die Gesichtszüge. Die Laternen wurden auf Mauern und in die Fenster gestellt, um böse Geister zu vertreiben. Früher dienten die Trauliichter auch dazu, die Kühe in den Stall zu treiben. Am Stalltor sollten sie das Vieh zusätzlich vor Krankheiten schützen.</p>
+<p>Bis in die 1970er Jahre war dieser Brauch in der Gegend noch weit verbreitet. Laut dem Regierungsportal erlebte er in den 1990er Jahren mit dem populärer werdenden Halloween einen Aufschwung. Allerheiligen am 1. November ist in Luxemburg ein gesetzlicher Feiertag.</p>
+<h2>In der Praxis</h2>
+<p>Das Naturerlebniszentrum Robbesscheier in Munshausen veranstaltet Workshops zum Rübenschnitzen. Prüfen Sie beim Veranstalter das Programm für 2027. Das <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/toussaint-tradition-luxembourg.html" target="_blank" rel="noopener">offizielle Portal</a> bietet auch eine Bastelanleitung mit diesem Zentrum an. Wenn Sie eine eigene Laterne anfertigen möchten, besorgen Sie eine große Rübe. Scharfe Werkzeuge sollten Erwachsene handhaben. Ein kleines elektrisches Licht kann die offene Flamme ersetzen.</p>
+<p>Wer rund um Allerheiligen einkaufen möchte, sollte vorher die Öffnungszeiten der Geschäfte prüfen: Montag, der 1. November 2027, ist ein Feiertag.</p>
+<div class="encadre"><b>Zum Merken</b><p>Das traditionelle Trauliicht besteht aus einer ausgehöhlten, beleuchteten Rübe. Der Brauch ist besonders mit dem Norden Luxemburgs verbunden.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Trauliicht</strong>: die traditionelle Rübenlaterne</li>
+<li><strong>d'Rommel</strong>: die Rübe</li>
+<li><strong>d'Liicht</strong>: das Licht</li>
+<li><strong>d'Fënster</strong>: das Fenster</li>
+<li><strong>d'Gesiicht</strong>: das Gesicht</li>
+<li><strong>d'Séil</strong>: die Seele</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Mir maachen eng Luucht aus enger Rommel.</em> Wir machen eine Laterne aus einer Rübe.</li>
+<li><em>D'Trauliicht steet an der Fënster.</em> Die Laterne steht im Fenster.</li>
+<li><em>Allerhellegen ass den éischten November.</em> Allerheiligen ist am ersten November.</li>
+</ul>
+<p>Hören Sie im Herbst Beiträge über einheimische Bräuche auf <a href="{{home}}">der Startseite von Kuck mol!</a> im Radio oder im Fernsehen.</p>

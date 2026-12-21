@@ -1,0 +1,29 @@
+titre: Firwat ass Nationalfeierdag den 23. Juni?
+description: Firwat gëtt den Nationalfeierdag zu Lëtzebuerg den 23. Juni gefeiert? Entdeckt, wéi de Gebuertsdag vun der Charlotte 1961 op en Datum am Summer geluecht gouf.
+chapo: Den Nationalfeierdag huet seng Wuerzelen am Gebuertsdag vum Souverän. Seng aktuell Datumsfestsetzung geet op 1961 zeréck.
+slug: firwat-nationalfeierdag-23-juni
+---
+<p>Den 23. Juni ass zu Lëtzebuerg Nationalfeierdag. En aneren Numm dofir ass Groussherzogsgebuertsdag. Dat heescht awer net, datt den aktuelle Groussherzog op deem Datum gebuer ass. De Feierdag bleift fir all Souverän um selwechten Datum.</p>
+<h2>Vum Gebuertsdag vum Souverän bis zum 23. Juni</h2>
+<p>D'Traditioun, de Gebuertsdag vum Souverän ëffentlech ze feieren, geet op dat 18. Joerhonnert zeréck. Se gouf och no 1815 bäibehalen. Nodeems d'Grande-Duchesse Charlotte 1919 op den Troun koum, gouf hire Gebuertsdag den 23. Januar gefeiert. Dat war matzen am Wanter. 1947 gouf dësen Dag e gesetzleche Feierdag.</p>
+<p>Fir d'Fest an enger méi waarmer Joreszäit kënnen ze feieren, gouf den Datum duerch e groussherzoglechen Arrêté vum 23. Dezember 1961 op den 23. Juni verluecht. 1962 gouf fir d'éischt um neien Datum gefeiert. Den 23. Juni ass och ënnert de Groussherzogen Jean an Henri den Nationalfeierdag bliwwen. Den Ausdrock Groussherzogsgebuertsdag erënnert un d'Geschicht vun dëser Traditioun. Nationalfeierdag ass en anere gängege Begrëff fir dee selwechten Dag.</p>
+<h2>An der Praxis</h2>
+<p>Markéiert Iech de Mëttwoch, 23. Juni 2027, am Kalenner. Et ass e gesetzleche Feierdag. Plangt Är Akeef an administrativ Rendez-vouse mat deem Datum am Kapp. An der Stad fänken d'Festivitéiten traditionell schonn den Dag virdrun un, also den 22. Juni. Kuckt de Programm an d'Informatiounen iwwer den Transport, wann Dir un enger Feier wëllt deelhuelen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Den 23. Juni gouf duerch en Arrêté vun 1961 festgeluecht. Zënter 1962 gëtt de Nationalfeierdag am Summer gefeiert, an net méi den 23. Januar.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Groussherzogsgebuertsdag</strong>: den offizielle Gebuertsdag vum Groussherzog</li>
+<li><strong>de Nationalfeierdag</strong>: de Feierdag vum Land</li>
+<li><strong>de Gebuertsdag</strong>: de Joresdag vun enger Gebuert</li>
+<li><strong>de Groussherzog</strong>: de männleche Souverän</li>
+<li><strong>d'Groussherzogin</strong>: déi weiblech Souveränin</li>
+<li><strong>de Wanter</strong>: déi kal Joreszäit</li>
+<li><strong>de Summer</strong>: déi waarm Joreszäit</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Den 23. Juni ass Nationalfeierdag.</em></li>
+<li><em>Wéini ass de Groussherzogsgebuertsdag?</em></li>
+<li><em>Am Summer ass et méi waarm.</em></li>
+</ul>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir Reportagen iwwer den Nationalfeierdag. Lauschtert genee, wéi d'Medien d'Fest op Lëtzebuergesch nennen.</p>

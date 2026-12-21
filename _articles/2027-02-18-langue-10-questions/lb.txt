@@ -1,0 +1,38 @@
+titre: D'Lëtzebuerger Sprooch an 10 Froen
+description: Wou kënnt d'Lëtzebuerger Sprooch hier? Wou gëtt se geschwat a wéi ee Statut huet se? Zéng einfach Äntwerten iwwer hir Geschicht an hir Roll am Alldag vum Land.
+chapo: D'Lëtzebuergescht kënnt aus dem Moselfränkeschen an ass haut an der Verfassung verankert. Hei sinn zéng Froen iwwer d'Sprooch.
+slug: letzebuerger-sprooch-10-froen
+---
+<p>Wou kënnt Lëtzebuergesch hier a firwat héiert een zu Lëtzebuerg aner Sproochen? Zéng Froen iwwer d'Geschicht, de Statut an de Gebrauch vun der Sprooch.</p>
+<h2>Wou kënnt d'Sprooch hier?</h2>
+<p><strong>1. Zu wéi enger Sproochgrupp gehéiert se?</strong> Lëtzebuergesch gehéiert zum Moselfränkeschen, enger Sproochgrupp am Weste vun Däitschland.</p>
+<p><strong>2. Ginn et aner Aflëss?</strong> D'Franséischt huet am Laf vun der Geschicht de Lëtzebuerger Vocabulaire matgeformt.</p>
+<p><strong>3. Wou gëtt Lëtzebuergesch geschwat?</strong> Virun allem zu Lëtzebuerg an am Areler Land an der Belsch.</p>
+<p><strong>4. Wéini gouf Lëtzebuergesch fir d'éischt an engem Gesetz ernimmt?</strong> Am Joer 1912.</p>
+<p><strong>5. Zënter wéini ass Lëtzebuergesch Nationalsprooch?</strong> Zënter dem Gesetz vun 1984.</p>
+<h2>D'Sprooch haut</h2>
+<p><strong>6. Steet Lëtzebuergesch an der Verfassung?</strong> Jo, zënter dem 1. Juli 2023. Am Artikel 4 steet, datt Lëtzebuergesch d'Sprooch vum Land ass.</p>
+<p><strong>7. Gëtt et Lëtzebuerger Literatur?</strong> De Reenert koum 1872 eraus. Et ass ee vun de fréie bekannte literaresche Wierker op Lëtzebuergesch.</p>
+<p><strong>8. Gëtt an der Chamber Lëtzebuergesch geschwat?</strong> Jo, Lëtzebuergesch ass haut déi üblech Sprooch an den Debatten an der Chamber.</p>
+<p><strong>9. Wat ass mam Däitschen a mam Franséischen?</strong> Béid Sprooche ginn och an der Administratioun gebraucht. Et hänkt vum Kontext of, wéi eng Sprooch ee schwätzt.</p>
+<p><strong>10. Wien ënnerstëtzt d'Sprooch?</strong> De Zenter fir d'Lëtzebuerger Sprooch gouf am Kader vum Gesetz vun 2018 iwwer d'Promotioun vun der Sprooch geschaf.</p>
+<h2>Fir den Alldag</h2>
+<p>Am <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a> kënnt Dir nokucken, wéi ee Wuert geschriwwe gëtt, wat et bedeit a wéi een et ausschwätzt.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Lëtzebuergesch ass d'Nationalsprooch. Nieft hir ginn zu Lëtzebuerg nach aner Sprooche gebraucht.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Sprooch</strong>: e Mëttel fir mateneen ze schwätzen</li>
+<li><strong>d'Wuert</strong>: en Deel vun engem Saz</li>
+<li><strong>de Saz</strong>: eng Grupp vu Wierder mat engem Sënn</li>
+<li><strong>d'Geschicht</strong>: wat an der Vergaangenheet geschitt ass</li>
+<li><strong>d'Gesetz</strong>: eng Reegel, déi fir d'Land gëllt</li>
+<li><strong>d'Lëtzebuerger Sprooch</strong>: d'Sprooch vu Lëtzebuerg</li>
+<li><strong>den Dictionnaire</strong>: e Buch oder e Site mat Erklärunge vu Wierder</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em></li>
+<li><em>Wéi schreift een dat?</em></li>
+<li><em>Ech verstinn de Saz.</em></li>
+</ul>
+<p>Lauschtert Lëtzebuergesch um Radio oder op der Tëlee live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

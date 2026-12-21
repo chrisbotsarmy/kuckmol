@@ -1,0 +1,31 @@
+titre: Léiffrawëschdag : l'Assomption et le bouquet du Krautwësch
+description: Découvrez le Léiffrawëschdag, le jour férié du 15 août au Luxembourg, le bouquet d'herbes traditionnel et la fête des récoltes à Greiveldange en Moselle.
+chapo: Pourquoi bénit-on des plantes le 15 août ? Direction Greiveldange pour découvrir cette tradition luxembourgeoise.
+slug: leiffraweschdag-assomption-krautwesch
+---
+<p>Le 15 août, le Luxembourg célèbre l'Assomption, appelée Léiffrawëschdag en luxembourgeois. Ce jour férié catholique est lié à une tradition agricole : fabriquer un bouquet avec des plantes des jardins et des champs. On l'appelle le Wësch ou le Krautwësch.</p>
+<h2>Un bouquet pour protéger la ferme</h2>
+<p>Le mot Léiffrawëschdag évoque la Vierge Marie, le bouquet et le jour de fête. Selon le portail officiel du Luxembourg, le Wësch peut rassembler jusqu'à 35 variétés de plantes, céréales et légumes. Ce bouquet n'est donc pas simplement un assemblage de fleurs décoratives.</p>
+<p>Autrefois, les habitants apportaient les bouquets à l'église pour les faire bénir par le prêtre. On suspendait ensuite le Wësch dans l'étable. On lui attribuait le pouvoir de protéger le bétail. Cette pratique témoigne de la place importante des récoltes dans la vie paysanne.</p>
+<h2>Une fête dans un village mosellan</h2>
+<p>Greiveldange, sur la Moselle luxembourgeoise, a renoué avec cette tradition. La fête des récoltes comprend habituellement une messe, la bénédiction du bouquet et un marché artisanal. La gastronomie locale y est également représentée. Le portail gouvernemental cite par exemple le Wënzerteller, une assiette du vigneron avec charcuterie et fromage.</p>
+<h2>En pratique</h2>
+<p>L'Assomption tombe un dimanche en 2027. Si vous êtes salarié et que vous n'auriez normalement pas travaillé ce dimanche, vous avez en principe droit à un jour de congé compensatoire. Consultez les règles de l'ITM et votre employeur. Faites vos courses à l'avance et vérifiez les horaires des commerces.</p>
+<div class="encadre"><b>À retenir</b><p>Le Krautwësch associe une fête religieuse à l'agriculture. Le 15 août est un jour férié légal.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Léiffrawëschdag</strong> : l'Assomption</li>
+<li><strong>de Krautwësch</strong> : le bouquet d'herbes</li>
+<li><strong>de Wësch</strong> : le bouquet rituel</li>
+<li><strong>d'Kraider</strong> : les herbes</li>
+<li><strong>d'Geméis</strong> : les légumes</li>
+<li><strong>d'Kierch</strong> : l'église</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass Léiffrawëschdag?</em> Quand est l'Assomption ?</li>
+<li><em>Wat ass am Wësch?</em> Qu'y a-t-il dans le bouquet ?</li>
+<li><em>Mir ginn op Greiweldeng.</em> Nous allons à Greiveldange.</li>
+</ul>
+<p>Pour entendre parler de la fête et de ses préparatifs, suivez les médias luxembourgeois <a href="{{home}}">en direct ici</a>.</p>

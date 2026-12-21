@@ -1,0 +1,28 @@
+titre: Sproochentest : préparer l'oral avec la télé et la radio
+description: Préparez le Sproochentest avec la télé et la radio en luxembourgeois : découvrez les exercices officiels, le niveau B1 et une méthode d'écoute quotidienne.
+chapo: Comment utiliser des émissions pour s'entraîner à comprendre la langue avant l'examen ?
+slug: sproochentest-preparer-oral
+---
+<p>Le Sproochentest comprend deux épreuves distinctes. Si vous préparez l'examen en vue de la nationalité luxembourgeoise, travaillez l'écoute autant que la prise de parole. La télévision et la radio en direct permettent de multiplier les occasions d'entendre le luxembourgeois.</p>
+<h2>Ce que demande l'INLL</h2>
+<p>L'Institut national des langues Luxembourg distingue l'expression orale (niveau A2) et la compréhension orale (niveau B1). La première épreuve dure dix minutes : un entretien et la description d'un support visuel, à raison de cinq minutes chacun. Pour la compréhension, l'épreuve sur tablette dure 35 minutes. Elle comporte trois enregistrements : un message radiophonique, une conversation de la vie quotidienne et un échange ou exposé sur un sujet précis. Il faut cocher les réponses à des questions. L'INLL met gratuitement à disposition un exemple avec fichier audio, questionnaire, fiche-réponse et corrigé.</p>
+<h2>En pratique</h2>
+<p>Pour votre entraînement, choisissez un court reportage à la télévision. Repérez le sujet grâce aux images. Passez ensuite à un bulletin radio, sans support visuel. Après chaque écoute, notez qui parle, où se passe la scène et de quoi il est question. Ne traduisez pas chaque mot : essayez de résumer le sens général.</p>
+<p>Utilisez ensuite le <a href="https://www.inll.lu/fr/sproochentest/" target="_blank" rel="noopener">test d'exemple de l'INLL</a>. Chronométrez-vous, remplissez la fiche-réponse puis vérifiez vos erreurs avec le corrigé. À l'oral, réutilisez les mots repérés en décrivant une image à haute voix pendant cinq minutes. Inscrivez-vous via MyINL et vérifiez les disponibilités avant de planifier votre examen.</p>
+<div class="encadre"><b>À retenir</b><p>L'écoute est évaluée au niveau B1, l'expression au niveau A2. Pour vous familiariser avec le vrai format, travaillez sur le matériel officiel de l'INLL.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Fro</strong> : la question</li>
+<li><strong>d'Äntwert</strong> : la réponse</li>
+<li><strong>d'Gespréich</strong> : la conversation</li>
+<li><strong>d'Noriicht</strong> : la nouvelle, l'information</li>
+<li><strong>de Sujet</strong> : le sujet</li>
+<li><strong>de Radio</strong> : la radio</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wat ass de Sujet vum Gespréich?</em> Quel est le sujet de la conversation ?</li>
+<li><em>Ech lauschteren d'Noriichten.</em> J'écoute les informations.</li>
+<li><em>Ech hunn d'Fro verstanen.</em> J'ai compris la question.</li>
+</ul>
+<p>Pour votre séance de dix minutes aujourd'hui, écoutez la télé ou la radio en luxembourgeois <a href="{{home}}">en direct ici</a>.</p>

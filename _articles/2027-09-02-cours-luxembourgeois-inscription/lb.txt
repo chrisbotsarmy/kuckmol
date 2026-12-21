@@ -1,0 +1,28 @@
+titre: E Lëtzebuergeschcours: sech beim INLL, an der Gemeng oder online aschreiwen
+description: Wéi schreift ee sech fir e Lëtzebuergeschcours an? Hei fannt Dir d'Informatiounen iwwer MyINL, d'Coursë vun de Gemengen an déi gratis Plattform LLO.LU.
+chapo: Den INLL an d'Gemenge bidde Coursen un. Mat LLO.LU kënnt Dir och online léieren.
+slug: aschreiwung-letzebuergeschcours
+---
+<p>Fir Lëtzebuergesch ze léiere kënnt Dir Iech beim Institut national des langues Luxembourg (INLL) aschreiwen, bei Ärer Gemeng nofroen oder direkt um Internet léieren. Dës Méiglechkeeten hunn net déi selwecht Zäiten an och net déi selwecht Reegelen.</p>
+<h2>Beim INLL oder an der Gemeng léieren</h2>
+<p>Beim INLL musst Dir op d'mannst 18 Joer al sinn. Maacht e Kont op <a href="https://myinl.inll.lu/fr_FR/language/luxembourgeois-85" target="_blank" rel="noopener">MyINL</a>. An der Rubrik Mes niveaux kritt Dir e passenden Niveau recommandéiert. Wann Dir scho Lëtzebuergesch kënnt, maacht Dir als éischt e klengen Test online an duerno e Rendez-vous. Wann Dir nach keen Cours gemaach hutt a bei null ufänkt, kënnt Dir en Ufanksniveau auswielen.</p>
+<p>D'Stad Lëtzebuerg bitt Coursë vum Niveau A1 bis B2 un. Ee Semester huet 55 Stonne Cours mat zwou Lektioune vun enger Stonn a 40 Minutten d'Woch. Zënter 2026 sinn d'Sessioune vu Januar bis Mee a vu Juni bis Dezember. D'Participante kréien en Zertifikat vum Ministère, wa se op d'mannst 70 Prozent vun de Coursë matgemaach hunn. Frot och an Ärer eegener Gemeng no Coursen.</p>
+<h2>An der Praxis</h2>
+<p>Kuckt am viraus no, ob nach Plaze fräi sinn, wéini Dir Iech aschreiwe kënnt a wat de Cours kascht. Op der gratis ëffentlecher Plattform <a href="https://llo.lu/project" target="_blank" rel="noopener">LLO.LU</a> kënnt Dir um Computer Wierder a Grammaire léieren. Dat ass méiglech an all Alter, egal wou Dir wunnt. Schreift Iech bei all Lektioun zwee nei Wierder op a benotzt se an engem Saz.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Fir en INLL-Cours braucht Dir e Kont op MyINL an e recommandéierten Niveau. D'Gemengen hunn hir eegen Offer. Mat LLO.LU kënnt Dir an Ärem Rhythmus léieren.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Cours</strong>: eng Zäit, an där ee léiert</li>
+<li><strong>d'Aschreiwung</strong>: wann ee sech fir e Cours umellt</li>
+<li><strong>den Niveau</strong>: wéi gutt een eppes kann</li>
+<li><strong>d'Gemeng</strong>: eng Stad oder eng Grupp vun Uertschaften</li>
+<li><strong>d'Sprooch</strong>: domat schwätzen a verstinn d'Leit sech</li>
+<li><strong>den Exercice</strong>: eng Aufgab fir ze üben</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech wëll Lëtzebuergesch léieren.</em></li>
+<li><em>Wéini fänkt de Cours un?</em></li>
+<li><em>Gëtt et nach fräi Plazen?</em></li>
+</ul>
+<p>Lauschtert tëschent de Coursen op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> Radio a kuckt Lëtzebuerger Televisioun fir Äert Héierverstoen ze trainéieren.</p>

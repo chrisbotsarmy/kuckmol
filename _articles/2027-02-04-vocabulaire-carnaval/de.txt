@@ -1,0 +1,31 @@
+titre: Der Karnevalswortschatz auf Luxemburgisch
+description: Lernen Sie die luxemburgischen Wörter für Kostüm, Maske, Karnevalsball und Fastnachtsgebäck. Sieben wichtige Begriffe und drei kurze Sätze helfen beim Üben.
+chapo: Mit diesen Wörtern können Sie über Kostüme sprechen und in der Bäckerei Fastnachtsgebäck bestellen.
+slug: karneval-wortschatz-luxemburgisch
+---
+<p>Sie hören gelegentlich Fuesgecken oder Fueskichelcher und können sich darunter nichts vorstellen? Mit dem Wortschatz rund um die Fastnacht können Sie bei Gesprächen über Maskenbälle mitreden und in einer Bäckerei nach dem Gebäck fragen.</p>
+<h2>Wörter für die Verkleidung</h2>
+<p>Im luxemburgischen Wörterbuch LOD bezeichnet Fuesgeck eine zur Fastnacht verkleidete Person. Das Kostüm heißt Fueskostüm, mit Fueskostümer als einer Form des Plurals. Bok wiederum kann eine Karnevalsmaske bezeichnen. Das hilft Ihnen, zwischen der gesamten Verkleidung und der Maske zu unterscheiden.</p>
+<p>Wenn Sie mit anderen über das nächste Fest sprechen, unterscheiden Sie den Fuesbal, den Maskenball, von der Kavalkad, dem Karnevalsumzug. Lernen Sie die Artikel gleich mit: de Fuesbal ist männlich und d'Kavalkad ist weiblich.</p>
+<h2>An der Bäckereitheke</h2>
+<p>Ein Fueskichelchen ist ein einzelner Fastnachtskrapfen. Im Plural sagt man Fueskichelcher. Verwurrelter bezeichnet ein Gebäck aus verdrehten beziehungsweise verknoteten Teigstücken, die mit Puderzucker bestäubt sind. Nonnefäscht und Maisercher sind weitere typische Sorten. Schauen Sie sich die Formen genau an, bevor Sie die Namen auswendig lernen. So können Sie später besser zuordnen, welches Gebäck gemeint ist.</p>
+<h2>Praktische Hinweise</h2>
+<p>Überlegen Sie sich eine Frage für die Bäckerei, eine für den Veranstalter und eine für Freunde. Die Aussprache können Sie im <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a> anhören. Wenn Ihnen unterwegs ein Wort fehlt, zeigen Sie auf den Gegenstand und fragen, wie er auf Luxemburgisch heißt.</p>
+<div class="encadre"><b>Zum Merken</b><p>Verbinden Sie jedes Wort mit einer konkreten Sache. Der Fuesgeck trägt ein Fueskostüm; ein Umzug ist kein Maskenball.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Fuesgeck</strong>: die verkleidete Person</li>
+<li><strong>de Fueskostüm</strong>: das Fastnachtskostüm</li>
+<li><strong>de Bok</strong>: die Karnevalsmaske</li>
+<li><strong>de Fuesbal</strong>: der Karnevalsball</li>
+<li><strong>d'Kavalkad</strong>: der Karnevalsumzug</li>
+<li><strong>d'Fueskichelchen</strong>: der Fastnachtskrapfen</li>
+<li><strong>déi Verwurrelter</strong>: die gezuckerten Teigknoten</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéi ee Fueskostüm hues du un?</em> Welches Karnevalskostüm trägst du?</li>
+<li><em>Gi mir op de Fuesbal?</em> Gehen wir zum Karnevalsball?</li>
+<li><em>Wéi heescht dat op Lëtzebuergesch?</em> Wie heißt das auf Luxemburgisch?</li>
+</ul>
+<p>Achten Sie in den Hörfunk- und Fernsehberichten über Karneval live auf <a href="{{home}}">der Startseite von Kuck mol!</a> auf diese sieben Wörter.</p>

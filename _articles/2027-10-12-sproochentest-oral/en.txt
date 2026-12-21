@@ -1,0 +1,28 @@
+titre: Sproochentest: preparing for the oral test with television and radio
+description: Prepare for the Sproochentest using Luxembourgish radio and television, with an overview of the B1 listening test and practical daily exercises to try.
+chapo: Practise listening and speaking with short broadcasts and official sample tests.
+slug: sproochentest-listening-radio-television
+---
+<p>The Sproochentest consists of two separate assessments. If you are preparing for the test to obtain Luxembourgish nationality, practise listening as well as speaking. Live television and radio give you numerous opportunities to hear everyday Luxembourgish in context.</p>
+<h2>What does the INLL assess?</h2>
+<p>The Institut national des langues Luxembourg assesses spoken language at A2 level and listening comprehension at B1 level. The speaking assessment lasts ten minutes: five minutes for an interview and five minutes to describe a picture. The listening assessment lasts 35 minutes and takes place on a tablet. Three recordings cover a radio announcement, an everyday conversation and an exchange or presentation on a particular topic. Candidates tick the appropriate answers to questions. The INLL provides a free sample with a downloadable audio file, questions, an answer sheet and an answer key.</p>
+<h2>In practice</h2>
+<p>For your training session, choose a short television report. Try to identify the topic with the help of the pictures. Then switch to a radio bulletin without visual clues. After listening, note who is speaking, where the conversation is taking place and what it is about. Rather than translate every word, try to summarise the main message and write down a few key words.</p>
+<p>Next, use the <a href="https://www.inll.lu/fr/sproochentest/" target="_blank" rel="noopener">official sample test from the INLL</a>. Time yourself, complete the answer sheet and check your mistakes against the answer key. Reuse the words you noticed by describing a picture aloud for five minutes. Register through MyINL and check which sessions are available before planning to sit the exam.</p>
+<div class="encadre"><b>Remember</b><p>The listening assessment is at B1 level and speaking at A2. Practise using the official INLL materials to get used to the actual test format.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Fro</strong>: question</li>
+<li><strong>d'Äntwert</strong>: answer</li>
+<li><strong>d'Gespréich</strong>: conversation</li>
+<li><strong>d'Noriicht</strong>: news item</li>
+<li><strong>de Sujet</strong>: topic</li>
+<li><strong>de Radio</strong>: radio</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wat ass de Sujet vum Gespréich?</em> What is the topic of the conversation?</li>
+<li><em>Ech lauschteren d'Noriichten.</em> I listen to the news.</li>
+<li><em>Ech hunn d'Fro verstanen.</em> I understood the question.</li>
+</ul>
+<p>Listen to Luxembourgish radio or television for ten minutes today on <a href="{{home}}">the Kuck mol! home page</a>.</p>

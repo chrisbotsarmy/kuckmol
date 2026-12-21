@@ -1,0 +1,32 @@
+titre: Im Sommer weiterlernen: 5 Sendungen auf Luxemburgisch
+description: Entdecken Sie fünf luxemburgische Sendungen für den Sommer und trainieren Sie Ihr Hörverstehen mit praktischen, kurzen Übungen, passend zu Ihrem Sprachniveau.
+chapo: Mit fünf Formaten hält Ihr Luxemburgisch auch in den Ferien Schritt.
+slug: sommer-sendungen-luxemburgisch
+---
+<p>Ihr Sprachkurs macht Sommerpause? Mit fünf echten Sendungen des luxemburgischen RTL können Sie Ihr Hörverstehen weiter trainieren. Alle finden Sie in dessen Mediathek. Wählen Sie kurze Ausschnitte, statt sich eine ganze Folge vorzunehmen.</p>
+<h2>Drei Fernsehsendungen</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/journal/episodes" target="_blank" rel="noopener">De Journal</a></strong>: Die Fernsehnachrichten behandeln lokale und internationale Ereignisse. Achten Sie zunächst auf Ortsnamen, Zahlen und Daten. Nutzen Sie die Bilder, um Ihre Vermutungen zum Thema eines Beitrags zu überprüfen.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/de-magazin/episodes" target="_blank" rel="noopener">De Magazin</a></strong>: Gesellschaftsthemen und Reportagen aus Luxemburg. Suchen Sie ein vertrautes Thema aus, beispielsweise Bräuche oder den Alltag. Beschreiben Sie anschließend ein Bild in eigenen Worten.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/kloertext/episodes" target="_blank" rel="noopener">Kloertext</a></strong>: Hier werden aktuelle gesellschaftliche Fragen diskutiert. Auf B1-Niveau können Sie einem kurzen Gespräch folgen. Unterscheiden Sie die Frage der Moderation von der Antwort eines Gastes.</p>
+<h2>Zwei Radiosendungen</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/background/episodes" target="_blank" rel="noopener">Background</a></strong>: Die Radiosendung vertieft aktuelle Themen im Gespräch mit Gästen. Hören Sie ohne Bilder einen kurzen Abschnitt und notieren Sie anschließend das Thema in einem Satz.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/afterwork/episodes" target="_blank" rel="noopener">Afterwork</a></strong>: Ein Interview in ungezwungener Atmosphäre. Hören Sie zu, wenn jemand eine Erinnerung schildert. Achten Sie auf Wörter, die zeitliche Zusammenhänge ausdrücken.</p>
+<h2>In der Praxis</h2>
+<p>Packen Sie Kopfhörer für die Ferien ein. Reservieren Sie täglich fünfzehn Minuten für einen Ausschnitt. Beim ersten Durchgang hören Sie ohne Unterbrechung zu. Beim zweiten notieren Sie drei Wörter, beim letzten sprechen Sie einen Satz nach. Prüfen Sie vor Ihrer Übung, welche Folgen die RTL-Mediathek anbietet.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Bilder bei Nachrichten und Reportagen bieten Anhaltspunkte. Radiointerviews trainieren das Verstehen ohne visuelle Hilfe.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Emissioun</strong>: die Sendung</li>
+<li><strong>d'Noriichten</strong>: die Nachrichten</li>
+<li><strong>d'Bild</strong>: das Bild</li>
+<li><strong>d'Fro</strong>: die Frage</li>
+<li><strong>d'Äntwert</strong>: die Antwort</li>
+<li><strong>den Interview</strong>: das Interview</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini fänkt d'Emissioun un?</em> Wann beginnt die Sendung?</li>
+<li><em>Kanns du dat widderhuelen?</em> Kannst du das wiederholen?</li>
+<li><em>Wat bedeit dat Wuert?</em> Was bedeutet das Wort?</li>
+</ul>
+<p>Für weitere Themen und andere Stimmen finden Sie luxemburgisches Fernsehen und Radio live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

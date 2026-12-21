@@ -1,0 +1,30 @@
+titre: L'Avent au Luxembourg : Adventskranz et Adventskalenner
+description: Découvrez le sens de l'Avent au Luxembourg, les quatre bougies de la couronne, les origines du calendrier et sept mots pour préparer Noël en luxembourgeois.
+chapo: Une couronne, quatre bougies, un calendrier : apprenez à nommer les objets qui rythment l'attente de Noël.
+slug: avent-luxembourg-couronne-calendrier
+---
+<p>Au Luxembourg, deux mots permettent de distinguer les objets de l'Avent : Adventskranz désigne la couronne et Adventskalenner le calendrier. La couronne marque les dimanches, le calendrier les jours.</p>
+<h2>Quatre dimanches et un calendrier</h2>
+<p>L'Avent ouvre l'année liturgique chrétienne, avant le jour de Noël. Selon l'Archevêché de Luxembourg, le mot vient du latin adventus, qui signifie arrivée. Les chrétiens se préparent à commémorer la naissance de Jésus. Le premier dimanche de l'Avent marque le début de cette période.</p>
+<p>Sur la couronne de l'Avent, on allume une bougie supplémentaire chaque dimanche. Quatre bougies brûlent ainsi le dernier dimanche avant Noël. La première couronne illuminée de cette tradition était bien plus grande : en 1839, le pasteur Johann Hinrich Wichern fit installer des bougies sur une roue de charrette à Hambourg pour aider des enfants à compter les jours. Quatre bougies sont finalement restées dans l'usage courant.</p>
+<p>Le calendrier de l'Avent est né en Allemagne au XIXe siècle. Il fait découvrir une petite surprise chaque jour de décembre jusqu'au réveillon. Au Luxembourg, en 2026, la Ville avait installé un chalet appelé Adventskalennerhaus, dont la façade évoquait un calendrier, sur la place Guillaume II.</p>
+<h2>En pratique</h2>
+<p>Préparez quatre bougies pour les dimanches de l'Avent. Le calendrier peut commencer le 1er décembre. Consultez le programme 2027 de Winterlights avant de chercher les animations : les lieux et horaires précis de l'édition précédente ne garantissent pas ceux de cette année.</p>
+<div class="encadre"><b>À retenir</b><p>Adventskranz signifie couronne de l'Avent et Adventskalenner calendrier de l'Avent. Retenez la différence entre les quatre dimanches et le compte quotidien.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>den Adventskranz</strong> : la couronne de l'Avent</li>
+<li><strong>den Adventskalenner</strong> : le calendrier de l'Avent</li>
+<li><strong>den Adventssonndeg</strong> : le dimanche de l'Avent</li>
+<li><strong>d'Käerz</strong> : la bougie</li>
+<li><strong>d'Dierchen</strong> : la petite porte</li>
+<li><strong>d'Krëppchen</strong> : la crèche</li>
+<li><strong>de Chrëschtmaart</strong> : le marché de Noël</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Mir fänken eng Käerz un.</em> Nous allumons une bougie.</li>
+<li><em>Wou ass den Adventskalenner?</em> Où est le calendrier de l'Avent ?</li>
+<li><em>Haut ass Adventssonndeg.</em> Aujourd'hui, c'est un dimanche de l'Avent.</li>
+</ul>
+<p>En décembre, retrouvez ces mots dans les émissions de télévision et de radio <a href="{{home}}">en direct ici</a>.</p>

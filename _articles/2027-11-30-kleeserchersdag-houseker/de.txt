@@ -1,0 +1,32 @@
+titre: Kleeserchersdag: der Kleeschen, der Houseker und der schulfreie Tag
+description: Am 6. Dezember besuchen der Kleeschen und der Houseker die Kinder in Luxemburg. Entdecken Sie Nikolausbräuche, den schulfreien Tag und nützliche Wörter dazu.
+chapo: Warum haben Grundschulkinder am Nikolaustag schulfrei? Lernen Sie den Kleeschen und seinen Begleiter kennen.
+slug: nikolaustag-luxemburg-kleeschen-houseker
+---
+<p>In Luxemburg wird der Nikolaustag am 6. Dezember gefeiert. Auf Luxemburgisch heißt er Kleeserchersdag. Zwei Figuren prägen dieses Fest: der Kleeschen, der Geschenke bringt, und sein Begleiter, der Houseker.</p>
+<h2>Wer ist der Kleeschen?</h2>
+<p>Die Figur geht auf Nikolaus von Myra zurück, einen christlichen Bischof aus dem vierten Jahrhundert. Er war für seine Großzügigkeit bekannt. Sein Gedenktag erinnert an seinen Todestag. Der Houseker, mit Knecht Ruprecht vergleichbar, begleitet ihn. Nach altem Brauch erinnert er unartige Kinder daran, dass sie anstelle von Süßigkeiten eine Rute bekommen könnten.</p>
+<p>In Wiltz erhielt der Nikolaustag durch ein historisches Ereignis eine zusätzliche Bedeutung. Am 5. Dezember 1944 organisierten amerikanische Soldaten ein Fest für die Kinder der Stadt. Einer von ihnen spielte den Nikolaus. Die örtliche Tradition erinnert bis heute an diese Geste.</p>
+<h2>Ein Teller und ein schulfreier Tag</h2>
+<p>Am Abend des 5. Dezember stellen Kinder einen Teller für den Nikolaus bereit. Am nächsten Morgen finden sie darauf Süßigkeiten und Geschenke. Zu den traditionellen Leckereien gehört das Boxemännchen aus süßem Hefeteig.</p>
+<p>Nach dem Schulkalender haben Kinder in der Grundschule am Montag, dem 6. Dezember 2027, schulfrei. Der Tag ist kein gesetzlicher Feiertag für alle Arbeitnehmer.</p>
+<h2>Praktische Hinweise</h2>
+<p>Planen Sie für Grundschulkinder die Betreuung an diesem Tag. POST Luxembourg bietet jedes Jahr von November bis zum 6. Dezember einen kostenlosen Briefservice für Kinder an, die dem Nikolaus schreiben möchten. Informieren Sie sich vor dem Versand in den <a href="https://www.post.lu/de/particuliers/support/courrier/courrier/affranchir/comment-envoyer-une-lettre-au-kleeschen" target="_blank" rel="noopener">Hinweisen der POST</a>.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Kleeschen bringt Geschenke, der Houseker erinnert an gutes Benehmen. Nur Kinder der Grundschule haben am Nikolaustag schulfrei.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Kleeserchersdag</strong>: der Nikolaustag</li>
+<li><strong>de Kleeschen</strong>: der Nikolaus</li>
+<li><strong>den Houseker</strong>: Knecht Ruprecht</li>
+<li><strong>den Teller</strong>: der Teller</li>
+<li><strong>de Bréif</strong>: der Brief</li>
+<li><strong>d'Séissegkeet</strong>: die Süßigkeit</li>
+<li><strong>de Congé</strong>: der Urlaub, die freie Zeit</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass Kleeserchersdag?</em> Wann ist Nikolaustag?</li>
+<li><em>Hues du dem Kleeschen e Bréif geschriwwen?</em> Hast du dem Nikolaus einen Brief geschrieben?</li>
+<li><em>D'Kanner hunn de 6. Dezember schoulfräi.</em> Die Kinder haben am 6. Dezember schulfrei.</li>
+</ul>
+<p>Verfolgen Sie Reportagen zum Nikolaustag im luxemburgischen Radio oder Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a> und achten Sie auf die Namen der Figuren.</p>

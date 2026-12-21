@@ -1,0 +1,38 @@
+titre: The Luxembourgish language in 10 questions
+description: Where does Luxembourgish come from, where is it spoken and what is its status? Ten practical answers about the history, uses and development of the language.
+chapo: From Moselle Franconian roots to its status in the Constitution, discover Luxembourgish through ten questions.
+slug: luxembourgish-language-10-questions
+---
+<p>Where does Luxembourgish come from and why is it spoken alongside several other languages in the Grand Duchy? Here are ten short questions about its history, its official status and its role in everyday life.</p>
+<h2>Origins and recognition</h2>
+<p><strong>1. What are its roots?</strong> Luxembourgish belongs to the Moselle Franconian language group, related to dialects of western Germany.</p>
+<p><strong>2. Has it absorbed other influences?</strong> French in particular has influenced its vocabulary over time.</p>
+<p><strong>3. Where is it spoken?</strong> Mainly in Luxembourg and in the area around Arlon, in Belgium.</p>
+<p><strong>4. When was it first mentioned in legislation?</strong> In 1912.</p>
+<p><strong>5. When did it become the national language?</strong> This status was established by a law passed in 1984.</p>
+<h2>The language today</h2>
+<p><strong>6. Is it mentioned in the Constitution?</strong> Yes, since 1 July 2023. Article 4 identifies Luxembourgish as the language of the Grand Duchy.</p>
+<p><strong>7. Is there Luxembourgish literature?</strong> De Reenert, published in 1872, is one of its early well-known literary works.</p>
+<p><strong>8. Is Luxembourgish used in Parliament?</strong> Yes, it is now the usual language of parliamentary debates.</p>
+<p><strong>9. Are French and German still used?</strong> Yes, both are also used in public administration, and language choice depends on the context.</p>
+<p><strong>10. Who supports the language?</strong> The Zenter fir d'Lëtzebuerger Sprooch was created under the 2018 law promoting Luxembourgish.</p>
+<h2>Practical information</h2>
+<p>Use the official <a href="https://lod.lu/" target="_blank" rel="noopener">LOD dictionary</a> to look up words. It gives spellings, meanings, translations and audio recordings of pronunciation.</p>
+<div class="encadre"><b>Remember</b><p>Luxembourgish has Moselle Franconian roots. Today it is the national language and is used alongside other languages in the Grand Duchy.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Sprooch</strong>: the language</li>
+<li><strong>d'Wuert</strong>: the word</li>
+<li><strong>de Saz</strong>: the sentence</li>
+<li><strong>d'Geschicht</strong>: history</li>
+<li><strong>d'Gesetz</strong>: the law</li>
+<li><strong>d'Lëtzebuerger Sprooch</strong>: Luxembourgish</li>
+<li><strong>den Dictionnaire</strong>: the dictionary</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Do you speak Luxembourgish?</li>
+<li><em>Wéi schreift een dat?</em> How do you write that?</li>
+<li><em>Ech verstinn de Saz.</em> I understand the sentence.</li>
+</ul>
+<p>Listen to Luxembourgish in its everyday spoken form on television and radio, live on <a href="{{home}}">the Kuck mol! home page</a>. Try to recognise a few expressions.</p>

@@ -1,0 +1,21 @@
+titre: Ons Heemecht: understanding the national anthem word by word
+description: Discover the vocabulary of Luxembourg's national anthem, its history and its images of landscape and freedom. Listen to the music and practise useful words.
+chapo: The anthem conjures up three rivers, the homeland and freedom. Learn to recognise these images as you listen.
+slug: ons-heemecht-national-anthem
+---
+<p>The title <em>Ons Heemecht</em> means 'Our Homeland'. The song describes Luxembourg through images of its natural landscape. With National Day approaching, you can learn to recognise its vocabulary without memorising the entire text.</p>
+<h2>From song to national anthem</h2>
+<p>The poet Michel Lentz wrote the text in 1859. Jean-Antoine Zinnen composed the music. Four singers performed the song in public for the first time at a music competition in Ettelbruck in 1864. Under the law of 27 July 1993, the first and final verses form the national anthem.</p>
+<p>The first verse refers to the Alzette, the Sûre and the Moselle. It describes meadows, rocks and grapevines. The final verse takes the form of a prayer. It expresses a desire for Luxembourg and its freedom to be protected. Identifying the three rivers makes the landscape in the song much easier to understand.</p>
+<h2>In practice: listen for meaning</h2>
+<p>Luxembourg's <a href="https://luxembourg.public.lu/en/society-and-culture/political-system/luxembourg-national-anthem.html" target="_blank" rel="noopener">official portal</a> provides a recording by the Luxembourg Military Band, as well as the text and a translation. Listen once without reading. Find the names of the three rivers on a map, then listen again and try to recognise them. Wednesday 23 June 2027 is a public holiday. Check the programme published by your municipality before travelling to attend a ceremony.</p>
+<div class="encadre"><b>Remember</b><p>Two different people wrote the words and the music. The anthem expresses an attachment to the homeland and a wish to preserve freedom.</p></div>
+<h2>Words to know</h2>
+<ul><li><strong>d'Heemecht</strong>: homeland</li><li><strong>d'Rief</strong>: grapevine</li><li><strong>d'Land</strong>: country</li><li><strong>de Wäin</strong>: wine</li><li><strong>d'Fräiheet</strong>: freedom</li><li><strong>de Floss</strong>: river</li></ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Mir lauschteren d'Nationalhymn.</em> We are listening to the national anthem.</li>
+<li><em>D'Musel ass e Floss.</em> The Moselle is a river.</li>
+<li><em>Fräiheet ass wichteg.</em> Freedom is important.</li>
+</ul>
+<p>On National Day, follow the television and radio coverage live on <a href="{{home}}">the Kuck mol! home page</a>. Listen for the words you have learnt in the spoken commentary rather than trying to translate every sentence.</p>

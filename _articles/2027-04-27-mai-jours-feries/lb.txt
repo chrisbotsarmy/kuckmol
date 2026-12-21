@@ -1,0 +1,31 @@
+titre: Mee, de Mount vun de Feierdeeg: 1. Mee, Häraffertendag, Europadag a Päischtméindeg
+description: Am Mee 2027 ginn et véier gesetzlech Feierdeeg zu Lëtzebuerg. Hei fannt Dir d'Datumer, Informatiounen iwwer de Congé an déi wichtegst Wierder fir de Mount.
+chapo: Am Mee 2027 si véier Feierdeeg am offizielle Kalenner. Zwee dovu falen op de Weekend.
+slug: mee-feierdeeg-letzebuerg
+---
+<p>Am Mee 2027 ginn et zu Lëtzebuerg véier gesetzlech Feierdeeg. Mam Kalenner kënnt Dir Är Aarbecht an Äre Congé plangen.</p>
+<h2>Véier wichteg Datumer am Mee</h2>
+<p>Samschdes, den éischte Mee, ass den Dag vun der Aarbecht. Donneschdes, de 6. Mee, ass Häraffertendag, e chrëschtlecht Fest. Den Datum hänkt vun Ouschteren of.</p>
+<p>Sonndes, den 9. Mee, feiere mer den Europadag. Dat erënnert un d'Deklaratioun vum Robert Schuman vun 1950. Zanter 2019 ass den Europadag e gesetzleche Feierdag zu Lëtzebuerg. Méindes, de 17. Mee, ass Päischtméindeg. Och dësen Datum hänkt vun Ouschteren of.</p>
+<h2>Wat geschitt, wann de Feierdag um Weekend ass?</h2>
+<p>Den éischte Mee ass dëst Joer e Samschdeg. Den 9. Mee ass e Sonndeg. E Salarié huet e Recht op en Dag Congé als Ausgläich, wann e gesetzleche Feierdag op en Dag fält, op deem en no sengem Kontrakt normalerweis net schaffe muss, oder op e Sonndeg. Wéi dat genee gereegelt gëtt, hänkt och vum Aarbechtsplang of. Frot bei Ärem Patron no.</p>
+<h2>Fir den Alldag</h2>
+<p>Informéiert Iech virum Akafen iwwer d'Ëffnungszäite vun de Butteker. Päischtméindeg ass de 17. Mee. De Schoulcongé fir Päischte geet 2027 awer vum 29. Mee bis de 6. Juni. Den Datum vum Feierdag an d'Datumer vum Schoulcongé sinn net déi selwecht.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Am Mee 2027 si véier gesetzlech Feierdeeg. Den éischten an den 9. Mee falen op de Weekend.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Feierdag</strong>: en Dag, deen am Gesetz als fräi Dag festgeluecht ass</li>
+<li><strong>den Dag vun der Aarbecht</strong>: e Fest fir d'Aarbecht, den éischte Mee</li>
+<li><strong>den Häraffertendag</strong>: Christi Himmelfaart, e Fest no Ouschteren</li>
+<li><strong>den Europadag</strong>: de Feierdag fir Europa den 9. Mee</li>
+<li><strong>de Päischtméindeg</strong>: de Méindeg no Päischtsonndeg</li>
+<li><strong>de Weekend</strong>: de Samschdeg an de Sonndeg</li>
+<li><strong>de Congé</strong>: Zäit, an där ee fräi vun der Aarbecht huet</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Den éischte Mee ass e Feierdag.</em></li>
+<li><em>Hutt Dir de 6. Mee fräi?</em></li>
+<li><em>Wat maacht Dir um Weekend?</em></li>
+</ul>
+<p>Lauschtert no, wéi d'Datumer an de Noriichte gesot ginn. Dir fannt d'Radioen an d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

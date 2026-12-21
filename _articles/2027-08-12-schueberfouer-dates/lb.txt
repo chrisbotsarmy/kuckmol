@@ -1,0 +1,31 @@
+titre: Schueberfouer: Datumer, Geschicht an Tipps fir de Besuch
+description: Wéini ass d'Schueberfouer 2027? Hei fannt Dir déi offiziell Datumer, d'Geschicht vum ale Maart an Tipps fir Äre Besuch op där grousser Kiermes um Glacis.
+chapo: Vum 20. August bis den 8. September 2027 ass erëm Fouer um Glacis an der Stad.
+slug: schueberfouer-datumer-geschicht-tipps
+---
+<p>Vum Freideg, 20. August, bis e Mëttwoch, den 8. September 2027, ass d'Schueberfouer um Glacis an der Stad Lëtzebuerg. Déi Datumer goufe vun der Stad Lëtzebuerg publizéiert. Vill Leit soen einfach Fouer zu dëser grousser Kiermes.</p>
+<h2>Vun engem ale Maart zu enger grousser Kiermes</h2>
+<p>De Jang de Blannen huet d'Schueberfouer 1340 gegrënnt. Hie war Grof vu Lëtzebuerg a Kinnek vu Béimen. De Maart huet aacht Deeg gedauert. D'Leit hu Véi an aner Wuere verkaaft. Deemools gouf et also nach net déi modern Spiller vun haut.</p>
+<p>Et ass net ganz kloer, wou de Numm Schueberfouer hierkënnt. Um offizielle Site vum Lëtzebuerger Staat ginn zwou méiglech Erklärunge genannt. Déi eng huet mam Numm Schadebourg ze dinn. Déi aner mam Wuert Schober a mat der Zäit vun der Recolte.</p>
+<h2>Wat kann een um Glacis maachen?</h2>
+<p>D'Stad Lëtzebuerg schreift, datt d'Schueberfouer déi gréisste Kiermes an der Groussregioun ass. Si fënnt op véier Hektar um Glacis statt. Do kann een ënner anerem Gromperekichelcher iessen. Déi ginn aus Grompere gemaach. Dir kënnt verschidde Spiller probéieren oder einfach iwwer d'Fouer trëppelen.</p>
+<p>Bei der Ouverture gëtt den Hämmelsmarsch gespillt. D'Museker ginn hannert engem Schéifer a senge Schof.</p>
+<h2>An der Praxis</h2>
+<p>Den Tram an d'Busse si gratis, och fir Leit, déi op Besuch a Lëtzebuerg sinn. Iwwerleet Iech am Viraus, wéi vill Suen Dir fir d'Attraktiounen a fir z'iessen ausgi wëllt. Kuckt um Site vun der Stad no den aktuellen Horairen an de Verbindunge fir 2027. Kontrolléiert och, wéi Dir nom Besuch nees heemkommt.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Fouer ass 2027 vum 20. August bis den 8. September um Glacis. Aus engem Maart am Mëttelalter gouf eng grouss Kiermes.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Fouer</strong>: d'Schueberfouer</li>
+<li><strong>d'Kiermes</strong>: e Volleksfest mat Spiller</li>
+<li><strong>d'Riserad</strong>: e grousst Rad mat Kabinnen</li>
+<li><strong>d'Achterban</strong>: eng Attraktioun mat séiere Waggonen</li>
+<li><strong>d'Päerderchersspill</strong>: e Spill, dat sech dréit</li>
+<li><strong>de Beignet</strong>: e Gebäck aus Deeg</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini fänkt d'Fouer un?</em></li>
+<li><em>Wou ass d'Riserad?</em></li>
+<li><em>Wéi vill kascht dat?</em></li>
+</ul>
+<p>Fir Neiegkeeten iwwer d'Schueberfouer kuckt d'Tëlee oder lauschtert Radio op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

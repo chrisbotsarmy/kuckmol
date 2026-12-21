@@ -1,0 +1,29 @@
+titre: Sprangpressessioun : la procession dansante d'Echternach
+description: Pourquoi les pèlerins sautillent-ils dans les rues d'Echternach ? Découvrez la procession du mardi 18 mai 2027, saint Willibrord, ses gestes et son vocabulaire.
+chapo: À Echternach, la prière se fait aussi en mouvement. Découvrez cette tradition inscrite au patrimoine culturel immatériel de l'UNESCO.
+slug: procession-dansante-echternach
+---
+<p>Chaque mardi de Pentecôte, des pèlerins se réunissent à Echternach pour la procession dansante, appelée Sprangpressessioun. L'édition 2027 est annoncée pour le mardi 18 mai. Le déplacement des participants au rythme de la musique est au cœur de cette tradition.</p>
+<h2>Danser en hommage à saint Willibrord</h2>
+<p>Saint Willibrord est le moine qui a fondé l'abbaye d'Echternach en 698. La procession lui rend hommage. Selon la tradition, ce pèlerinage fait participer tout le corps à la prière, et pas seulement la voix. Les danseurs se déplacent en rangées de cinq ou six personnes, reliées par des foulards blancs. Ils sautillent d'un côté puis de l'autre, accompagnés par des groupes de musiciens. La même mélodie de polka revient pendant le parcours.</p>
+<p>Le cortège traverse les rues de la ville jusqu'à la basilique. Le tombeau de saint Willibrord se trouve dans sa crypte. Un office religieux clôt traditionnellement l'événement. Depuis 2010, cette pratique fait partie de la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO.</p>
+<h2>En pratique</h2>
+<p>Le 18 mai, prévoyez du temps pour rejoindre le centre d'Echternach. Consultez les informations des organisateurs avant de partir, notamment les accès et les horaires. Si vous êtes spectateur, laissez suffisamment de place aux rangées de danseurs. Observez les foulards et les pas avant d'essayer de décrire ce que vous voyez en luxembourgeois.</p>
+<div class="encadre"><b>À retenir</b><p>La procession a lieu le mardi suivant la Pentecôte. En 2027, elle est annoncée le 18 mai, en hommage à saint Willibrord.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Sprangpressessioun</strong> : la procession dansante</li>
+<li><strong>de Päischtdënschdeg</strong> : le mardi de Pentecôte</li>
+<li><strong>de Pilger</strong> : le pèlerin</li>
+<li><strong>de Grupp</strong> : le groupe</li>
+<li><strong>d'Musek</strong> : la musique</li>
+<li><strong>d'Basilika</strong> : la basilique</li>
+<li><strong>de Foulard</strong> : le foulard</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>D'Sprangpressessioun ass zu Iechternach.</em> La procession dansante a lieu à Echternach.</li>
+<li><em>Mir gi mat der Musek duerch d'Stad.</em> Nous traversons la ville en musique.</li>
+<li><em>Wéini fänkt d'Pressessioun un?</em> Quand commence la procession ?</li>
+</ul>
+<p>Suivez le sujet à la télévision ou à la radio <a href="{{home}}">en direct ici</a>. Prenez comme exercice le repérage de trois mots de ce vocabulaire.</p>

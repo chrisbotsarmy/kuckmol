@@ -1,0 +1,29 @@
+titre: Trauliicht: Halloween a Lëtzebuerger Rommelen
+description: Entdeckt d'Trauliicht, eng Luucht aus enger Rommel, a léiert, firwat dës al Traditioun am Norde vu Lëtzebuerg och nach haut am Hierscht gefeiert gëtt.
+chapo: Am Norde vum Land mécht een d'Trauliichter traditionell aus décke Rommelen.
+slug: trauliicht-halloween-rommel
+---
+<p>Wann Allerhellegen zu Lëtzebuerg méi no kënnt, gesäit ee Kalbasse fir Halloween. Et gëtt awer och eng méi al Traditioun: d'Trauliicht. D'Leit hunn dës Luucht net aus enger Kalbass, mee aus enger décker Rommel gemaach. De Pluriel vum Wuert ass <em>Trauliichter</em>.</p>
+<h2>Luuchte géint béis Geeschter</h2>
+<p>Um offizielle Site vum Grand-Duché steet, datt d'Traditioun besonnesch am Éislek bekannt ass. D'Leit hunn eng Rommel bannen eidel gemaach an e Gesiicht an d'Rommel geschnëtzt. D'Gesiicht sollt Angscht maachen. Bannen huet eng Flam d'Gesiicht beliicht. D'Leit hunn d'Luuchten op Maueren an an d'Fënstere gestallt, fir béis Geeschter fortzejuchen. Fréier huet een d'Trauliichter och benotzt, fir d'Kéi owes an de Stall ze dreiwen. Nieft der Stalldier sollten d'Luuchten d'Déiere viru Krankheete schützen.</p>
+<p>An dëser Géigend war d'Traditioun nach bis an d'1970er Jore verbreet. Um offizielle Site steet och, datt d'Traditioun an den 1990er Joren zesumme mam moderne Halloween nees beléift gouf. Allerhellegen ass den 1. November an ass e gesetzleche Feierdag.</p>
+<h2>An der Praxis</h2>
+<p>An der Robbesscheier zu Munzen gëtt et Atelieren, wou ee Rommele schnëtze kann. Kuckt am Programm vun der Robbesscheier no, wéini d'Atelieren 2027 sinn. Um <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/toussaint-tradition-luxembourg.html" target="_blank" rel="noopener">offizielle Site</a> gëtt et och eng Erklärvideo mat der Robbesscheier. Wann Dir selwer d'Trauliicht maache wëllt, braucht Dir eng déck Rommel. Loosst en Erwuessene mam Messer schaffen. Mat enger klenger elektrescher Luucht braucht Dir keng Flam.</p>
+<p>Wann Dir ronderëm Allerhellegen akafe wëllt, kuckt no den Ëffnungszäite vun Ärem Buttek. Méindeg, den 1. November 2027, ass e Feierdag.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Bei der aler Traditioun mécht een d'Trauliicht aus enger Rommel. Besonnesch am Norde vum Land ass d'Traditioun bekannt.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Trauliicht</strong>: eng Luucht aus enger Rommel</li>
+<li><strong>d'Rommel</strong>: e Geméis, dat ënner dem Buedem wiisst</li>
+<li><strong>d'Liicht</strong>: dat, wat et hell mécht</li>
+<li><strong>d'Fënster</strong>: duerch se kënnt Dagesliicht eran</li>
+<li><strong>d'Gesiicht</strong>: den Deel vum Kapp mat Aen, Nues a Mond</li>
+<li><strong>d'Séil</strong>: wat a ville Reliounen nom Doud weiderlieft</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Mir maachen eng Luucht aus enger Rommel.</em></li>
+<li><em>D'Trauliicht steet an der Fënster.</em></li>
+<li><em>Allerhellegen ass den éischten November.</em></li>
+</ul>
+<p>Lauschtert am Hierscht Reportagen iwwer Traditiounen um Radio oder kuckt d'Tëlee op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

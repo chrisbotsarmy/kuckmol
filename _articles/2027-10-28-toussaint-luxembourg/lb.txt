@@ -1,0 +1,29 @@
+titre: Allerhellegen an Allerséilen: d'Feierdeeg zu Lëtzebuerg
+description: Wat ass den Ënnerscheed tëscht Allerhellegen an Allerséilen? Entdeckt d'Traditiounen op de Kierfechter, d'Ëffnungszäiten an nëtzlech Wierder fir den Alldag.
+chapo: Den 1. an den 2. November sinn zwee verschidden Deeg. Hei kënnt Dir léieren, wat dës Deeg bedeiten.
+slug: allerhellegen-allerseilen-letzebuerg
+---
+<p>Zu Lëtzebuerg feiert een den 1. November Allerhellegen. 2027 ass dat e Méindeg. Den 2. November sinn Allerséilen. Nëmmen deen éischten Dag ass e gesetzleche Feierdag. </p>
+<h2>Zwee Deeg fir un déi Verstuerwen ze denken</h2>
+<p>An der chrëschtlecher Traditioun ass Allerhellegen e Fest fir all déi Helleg. Dat sinn och déi Helleg, déi net offiziell vun der kathoulescher Kierch helleg geschwat goufen. Op Allerséile gëtt an der kathoulescher Kierch fir déi Verstuerwe gebiet. Déi zwee Deeg sinn also net dat selwecht Fest.</p>
+<p>Op Allerhellege ginn d'Familljen zu Lëtzebuerg op de Kierfecht, fir un hir verstuerwe Familljememberen ze denken. Si leeë Blummen a Kränz op d'Griewer a stelle Käerzen dohin. Laut dem offizielle Portal vum Land ginn et och kierchlech Zeremonien. D'Griewer ginn dobäi geseent.</p>
+<p>An der Stad Lëtzebuerg ginn et véierzéng Kierfechter a verschiddene Quartieren. Den Nikloskierfecht um Lampertsbierg ass ee vun hinnen. Zu Zéisseng gëtt et zanter 2014 och e Bëschkierfecht. Op der Kaart vun der Stad fannt Dir d'Adresse vun de Kierfechter. Um Lampertsbierg ginn et méi Kierfechter. Kuckt den Numm an d'Adress no, fir datt Dir op déi richteg Plaz kommt.</p>
+<h2>An der Praxis</h2>
+<p>Normalerweis sinn d'Kierfechter vun der Stad am Wanter vun aacht Auer moies bis sechs Auer owes op. Frot bei der Gemeng no, ob et op Allerhellege speziell Ëffnungszäite gëtt. E Geschäft däerf deen Dag normalerweis zu de fir Feierdeeg erlaabten Zäiten opmaachen. Et kann awer och zou bleiwen. Kuckt dofir am Viraus no, wéini Äre Buttek op ass.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Allerhellegen ass den 1. November an ass e gesetzleche Feierdag. Allerséilen ass keen. Blummen a Käerzen um Graf erënneren un déi Verstuerwen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>Allerhellegen</strong>: d'Fest vun allen Hellegen</li>
+<li><strong>Allerséilen</strong>: den Dag, wou fir déi Verstuerwe gebiet gëtt</li>
+<li><strong>de Kierfecht</strong>: d'Plaz, wou Verstuerwener begruewe sinn</li>
+<li><strong>d'Graf</strong>: d'Plaz, wou eng Persoun begruewen ass</li>
+<li><strong>d'Käerz</strong>: si brennt a mécht Luucht</li>
+<li><strong>de Feierdag</strong>: e gesetzlech festgeluechte fräien Dag</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wou ass de Kierfecht?</em></li>
+<li><em>Mir brénge Blummen.</em></li>
+<li><em>Ass muer e Feierdag?</em></li>
+</ul>
+<p>Lauschtert am November op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> no deene Wierder an de lokalen Noriichten.</p>

@@ -1,0 +1,21 @@
+titre: Mir wëlle bleiwe wat mir sinn : l'histoire de la devise
+description: Comprenez la devise luxembourgeoise et son origine dans le Feierwon de Michel Lentz, découvrez l'histoire du chemin de fer et apprenez le vocabulaire associé.
+chapo: Une devise nationale issue d'un chant du XIXe siècle évoquant l'arrivée du chemin de fer : découvrez son histoire et ses mots.
+slug: devise-luxembourg-histoire
+---
+<p>La devise que vous voyez sur certains bâtiments de Luxembourg-ville signifie « Nous voulons rester ce que nous sommes ». Elle est liée au poète Michel Lentz et à un moment précis de l'histoire du pays : l'arrivée du chemin de fer.</p>
+<h2>Un chant né en 1859</h2>
+<p>Michel Lentz a écrit <em>De Feierwon</em> en 1859. Cette même année, les 4 et 5 octobre, le Luxembourg a inauguré ses deux premières lignes ferroviaires, l'une vers Arlon en Belgique, l'autre vers Thionville en France. Le gouvernement souhaitait relier le pays aux réseaux voisins pour éviter qu'il soit isolé des nouveaux échanges économiques. Le titre du chant renvoie à la locomotive à vapeur.</p>
+<p>La devise exprime un désir de préserver son identité et son indépendance. Le contexte ferroviaire rappelle aussi qu'une ouverture aux pays voisins peut aller de pair avec cet attachement.</p>
+<h2>En pratique : reconnaître les mots</h2>
+<p>Dans le titre de cet article, <em>mir</em> désigne « nous », <em>wëllen</em> veut dire « vouloir », <em>bleiwen</em> correspond à « rester » et <em>sinn</em> signifie « être ». Le n final de certains mots tombe selon le son qui suit. Pour écouter le chant, la ville de Luxembourg propose un document audio sur sa page consacrée à Michel Lentz. Profitez du mercredi 23 juin, jour férié, pour repérer près de la place d'Armes le monument aux poètes Lentz et Dicks.</p>
+<div class="encadre"><b>À retenir</b><p>La formule vient d'un chant de 1859, époque des premières connexions ferroviaires du pays. Elle n'est pas le titre de l'hymne national.</p></div>
+<h2>Le vocabulaire</h2>
+<ul><li><strong>d'Heemecht</strong> : la patrie</li><li><strong>d'Onofhängegkeet</strong> : l'indépendance</li><li><strong>d'Sprooch</strong> : la langue</li><li><strong>de Noper</strong> : le voisin</li><li><strong>d'Gare</strong> : la gare</li><li><strong>den Zuch</strong> : le train</li></ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Mir wëllen doheem bleiwen.</em> Nous voulons rester à la maison.</li>
+<li><em>Mir sinn op der Gare.</em> Nous sommes à la gare.</li>
+<li><em>D'Sprooch ass wichteg fir eis.</em> La langue est importante pour nous.</li>
+</ul>
+<p>Écoutez les reportages sur le 23 juin à la télévision et à la radio <a href="{{home}}">en direct ici</a>. Essayez d'identifier les formes du verbe « être » dans trois phrases différentes.</p>

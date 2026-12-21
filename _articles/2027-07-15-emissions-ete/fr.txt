@@ -1,0 +1,32 @@
+titre: Progresser pendant l'été : 5 émissions à suivre en luxembourgeois
+description: Découvrez cinq émissions luxembourgeoises à regarder ou écouter cet été, avec des exercices pratiques de compréhension orale adaptés à votre niveau de langue.
+chapo: Cinq émissions, cinq façons d'entraîner votre oreille même quand les cours s'arrêtent.
+slug: progresser-ete-emissions-luxembourgeois
+---
+<p>Les cours de langue s'arrêtent pour les vacances ? Gardez le contact avec le luxembourgeois grâce à cinq émissions réelles de RTL, accessibles sur sa plateforme de rattrapage. Choisissez des extraits de quelques minutes plutôt qu'un épisode entier.</p>
+<h2>Trois émissions à regarder</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/journal/episodes" target="_blank" rel="noopener">De Journal</a></strong> : le journal télévisé traite de l'actualité locale et internationale. Repérez les noms de villes, les chiffres et les dates. Regardez ensuite les images pour vérifier de quoi parle le reportage.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/de-magazin/episodes" target="_blank" rel="noopener">De Magazin</a></strong> : des sujets de société et des reportages sur le Luxembourg. Choisissez un thème familier, comme les traditions ou le quotidien. Décrivez une image à voix haute.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/kloertext/episodes" target="_blank" rel="noopener">Kloertext</a></strong> : des discussions sur les questions de société. Au niveau B1, écoutez un échange entre deux invités. Distinguez une question du journaliste et une réponse.</p>
+<h2>Deux émissions à écouter</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/background/episodes" target="_blank" rel="noopener">Background</a></strong> : un rendez-vous radiophonique qui approfondit des sujets d'actualité avec des invités. Écoutez un court passage sans image et notez le sujet abordé.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/afterwork/episodes" target="_blank" rel="noopener">Afterwork</a></strong> : un entretien détendu au ton de conversation. Écoutez comment une personne raconte un souvenir. Repérez les mots qui situent un événement dans le temps.</p>
+<h2>En pratique</h2>
+<p>Préparez vos écouteurs avant de partir. Chaque jour, consacrez quinze minutes à un extrait : une première écoute sans pause, une deuxième pour noter trois mots, puis une dernière pour répéter une phrase. Consultez le catalogue de RTL avant votre séance plutôt que de présumer des horaires estivaux.</p>
+<div class="encadre"><b>À retenir</b><p>Le journal et le magazine permettent de s'appuyer sur l'image. Les entretiens radio entraînent l'écoute sans support visuel.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Emissioun</strong> : l'émission</li>
+<li><strong>d'Noriichten</strong> : les informations</li>
+<li><strong>d'Bild</strong> : l'image</li>
+<li><strong>d'Fro</strong> : la question</li>
+<li><strong>d'Äntwert</strong> : la réponse</li>
+<li><strong>den Interview</strong> : l'entretien</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini fänkt d'Emissioun un?</em> Quand commence l'émission ?</li>
+<li><em>Kanns du dat widderhuelen?</em> Peux-tu répéter cela ?</li>
+<li><em>Wat bedeit dat Wuert?</em> Que signifie ce mot ?</li>
+</ul>
+<p>Pour changer de sujet et de voix, retrouvez la télé et la radio luxembourgeoises <a href="{{home}}">en direct ici</a>.</p>

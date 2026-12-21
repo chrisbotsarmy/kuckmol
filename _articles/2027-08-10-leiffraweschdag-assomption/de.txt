@@ -1,0 +1,31 @@
+titre: Léiffrawëschdag: Mariä Himmelfahrt und der Kräuterstrauß Krautwësch
+description: Entdecken Sie den Léiffrawëschdag, den gesetzlichen Feiertag am 15. August in Luxemburg, den traditionellen Kräuterstrauß und das Erntefest in Greiveldingen.
+chapo: Warum werden im August Kräuter gesegnet? In Greiveldingen lebt der alte Brauch weiter.
+slug: leiffraweschdag-mariae-himmelfahrt-kraeuterstrauss
+---
+<p>Am 15. August feiert Luxemburg Mariä Himmelfahrt, auf Luxemburgisch Léiffrawëschdag. Mit dem katholischen Feiertag ist ein alter landwirtschaftlicher Brauch verbunden. Aus Gewächsen aus Garten und Feld wird ein Strauß gebunden, der Wësch oder Krautwësch heißt.</p>
+<h2>Ein Strauß zum Schutz der Tiere</h2>
+<p>Der Name Léiffrawëschdag verweist auf Maria, die Liebfrau, auf den Kräuterstrauß und auf den Festtag. Laut dem offiziellen Länderportal Luxemburgs können in einem Wësch bis zu 35 verschiedene Pflanzenarten, Getreide und Gemüse vereint sein. Er besteht also keineswegs nur aus dekorativen Blumen.</p>
+<p>Früher brachten die Dorfbewohner ihre Sträuße in die Kirche, wo ein Priester sie segnete. Anschließend hängten sie den Wësch im Stall auf. Er sollte dort nach früherem Glauben das Vieh beschützen. Der Brauch zeigt, welche Bedeutung die Ernte im bäuerlichen Alltag hatte.</p>
+<h2>Ein Erntefest an der Mosel</h2>
+<p>Das Moseldorf Greiveldingen hat diese Tradition wiederbelebt. Üblicherweise gehören zum dortigen Erntefest ein Gottesdienst mit Kräuterweihe und ein Kunsthandwerkermarkt. Auch die regionale Küche hat dort ihren Platz. Das offizielle Länderportal nennt etwa den Wënzerteller, einen Winzerteller mit Wurstwaren und Käse.</p>
+<h2>In der Praxis</h2>
+<p>Mariä Himmelfahrt fällt 2027 auf einen Sonntag. Arbeitnehmer, die an diesem Sonntag ohnehin nicht gearbeitet hätten, haben grundsätzlich Anspruch auf einen Ausgleichstag. Lesen Sie die Regelung der Arbeitsinspektion ITM und besprechen Sie den Termin mit Ihrem Arbeitgeber. Erledigen Sie Ihre Einkäufe im Voraus und prüfen Sie die Ladenöffnungszeiten.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Krautwësch verbindet einen kirchlichen Feiertag mit einem landwirtschaftlichen Brauch. Der 15. August ist ein gesetzlicher Feiertag.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Léiffrawëschdag</strong>: Mariä Himmelfahrt</li>
+<li><strong>de Krautwësch</strong>: der Kräuterstrauß</li>
+<li><strong>de Wësch</strong>: der geweihte Kräuterstrauß</li>
+<li><strong>d'Kraider</strong>: die Kräuter</li>
+<li><strong>d'Geméis</strong>: das Gemüse</li>
+<li><strong>d'Kierch</strong>: die Kirche</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass Léiffrawëschdag?</em> Wann ist Mariä Himmelfahrt?</li>
+<li><em>Wat ass am Wësch?</em> Was steckt im Kräuterstrauß?</li>
+<li><em>Mir ginn op Greiweldeng.</em> Wir fahren nach Greiveldingen.</li>
+</ul>
+<p>Berichte über das Fest und die Vorbereitungen finden Sie im luxemburgischen Radio und Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

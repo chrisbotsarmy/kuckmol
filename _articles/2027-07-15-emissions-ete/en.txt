@@ -1,0 +1,32 @@
+titre: Keep learning over summer: 5 programmes to follow in Luxembourgish
+description: Discover five Luxembourgish television and radio programmes for the summer, with short practical listening exercises to match your language level this summer.
+chapo: Five programmes to keep your Luxembourgish ticking over while your classes are on holiday.
+slug: summer-luxembourgish-programmes
+---
+<p>Is your language class taking a summer break? Keep listening to Luxembourgish with five genuine programmes available through RTL's catch-up platform. Rather than tackling a whole episode, choose a manageable extract lasting just a few minutes.</p>
+<h2>Three programmes to watch</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/journal/episodes" target="_blank" rel="noopener">De Journal</a></strong>: the television news covers local and international events. Listen for place names, numbers and dates. Then use the pictures to check your understanding of what the report is about.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/de-magazin/episodes" target="_blank" rel="noopener">De Magazin</a></strong>: reports on Luxembourgish life and social issues. Choose a familiar topic, such as a local tradition or everyday life. Describe one of the pictures aloud using your own words.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/kloertext/episodes" target="_blank" rel="noopener">Kloertext</a></strong>: discussions of contemporary social issues. At B1 level, try a short exchange between guests. Identify the presenter's question and listen for a guest's answer.</p>
+<h2>Two programmes to listen to</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/background/episodes" target="_blank" rel="noopener">Background</a></strong>: a radio discussion exploring topical issues with guests. Listen to a short segment without pictures. Note the subject and see whether you can sum it up in one sentence.</p>
+<p><strong><a href="https://play.rtl.lu/shows/lb/afterwork/episodes" target="_blank" rel="noopener">Afterwork</a></strong>: interviews in a relaxed atmosphere. Listen to someone describe a memory. Look out for words that help place an event in time.</p>
+<h2>In practice</h2>
+<p>Pack your headphones for the holidays. Set aside fifteen minutes every day for one extract. Listen once without pausing, a second time to note three unfamiliar words, and a final time to repeat a sentence. Check the current RTL catalogue before starting rather than assuming a particular summer broadcast schedule.</p>
+<div class="encadre"><b>Remember</b><p>News and magazine reports give you pictures to work with. Radio interviews help you understand conversations without visual clues.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Emissioun</strong>: programme</li>
+<li><strong>d'Noriichten</strong>: news</li>
+<li><strong>d'Bild</strong>: picture</li>
+<li><strong>d'Fro</strong>: question</li>
+<li><strong>d'Äntwert</strong>: answer</li>
+<li><strong>den Interview</strong>: interview</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini fänkt d'Emissioun un?</em> When does the programme start?</li>
+<li><em>Kanns du dat widderhuelen?</em> Can you repeat that?</li>
+<li><em>Wat bedeit dat Wuert?</em> What does that word mean?</li>
+</ul>
+<p>For other subjects and voices, find live Luxembourgish TV and radio on <a href="{{home}}">the Kuck mol! home page</a>.</p>

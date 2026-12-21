@@ -1,0 +1,29 @@
+titre: Muttertag in Luxemburg: warum im Juni und wie man Danke sagt
+description: Wann wird in Luxemburg Muttertag gefeiert? Merken Sie sich Sonntag, den 13. Juni 2027, und lernen Sie luxemburgische Wörter für einen Dank und Glückwünsche.
+chapo: Im Juni ist in Luxemburg Muttertag. Lernen Sie, wie Sie Ihrer Mutter auf Luxemburgisch einen kleinen Gruß schicken und ihr danken können.
+slug: muttertag-luxemburg
+---
+<p>In Luxemburg nennt man den Muttertag Mammendag. Traditionell findet er am zweiten Sonntag im Juni statt. 2027 ist das der 13. Juni.</p>
+<h2>Der Termin und passende Wörter</h2>
+<p>Das Lëtzebuerger Online Dictionnaire nennt den zweiten Junisonntag als Regel. Somit ändert sich das genaue Datum von Jahr zu Jahr. Der Muttertag steht nicht auf der offiziellen Liste der gesetzlichen Feiertage. Die konsultierten amtlichen Quellen bestätigen den Termin, belegen jedoch nicht mit Sicherheit, warum ursprünglich der Juni gewählt wurde.</p>
+<p>Im Wörterbuch findet sich zudem ein Beispiel dafür, dass Kinder in der Schule ein Muttertagsgeschenk basteln. Um Ihrer Mutter zu danken, müssen Sie keine schwierigen Sätze bilden. Merci bedeutet Danke und Villmools merci bedeutet vielen Dank. Mit Schéine Mammendag wünschen Sie einen schönen Muttertag. Das luxemburgische Mamm bedeutet Mutter beziehungsweise Mama; Bomi ist eine liebevolle Bezeichnung für die Großmutter. Diese Ausdrücke lassen sich auch für einen kleinen schriftlichen Gruß verwenden.</p>
+<h2>Praktische Hinweise</h2>
+<p>Bereiten Sie eine Karte mit zwei Sätzen vor. Beginnen Sie mit dem Glückwunsch und bedanken Sie sich dann für etwas Persönliches. Lesen Sie Ihre Nachricht ein paar Mal laut vor, bevor Sie sie am 13. Juni überreichen oder verschicken. Auch durch einen kurzen Anruf können Sie üben, die Wörter deutlich auszusprechen. Es kommt dabei nicht darauf an, möglichst viele Wörter zu verwenden.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Muttertag fällt auf den zweiten Sonntag im Juni, 2027 auf den 13. Juni. Mit wenigen Wörtern können Sie sich auf Luxemburgisch bedanken.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Mammendag</strong>: der Muttertag</li>
+<li><strong>d'Mamm</strong>: die Mutter</li>
+<li><strong>d'Bomi</strong>: die Großmutter</li>
+<li><strong>d'Blumm</strong>: die Blume</li>
+<li><strong>de Kaddo</strong>: das Geschenk</li>
+<li><strong>d'Kaart</strong>: die Karte</li>
+<li><strong>de Sonndeg</strong>: der Sonntag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Schéine Mammendag!</em> Schönen Muttertag!</li>
+<li><em>Villmools merci, Mamm!</em> Vielen Dank, Mama!</li>
+<li><em>De Mammendag ass den 13. Juni.</em> Der Muttertag ist am 13. Juni.</li>
+</ul>
+<p>Hören Sie Beiträge zum Muttertag im Radio oder Fernsehen auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie insbesondere auf Wörter über die Familie und auf Ausdrücke der Dankbarkeit.</p>

@@ -1,0 +1,31 @@
+titre: Ech hunn dech gär: léif Wierder op Lëtzebuergesch
+description: Wéi seet een op Lëtzebuergesch, datt een eng Persoun gär huet? Léiert siwe Wierder fir d'Léift an d'Frëndschaft an dräi Sätz fir Är Kaart oder e Message.
+chapo: Mat engem klenge Saz kënnt Dir enger Persoun weisen, datt Dir se gär hutt.
+slug: leif-wierder-letzebuergesch
+---
+<p>Mat engem kuerze Saz kënnt Dir enger Persoun weisen, datt Dir se gär hutt: Ech hunn dech gär. Dat seet een zu enger Persoun, déi engem nosteet.</p>
+<h2>Wéi schreift een e léiwe Message?</h2>
+<p>Am Lëtzebuerger Online Dictionnaire ass Ech hunn dech gär e Beispill fir gär hunn. Gär hunn kann och heeschen, datt een eppes gutt fënnt. An dësem Saz steet dech fir d'Persoun, mat där ee schwätzt. Ech ass d'Persoun, déi de Saz seet.</p>
+<p>Eng léif Kaart ass eng Kaart, mat där mir engem eng Freed maache wëllen. Léif ass en Adjektiv. D'Léift ass e Substantiv a steet fir e staarkt Gefill fir eng Persoun. Dir braucht déi zwee Wierder a verschiddene Sätz.</p>
+<h2>Wierder fir iwwer Leit ze schwätzen</h2>
+<p>E Frënd kann eng Persoun sinn, mat där ee sech gutt versteet. Et kann awer och de Partner sinn. Bei enger Frëndin ass et d'selwecht. Wann Dir kloer vun enger Frëndschaft schwätze wëllt, benotzt d'Wuert Frëndschaft. Eng léif Kaart kann ee senge Frënn ginn.</p>
+<h2>Fir den Alldag</h2>
+<p>Schreift e kuerze Saz op eng Kaart. Dir kënnt e Beispill aus dësem Artikel benotzen. Fir ze soen, wat d'Persoun Iech bedeit, kënnt Dir schreiwen: Du bass mir wichteg. Lauschtert d'Aussprooch vun gär hunn am Dictionnaire a sot de Saz duerno haart.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Mat dech schwätzt Dir eng Persoun direkt un, déi Dir duzt. Léift a léif sinn net dat selwecht Wuert.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Léift</strong>: e staarkt Gefill fir eng Persoun</li>
+<li><strong>d'Häerz</strong>: dat Wuert fir d'Uergel an och fir Gefiller</li>
+<li><strong>de Frënd</strong>: eng Persoun, mat där ee sech gutt versteet, oder e Partner</li>
+<li><strong>d'Frëndin</strong>: eng Fra, mat där ee sech gutt versteet, oder eng Partnerin</li>
+<li><strong>d'Frëndschaft</strong>: eng gutt Relatioun tëscht Frënn</li>
+<li><strong>d'Bees</strong>: wann een eng Persoun mat de Lëpse kësst</li>
+<li><strong>d'Kaart</strong>: e klengt Stéck Kartong mat engem Message</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech hunn dech gär.</em></li>
+<li><em>Du bass mir wichteg.</em></li>
+<li><em>Merci fir deng léif Kaart.</em></li>
+</ul>
+<p>Lauschtert Gespréicher a Reportagen live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, Wierder iwwer Gefiller erëmzëerkennen.</p>

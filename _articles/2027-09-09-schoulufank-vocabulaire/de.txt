@@ -1,0 +1,30 @@
+titre: Schoulufank: Wörter rund um die Schule
+description: Das Schuljahr 2027/2028 beginnt in Luxemburg am 15. September. Lernen Sie sechs Schulwörter auf Luxemburgisch und erfahren Sie mehr über Schulzyklen und Ferien.
+chapo: Schulranzen, Bleistift und Pause: bereiten Sie sich auf den Schulbeginn und Gespräche mit der Schule vor.
+slug: schoulufank-woerter-schule
+---
+<p>Der Schulanfang heißt auf Luxemburgisch <em>de Schoulufank</em>. Laut Kalender des Bildungsministeriums beginnt das Schuljahr 2027/2028 am Mittwoch, dem 15. September. Für Eltern und erwachsene Sprachlernende ist das eine Gelegenheit, Wörter für Gespräche rund um den Unterricht und die Schule zu üben.</p>
+<h2>Das Schulsystem verstehen</h2>
+<p>Die Grundschule ist in vier Zyklen gegliedert. Zum ersten Zyklus gehören die freiwillige Früherziehung und die Vorschule. Kinder, die vor dem 1. September vier Jahre alt geworden sind, unterliegen der Schulpflicht. Die Zyklen 2, 3 und 4 bilden die Primarstufe.</p>
+<p>Ab dem Schuljahr 2027/2028 sollen die Kinder im Zyklus 2.1 je nach Entscheidung ihrer Eltern auf Deutsch oder Französisch lesen und schreiben lernen. Das ist Teil der Reform ALPHA. Sie soll bis zum Schulbeginn 2032/2033 schrittweise auf alle Zyklen ausgedehnt werden. Luxemburgisch bleibt dabei eine wichtige Sprache für gemeinsame Aktivitäten und Gespräche zwischen den Kindern.</p>
+<h2>Was kann man in der Schule sagen?</h2>
+<p>Wer wissen möchte, in welcher Klasse das Kind ist, braucht das Wort <em>d'Klass</em>. Der Schulranzen heißt <em>de Schoulsak</em> und der Bleistift <em>de Bläistëft</em>. Zeigen Sie beim Üben auf die Gegenstände und sprechen Sie die Namen aus, statt gleich einen langen Satz zu bilden.</p>
+<h2>In der Praxis</h2>
+<p>Die Allerheiligenferien beginnen am 30. Oktober und enden am 7. November. Am Montag, dem 6. Dezember, haben wegen des Nikolaustags nur die Kinder der Grundschule einen zusätzlichen schulfreien Tag. Schauen Sie in die Mitteilung Ihrer Schule, um herauszufinden, wann Ihr Kind am ersten Schultag ankommen und welches Material es mitbringen soll.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Schulanfang 2027 ist am 15. September. Die Grundschule umfasst vier Zyklen. Die Wörter <em>Schoulsak</em> und <em>Paus</em> gehören zum Schulalltag.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Schoulufank</strong>: der Schulanfang</li>
+<li><strong>de Schoulsak</strong>: der Schulranzen</li>
+<li><strong>de Bläistëft</strong>: der Bleistift</li>
+<li><strong>d'Klass</strong>: die Schulklasse</li>
+<li><strong>d'Paus</strong>: die Schulpause</li>
+<li><strong>d'Léierin</strong>: die Grundschullehrerin</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wou ass meng Klass?</em> Wo ist meine Klasse?</li>
+<li><em>Ech hunn e Bläistëft.</em> Ich habe einen Bleistift.</li>
+<li><em>Wéini ass d'Paus?</em> Wann ist die Pause?</li>
+</ul>
+<p>Hören Sie auf <a href="{{home}}">der Startseite von Kuck mol!</a> die Berichte zum Schulanfang und achten Sie auf die Sprache der Eltern und Lehrkräfte in den Interviews.</p>

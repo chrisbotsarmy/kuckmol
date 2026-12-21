@@ -1,0 +1,29 @@
+titre: Gebakene Fësch, Gromperekichelcher: food vocabulary for the Fouer
+description: What can you eat at the Schueberfouer in Luxembourg? Learn the names of traditional fried fish and potato fritters, and practise ordering food at the stalls.
+chapo: Learn to recognise local dishes and order them in Luxembourgish at the funfair.
+slug: fouer-food-fish-potato-fritters
+---
+<p>The food stalls at the Schueberfouer offer a chance to learn Luxembourgish outside the classroom. Two traditional dishes are worth recognising before you order: gebakene Fësch and Gromperekichelcher. Luxembourg City's annual funfair takes place on the Glacis.</p>
+<h2>Two traditional dishes to recognise</h2>
+<p>The classic Fouerfësch is whiting prepared in a batter made with brewer's yeast. It can be served with chips. On a menu, Fësch means fish, whilst gebakene refers here to the method of frying. Ask the person serving you which species of fish is on the menu today if you want to check.</p>
+<p>Gromperekichelcher are little fried fritters made from grated potatoes. Break the long word into two parts: Gromperen, potatoes, and Kichelcher, small cakes or fritters. The official Luxembourg information website describes apple compote as a traditional accompaniment. You can also find roasted almonds and nougat among the goods sold at the stalls along Allée Scheffer.</p>
+<h2>Practical information</h2>
+<p>The city has announced that the fair will run from 20 August to 8 September 2027. Food businesses may open from 11 am, whilst the published schedule gives midday as the opening time for the attractions. Check the city's programme before travelling. When ordering at a stall, say how many portions you would like and whether you want a side dish. Look at the displayed prices and ask about ingredients if necessary. You can complete a simple order without needing to know every word on the menu.</p>
+<div class="encadre"><b>Remember</b><p>Fouerfësch is a traditional fried fish dish. Gromperekichelcher is the plural form used when you are talking about several potato fritters.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Fouer</strong>: the funfair</li>
+<li><strong>de Fësch</strong>: the fish</li>
+<li><strong>d'Gromperen</strong>: the potatoes</li>
+<li><strong>d'Gromperekichelcher</strong>: the potato fritters</li>
+<li><strong>d'Fritten</strong>: the chips</li>
+<li><strong>den Äppelkompott</strong>: the apple compote</li>
+<li><strong>de Präis</strong>: the price</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech hätt gär Fritten.</em> I would like some chips.</li>
+<li><em>Ass dat mat Fësch?</em> Does that contain fish?</li>
+<li><em>Wat kascht eng Portioun?</em> How much is one portion?</li>
+</ul>
+<p>Listen to reports about the funfair on <a href="{{home}}">the Kuck mol! home page</a> and pick out the names of dishes.</p>

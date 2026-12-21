@@ -1,0 +1,31 @@
+titre: Buergbrennen: the great bonfire that drives away winter
+description: Discover Buergbrennen in Luxembourg, the spring tradition of bonfires after carnival, confirmed February 2027 events and useful words for attending a bonfire.
+chapo: Great bonfires light up Luxembourg after carnival. Discover why the fires are lit and where to see one.
+slug: buergbrennen-winter-bonfire
+---
+<p>After carnival, large bonfires are lit on the outskirts of Luxembourg's towns and villages. This custom is called Buergbrennen. The fires symbolise winter's end and the return of light. The traditional Buergsonndeg is the first Sunday after carnival.</p>
+<h2>What does the Buerg represent?</h2>
+<p>Here, Buerg refers to the large ceremonial bonfire rather than simply a castle. Some structures are shaped like a little castle, but many have a cross in the centre. Luxembourg's official portal explains that branches, wood, straw and sometimes discarded Christmas trees are traditional materials.</p>
+<p>Local associations, particularly youth clubs, often take part in preparations. The gatherings are held outdoors. The city's tourist office names Bouneschlupp, a green bean soup, and Ierzebulli, a pea soup, among the traditional dishes associated with the occasion.</p>
+<h2>Where to see one in 2027</h2>
+<p>The traditional Sunday falls on 14 February in 2027, a week after Carnival Sunday. The commune of Redange announces a Buergbrennen in Ospern for that day. Schuttrange has announced its event at the Crosspist for Saturday 13 February at 7 pm in the municipal bulletin.</p>
+<h2>Practical information</h2>
+<p>Dates and venues vary from one community to another. Check the local council's calendar before travelling. Bring warm clothes and shoes suited to uneven ground. Stay within the designated spectator areas, well away from the flames, and follow instructions given by the organisers.</p>
+<div class="encadre"><b>Remember</b><p>Buergbrennen symbolises the transition from winter to spring. Some communities hold their event on Saturday rather than Sunday.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Buerg</strong>: the ceremonial bonfire</li>
+<li><strong>d'Feier</strong>: the fire</li>
+<li><strong>de Buergsonndeg</strong>: Bonfire Sunday</li>
+<li><strong>de Wanter</strong>: winter</li>
+<li><strong>d'Fréijoer</strong>: spring</li>
+<li><strong>d'Bouneschlupp</strong>: green bean soup</li>
+<li><strong>den Ierzebulli</strong>: pea soup</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass d'Buergbrennen?</em> When is Buergbrennen?</li>
+<li><em>Mir gi bei d'Buerg.</em> We are going to the bonfire.</li>
+<li><em>Et gëtt Bouneschlupp.</em> There is green bean soup.</li>
+</ul>
+<p>Follow television and radio reports about Buergbrennen live on <a href="{{home}}">the Kuck mol! home page</a>. Listen for the names of the villages and local communities.</p>

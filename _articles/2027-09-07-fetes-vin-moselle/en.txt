@@ -1,0 +1,30 @@
+titre: Drauwen- a Wäifest: the Luxembourg Moselle and its wines
+description: Explore the Luxembourg Moselle's wine festivals in 2027, the dates, the customs of Grevenmacher and Schengen and six Luxembourgish words for harvest time.
+chapo: A wine queen, decorated floats and a clay cockerel: follow the grape harvest along the Moselle.
+slug: drauwen-waifest-luxembourg-moselle-wines
+---
+<p>From 10 to 12 September 2027, the grape and wine festival returns to Grevenmacher. The Luxembourgish name is <em>Drauwen- a Wäifest</em>. It combines two useful words that you can listen out for on a visit to the Luxembourg Moselle.</p>
+<h2>A queen among the vineyards</h2>
+<p>Grevenmacher hosts this three-day festival every September. The regional tourist office describes traditional highlights including the crowning of the wine queen, a procession of decorated floats and fireworks beside the river. A special wine bears the queen's name. You do not need to take part in a tasting to enjoy the parade and listen to the music.</p>
+<p>Luxembourg's vineyards occupy the slopes along the Moselle. The hilly landscape and limestone provide favourable conditions for growing grapes. The protected designation of origin « Moselle luxembourgeoise » identifies wines from that region.</p>
+<h2>The cockerel of Schengen</h2>
+<p>In Schengen, the Hunnefeier marks the end of the grape harvest. In the past, the first winegrower to finish harvesting received a cockerel. The living bird has now been replaced by a clay figurine. A different artist designs one each year. The regional tourist office's calendar lists 17 October as the festival date in 2027.</p>
+<h2>In practice</h2>
+<p>Other dates for your diary include the Riesling Open in Wormeldange from 17 to 19 September and the Crémant and culture festival in Remich on 19 September. Check the organisers' programmes for exact timings before your visit. If you plan to taste wine, arrange to return home by public transport.</p>
+<div class="encadre"><b>Remember</b><p>The regional calendar lists Grevenmacher from 10 to 12 September and Schengen on 17 October. The Luxembourgish word <em>d'Lies</em> means the grape harvest.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Drauf</strong>: grape</li>
+<li><strong>de Wäin</strong>: wine</li>
+<li><strong>de Wéngert</strong>: vineyard</li>
+<li><strong>de Wënzer</strong>: winegrower</li>
+<li><strong>d'Lies</strong>: grape harvest</li>
+<li><strong>den Hierscht</strong>: autumn</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass d'Wäifest?</em> When is the wine festival?</li>
+<li><em>Mir ginn op Gréiwemaacher.</em> We are going to Grevenmacher.</li>
+<li><em>Wou ass de Wéngert?</em> Where is the vineyard?</li>
+</ul>
+<p>Listen to grape harvest reports on <a href="{{home}}">the Kuck mol! home page</a> and try to recognise these words in interviews with local people.</p>

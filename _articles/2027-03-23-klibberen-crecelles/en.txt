@@ -1,0 +1,31 @@
+titre: Klibberen: why children walk through the streets with wooden rattles
+description: Discover Luxembourg's Klibberen tradition, why church bells fall silent before Easter and how children use wooden rattles to announce the times of prayer.
+chapo: When church bells fall silent before Easter, children take over with wooden rattles. Discover what the noise means in Luxembourg.
+slug: klibberen-wooden-easter-rattles
+---
+<p>If you hear an unusual rattling noise in the streets shortly before Easter, you may be hearing the Klibberen. This Luxembourgish tradition replaces the sounds of church bells with a mechanical instrument operated by children.</p>
+<h2>Why do the church bells fall silent?</h2>
+<p>According to legend, the bells fly to Rome after Mass on Maundy Thursday to receive the Pope's blessing. The village children take over their task in the meantime. They walk through the streets sounding their rattles to remind people of prayer times. The tradition has a religious purpose.</p>
+<p>In 2027, Maundy Thursday falls on 25 March, three days before Easter Sunday. Easter is a movable feast, so the dates of the custom change from year to year.</p>
+<h2>The instrument and its distinctive sound</h2>
+<p>A Klibber is a wooden ratchet or rattle. A toothed wheel strikes a flexible tongue when the mechanism is turned. Each movement produces the repeated clattering sound. Children sometimes sing a traditional song, the Klibberlidd, as they make their way through the village. On Easter Sunday morning, they may receive eggs and sometimes money collected from residents as a reward.</p>
+<h2>Practical information</h2>
+<p>Ask your municipality or parish if a procession is planned near you this year. Times and routes may vary from village to village. If you hear the noise outside, take a look at how the children operate the instrument.</p>
+<div class="encadre"><b>Remember</b><p>Klibberen replaces the ringing of the church bells. Children sound wooden rattles to announce the times of prayer.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Klibber</strong>: the rattle</li>
+<li><strong>d'Klack</strong>: the bell</li>
+<li><strong>d'Kand</strong>: the child</li>
+<li><strong>d'Duerf</strong>: the village</li>
+<li><strong>d'Kierch</strong>: the church</li>
+<li><strong>d'Ouschteree</strong>: the Easter egg</li>
+<li><strong>d'Gebiet</strong>: the prayer</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>D'Kanner gi klibberen.</em> The children are going rattling.</li>
+<li><em>D'Klacke si roueg.</em> The bells are silent.</li>
+<li><em>Wéini komme si duerch d'Duerf?</em> When are they coming through the village?</li>
+</ul>
+<p>Listen to Easter news reports and watch local coverage to recognise the sound for yourself on <a href="{{home}}">the Kuck mol! home page</a>.</p>

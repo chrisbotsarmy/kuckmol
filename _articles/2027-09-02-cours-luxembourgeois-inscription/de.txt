@@ -1,0 +1,28 @@
+titre: Anmeldung zum Luxemburgischkurs: INLL, Gemeinden und Onlinekurse
+description: Wie meldet man sich für einen Luxemburgischkurs an? Informieren Sie sich über MyINL, die Sprachkurse der Gemeinden und die kostenlose Lernplattform LLO.LU.
+chapo: Drei Wege führen zum Luxemburgischlernen: am nationalen Spracheninstitut, in der Gemeinde oder ganz flexibel online.
+slug: luxemburgischkurs-anmeldung-inll
+---
+<p>Wer im Herbst Luxemburgisch lernen möchte, kann sich für einen Kurs am Institut national des langues Luxembourg (INLL) anmelden, nach einem Angebot in einer Gemeinde suchen oder online lernen. Die verschiedenen Möglichkeiten haben unterschiedliche Termine und Anmeldeverfahren.</p>
+<h2>Kurse am INLL und in Gemeinden</h2>
+<p>Am INLL müssen Sie mindestens 18 Jahre alt sein, um sich anmelden zu können. Legen Sie zunächst ein Konto auf <a href="https://myinl.inll.lu/fr_FR/language/luxembourgeois-85" target="_blank" rel="noopener">MyINL</a> an. Im Bereich Mes niveaux erhalten Sie eine Empfehlung für die passende Kursstufe. Wer bereits Vorkenntnisse hat, absolviert zuerst einen Online-Vortest und vereinbart einen Termin. Anfänger können hingegen direkt eine empfohlene Einstiegsstufe auswählen.</p>
+<p>Die Stadt Luxemburg bietet Kurse auf den Niveaustufen A1 bis B2 an. Ein Semester umfasst 55 Stunden, verteilt auf zwei Unterrichtseinheiten von jeweils einer Stunde und 40 Minuten pro Woche. Seit 2026 sind die Kurszeiträume von Januar bis Mai und von Juni bis Dezember eingerichtet. Teilnehmende, die mindestens 70 Prozent des Unterrichts besuchen, erhalten ein Zertifikat des Bildungsministeriums. Erkundigen Sie sich auch bei Ihrer eigenen Gemeinde nach den dort verfügbaren Sprachkursen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Prüfen Sie vor der Anmeldung, ob noch Plätze frei sind, welche Termine verfügbar sind und wie viel der Kurs kostet. Bis zum Kursbeginn können Sie auf der kostenlosen öffentlichen Lernplattform <a href="https://llo.lu/project" target="_blank" rel="noopener">LLO.LU</a> am Computer Wortschatz und Grammatik lernen. Das Angebot steht Menschen aller Altersgruppen weltweit zur Verfügung. Notieren Sie sich nach jeder Übung zwei neue Wörter und sprechen Sie damit eigene Sätze.</p>
+<div class="encadre"><b>Zum Merken</b><p>Für einen INLL-Kurs sind ein MyINL-Konto und eine Einstufungsempfehlung nötig. Gemeinden haben eigene Kursangebote. LLO.LU ermöglicht selbstständiges Lernen.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Cours</strong>: der Kurs</li>
+<li><strong>d'Aschreiwung</strong>: die Anmeldung</li>
+<li><strong>den Niveau</strong>: das Niveau</li>
+<li><strong>d'Gemeng</strong>: die Gemeinde</li>
+<li><strong>d'Sprooch</strong>: die Sprache</li>
+<li><strong>den Exercice</strong>: die Übung</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech wëll Lëtzebuergesch léieren.</em> Ich möchte Luxemburgisch lernen.</li>
+<li><em>Wéini fänkt de Cours un?</em> Wann beginnt der Kurs?</li>
+<li><em>Gëtt et nach fräi Plazen?</em> Gibt es noch freie Plätze?</li>
+</ul>
+<p>Nutzen Sie zwischen den Kursstunden auch die Radio- und Fernsehangebote auf <a href="{{home}}">der Startseite von Kuck mol!</a>, um Ihr Hörverständnis zu trainieren.</p>

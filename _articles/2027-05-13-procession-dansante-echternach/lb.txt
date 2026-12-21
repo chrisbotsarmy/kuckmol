@@ -1,0 +1,29 @@
+titre: Sprangpressessioun: d'Iechternacher Traditioun
+description: Firwat sprangen d'Pilger duerch d'Stroosse vun Iechternach? Entdeckt de Päischtdënschdeg, den 18. Mee 2027, den hellege Willibrord an d'Wierder zur Traditioun.
+chapo: Zu Iechternach gëtt Gebied mat Musek a Bewegung verbonnen. Entdeckt d'Traditioun um Päischtdënschdeg.
+slug: iechternacher-sprangpressessioun
+---
+<p>All Joer um Päischtdënschdeg komme Pilger op Iechternach fir d'Sprangpressessioun. D'Pressessioun ass fir den Dënschdeg, den 18. Mee 2027, ugekënnegt. D'Leit bewegen sech zesummen am Rhythmus vun der Musek.</p>
+<h2>Sprange fir den hellege Willibrord</h2>
+<p>Den hellege Willibrord war e Mönch. Hien huet am Joer 698 d'Abtei vun Iechternach gegrënnt. D'Leit éieren hien an dëser Pressessioun. Mat de klenge Spréng ass de ganze Kierper beim Gebied dobäi. D'Pilger ginn a Reie vu fënnef oder sechs Leit. Si halen e wäisse Foulard tëscht sech. D'Leit sprangen e bëssen no lénks an dann no riets. Museker spillen dobäi ëmmer erëm déi selwecht Polka.</p>
+<p>D'Pressessioun geet duerch d'Stroosse vun der Stad bis bei d'Basilika. An der Krypta ass d'Graf vum hellege Willibrord. Um Enn gëtt et eng reliéis Feier. Zënter 2010 steet d'Sprangpressessioun op der Lëscht vum immaterielle kulturelle Patrimoine vun der UNESCO. D'Traditioun gëtt vun enger Generatioun un déi nächst weiderginn.</p>
+<h2>An der Praxis</h2>
+<p>Plangt den 18. Mee genuch Zäit fir de Wee bis an den Zentrum vun Iechternach an. Informéiert Iech virdru beim Organisateur iwwer d'Auerzäiten an d'Weeër. Wann Dir nokuckt, da loosst de Pilger genuch Plaz. Kuckt, wéi si d'Foularde festhalen a wéi si sprangen. Probéiert duerno, d'Beweegunge mat einfache Wierder ze beschreiwen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Sprangpressessioun ass um Dënschdeg no Päischten. Den 18. Mee 2027 ginn d'Pilger zu Iechternach den hellege Willibrord éieren.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Sprangpressessioun</strong>: d'Pressessioun, bei där d'Leit sprangen</li>
+<li><strong>de Päischtdënschdeg</strong>: den Dënschdeg no Päischten</li>
+<li><strong>de Pilger</strong>: eng Persoun op engem reliéise Wee</li>
+<li><strong>de Grupp</strong>: e puer Leit zesummen</li>
+<li><strong>d'Musek</strong>: Téin, déi zesumme gespillt ginn</li>
+<li><strong>d'Basilika</strong>: eng grouss, wichteg Kierch</li>
+<li><strong>de Foulard</strong>: e Stéck Stoff, dat een an der Hand hält</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>D'Sprangpressessioun ass zu Iechternach.</em></li>
+<li><em>Mir gi mat der Musek duerch d'Stad.</em></li>
+<li><em>Wéini fänkt d'Pressessioun un?</em></li>
+</ul>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> fannt Dir de Radio an d'Televisioun. Kuckt e Reportage iwwer Iechternach, lauschtert op d'Wierder an erzielt duerno, wat Dir verstanen hutt.</p>

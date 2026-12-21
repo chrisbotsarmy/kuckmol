@@ -1,0 +1,31 @@
+titre: Éimaischen : le marché des Péckvillercher à Luxembourg-ville et à Nospelt
+description: Découvrez l'Éimaischen 2027 au Luxembourg : le marché du lundi de Pâques, les oiseaux-sifflets en terre cuite et les mots utiles pour parler aux artisans.
+chapo: Le lundi de Pâques, des oiseaux-sifflets en terre cuite animent les marchés de Luxembourg-ville et de Nospelt. Découvrez l'origine de ces petits objets.
+slug: eimaischen-peckvillercher-luxembourg
+---
+<p>Le lundi de Pâques, l'Éimaischen met à l'honneur la poterie au Luxembourg. En 2027, ce jour tombe le 29 mars. La manifestation traditionnelle a lieu dans la vieille ville de Luxembourg et dans le village de Nospelt.</p>
+<h2>Des oiseaux qui sifflent</h2>
+<p>Le Péckvillchen est un petit oiseau en terre cuite dans lequel on peut souffler. Le son rappelle le chant d'un oiseau, parfois celui du coucou. Le pluriel du mot est Péckvillercher. Les oiseaux peuvent prendre différentes formes et couleurs. Les éditions changent d'une année à l'autre, ce qui explique l'intérêt des collectionneurs.</p>
+<p>À Luxembourg-ville, l'Éimaischen est attestée comme marché d'artisanat depuis au moins 1827. La poterie et la céramique y occupent une place centrale. Nospelt possède également une longue histoire liée au travail de la terre. La fête du village y a été relancée en 1957 par les pompiers.</p>
+<h2>Où découvrir le marché ?</h2>
+<p>Dans la capitale, le marché annuel se déroule dans les rues de la vieille ville, notamment autour du Marché-aux-Poissons. À Nospelt, le marché porte le nom de Nouspelter Emaischen. On peut comparer des oiseaux-sifflets d'un stand à l'autre, observer les détails des formes et écouter leurs sons.</p>
+<h2>En pratique</h2>
+<p>Le lundi de Pâques est un jour férié légal. Consultez les programmes actualisés de la Ville et de la commune de Kehlen pour les horaires et les conditions d'accès en 2027. À Luxembourg-ville, les collectionneurs arrivent traditionnellement tôt.</p>
+<div class="encadre"><b>À retenir</b><p>L'Éimaischen a lieu le lundi de Pâques. Le Péckvillchen est un oiseau-sifflet en terre cuite.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Éimaischen</strong> : le marché d'Emmaüs</li>
+<li><strong>d'Péckvillchen</strong> : l'oiseau-sifflet</li>
+<li><strong>de Maart</strong> : le marché</li>
+<li><strong>de Vull</strong> : l'oiseau</li>
+<li><strong>de Leem</strong> : l'argile</li>
+<li><strong>d'Päif</strong> : le sifflet</li>
+<li><strong>den Ouschterméindeg</strong> : le lundi de Pâques</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéi vill kascht dëst Péckvillchen?</em> Combien coûte cet oiseau-sifflet ?</li>
+<li><em>Kënnt Dir mir weisen, wéi et funktionéiert?</em> Pouvez-vous me montrer comment il fonctionne ?</li>
+<li><em>Mir ginn op d'Éimaischen.</em> Nous allons à l'Éimaischen.</li>
+</ul>
+<p>Écoutez les reportages sur le marché à la télévision et à la radio luxembourgeoises <a href="{{home}}">en direct ici</a>. Essayez de reconnaître le nom des oiseaux.</p>

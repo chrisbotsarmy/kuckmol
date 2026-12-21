@@ -1,0 +1,21 @@
+titre: Mir wëlle bleiwe wat mir sinn: the story of Luxembourg's motto
+description: Discover the history of Luxembourg's national motto, its origins in Michel Lentz's Feierwon and the early railway connections. Learn related Luxembourgish.
+chapo: The motto goes back to the arrival of the railway in the nineteenth century. Discover what the expression means and how to use its vocabulary.
+slug: luxembourg-motto-history
+---
+<p>The motto you may notice on buildings in Luxembourg City means 'We want to remain what we are'. It goes back to the poet Michel Lentz and an important chapter in the country's history: the arrival of the railway.</p>
+<h2>A song written in 1859</h2>
+<p>Michel Lentz wrote <em>De Feierwon</em> in 1859. On 4 and 5 October that same year, Luxembourg opened its first two railway lines, one to Arlon in Belgium and the other to Thionville in France. The government wanted to link the country to neighbouring rail networks so that new transport routes would not leave Luxembourg economically isolated. The title of the song refers to the steam locomotive.</p>
+<p>The motto expresses a desire to retain a sense of identity and independence. Its railway context also illustrates how that desire can coexist with openness to neighbouring countries.</p>
+<h2>In practice: recognise the words</h2>
+<p>In the title of this article, <em>mir</em> means 'we', <em>wëllen</em> means 'to want', <em>bleiwen</em> means 'to stay' and <em>sinn</em> means 'to be'. The final letter n of certain words disappears according to the sound that follows it. Luxembourg City's page about Michel Lentz provides an audio recording of the song. Wednesday 23 June is a public holiday. If you visit the city centre, look for the monument to the poets Lentz and Dicks near Place d'Armes.</p>
+<div class="encadre"><b>Remember</b><p>The motto comes from a song written in 1859, the year of Luxembourg's first railway connections. It is not the title of the national anthem.</p></div>
+<h2>Words to know</h2>
+<ul><li><strong>d'Heemecht</strong>: homeland</li><li><strong>d'Onofhängegkeet</strong>: independence</li><li><strong>d'Sprooch</strong>: language</li><li><strong>de Noper</strong>: neighbour</li><li><strong>d'Gare</strong>: railway station</li><li><strong>den Zuch</strong>: train</li></ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Mir wëllen doheem bleiwen.</em> We want to stay at home.</li>
+<li><em>Mir sinn op der Gare.</em> We are at the station.</li>
+<li><em>D'Sprooch ass wichteg fir eis.</em> The language is important to us.</li>
+</ul>
+<p>Follow the National Day television and radio reports on <a href="{{home}}">the Kuck mol! home page</a>. Try to recognise forms of the verb <em>sinn</em> in three different spoken sentences.</p>

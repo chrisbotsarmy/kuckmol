@@ -1,0 +1,31 @@
+titre: Mai, le mois des jours fériés : 1er mai, Ascension, Journée de l'Europe, Pentecôte
+description: Quels jours sont fériés en mai 2027 au Luxembourg ? Retrouvez les quatre dates, les règles de congé et les mots luxembourgeois pour planifier votre mois.
+chapo: Quatre jours fériés légaux tombent en mai 2027 au Luxembourg. Découvrez leurs dates et les mots utiles pour parler de vos congés.
+slug: mai-jours-feries-luxembourg
+---
+<p>Mai compte quatre jours fériés légaux au Luxembourg en 2027. Le calendrier officiel permet de préparer vos sorties et vos congés.</p>
+<h2>Les quatre dates à noter</h2>
+<p>Le samedi 1er mai correspond à la fête du Travail. Cette date est fixe. Le jeudi 6 mai, c'est l'Ascension, fête chrétienne dont la date dépend de Pâques.</p>
+<p>Le dimanche 9 mai, appelé Europadag, commémore la déclaration Schuman de 1950. Le Luxembourg a fait de cette fête un jour férié légal en 2019. Le lundi 17 mai est le lundi de Pentecôte, Päischtméindeg. Lui aussi dépend de Pâques.</p>
+<h2>Que se passe-t-il quand un jour férié tombe le week-end ?</h2>
+<p>Le 1er mai tombe un samedi et le 9 mai un dimanche. Un salarié a droit à un congé compensatoire pour un jour férié qui coïncide avec un jour ouvrable habituellement non travaillé selon son contrat, ou qui tombe un dimanche. Le cas dépend notamment de son horaire. Consultez les règles sur Guichet.lu puis vérifiez les modalités avec votre employeur.</p>
+<h2>En pratique</h2>
+<p>Avant de faire des achats un jour férié, regardez les horaires réellement annoncés par les commerces. Pour les familles, le calendrier scolaire distingue le lundi de Pentecôte, le 17 mai, du congé scolaire de Pentecôte qui va du 29 mai au 6 juin 2027. Ce ne sont pas les mêmes dates.</p>
+<div class="encadre"><b>À retenir</b><p>Mai 2027 compte quatre jours fériés légaux. Deux tombent pendant le week-end : le 1er et le 9 mai.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+<li><strong>den Dag vun der Aarbecht</strong> : la fête du Travail</li>
+<li><strong>den Häraffertendag</strong> : l'Ascension</li>
+<li><strong>den Europadag</strong> : la Journée de l'Europe</li>
+<li><strong>de Päischtméindeg</strong> : le lundi de Pentecôte</li>
+<li><strong>de Weekend</strong> : le week-end</li>
+<li><strong>de Congé</strong> : le congé</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Den éischte Mee ass e Feierdag.</em> Le premier mai est un jour férié.</li>
+<li><em>Hutt Dir de 6. Mee fräi?</em> Êtes-vous en congé le 6 mai ?</li>
+<li><em>Wat maacht Dir um Weekend?</em> Que faites-vous ce week-end ?</li>
+</ul>
+<p>Pour apprendre à bien entendre les dates, écoutez les annonces et les bulletins à la télévision et à la radio luxembourgeoises <a href="{{home}}">en direct ici</a>.</p>

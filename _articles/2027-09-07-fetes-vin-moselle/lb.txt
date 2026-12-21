@@ -1,0 +1,30 @@
+titre: Drauwen- a Wäifest: d'Lëtzebuerger Musel an hir Wäiner
+description: Entdeckt d'Wäifester op der Lëtzebuerger Musel am Joer 2027, d'Traditioune vu Gréiwemaacher a Schengen a sechs Wierder fir d'Zäit vun der Lies ze verstoen.
+chapo: Eng Wäikinnigin, e Cortège an en Hunn aus Toun: entdeckt d'Zäit vun der Lies op der Musel.
+slug: drauwen-waifest-letzebuerger-musel
+---
+<p>Vum 10. bis den 12. September 2027 ass zu Gréiwemaacher Drauwen- a Wäifest. Den Numm verbënnt Drauwen a Wäin, zwee nëtzlech Wierder fir Är Visitt.</p>
+<h2>Eng Kinnigin am Wéngert</h2>
+<p>Zu Gréiwemaacher ass all Joer am September e Fest, dat dräi Deeg dauert. Laut dem regionale Büro fir Tourismus gëtt do d'Wäikinnigin gekréint. Et gëtt e Cortège mat dekoréierte Ween an e Freedefeier bei der Musel. Et gëtt och e spezielle Wäin mam Numm vun der Kinnigin. Fir de Cortège ze kucken an d'Musek ze lauschteren, braucht Dir kee Wäin ze drénken.</p>
+<p>Zu Lëtzebuerg leien d'Wéngerten op den Häng laanscht d'Musel. D'Kalleksteng an d'Hiwwele si gutt fir de Wäibau. Um Wäin kann een déi geschützte Bezeechnung « Moselle luxembourgeoise » liesen. Sou weess een, datt et ëm e Wäin aus dëser Regioun geet.</p>
+<h2>D'Hunnefeier zu Schengen</h2>
+<p>Zu Schengen feiert een um Enn vun der Lies d'Hunnefeier. Fréier krut dee Wënzer, deen als éischte mat der Lies fäerdeg war, e liewegen Hunn. Haut ass et eng Figur aus Toun. All Joer mécht en anere Kënschtler esou eng Figur. Fir 2027 steet d'Hunnefeier de 17. Oktober am Kalenner vum regionale Büro fir Tourismus.</p>
+<h2>An der Praxis</h2>
+<p>De Riesling Open ass vum 17. bis den 19. September zu Wuermeldeng. De Festival vum Cremant a vun der Kultur ass den 19. September zu Réimech. Kuckt virun der Visitt no den Zäiten am Programm. Wann Dir Wäin schmaacht, plangt de Wee heem mam ëffentlechen Transport.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Am Kalenner steet d'Wäifest vum 10. bis den 12. September zu Gréiwemaacher. De 17. Oktober ass zu Schengen Hunnefeier. D'Ernte vun den Drauwen heescht d'Lies.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Drauf</strong>: eng kleng ronn Friicht, déi op enger Rief wiisst</li>
+<li><strong>de Wäin</strong>: e Gedrénks, dat een aus Drauwe mécht</li>
+<li><strong>de Wéngert</strong>: e Stéck Land, wou Riewe wuessen</li>
+<li><strong>de Wënzer</strong>: e Mann, dee Riewe planzt a Wäin mécht</li>
+<li><strong>d'Lies</strong>: d'Zäit, wou d'Drauwe gepléckt ginn</li>
+<li><strong>den Hierscht</strong>: d'Joreszäit nom Summer</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass d'Wäifest?</em></li>
+<li><em>Mir ginn op Gréiwemaacher.</em></li>
+<li><em>Wou ass de Wéngert?</em></li>
+</ul>
+<p>Lauschtert Reportagen iwwer d'Lies op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert d'Wierder an engem Interview erëmzefannen.</p>

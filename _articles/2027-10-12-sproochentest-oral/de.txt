@@ -1,0 +1,28 @@
+titre: Sproochentest: Mit Fernsehen und Radio fürs Hören und Sprechen üben
+description: Bereiten Sie sich mit luxemburgischem Fernsehen und Radio auf den Sproochentest vor: Informationen zu Hörverstehen auf Niveau B1 und offiziellen Übungen.
+chapo: Mit Radiosendungen und kurzen Fernsehbeiträgen trainieren Sie gezielt für die Sprachprüfung.
+slug: sproochentest-hoerverstehen-fernsehen-radio
+---
+<p>Der Sproochentest besteht aus zwei verschiedenen Prüfungen. Wenn Sie den Test für die luxemburgische Staatsangehörigkeit vorbereiten, sollten Sie neben dem Sprechen das Hörverstehen trainieren. Fernsehen und Radio bieten dafür zahlreiche Gelegenheiten, Luxemburgisch zu hören.</p>
+<h2>Was prüft das INLL?</h2>
+<p>Das Institut national des langues Luxembourg unterscheidet den mündlichen Ausdruck auf Niveau A2 und das Hörverstehen auf Niveau B1. Die erste Prüfung dauert zehn Minuten. Sie führen ein Gespräch und beschreiben ein Bild, jeweils fünf Minuten lang. Die Prüfung des Hörverstehens dauert 35 Minuten und findet auf einem Tablet statt. Sie hören drei Texte: eine Radionachricht, ein Alltagsgespräch und einen Austausch oder Vortrag zu einem bestimmten Thema. Die passenden Antworten auf die Fragen müssen angekreuzt werden. Das INLL stellt ein kostenloses Beispiel mit Audiodatei, Fragen, Antwortbogen und Lösungen bereit.</p>
+<h2>In der Praxis</h2>
+<p>Wählen Sie für Ihr Training einen kurzen Fernsehbericht. Versuchen Sie, das Thema anhand der Bilder zu erkennen. Hören Sie anschließend eine Nachricht im Radio ohne visuelle Unterstützung. Notieren Sie nach jeder Hörübung, wer spricht, wo die Szene spielt und worum es geht. Übersetzen Sie nicht jedes einzelne Wort, sondern fassen Sie den Inhalt zusammen. Schreiben Sie die Schlüsselwörter auf.</p>
+<p>Bearbeiten Sie danach das <a href="https://www.inll.lu/fr/sproochentest/" target="_blank" rel="noopener">offizielle Prüfungsbeispiel des INLL</a>. Achten Sie auf die Zeit, füllen Sie den Antwortbogen aus und vergleichen Sie mit den Lösungen. Verwenden Sie beim Sprechen die neu gelernten Wörter, indem Sie ein Bild fünf Minuten lang laut beschreiben. Die Anmeldung erfolgt über MyINL. Prüfen Sie vorher, welche Termine noch frei sind.</p>
+<div class="encadre"><b>Zum Merken</b><p>Beim Hörverstehen gilt Niveau B1, beim Sprechen Niveau A2. Üben Sie auch mit dem offiziellen Beispiel, um das Prüfungsformat kennen zu lernen.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Fro</strong>: die Frage</li>
+<li><strong>d'Äntwert</strong>: die Antwort</li>
+<li><strong>d'Gespréich</strong>: das Gespräch</li>
+<li><strong>d'Noriicht</strong>: die Nachricht</li>
+<li><strong>de Sujet</strong>: das Thema</li>
+<li><strong>de Radio</strong>: das Radio</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wat ass de Sujet vum Gespréich?</em> Was ist das Gesprächsthema?</li>
+<li><em>Ech lauschteren d'Noriichten.</em> Ich höre die Nachrichten.</li>
+<li><em>Ech hunn d'Fro verstanen.</em> Ich habe die Frage verstanden.</li>
+</ul>
+<p>Für Ihre heutige zehnminütige Hörübung finden Sie Radio und Fernsehen auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

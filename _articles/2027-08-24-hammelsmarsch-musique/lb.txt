@@ -1,0 +1,29 @@
+titre: Hämmelsmarsch: d'Musek fir den Ufank vun der Kiermes
+description: Firwat ginn d'Museker beim Hämmelsmarsch duerch d'Stroossen? Entdeckt d'Geschicht mat de Schof, d'Traditioun vun der Kiermes a sechs nëtzlech Wierder.
+chapo: De Marsch huet eng laang Geschicht, déi mat de Schof an der Schueberfouer ze dinn huet.
+slug: hammelsmarsch-musek-kiermes
+---
+<p>Wann d'Musek am Duerf de Hämmelsmarsch spillt, kann dat den Ufank vun der Kiermes sinn. De lokale Museksveräin geet duerch d'Stroossen a rifft d'Leit esou op d'Fest. En Hammel ass e männlecht Schof, dat kastréiert gouf. E Marsch ass hei e Stéck Musek.</p>
+<h2>Wou kënnt d'Traditioun hier?</h2>
+<p>Um offizielle Lëtzebuerger Portal steet, datt et fréier am Kader vun der Schueberfouer Schéissconcoursë gouf. Et konnt een en Hammel gewannen. D'Schäfer hunn hir Schof virdrun an engem Cortège gewisen. Hannert de Schof sinn d'Museker mat hiren Instrumenter gaangen. De Marsch gouf och nach gespillt, wéi de Concours net méi organiséiert gouf.</p>
+<p>Am 19. Joerhonnert huet de Lëtzebuerger Dichter Michel Lentz en Text op déi bekannt Melodie geschriwwen. Et ass net gewosst, wien d'Melodie komponéiert huet. Heiansdo fënnt een d'Lidd och ënnert dem Numm Schuebermëss. Zënter 2008 stinn d'Schueberfouer an den Hämmelsmarsch am nationalen Inventaire vum immaterielle Kulturierwen.</p>
+<p>Haut ginn d'Museksveräiner an den Dierfer ouni Schof duerch d'Stroossen. Se sammele Sue fir hire Veräin. An der Stad ginn awer nach ëmmer Schof no der Traditioun bei der Ouverture vun der Fouer mat.</p>
+<h2>An der Praxis</h2>
+<p>D'Schueberfouer ass vum 20. August bis den 8. September 2027 um Glacis. Fir ze wëssen, wéini de Cortège stattfënnt, kuckt am offizielle Programm vun der Stad no. Um <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/kermesse-haemmelsmarsch.html" target="_blank" rel="noopener">Lëtzebuerger Portal</a> kënnt Dir e Video mat der Walfer Musek kucken. Lauschtert op de Rhythmus a kuckt, wéi d'Museker duerch d'Stroosse ginn.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Den Text vum Hämmelsmarsch ass vum Michel Lentz. D'Musek invitéiert d'Leit op d'Kiermes. A ville Gemenge sammele Veräiner dobäi Suen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>den Hammel</strong>: e männlecht Schof, dat kastréiert gouf</li>
+<li><strong>de Marsch</strong>: Musek, bei där een am Takt goe kann</li>
+<li><strong>d'Musek</strong>: Téin, déi zesumme gespillt ginn</li>
+<li><strong>d'Kiermes</strong>: e Fest an enger Uertschaft</li>
+<li><strong>d'Duerf</strong>: eng kleng Uertschaft</li>
+<li><strong>de Museksveräin</strong>: e Grupp vu Leit, déi zesumme Musek spillen</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech héieren d'Musek.</em></li>
+<li><em>Haut ass Kiermes.</em></li>
+<li><em>Mir ginn an d'Duerf.</em></li>
+</ul>
+<p>Lauschtert op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> d'Reportagen iwwer d'Fouer. Do kënnt Dir d'Wierder fir d'Kiermes erëmhéieren.</p>

@@ -1,0 +1,30 @@
+titre: Schoulufank: Luxembourgish school vocabulary
+description: The new school year in Luxembourg begins on 15 September 2027. Learn six useful Luxembourgish school words and find out how school cycles and holidays work.
+chapo: Schoolbags, pencils and breaks: get ready to talk about the start of the school year in Luxembourgish.
+slug: schoulufank-school-vocabulary
+---
+<p>The start of the school year is called <em>de Schoulufank</em> in Luxembourgish. According to the Ministry of Education's calendar, the 2027/2028 school year begins on Wednesday 15 September. Parents and adult learners can practise words for classroom conversations.</p>
+<h2>Understanding the school system</h2>
+<p>Fundamental education in Luxembourg is organised into four cycles. The first includes optional early education and preschool. Education is compulsory for children who have turned four before 1 September. The following three cycles form the primary stage.</p>
+<p>From the start of the 2027/2028 school year, children in cycle 2.1 are due to learn to read and write in French or German, depending on their parents' choice. This is part of the ALPHA reform, which is scheduled to extend gradually to all cycles by the start of the 2032/2033 school year. Luxembourgish will remain important for activities and interactions involving the whole class.</p>
+<h2>What to say at school</h2>
+<p>When asking which class your child is in, remember the word <em>d'Klass</em>. A school bag is <em>de Schoulsak</em> and a pencil is <em>de Bläistëft</em>. Try pointing to these objects and recalling their Luxembourgish names aloud. Then practise putting the words into complete sentences.</p>
+<h2>In practice</h2>
+<p>The All Saints' school holiday runs from 30 October to 7 November. On Monday 6 December, Saint Nicholas' Day, only pupils in fundamental education have this extra school holiday. Check the information from your child's school for the arrival time and any books or equipment they should bring on the first day.</p>
+<div class="encadre"><b>Remember</b><p>School starts on 15 September 2027. Fundamental education consists of four cycles. Pay particular attention to the words <em>Schoulsak</em> and <em>Paus</em>.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Schoulufank</strong>: start of the school year</li>
+<li><strong>de Schoulsak</strong>: school bag</li>
+<li><strong>de Bläistëft</strong>: pencil</li>
+<li><strong>d'Klass</strong>: class</li>
+<li><strong>d'Paus</strong>: school break</li>
+<li><strong>d'Léierin</strong>: female primary school teacher</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wou ass meng Klass?</em> Where is my class?</li>
+<li><em>Ech hunn e Bläistëft.</em> I have a pencil.</li>
+<li><em>Wéini ass d'Paus?</em> When is the break?</li>
+</ul>
+<p>Follow reports about the start of term on <a href="{{home}}">the Kuck mol! home page</a> and listen to parents and teachers speaking Luxembourgish.</p>

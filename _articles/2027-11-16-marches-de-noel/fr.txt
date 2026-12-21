@@ -1,0 +1,29 @@
+titre: Marchés de Noël : dates, Glühwäin et Gromperekichelcher
+description: Préparez vos visites aux marchés de Noël du Luxembourg : dates prévues pour 2027, lieux connus, transports gratuits et mots utiles pour commander au chalet.
+chapo: Les marchés de Noël sont annoncés du 19 novembre 2027 au 2 janvier 2028 à Luxembourg-ville, sous réserve de modification.
+slug: marches-noel-luxembourg-2027
+---
+<p>À Luxembourg-ville, les marchés et animations de fin d'année sont prévus du vendredi 19 novembre 2027 au dimanche 2 janvier 2028. Ces dates figurent dans le formulaire officiel de participation de la Ville, qui se réserve le droit de les modifier.</p>
+<h2>Les marchés à repérer et les spécialités</h2>
+<p>La place d'Armes accueille le marché de Noël historique de la capitale depuis 1984. En 2026, le Lëtzebuerger Chrëschtmaart y proposait des chalets autour du sapin et de la crèche. Le Wantermaart occupait la place de la Constitution, avec une grande roue dominant la vallée de la Pétrusse.</p>
+<p>Dans le quartier de la Gare, la place de Paris accueillait le Niklosmaart, avec ses stands gourmands et ses animations de Saint-Nicolas. Hors de la capitale, repérez aussi l'Escher Krëschtmoart sur la place de l'Hôtel de Ville d'Esch-sur-Alzette, où se tenait le marché en 2026. Vérifiez le programme de la nouvelle édition.</p>
+<p>Le Glüwäin, nom officiel du vin chaud, se distingue des boissons chaudes sans alcool proposées dans les chalets. Les Gromperekichelcher sont de petites galettes de pommes de terre frites, servies chaudes. Elles peuvent être accompagnées de compote de pommes.</p>
+<h2>En pratique</h2>
+<p>Pour rejoindre les marchés de la capitale, empruntez le tram gratuit. Les bus et les trains en deuxième classe sont gratuits sur le territoire national. Consultez le plan et les horaires du festival Winterlights avant de partir, notamment pendant les fêtes : en 2026, certains marchés étaient fermés le 25 décembre.</p>
+<div class="encadre"><b>À retenir</b><p>Retenez les noms des places et des marchés. Vérifiez leurs horaires 2027, puis essayez de passer une commande en luxembourgeois.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Chrëschtmaart</strong> : le marché de Noël</li>
+<li><strong>de Glüwäin</strong> : le vin chaud</li>
+<li><strong>d'Gromperekichelcher</strong> : les galettes de pommes de terre</li>
+<li><strong>de Becher</strong> : le gobelet</li>
+<li><strong>de Chrëschtkaddo</strong> : le cadeau de Noël</li>
+<li><strong>de Wanter</strong> : l'hiver</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wou ass de Chrëschtmaart?</em> Où est le marché de Noël ?</li>
+<li><em>Hutt Dir Gromperekichelcher?</em> Avez-vous des galettes de pommes de terre ?</li>
+<li><em>Wat kascht e Glüwäin?</em> Combien coûte un vin chaud ?</li>
+</ul>
+<p>Entraînez-vous à reconnaître ces mots dans les émissions de saison, à la télévision et à la radio <a href="{{home}}">en direct ici</a>.</p>

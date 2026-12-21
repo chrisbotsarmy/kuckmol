@@ -1,0 +1,29 @@
+titre: Vatertag in Luxemburg: Warum im Oktober?
+description: Wann ist Vatertag in Luxemburg? Hier finden Sie den Termin des Pappendag, den Unterschied zum Muttertag und luxemburgische Wörter für Ihre Glückwünsche.
+chapo: Der Vatertag in Luxemburg fällt in den Herbst. Lernen Sie, wie Sie Ihrem Vater auf Luxemburgisch gratulieren.
+slug: vatertag-luxemburg-oktober
+---
+<p>Wenn Sie neu in Luxemburg sind, sollten Sie auf die Termine im Familienkalender achten. Der Vatertag heißt hier <em>Pappendag</em> und findet am ersten Sonntag im Oktober statt. Nutzen Sie den Tag, um Ihrem Vater auf Luxemburgisch gute Wünsche auszurichten und ihm zu danken.</p>
+<h2>Zwei Termine im luxemburgischen Kalender</h2>
+<p>Das Institut national des langues Luxembourg erklärt diesen Termin in seinen Unterrichtsmaterialien für Luxemburgisch. Im selben Dokument steht, dass der Muttertag auf den zweiten Sonntag im Juni fällt. Beide Tage liegen somit mehrere Monate auseinander. Der Gemeindekalender von Larochette für das Jahr 2027 nennt ausdrücklich Sonntag, den 3. Oktober, als Vatertag. Dieser Tag ist kein gesetzlicher Feiertag. In der offiziellen Liste der luxemburgischen Gewerbeaufsicht ITM ist er nicht aufgeführt. Für den Vatertag gibt es daher keinen zusätzlichen gesetzlichen Urlaubstag.</p>
+<h2>In der Praxis</h2>
+<p>Tragen Sie den 3. Oktober in Ihren Kalender ein. Eine selbst geschriebene Karte können Sie mit <em>Alles Guddes fir Pappendag!</em> beginnen. Danken Sie Ihrem Vater anschließend beispielsweise für seine Hilfe. Das Wort <em>Papp</em> heißt Vater, während <em>meng Famill</em> meine Familie bedeutet. Mit <em>Kaddo</em> bezeichnen Sie ein Geschenk.</p>
+<p>Wenn Sie am Sonntag einkaufen wollen, erkundigen Sie sich vorher bei Ihrem Geschäft nach den Öffnungszeiten. Auch ohne einen gesetzlichen Feiertag können die gewöhnlichen Sonntagsöffnungszeiten gelten. Eine handgeschriebene Karte ist gleichzeitig eine Sprachübung. Wählen Sie aus der folgenden Liste zwei Wörter aus und formulieren Sie damit eine persönliche Nachricht in zwei kurzen Sätzen. Lesen Sie die Nachricht einmal laut vor.</p>
+<div class="encadre"><b>Zum Merken</b><p>In Luxemburg ist Vatertag am ersten Sonntag im Oktober. Für 2027 bestätigt der Gemeindekalender den 3. Oktober.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Papp</strong>: der Vater</li>
+<li><strong>de Pappendag</strong>: der Vatertag</li>
+<li><strong>de Sonndeg</strong>: der Sonntag</li>
+<li><strong>d'Famill</strong>: die Familie</li>
+<li><strong>de Kaddo</strong>: das Geschenk</li>
+<li><strong>d'Hëllef</strong>: die Hilfe</li>
+<li><strong>de Wonsch</strong>: der Wunsch</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Alles Guddes fir Pappendag!</em> Alles Gute zum Vatertag!</li>
+<li><em>Merci, Papp, fir deng Hëllef.</em> Danke, Papa, für deine Hilfe.</li>
+<li><em>Mir hunn e Kaddo fir dech.</em> Wir haben ein Geschenk für dich.</li>
+</ul>
+<p>Auf <a href="{{home}}">der Startseite von Kuck mol!</a> können Sie im Radio oder im Fernsehen Gesprächen über die Familie zuhören und Ihren Wortschatz im Alltag erweitern.</p>

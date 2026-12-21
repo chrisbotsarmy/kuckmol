@@ -1,0 +1,30 @@
+titre: Advent in Luxemburg: Adventskranz und Adventskalenner
+description: Erfahren Sie, was Adventskranz und Adventskalender in Luxemburg bedeuten, woher die Bräuche kommen und welche sieben luxemburgischen Wörter Sie dafür brauchen.
+chapo: Mit vier Kerzen und einem Kalender lässt sich die Zeit bis Weihnachten auf zwei unterschiedliche Arten zählen.
+slug: advent-luxemburg-adventskranz-adventskalender
+---
+<p>In Luxemburg begegnen einem in der Vorweihnachtszeit zwei Wörter: Adventskranz und Adventskalenner. Das eine bezeichnet den Kranz, das andere den Kalender. Beide helfen beim Zählen der Zeit bis Weihnachten, allerdings in unterschiedlichem Rhythmus. Der Kranz zählt die Sonntage, der Kalender die Tage.</p>
+<h2>Vier Sonntage und ein Kalender</h2>
+<p>Die Adventszeit eröffnet das christliche Kirchenjahr. Nach Angaben des Erzbistums Luxemburg kommt das Wort Advent aus dem lateinischen adventus und bedeutet Ankunft. Die Christen bereiten sich in dieser Zeit auf das Fest der Geburt Jesu vor. Das Kirchenjahr beginnt mit dem ersten Adventssonntag.</p>
+<p>Jeden Sonntag wird eine weitere Kerze des Adventskranzes angezündet. Am letzten Sonntag vor Weihnachten brennen schließlich vier Kerzen. Der erste beleuchtete Adventskranz dieser Tradition war deutlich größer: 1839 befestigte der Pastor Johann Hinrich Wichern in Hamburg zahlreiche Kerzen an einem Wagenrad. So konnten die Kinder die Tage bis Weihnachten zählen. Später blieben aus Platzgründen die vier Sonntagskerzen übrig.</p>
+<p>Der Adventskalender entstand im 19. Jahrhundert in Deutschland. Vom 1. bis zum 24. Dezember lässt sich täglich ein neues Türchen öffnen. In Luxemburg-Stadt stand 2026 auf dem Place Guillaume II das Adventskalennerhaus, eine Markthütte, deren Fassade wie ein großer Adventskalender gestaltet war.</p>
+<h2>Praktische Hinweise</h2>
+<p>Bereiten Sie vier Kerzen für die Adventssonntage vor. Den Adventskalender können Sie vom 1. Dezember an verwenden. Informieren Sie sich über das Winterlights-Programm für 2027, wenn Sie einen Ausflug in die Stadt planen. Orte und Öffnungszeiten der vergangenen Saison gelten nicht automatisch auch für die nächste.</p>
+<div class="encadre"><b>Zum Merken</b><p>Adventskranz bezeichnet den Kranz mit vier Kerzen für die Sonntage. Adventskalenner ist der Kalender, mit dem man die Tage bis zum Heiligabend zählt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>den Adventskranz</strong>: der Adventskranz</li>
+<li><strong>den Adventskalenner</strong>: der Adventskalender</li>
+<li><strong>den Adventssonndeg</strong>: der Adventssonntag</li>
+<li><strong>d'Käerz</strong>: die Kerze</li>
+<li><strong>d'Dierchen</strong>: das Türchen</li>
+<li><strong>d'Krëppchen</strong>: die Weihnachtskrippe</li>
+<li><strong>de Chrëschtmaart</strong>: der Weihnachtsmarkt</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Mir fänken eng Käerz un.</em> Wir zünden eine Kerze an.</li>
+<li><em>Wou ass den Adventskalenner?</em> Wo ist der Adventskalender?</li>
+<li><em>Haut ass Adventssonndeg.</em> Heute ist Adventssonntag.</li>
+</ul>
+<p>Hören Sie im Dezember in die Radio- und Fernsehsendungen auf <a href="{{home}}">der Startseite von Kuck mol!</a> hinein und achten Sie auf diese Wörter.</p>

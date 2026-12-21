@@ -1,0 +1,30 @@
+titre: Advent in Luxembourg: Adventskranz and Adventskalenner
+description: Explore Advent in Luxembourg: learn why the wreath has four candles, how the Advent calendar began, and seven useful Luxembourgish words for the festive season.
+chapo: A wreath with four candles and a calendar help count the days until Christmas in two different ways.
+slug: advent-luxembourg-wreath-calendar
+---
+<p>There are two useful Luxembourgish words to recognise during Advent: Adventskranz and Adventskalenner. The first is the wreath and the second is the calendar. The wreath marks the Sundays; the calendar marks the days.</p>
+<h2>Four Sundays and a calendar</h2>
+<p>Advent marks the beginning of the Christian liturgical year. According to the Archdiocese of Luxembourg, the word derives from the Latin adventus, meaning arrival. Christians prepare to celebrate the birth of Jesus. The first Sunday of Advent is the beginning of the church year.</p>
+<p>One more candle on the Advent wreath is lit each Sunday. All four candles are lit on the last Sunday before Christmas. The original illuminated wreath in this tradition was considerably larger. In Hamburg in 1839, Pastor Johann Hinrich Wichern placed many candles on a cartwheel to help children count the days until Christmas. Later, only the four Sunday candles were kept to save space.</p>
+<p>The Advent calendar originated in Germany in the nineteenth century. A new small door can be opened each day from 1 to 24 December. In 2026, Luxembourg City's Place Guillaume II featured the Adventskalennerhaus, a chalet with a façade resembling a giant Advent calendar.</p>
+<h2>In practice</h2>
+<p>Prepare four candles for the Advent Sundays. You can start opening the calendar on 1 December. If planning a visit to the capital, check the 2027 Winterlights programme first. Last season's attractions, locations and opening times may not be the same this year.</p>
+<div class="encadre"><b>Remember</b><p>Adventskranz is the wreath with four candles, one for each Advent Sunday. Adventskalenner is the calendar used to count down to Christmas Eve.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>den Adventskranz</strong>: the Advent wreath</li>
+<li><strong>den Adventskalenner</strong>: the Advent calendar</li>
+<li><strong>den Adventssonndeg</strong>: the Advent Sunday</li>
+<li><strong>d'Käerz</strong>: the candle</li>
+<li><strong>d'Dierchen</strong>: the little door</li>
+<li><strong>d'Krëppchen</strong>: the nativity scene</li>
+<li><strong>de Chrëschtmaart</strong>: the Christmas market</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Mir fänken eng Käerz un.</em> We are lighting a candle.</li>
+<li><em>Wou ass den Adventskalenner?</em> Where is the Advent calendar?</li>
+<li><em>Haut ass Adventssonndeg.</em> Today is an Advent Sunday.</li>
+</ul>
+<p>Listen for these words in December's seasonal radio broadcasts and television programmes on <a href="{{home}}">the Kuck mol! home page</a>.</p>

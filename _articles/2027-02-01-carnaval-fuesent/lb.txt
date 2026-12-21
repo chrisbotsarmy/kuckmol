@@ -1,0 +1,31 @@
+titre: D'Fuesent: Kavalkaden a Fueskichelcher zu Lëtzebuerg
+description: Wéini ass d'Fuesent 2027 zu Lëtzebuerg? Entdeckt d'Kavalkaden zu Dikrech, Schëffleng a Waasserbëlleg, déi traditionell Fueskichelcher an déi passend Wierder.
+chapo: Plangt Är Ausflich fir d'Fuesent a léiert, wéi déi verschidde Fueskichelcher heeschen.
+slug: fuesent-kavalkaden-fueskichelcher
+---
+<p>Zu Lëtzebuerg fänkt d'Fueszäit ëm Liichtmëssdag, den 2. Februar, un. Och nom Äschermëttwoch ginn nach Fuesbaler a Kavalkaden organiséiert. Lokal Veräiner preparéieren déi grouss Ëmzich an d'Fester fir Kanner an Erwuessener.</p>
+<h2>Dräi Datumer fir de Kalenner</h2>
+<p>2027 ass d'Kavalkad zu Dikrech fir de Sonndeg, 7. Februar, um 14 Auer annoncéiert. Et gëtt Musek, an d'Woe fueren duerch d'Stad. Zu Schëffleng ass den Ëmzuch de 14. Februar an der Avenue de la Libération geplangt. Zu Waasserbëlleg ass d'Nuetskavalkad fir de Samschdeg, 6. Mäerz, annoncéiert.</p>
+<p>De Sonndeg an de Méindeg vun der Fuesent hunn hir eegen Nimm: Fuessonndeg a Fuesméindeg. De Fuesméindeg ass kee gesetzleche Feierdag am ganze Land. Am Privatsecteur hänkt e fräien Dag ënner anerem vum Kollektivvertrag of.</p>
+<h2>Wat gëtt et op der Fuesent z'iessen?</h2>
+<p>D'Fueskichelcher hunn net alleguer déiselwecht Form. Verwurrelter sinn aus Deeg a gesinn aus wéi Kniet. Et kënnt Pudderzocker drop. Nonnefäscht si kleng Fueskichelcher. Maisercher si geformt wéi kleng Mais. Frot an der Bäckerei, wéi eng Zorten et gëtt.</p>
+<h2>Fir den Alldag</h2>
+<p>Kuckt virum Fortgoen no, wéini d'Evenement ufänkt. Fir eng Nuetskavalkad sinn déck Kleeder nëtzlech. Kontrolléiert och de Bus- an Zuchhoraire, well d'Stroosse fir den Ëmzuch gespaart kënne sinn. Wann Dir Fueskichelcher kaaft, kënnt Dir hiren Numm op Lëtzebuergesch soen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Nom Äschermëttwoch ass d'Fueszäit nach net iwwerall eriwwer. Verschidde Kavalkade sinn och am Mäerz.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Fuesent</strong>: d'Zäit vun de Fuesbaler an Ëmzich</li>
+<li><strong>d'Kavalkad</strong>: en Ëmzuch mat Woe a Musek</li>
+<li><strong>de Fuesgeck</strong>: eng Persoun am Fueskostüm</li>
+<li><strong>de Fuessonndeg</strong>: de Sonndeg vun der Fuesent</li>
+<li><strong>de Fuesméindeg</strong>: de Méindeg vun der Fuesent</li>
+<li><strong>déi Verwurrelter</strong>: séiss Kichelcher a Form vu Kniet</li>
+<li><strong>d'Fueskichelcher</strong>: Kichelcher, déi ee fir d'Fuesent ësst</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass d'Kavalkad?</em></li>
+<li><em>Mir ginn op Dikrech.</em></li>
+<li><em>Ech hätt gär Fueskichelcher.</em></li>
+</ul>
+<p>Kuckt a lauschtert Reportagen iwwer d'Fuesent live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, d'Nimm vun de Stied an d'Datumer ze verstoen.</p>

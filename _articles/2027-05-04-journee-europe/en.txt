@@ -1,0 +1,30 @@
+titre: Why 9 May is a public holiday in Luxembourg
+description: Why is 9 May a public holiday in Luxembourg? Discover the Schuman Declaration of 1950, the meaning of Europe Day and seven useful words in Luxembourgish.
+chapo: Europe Day commemorates the start of the European project. In Luxembourg, it is also a statutory public holiday.
+slug: europe-day-9-may
+---
+<p>The European Union celebrates Europe Day on 9 May. Luxembourg made it a statutory public holiday in 2019. In 2027, this date falls on a Sunday.</p>
+<h2>A historic plan for peace</h2>
+<p>On 9 May 1950, French Foreign Minister Robert Schuman proposed bringing French and German coal and steel production together under a common authority. Other European countries would be able to join the project. Its purpose was to encourage cooperation and to prevent another war.</p>
+<p>The plan led to the European Coal and Steel Community. Luxembourg was one of its six founding countries, alongside Belgium, France, West Germany, Italy and the Netherlands. This was an important first step towards European integration. Today, Europe Day marks this anniversary and celebrates peace and cooperation across Europe.</p>
+<p>Luxembourg added Europe Day to its list of statutory public holidays through a law adopted on 25 April 2019. That does not mean that every EU member country has the same public holiday calendar.</p>
+<h2>Practical information</h2>
+<p>As 9 May 2027 falls on a Sunday, employees who do not normally work on Sundays may be entitled to a compensatory day off under the Labour Inspectorate's rules. Check official announcements from your municipality and the European institutions for activities or visits before travelling. Practise saying the date in Luxembourgish and asking where a celebration takes place.</p>
+<div class="encadre"><b>Remember</b><p>Europe Day commemorates the Schuman Declaration of 9 May 1950. It has been a statutory public holiday in Luxembourg since 2019.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>den Europadag</strong>: Europe Day</li>
+<li><strong>d'Europäesch Unioun</strong>: the European Union</li>
+<li><strong>de Fridden</strong>: peace</li>
+<li><strong>d'Zesummenaarbecht</strong>: cooperation</li>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+<li><strong>de Fändel</strong>: the flag</li>
+<li><strong>d'Deklaratioun</strong>: the declaration</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Den néngte Mee ass Europadag.</em> The ninth of May is Europe Day.</li>
+<li><em>Lëtzebuerg ass an der Europäescher Unioun.</em> Luxembourg is in the European Union.</li>
+<li><em>Wou ass d'Feier?</em> Where is the celebration?</li>
+</ul>
+<p>Listen to Europe Day reports on <a href="{{home}}">the Kuck mol! home page</a>. Try to recognise words about peace and cooperation when they occur in a Luxembourgish news bulletin.</p>

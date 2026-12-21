@@ -1,0 +1,32 @@
+titre: Am Summer weiderléieren: 5 Emissiounen op Lëtzebuergesch
+description: Kuckt an lauschtert am Summer fënnef Lëtzebuerger Emissiounen. Mat kuerzen Übunge kënnt Dir Äert Lëtzebuergesch trainéieren, och wann de Cours Paus mécht.
+chapo: Fënnef Emissiounen hëllefen Iech, och an der Vakanz weider Lëtzebuergesch ze léieren.
+slug: summer-emissiounen-letzebuergesch
+---
+<p>Äre Sproochecours mécht eng Paus an der Vakanz? Dir kënnt och am Summer Lëtzebuergesch héieren. Op RTL Play ginn et dës fënnef Emissiounen. Wielt léiwer e klengen Deel, dee gutt bei Ären Niveau passt.</p>
+<h2>Dräi Emissiounen op der Tëlee</h2>
+<p><strong><a href="https://play.rtl.lu/shows/lb/journal/episodes" target="_blank" rel="noopener">De Journal</a></strong> bréngt d'Noriichten aus Lëtzebuerg an aus der Welt. Lauschtert op d'Nimm vun de Stied, op d'Zuelen an op d'Datumer. Kuckt och d'Biller a kontrolléiert, ob Dir d'Theema verstanen hutt.</p>
+<p>Am <strong><a href="https://play.rtl.lu/shows/lb/de-magazin/episodes" target="_blank" rel="noopener">Magazin</a></strong> gesitt Dir Reportagen iwwer d'Liewen zu Lëtzebuerg. Sicht Iech e Sujet eraus, deen Dir schonn e bësse kennt. Beschreift ee Bild mat Ären eegene Wierder. Dat geet och mat engem ganz einfache Saz.</p>
+<p>Am <strong><a href="https://play.rtl.lu/shows/lb/kloertext/episodes" target="_blank" rel="noopener">Kloertext</a></strong> schwätzen Invitéeën iwwer en Theema. Lauschtert um Niveau B1 op eng Fro an op d'Äntwert. Probéiert ze verstoen, wat déi Persoun dozou seet.</p>
+<h2>Zwou Emissioune fir de Radio</h2>
+<p>Am <strong><a href="https://play.rtl.lu/shows/lb/background/episodes" target="_blank" rel="noopener">Background</a></strong> geet et ëm aktuell Sujeten. Lauschtert e kuerzen Deel vum Gespréich ouni Bild. Schreift op, ëm wat et geet. Wann Dir dat net erausfanne kënnt, wielt en aneren Deel.</p>
+<p>Am <strong><a href="https://play.rtl.lu/shows/lb/afterwork/episodes" target="_blank" rel="noopener">Afterwork</a></strong> héiert Dir en Interview an enger entspaanter Atmosphär. D'Leit erzielen Iwwerleeungen an Erënnerungen. Lauschtert op d'Wierder, déi soen, wéini eppes geschitt ass.</p>
+<h2>An der Praxis</h2>
+<p>Huelt Är Kopfhörer mat an d'Vakanz. Huelt Iech all Dag fofzéng Minutten Zäit. Lauschtert fir d'éischt ouni Paus, duerno nach eng Kéier. Schreift dräi nei Wierder op a sot eng Kéier ee Saz no. Kuckt am Katalog no, wéi eng Emissiounen Dir fannt.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Mat Biller kënnt Dir Är Iddien iwwer de Sujet kontrolléieren. Mat Radio trainéiert Dir Äert Ouer ouni Biller. Wielt eng Emissioun, déi Iech wierklech interesséiert.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Emissioun</strong>: e Programm um Radio oder op der Tëlee</li>
+<li><strong>d'Noriichten</strong>: Informatiounen iwwer dat, wat geschitt ass</li>
+<li><strong>d'Bild</strong>: dat, wat ee gesäit</li>
+<li><strong>d'Fro</strong>: dat, wat ee vun engem wësse wëll</li>
+<li><strong>d'Äntwert</strong>: dat, wat een op eng Fro seet</li>
+<li><strong>den Interview</strong>: e Gespréich mat Froen an Äntwerten</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini fänkt d'Emissioun un?</em></li>
+<li><em>Kanns du dat widderhuelen?</em></li>
+<li><em>Wat bedeit dat Wuert?</em></li>
+</ul>
+<p>Dir fannt de Radio an d'Tëlee och live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

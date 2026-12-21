@@ -1,0 +1,29 @@
+titre: Gebakene Fësch, Gromperekichelcher : le vocabulaire de la Fouer
+description: Que manger à la Schueberfouer ? Découvrez le poisson frit, les galettes de pommes de terre et les mots luxembourgeois pour commander aux stands de la fête.
+chapo: Au restaurant ou devant un stand, apprenez les mots pour reconnaître les spécialités de la grande foire et commander en luxembourgeois.
+slug: vocabulaire-fouer-poisson-galettes
+---
+<p>À la Schueberfouer, les menus permettent d'apprendre le luxembourgeois autrement qu'en classe. Deux spécialités portent des noms à reconnaître avant même de commander : le gebakene Fësch et les Gromperekichelcher. La foire se tient au champ du Glacis, à Luxembourg-ville.</p>
+<h2>Deux spécialités à reconnaître</h2>
+<p>Le Fouerfësch est traditionnellement un merlan préparé avec une pâte à base de levure de bière. Il est notamment servi avec des frites. Sur un menu, le mot Fësch désigne le poisson, tandis que gebakene précise ici qu'il est frit. Demandez au serveur quelle espèce de poisson est proposée aujourd'hui.</p>
+<p>Les Gromperekichelcher sont de petites galettes de pommes de terre râpées et frites. Décomposez le long mot en deux parties : Gromperen, les pommes de terre, et Kichelcher, les petites galettes ou pâtisseries. Le portail officiel du Luxembourg mentionne la compote de pommes comme accompagnement traditionnel. Les amandes grillées et le nougat figurent aussi parmi les produits proposés dans les étals de l'allée Scheffer.</p>
+<h2>En pratique</h2>
+<p>La Ville annonce la Fouer du 20 août au 8 septembre 2027. Les établissements de restauration peuvent ouvrir dès 11 heures et les attractions à partir de midi selon l'horaire annoncé. Consultez le programme de la Ville avant votre visite. Pour commander, commencez par une portion et indiquez si vous souhaitez un accompagnement. Vérifiez le prix affiché et demandez les ingrédients au personnel si nécessaire.</p>
+<div class="encadre"><b>À retenir</b><p>Le Fouerfësch est une spécialité de poisson frit. Les Gromperekichelcher se commandent souvent au pluriel, notamment si vous souhaitez plusieurs galettes.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Fouer</strong> : la foire</li>
+<li><strong>de Fësch</strong> : le poisson</li>
+<li><strong>d'Gromperen</strong> : les pommes de terre</li>
+<li><strong>d'Gromperekichelcher</strong> : les galettes de pommes de terre</li>
+<li><strong>d'Fritten</strong> : les frites</li>
+<li><strong>den Äppelkompott</strong> : la compote de pommes</li>
+<li><strong>de Präis</strong> : le prix</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech hätt gär Fritten.</em> Je voudrais des frites.</li>
+<li><em>Ass dat mat Fësch?</em> Est-ce avec du poisson ?</li>
+<li><em>Wat kascht eng Portioun?</em> Combien coûte une portion ?</li>
+</ul>
+<p>Repérez ces spécialités dans les reportages sur la Fouer à la télé et à la radio <a href="{{home}}">en direct ici</a>.</p>

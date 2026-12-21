@@ -1,0 +1,29 @@
+titre: Meekranz: der Maikranz und Ausflüge in den Wald
+description: Was bedeutet der Meekranz in Luxemburg? Lernen Sie den Maikranz, die Bräuche am 1. Mai und den luxemburgischen Wortschatz für Wald und Frühling kennen.
+chapo: Grüne Kränze schmücken am 1. Mai die Ortschaften. Entdecken Sie den Frühlingsbrauch und lernen Sie die passenden Wörter.
+slug: maikranz-erster-mai
+---
+<p>Der 1. Mai ist in Luxemburg ein gesetzlicher Feiertag. Am Tag der Arbeit wird zugleich der Frühling begrüßt. Ein sichtbares Zeichen dafür ist der Meekranz, ein Kranz aus grünem Laub.</p>
+<h2>Ein Kranz für den Frühling</h2>
+<p>Einwohner und örtliche Vereine flechten Kränze aus jungen Zweigen. Sie schmücken damit Wohnhäuser, Gemeindegebäude und öffentliche Plätze. Früher stellte man auch Maibäume auf. Mit dem geflochtenen Kranz wird diese Tradition bis heute weitergeführt. Achten Sie bei einem Spaziergang darauf, wie unterschiedlich die Kränze aussehen können. So verbinden Sie das ungewohnte Wort Meekranz mit einem konkreten Gegenstand.</p>
+<p>An diesem Feiertag kommen viele Menschen zusammen oder gehen ins Freie. Gewerkschaftliche Veranstaltungen erinnern gleichzeitig an den Tag der Arbeit. Auch der Begriff Maitrank gehört zum Monat Mai. Er bezeichnet ein Getränk. Ein Meekranz ist dagegen ein Gegenstand, den man als Schmuck aufhängt.</p>
+<h2>Praktische Hinweise</h2>
+<p>2027 fällt der 1. Mai auf einen Samstag. Prüfen Sie den Veranstaltungskalender Ihrer Gemeinde, wenn Sie ein lokales Fest besuchen möchten. Bei einem Waldspaziergang sollten Sie die Pflanzen stehen lassen und keine Zweige ohne Erlaubnis mitnehmen. Einen eigenen Kranz können Sie mit bereits vorhandenem Material gestalten. Versuchen Sie dabei, die Arbeitsschritte auf Luxemburgisch zu benennen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Meekranz besteht aus Grün und steht für den Frühling. Der 1. Mai ist zugleich der gesetzliche Feiertag zum Tag der Arbeit.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Meekranz</strong>: der Maikranz</li>
+<li><strong>d'Fréijoer</strong>: der Frühling</li>
+<li><strong>de Bësch</strong>: der Wald</li>
+<li><strong>de Bam</strong>: der Baum</li>
+<li><strong>d'Blat</strong>: das Blatt</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+<li><strong>de Maitrank</strong>: das Maigetränk</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wou hänkt de Meekranz?</em> Wo hängt der Maikranz?</li>
+<li><em>Mir ginn an de Bësch.</em> Wir gehen in den Wald.</li>
+<li><em>Den éischte Mee ass e Feierdag.</em> Der erste Mai ist ein Feiertag.</li>
+</ul>
+<p>Verfolgen Sie die Berichte über den 1. Mai im luxemburgischen Radio oder Fernsehen auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Hören Sie besonders auf Wörter für Natur und Frühling.</p>

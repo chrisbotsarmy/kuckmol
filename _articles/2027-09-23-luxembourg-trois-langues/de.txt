@@ -1,0 +1,30 @@
+titre: Luxemburg, das Land der drei Sprachen: wer spricht was und wann?
+description: Welche Sprache spricht man in Luxemburg? Erfahren Sie, welche Rolle Luxemburgisch, Französisch und Deutsch in Verwaltung, Beruf und Alltag heute spielen.
+chapo: Im Rathaus, bei der Arbeit und im Geschäft hängt die verwendete Sprache von der jeweiligen Situation ab.
+slug: luxemburg-drei-sprachen-alltag
+---
+<p>Vielleicht hören Sie morgens Luxemburgisch, sprechen im Geschäft Französisch und lesen anschließend eine deutschsprachige Zeitung. In Luxemburg sind drei Verwaltungssprachen gesetzlich anerkannt. Das bedeutet jedoch nicht, dass die Menschen im Alltag überall dieselben Sprachen verwenden.</p>
+<h2>Drei Sprachen mit verschiedenen Aufgaben</h2>
+<p>Das Gesetz vom 24. Februar 1984 legt Luxemburgisch als Nationalsprache fest. Gesetze und ihre Durchführungsbestimmungen werden auf Französisch verfasst. Bei Übersetzungen dieser Texte ist die französische Fassung maßgebend.</p>
+<p>Bei Behörden und vor Gericht können alle drei Sprachen verwendet werden, soweit keine besonderen Vorschriften gelten. Wenn Sie eine Anfrage auf Luxemburgisch, Deutsch oder Französisch an eine Behörde richten, muss diese möglichst in der gewählten Sprache antworten. Das ist allerdings keine unbedingte Garantie, dass Sie in jedem Fall eine Antwort in dieser Sprache erhalten.</p>
+<h2>Welche Sprache spricht man im Alltag?</h2>
+<p>Die Volkszählung von 2021 liefert konkrete Zahlen. Von den Einwohnern, die in Luxemburg arbeiten und die Frage nach den am Arbeitsplatz üblichen Sprachen beantworteten, nannten 69,2 Prozent Französisch und 54,4 Prozent Luxemburgisch. Auf Englisch entfielen 40 Prozent und auf Deutsch 29,5 Prozent. Mehrere Antworten waren möglich. Die Zahlen messen nicht, wie gut die Befragten die Sprachen beherrschen. Das offizielle Länderportal weist darauf hin, dass Französisch vor allem im Handel und in der Gastronomie verbreitet ist. Deutsch spielt in der gedruckten Presse eine wichtige Rolle.</p>
+<h2>In der Praxis</h2>
+<p>Beginnen Sie ein Gespräch mit « Moien ». Bitten Sie Ihr Gegenüber, etwas zu wiederholen oder langsamer zu sprechen, wenn Sie etwas nicht verstanden haben. Für eine schriftliche Anfrage an eine Behörde können Sie eine der drei Verwaltungssprachen verwenden.</p>
+<div class="encadre"><b>Zum Merken</b><p>Luxemburgisch ist die Nationalsprache. Luxemburgisch, Deutsch und Französisch sind die drei Verwaltungssprachen. Im Alltag entscheidet der Kontext.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Sprooch</strong>: die Sprache</li>
+<li><strong>d'Aarbecht</strong>: die Arbeit</li>
+<li><strong>d'Gemeng</strong>: die Gemeinde</li>
+<li><strong>d'Fro</strong>: die Frage</li>
+<li><strong>d'Äntwert</strong>: die Antwort</li>
+<li><strong>d'Gespréich</strong>: das Gespräch</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Sprechen Sie Luxemburgisch?</li>
+<li><em>Kënnt Dir dat widderhuelen?</em> Können Sie das wiederholen?</li>
+<li><em>Wat heescht dat?</em> Was heißt das?</li>
+</ul>
+<p>Hören Sie sich auf <a href="{{home}}">der Startseite von Kuck mol!</a> die Nachrichten und Diskussionen an und machen Sie sich mit dem Klang und dem Rhythmus der luxemburgischen Sprache vertraut.</p>

@@ -1,0 +1,31 @@
+titre: Klibberen: Firwat ginn d'Kanner mat de Klibberen duerch d'Stroossen?
+description: Firwat klibberen d'Kanner zu Lëtzebuerg virun Ouschteren? Hei fannt Dir d'Geschicht vun de Klacken, de Klibber aus Holz an déi néideg Wierder fir de Brauch.
+chapo: An der Zäit virun Ouschtere ginn d'Kanner mat de Klibberen duerch d'Duerf. Si ersetzen de Klang vun de Klacken.
+slug: klibberen-letzebuerg
+---
+<p>An den Deeg virun Ouschteren héiert een a verschiddenen Dierfer e spezielle Kaméidi op der Strooss. D'Kanner gi klibberen. Mat hirem Instrument ersetzen si de Klang vun de Kiercheklacken.</p>
+<h2>Firwat si Klacke roueg?</h2>
+<p>Eng Legend erzielt, datt d'Klacken no der Mass um Gréngendonneschdeg op Roum fléien. Si sollen do de Poopst säi Segen kréien. An där Zäit iwwerhuelen d'Kanner hir Aufgab. Si ginn duerch d'Stroossen a maache mat de Klibbere Kaméidi. Si erënneren d'Leit un d'Zäite fir ze bieden.</p>
+<p>2027 ass Gréngendonneschdeg de 25. Mäerz. Ouschterdag ass dräi Deeg méi spéit, de 28. Mäerz. Well den Datum vun Ouschteren ännert, ass dat net all Joer de selwechten Datum.</p>
+<h2>Wéi funktionéiert de Klibber?</h2>
+<p>De Klibber ass en Instrument aus Holz. E Rad mat Zänn schléit géint eng dënn, flexibel Zong, wann et gedréint gëtt. Sou entsteet ëmmer nees dee selwechte Klang. Beim Klibbere kënnen d'Kanner och dat traditionellt Klibberlidd sangen. Ouschtermuer kënne si als Belounung Eeër an heiansdo Suen am Duerf kréien.</p>
+<h2>Fir den Alldag</h2>
+<p>De genaue Wee duerch d'Duerf ass net iwwerall deen nämmlechten. Frot bei der Gemeng oder der Par no, ob a wou d'Kanner dëst Joer klibbere ginn. Wann Dir de Klang héiert, kënnt Dir kucken, wéi d'Instrument funktionéiert.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>De Klibber ersetzt an där Zäit d'Klack. D'Kanner klibberen, fir d'Leit un d'Zäit vum Gebiet ze erënneren.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Klibber</strong>: en Instrument aus Holz, dat klappert</li>
+<li><strong>d'Klack</strong>: en Instrument, dat an der Kierch laut kléngt</li>
+<li><strong>d'Kand</strong>: e jonke Mënsch</li>
+<li><strong>d'Duerf</strong>: eng kleng Uertschaft mat Haiser</li>
+<li><strong>d'Kierch</strong>: d'Gebai, wou d'Leit bieden</li>
+<li><strong>d'Ouschteree</strong>: en Ee, dat ee fir Ouschtere kritt</li>
+<li><strong>d'Gebiet</strong>: Wierder, mat deenen ee mat Gott schwätzt</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>D'Kanner gi klibberen.</em></li>
+<li><em>D'Klacke si roueg.</em></li>
+<li><em>Wéini komme si duerch d'Duerf?</em></li>
+</ul>
+<p>Kuckt d'Reportagen iwwer Ouschteren a lauschtert de Klibbere no. Dir fannt d'Televisioun an de Radio live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

@@ -1,0 +1,31 @@
+titre: Schueberfouer: dates, history and tips for the country's biggest fair
+description: Find the official dates for Schueberfouer 2027, discover its medieval origins and get practical tips for visiting Luxembourg's biggest funfair on the Glacis.
+chapo: The Fouer returns from 20 August to 8 September 2027. Here's what to know before visiting the Glacis.
+slug: schueberfouer-dates-history-tips
+---
+<p>From Friday 20 August to Wednesday 8 September 2027, the Schueberfouer takes place on the Glacis in Luxembourg City. The capital's municipal authority has published these dates. Luxembourgish speakers also call this huge annual funfair simply the Fouer.</p>
+<h2>From medieval market to funfair</h2>
+<p>The Schueberfouer was founded in 1340 by John the Blind, Count of Luxembourg and King of Bohemia. The original market lasted eight days. Traders sold livestock and other goods. It was very different from the amusement rides that you can find there today.</p>
+<p>There are two possible explanations for the name Schueberfouer: a reference to the former Holy Spirit plateau, known as Schadebourg, or to the word Schober, associated with harvest time. The official Luxembourg country portal says the precise origin is uncertain.</p>
+<h2>What is there to do on the Glacis?</h2>
+<p>The City describes the Schueberfouer as the largest funfair in the Greater Region. It occupies four hectares of the Glacis. Alongside the rides, you can try Luxembourg's Gromperekichelcher, traditional savoury potato fritters. Food is part of the fairground experience.</p>
+<p>The traditional Hämmelsmarsch procession accompanies the opening of the fair, with musicians playing behind a shepherd and sheep.</p>
+<h2>In practice</h2>
+<p>Set aside a budget for rides and refreshments. Buses and trams are free in Luxembourg, including for tourists. Before your visit, check the City's official website for access arrangements and confirmed opening hours for 2027. Plan your journey home before setting out, particularly if you intend to stay until late in the evening.</p>
+<div class="encadre"><b>Remember</b><p>Remember the dates: 20 August to 8 September, on the Glacis. Today's huge funfair grew out of a medieval market.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Fouer</strong>: the fair</li>
+<li><strong>d'Kiermes</strong>: the funfair</li>
+<li><strong>d'Riserad</strong>: the Ferris wheel</li>
+<li><strong>d'Achterban</strong>: the roller coaster</li>
+<li><strong>d'Päerderchersspill</strong>: the merry-go-round</li>
+<li><strong>de Beignet</strong>: the doughnut</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini fänkt d'Fouer un?</em> When does the fair start?</li>
+<li><em>Wou ass d'Riserad?</em> Where is the big wheel?</li>
+<li><em>Wéi vill kascht dat?</em> How much does that cost?</li>
+</ul>
+<p>For local coverage of the Schueberfouer, find Luxembourgish television and radio live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

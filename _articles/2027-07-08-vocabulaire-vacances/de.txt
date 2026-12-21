@@ -1,0 +1,22 @@
+titre: Schéi Vakanz! Wortschatz für die Ferien
+description: Bereiten Sie sich auf die Ferien 2027 vor: luxemburgische Wörter für den Bahnhof, das Hotel und die Reise, dazu die Schulferientermine und drei Übungssätze.
+chapo: Wünschen Sie jemandem schöne Ferien und lernen Sie die Wörter, die Sie unterwegs am Bahnhof und im Hotel brauchen.
+slug: ferien-wortschatz-luxemburgisch
+---
+<p>Wer Kollegen oder Nachbarn schöne Ferien wünschen möchte, sagt auf Luxemburgisch <em>Schéi Vakanz!</em> Das Wort <em>Vakanz</em> steht in diesem Ausdruck im Singular, obwohl die deutschen Ferien im Plural stehen. Für eine gute Reise können Sie auch <em>Gutt Rees!</em> wünschen.</p>
+<h2>Über die Ferien sprechen und unterwegs sein</h2>
+<p>Die Sommerferien der öffentlichen Schulen in Luxemburg beginnen 2027 am Freitag, dem 16. Juli, und enden am Dienstag, dem 14. September. Der nächste Schultag ist Mittwoch, der 15. September. Rund um das Schuljahresende werden Sie den Ausdruck <em>Grouss Vakanz</em> für die Sommerferien hören.</p>
+<p>Wenn Sie andere Gegenden des Landes erkunden möchten, können Sie innerhalb Luxemburgs kostenlos mit Bus, Straßenbahn und Zug in der zweiten Klasse fahren. Diese Regelung gilt seit dem 29. Februar 2020, auch für Besucher. Für die erste Klasse im Zug und bei grenzüberschreitenden Verbindungen sollten Sie sich über die erforderlichen Fahrkarten informieren.</p>
+<p>Am Bahnhof können Sie fragen, wo Ihr Zug steht. Wenn Sie ein Zimmer gebucht haben, kommt Ihnen das Wort <em>Hotel</em> bekannt vor. Hören Sie sich im Wörterbuch LOD an, wie es auf Luxemburgisch ausgesprochen wird.</p>
+<h2>In der Praxis</h2>
+<p>Prüfen Sie vor der Abreise ins Ausland Ihre Ausweispapiere und die Einreisebestimmungen Ihres Reiseziels. Mobilitéit hilft bei der Reiseplanung innerhalb Luxemburgs. Internationale Bahnverbindungen finden Sie bei den jeweiligen Bahnunternehmen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Schulferien sind nicht automatisch Urlaub für alle Arbeitnehmer. Lernen Sie einige Ausdrücke für unterwegs und überprüfen Sie Ihre Reisedokumente rechtzeitig.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul><li><strong>d'Vakanz</strong>: die Ferien, der Urlaub</li><li><strong>d'Rees</strong>: die Reise</li><li><strong>den Zuch</strong>: der Zug</li><li><strong>d'Gare</strong>: der Bahnhof</li><li><strong>den Hotel</strong>: das Hotel</li><li><strong>de Pass</strong>: der Reisepass</li><li><strong>de Summer</strong>: der Sommer</li></ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Schéi Vakanz!</em> Schöne Ferien!</li>
+<li><em>Wou ass d'Gare?</em> Wo ist der Bahnhof?</li>
+<li><em>Mir hunn en Hotel reservéiert.</em> Wir haben ein Hotel gebucht.</li>
+</ul>
+<p>Hören Sie vor Ihrem Ausflug den Wetterbericht sowie die Verkehrsmeldungen im Radio auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Versuchen Sie, die Ortsnamen und Uhrzeiten in den Meldungen zu erkennen.</p>

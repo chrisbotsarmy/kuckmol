@@ -1,0 +1,32 @@
+titre: Kleeserchersdag : le Kleeschen, le Houseker et le jour sans école
+description: Le 6 décembre, le Kleeschen et le Houseker rendent visite aux enfants au Luxembourg. Découvrez le congé scolaire, les coutumes et les mots de la Saint-Nicolas.
+chapo: Pourquoi les élèves du fondamental n'ont-ils pas classe le 6 décembre ? Faites connaissance avec Saint-Nicolas et son compagnon.
+slug: kleeserchersdag-kleeschen-houseker
+---
+<p>Au Luxembourg, la Saint-Nicolas, ou Kleeserchersdag, a lieu le 6 décembre. Deux personnages marquent cette fête des enfants : le Kleeschen, qui offre des présents, et son compagnon, le Houseker.</p>
+<h2>Qui est le Kleeschen ?</h2>
+<p>Ce personnage s'inspire de Nicolas de Myre, un évêque chrétien du IVe siècle, célèbre pour sa générosité. Le Houseker, appelé père Fouettard en français, accompagne le Kleeschen. Selon la coutume, il rappelle aux enfants qui n'ont pas été sages qu'une brindille pourrait remplacer les friandises.</p>
+<p>À Wiltz, un épisode historique a donné une autre dimension à la Saint-Nicolas. Le 5 décembre 1944, des soldats américains ont organisé une fête pour les enfants de la ville. L'un d'eux a joué le rôle du Kleeschen. La tradition locale commémore leur geste.</p>
+<h2>Une assiette et un jour sans classe</h2>
+<p>Le soir du 5 décembre, les enfants préparent une assiette pour recevoir leurs surprises. Ils y découvrent le lendemain des douceurs et des cadeaux. Parmi les spécialités figure le Boxemännchen, un petit bonhomme en brioche.</p>
+<p>Le calendrier scolaire prévoit un congé le lundi 6 décembre 2027 pour les enfants de l'enseignement fondamental uniquement. Ce n'est pas un jour férié légal pour l'ensemble des salariés.</p>
+<h2>En pratique</h2>
+<p>Organisez la garde des enfants du fondamental pour cette journée. Pour écrire au Kleeschen, POST Luxembourg annonce chaque année un service de courrier gratuit, de novembre au 6 décembre. Consultez les <a href="https://www.post.lu/fr/particuliers/support/courrier/courrier/affranchir/comment-envoyer-une-lettre-au-kleeschen" target="_blank" rel="noopener">instructions de POST</a> avant l'envoi.</p>
+<div class="encadre"><b>À retenir</b><p>Le Kleeschen offre des cadeaux, tandis que le Houseker incarne le rappel à la bonne conduite. Le congé scolaire du 6 décembre ne concerne que le fondamental.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Kleeserchersdag</strong> : la Saint-Nicolas</li>
+<li><strong>de Kleeschen</strong> : Saint-Nicolas</li>
+<li><strong>den Houseker</strong> : le père Fouettard</li>
+<li><strong>den Teller</strong> : l'assiette</li>
+<li><strong>de Bréif</strong> : la lettre</li>
+<li><strong>d'Séissegkeet</strong> : la friandise</li>
+<li><strong>de Congé</strong> : le congé</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass Kleeserchersdag?</em> Quand a lieu la Saint-Nicolas ?</li>
+<li><em>Hues du dem Kleeschen e Bréif geschriwwen?</em> As-tu écrit une lettre à Saint-Nicolas ?</li>
+<li><em>D'Kanner hunn de 6. Dezember schoulfräi.</em> Les enfants n'ont pas école le 6 décembre.</li>
+</ul>
+<p>Écoutez les reportages sur la Saint-Nicolas à la télévision et à la radio, <a href="{{home}}">en direct ici</a>, pour reconnaître les noms de ces personnages.</p>

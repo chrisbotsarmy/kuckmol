@@ -1,0 +1,31 @@
+titre: Ostern in Luxemburg: wichtige Daten und Feiertage
+description: Wann ist Ostern 2027 in Luxemburg? Alle wichtigen Termine, der gesetzliche Feiertag, die Schulferien und nützliche Wörter für die Planung im Überblick.
+chapo: Am 28. und 29. März 2027 ist Ostern. Der Ostermontag ist in Luxemburg ein gesetzlicher Feiertag. So planen Sie den Feiertag und die Schulferien.
+slug: ostern-luxemburg-feiertage
+---
+<p>Ostern fällt nicht jedes Jahr auf dasselbe Datum. Im Jahr 2027 ist der Ostersonntag am 28. März. Die kirchlichen Osterfeiern beginnen allerdings schon vorher.</p>
+<h2>Welche Tage sind gesetzliche Feiertage?</h2>
+<p>Am 26. März ist Karfreitag. Dieser Tag gehört in Luxemburg nicht zu den elf gesetzlichen Feiertagen. Aus dem Feiertagskalender eines Nachbarlandes können Sie daher nicht ableiten, dass Sie in Luxemburg am Karfreitag frei haben.</p>
+<p>Am 28. März feiern die Menschen Ostern. Der Ostermontag am 29. März, auf Luxemburgisch Ouschterméindeg, ist der gesetzliche Osterfeiertag. Er steht auf dem offiziellen Feiertagskalender der luxemburgischen Gewerbeaufsicht ITM.</p>
+<h2>Wann haben die Schulen Ferien?</h2>
+<p>Laut dem Kalender des Bildungsministeriums dauern die Osterferien von Samstag, dem 27. März, bis Sonntag, dem 11. April 2027. Für Familien sind die beiden Daten besonders wichtig, wenn sie die Betreuung der Kinder oder den Urlaub planen. Schulferien sind aber nicht das Gleiche wie gesetzliche Feiertage. Eltern haben in diesem Zeitraum nicht automatisch frei.</p>
+<h2>Praktische Hinweise</h2>
+<p>Erkundigen Sie sich vor dem Einkauf am Ostermontag nach den tatsächlichen Öffnungszeiten Ihres Geschäfts. Die gesetzlich erlaubten Öffnungszeiten bedeuten nicht, dass der Laden tatsächlich geöffnet ist. Müssen Sie an gesetzlichen Feiertagen arbeiten, fragen Sie beim Arbeitgeber nach den für Sie geltenden Regeln. Notieren Sie sich neben den Ferienterminen auch den einzelnen gesetzlichen Feiertag. Das erleichtert die Abstimmung mit Schule, Betrieb und Kinderbetreuung.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der 29. März ist der gesetzliche Osterfeiertag. Karfreitag ist in Luxemburg kein gesetzlicher Feiertag.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: Ostern</li>
+<li><strong>de Karfreideg</strong>: Karfreitag</li>
+<li><strong>den Ouschterdag</strong>: Ostersonntag</li>
+<li><strong>den Ouschterméindeg</strong>: Ostermontag</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+<li><strong>d'Ouschtervakanz</strong>: die Osterferien</li>
+<li><strong>de Schaffdag</strong>: der Arbeitstag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass Ouschteren?</em> Wann ist Ostern?</li>
+<li><em>Ass Ouschterméindeg e Feierdag?</em> Ist Ostermontag ein Feiertag?</li>
+<li><em>D'Kanner hunn Ouschtervakanz.</em> Die Kinder haben Osterferien.</li>
+</ul>
+<p>Hören Sie die lokalen Nachrichten und Ferienhinweise im luxemburgischen Radio oder Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

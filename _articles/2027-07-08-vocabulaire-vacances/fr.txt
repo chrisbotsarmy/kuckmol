@@ -1,0 +1,22 @@
+titre: Schéi Vakanz ! Le vocabulaire des vacances
+description: Préparez vos vacances 2027 avec des mots luxembourgeois utiles en voyage, de la gare à l'hôtel. Découvrez les dates scolaires et pratiquez trois phrases.
+chapo: Apprenez à souhaiter de bonnes vacances, à demander votre chemin à la gare et à parler de votre voyage.
+slug: vocabulaire-vacances-luxembourgeois
+---
+<p>Pour souhaiter de bonnes vacances à un collègue ou à un voisin, dites <em>Schéi Vakanz!</em> En luxembourgeois, <em>Vakanz</em> s'utilise au singulier dans cette expression, contrairement au français. Vous pouvez aussi souhaiter un bon voyage avec <em>Gutt Rees!</em></p>
+<h2>Parler des vacances et se déplacer</h2>
+<p>Les grandes vacances des écoles publiques luxembourgeoises commencent le vendredi 16 juillet 2027 et se terminent le mardi 14 septembre. La rentrée suivante a lieu le mercredi 15 septembre. Vous entendrez donc les expressions liées à la <em>Grouss Vakanz</em>, les vacances d'été, dès la fin des cours.</p>
+<p>Pour aller à la découverte d'autres régions du pays, vous pouvez prendre gratuitement les bus, les trams et les trains en deuxième classe sur le territoire luxembourgeois. Cette gratuité existe depuis le 29 février 2020, et concerne aussi les visiteurs. Les voyages en première classe et les trajets transfrontaliers nécessitent de vérifier le tarif applicable.</p>
+<p>À la gare, demandez où se trouve votre train. Si vous avez réservé une chambre, le mot <em>Hotel</em> vous sera familier, mais écoutez sa prononciation dans le dictionnaire officiel LOD avant de le dire.</p>
+<h2>En pratique</h2>
+<p>Avant un départ à l'étranger, vérifiez la validité des documents d'identité et les formalités de votre destination. Consultez Mobilitéit pour préparer vos déplacements au Luxembourg et l'opérateur ferroviaire pour les liaisons internationales.</p>
+<div class="encadre"><b>À retenir</b><p>Les vacances scolaires ne sont pas un congé collectif pour tous les travailleurs. Retenez les expressions du voyage et préparez vos documents selon votre situation.</p></div>
+<h2>Le vocabulaire</h2>
+<ul><li><strong>d'Vakanz</strong> : les vacances</li><li><strong>d'Rees</strong> : le voyage</li><li><strong>den Zuch</strong> : le train</li><li><strong>d'Gare</strong> : la gare</li><li><strong>den Hotel</strong> : l'hôtel</li><li><strong>de Pass</strong> : le passeport</li><li><strong>de Summer</strong> : l'été</li></ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Schéi Vakanz!</em> Bonnes vacances !</li>
+<li><em>Wou ass d'Gare?</em> Où est la gare ?</li>
+<li><em>Mir hunn en Hotel reservéiert.</em> Nous avons réservé un hôtel.</li>
+</ul>
+<p>Écoutez les bulletins météo et les informations sur les transports à la radio <a href="{{home}}">en direct ici</a>. Essayez de repérer les noms de villes et les heures de départ avant votre trajet.</p>

@@ -1,0 +1,31 @@
+titre: De Vocabulaire vun der Fuesent op Lëtzebuergesch
+description: Léiert siwe Wierder fir d'Fuesent op Lëtzebuergesch, vum Fueskostüm iwwer de Fuesbal bis bei d'Fueskichelcher. Dräi Beispillsätz hëllefen Iech beim Schwätzen.
+chapo: Mat dëse Wierder kënnt Dir op engem Fuesbal iwwer d'Kostümer schwätzen an an der Bäckerei Fueskichelcher bestellen.
+slug: fuesent-wierder-letzebuergesch
+---
+<p>Wat ass e Fuesgeck a wat sinn déi Verwurrelter? Fir mat anere Leit iwwer d'Fuesent ze schwätzen, braucht Dir e puer Wierder fir d'Kostümer, d'Ëmzich an d'Fueskichelcher. Hei kënnt Dir se zesumme léieren.</p>
+<h2>D'Kostümer op der Fuesent</h2>
+<p>Am Lëtzebuerger Online Dictionnaire ass e Fuesgeck eng Persoun, déi fir d'Fuesent verkleet ass. D'Kleedung nennt een e Fueskostüm. Fueskostümer ass eng Form fir d'Méizuel. E Bok kann eng Mask fir d'Fuesent sinn. Dir kënnt also eppes iwwer de ganze Kostüm oder nëmmen iwwer d'Mask soen.</p>
+<p>Fir erauszefannen, wou d'Leit higinn, hëllefen zwee Wierder: de Fuesbal an d'Kavalkad. Um Fuesbal gëtt gedanzt. Bei enger Kavalkad ginn d'Leit duerch d'Stroosse mat.</p>
+<h2>An der Bäckerei</h2>
+<p>E Fueskichelchen ass een eenzelt Kichelche fir d'Fuesent. Fueskichelcher ass d'Méizuel. Verwurrelter hunn d'Form vu Kniet oder verdréinte Stécker Deeg. Et ass Pudderzocker drop. Nonnefäscht a Maisercher sinn aner Zorte Fueskichelcher. Kuckt, wéi d'Kichelcher ausgesinn. Dat kann Iech hëllefen, hir Nimm ze verhalen, wann Dir an der Bäckerei sidd.</p>
+<h2>Fir den Alldag</h2>
+<p>Preparéiert eng Fro fir e Verkeefer, eng fir eng Persoun, déi ee Fuesbal organiséiert, an eng fir e Frënd. Lauschtert d'Aussprooch am <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>. Wann Dir eppes net kennt, kënnt Dir drop weisen an no sengem Numm froen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>E Fuesgeck huet e Fueskostüm un. E Fuesbal ass kee groussen Ëmzuch duerch d'Stroossen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Fuesgeck</strong>: eng Persoun, déi sech fir d'Fuesent verkleet huet</li>
+<li><strong>de Fueskostüm</strong>: d'Kleedung, déi ee fir d'Fuesent undeet</li>
+<li><strong>de Bok</strong>: eng Mask fir d'Fuesent</li>
+<li><strong>de Fuesbal</strong>: eng Fuesfeier mat Danz</li>
+<li><strong>d'Kavalkad</strong>: en Ëmzuch mat Musek a Woe</li>
+<li><strong>d'Fueskichelchen</strong>: e Kichelche fir d'Fuesent</li>
+<li><strong>déi Verwurrelter</strong>: Fueskichelcher a Form vu Kniet</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéi ee Fueskostüm hues du un?</em></li>
+<li><em>Gi mir op de Fuesbal?</em></li>
+<li><em>Wéi heescht dat op Lëtzebuergesch?</em></li>
+</ul>
+<p>Kuckt Reportagen iwwer d'Fuesent live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi siwe Wierder erëmzëerkennen.</p>

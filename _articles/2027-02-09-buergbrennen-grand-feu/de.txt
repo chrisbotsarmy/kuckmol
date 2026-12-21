@@ -1,0 +1,31 @@
+titre: Buergbrennen: das große Feuer, das den Winter vertreibt
+description: Entdecken Sie das Buergbrennen in Luxemburg: die großen Feuer nach Karneval, bestätigte Termine im Februar 2027 und den Wortschatz für Ihren Besuch vor Ort.
+chapo: Nach der Fastnacht leuchten große Feuer in Luxemburg. Erfahren Sie, was dieser Brauch bedeutet.
+slug: buergbrennen-winter-vertreiben
+---
+<p>Nach der Fastnacht werden am Rand luxemburgischer Städte und Dörfer große Feuer entzündet. Dieser Brauch heißt Buergbrennen. Das Feuer steht für das Ende des Winters und die Rückkehr des Lichts. Der traditionelle Buergsonndeg ist der erste Sonntag nach Karneval.</p>
+<h2>Was bedeutet die Buerg?</h2>
+<p>Mit Buerg ist hier der große Scheiterhaufen gemeint, nicht einfach eine Burg. Manche Konstruktionen haben die Form einer kleinen Burg, häufig steht ein Kreuz in der Mitte. Laut dem offiziellen Portal Luxemburgs gehören Zweige, Holzstücke, Stroh und manchmal ausgediente Weihnachtsbäume zu den traditionellen Bestandteilen.</p>
+<p>Örtliche Vereine, insbesondere Jugendvereine, übernehmen häufig die Vorbereitungen. Die Menschen treffen sich im Freien. Das städtische Tourismusbüro erwähnt auch die Bouneschlupp, eine grüne Bohnensuppe, und die Ierzebulli, eine Erbsensuppe, als typische Speisen zu dieser Gelegenheit.</p>
+<h2>Wo können Sie 2027 zuschauen?</h2>
+<p>Der traditionelle Sonntag fällt 2027 auf den 14. Februar, eine Woche nach dem Karnevalssonntag. Die Gemeinde Redange kündigt für diesen Tag ein Buergbrennen in Ospern an. In Schuttrange ist laut Gemeindeblatt das Feuer an der Crosspist bereits für Samstag, den 13. Februar, um 19 Uhr vorgesehen.</p>
+<h2>Praktische Hinweise</h2>
+<p>Schauen Sie in den Veranstaltungskalender Ihrer Gemeinde, denn Termine und Orte können variieren. Nehmen Sie warme Kleidung und für unebenen Boden geeignetes Schuhwerk mit. Bleiben Sie im zugelassenen Zuschauerbereich und beachten Sie die Anweisungen der Veranstalter.</p>
+<div class="encadre"><b>Zum Merken</b><p>Mit dem Buergbrennen soll der Winter vertrieben werden. Mancherorts findet die Veranstaltung bereits am Samstag statt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Buerg</strong>: das traditionelle große Feuer</li>
+<li><strong>d'Feier</strong>: das Feuer</li>
+<li><strong>de Buergsonndeg</strong>: der Sonntag der Brandfeuer</li>
+<li><strong>de Wanter</strong>: der Winter</li>
+<li><strong>d'Fréijoer</strong>: der Frühling</li>
+<li><strong>d'Bouneschlupp</strong>: die grüne Bohnensuppe</li>
+<li><strong>den Ierzebulli</strong>: die Erbsensuppe</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass d'Buergbrennen?</em> Wann findet das Buergbrennen statt?</li>
+<li><em>Mir gi bei d'Buerg.</em> Wir gehen zum Feuer.</li>
+<li><em>Et gëtt Bouneschlupp.</em> Es gibt grüne Bohnensuppe.</li>
+</ul>
+<p>Verfolgen Sie Reportagen zum Buergbrennen im Hörfunk oder Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie auf die Namen der Ortschaften.</p>

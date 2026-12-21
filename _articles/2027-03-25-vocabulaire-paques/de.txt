@@ -1,0 +1,31 @@
+titre: Schéin Ouschteren! Der Wortschatz für Ostern
+description: Wie wünscht man auf Luxemburgisch frohe Ostern? Lernen Sie die Wörter für Ostereier, Osterhasen, Schokolade und Ferien mit einfachen Alltagssätzen zum Üben.
+chapo: Mit Schéin Ouschteren! wünschen Sie auf Luxemburgisch frohe Ostern. Lernen Sie weitere Wörter rund um das Frühlingsfest kennen.
+slug: osterwortschatz-luxemburgisch
+---
+<p>Ostern ist eine Gelegenheit, ein wenig Luxemburgisch zu sprechen. Schéin Ouschteren! bedeutet Frohe Ostern! Mit diesem Wunsch können Sie Nachbarn, Kollegen und Bekannte vor den Osterfeiertagen verabschieden.</p>
+<h2>Typische Dinge rund um Ostern benennen</h2>
+<p>Ouschteren ist der luxemburgische Name für Ostern. Ein Ouschteree ist ein Osterei. Die Mehrzahl lautet Ouschtereeër. Der Ouschterhues ist der Osterhase. Beim Blick in ein dekoriertes Schaufenster können Sie die neuen Wörter ausprobieren.</p>
+<p>In Luxemburg suchen Kinder an Ostern nach versteckten Eiern. Auch Verliebte kennen einen Brauch: Wer zum Bretzelsonndeg eine Brezel erhält, schenkt traditionell zu Ostern ein Ei zurück. Ein Osterei ist also auch ein Zeichen der Zuneigung und nicht nur etwas für die Kinder.</p>
+<h2>Den Wortschatz anwenden</h2>
+<p>Das Wort Eeër bezeichnet Eier allgemein. Ouschtereeër sind dagegen ausdrücklich Ostereier. Auch das Wort Ouschtervakanz hören Sie in Gesprächen und in den Nachrichten. Damit sind die Osterferien der Kinder gemeint. 2027 dauern die Osterferien an den luxemburgischen Schulen vom 27. März bis einschließlich 11. April.</p>
+<h2>Praktische Hinweise</h2>
+<p>Üben Sie vor einem Besuch bei Freunden oder Verwandten zwei kurze Ausdrücke: Schéin Ouschteren! und villmools Merci, also vielen Dank. Benennen Sie außerdem die Gegenstände, die Sie in einem österlich geschmückten Schaufenster sehen. So verbinden Sie die Wörter mit den passenden Bildern und erkennen sie später im Gespräch wieder.</p>
+<div class="encadre"><b>Zum Merken</b><p>Schéin Ouschteren! ist der luxemburgische Ostergruß. Lernen Sie auch die Mehrzahl: aus Ouschteree wird Ouschtereeër.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: Ostern</li>
+<li><strong>d'Ouschteree</strong>: das Osterei</li>
+<li><strong>den Ouschterhues</strong>: der Osterhase</li>
+<li><strong>de Schockela</strong>: die Schokolade</li>
+<li><strong>de Kaddo</strong>: das Geschenk</li>
+<li><strong>d'Famill</strong>: die Familie</li>
+<li><strong>d'Ouschtervakanz</strong>: die Osterferien</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Schéin Ouschteren!</em> Frohe Ostern!</li>
+<li><em>Wëllt Dir e Stéck Schockela?</em> Möchten Sie ein Stück Schokolade?</li>
+<li><em>D'Kanner sichen d'Ouschtereeër.</em> Die Kinder suchen die Ostereier.</li>
+</ul>
+<p>Hören Sie Osterberichte im lokalen Radio oder sehen Sie sich die Sendungen im luxemburgischen Fernsehen an, live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

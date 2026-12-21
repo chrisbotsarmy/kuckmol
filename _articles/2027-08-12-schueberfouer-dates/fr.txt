@@ -1,0 +1,31 @@
+titre: Schueberfouer : dates, histoire et bons plans de la plus grande foire du pays
+description: Découvrez les dates de la Schueberfouer 2027, son origine médiévale, les attractions du Glacis et les conseils pratiques pour organiser votre prochaine visite.
+chapo: La Fouer revient du 20 août au 8 septembre 2027. Voici ce qu'il faut savoir avant de partir au Glacis.
+slug: schueberfouer-dates-histoire-conseils
+---
+<p>Du vendredi 20 août au mercredi 8 septembre 2027, la Schueberfouer s'installe au champ du Glacis, à Luxembourg-ville. La Ville de Luxembourg a publié ces dates. Les Luxembourgeois appellent aussi cette grande fête foraine la Fouer.</p>
+<h2>D'un marché médiéval à une fête populaire</h2>
+<p>La Schueberfouer a été créée en 1340 par Jean l'Aveugle, comte de Luxembourg et roi de Bohême. À l'origine, elle durait huit jours. Les commerçants vendaient du bétail et des marchandises. Ce n'était donc pas encore la fête des manèges que vous connaissez aujourd'hui.</p>
+<p>Deux hypothèses expliquent le nom Schueberfouer : une référence à l'ancien plateau du Saint-Esprit, nommé Schadebourg, ou au mot Schober, lié à l'époque des récoltes. Son origine exacte reste inconnue selon le portail officiel du Luxembourg.</p>
+<h2>Que faire sur le Glacis ?</h2>
+<p>La Ville présente la Schueberfouer comme la plus grande fête foraine de la Grande Région. Elle occupe quatre hectares du champ du Glacis. Parmi ses spécialités figurent les Gromperekichelcher, ces galettes de pommes de terre que l'on peut déguster sur place. À côté des attractions, la gastronomie fait partie de la visite.</p>
+<p>Le cortège traditionnel du Hämmelsmarsch accompagne l'ouverture de la Fouer : des musiciens jouent derrière un berger et des moutons.</p>
+<h2>En pratique</h2>
+<p>Prévoyez un budget pour les attractions et la restauration. Le tram et les bus sont gratuits au Luxembourg, même pour les visiteurs. Consultez le site de la Ville pour connaître les accès et les horaires confirmés en 2027. Pour votre retour, repérez les départs disponibles avant de monter dans un manège.</p>
+<div class="encadre"><b>À retenir</b><p>Retenez les dates du 20 août au 8 septembre et le nom Glacis. Cette fête foraine actuelle tire son origine d'un marché du Moyen Âge.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Fouer</strong> : la foire</li>
+<li><strong>d'Kiermes</strong> : la fête foraine</li>
+<li><strong>d'Riserad</strong> : la grande roue</li>
+<li><strong>d'Achterban</strong> : les montagnes russes</li>
+<li><strong>d'Päerderchersspill</strong> : le manège</li>
+<li><strong>de Beignet</strong> : le beignet</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini fänkt d'Fouer un?</em> Quand commence la foire ?</li>
+<li><em>Wou ass d'Riserad?</em> Où est la grande roue ?</li>
+<li><em>Wéi vill kascht dat?</em> Combien cela coûte-t-il ?</li>
+</ul>
+<p>Pour suivre l'actualité de la Schueberfouer, regardez la télé ou écoutez la radio luxembourgeoise <a href="{{home}}">en direct ici</a>.</p>

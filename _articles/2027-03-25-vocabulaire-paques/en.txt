@@ -1,0 +1,31 @@
+titre: Schéin Ouschteren! Your Easter vocabulary
+description: How do you wish someone Happy Easter in Luxembourgish? Learn words for Easter eggs, the Easter bunny, chocolate and the holidays with useful everyday phrases.
+chapo: Say Schéin Ouschteren! to wish someone Happy Easter in Luxembourgish. Learn the words for the things you see during the spring festival.
+slug: luxembourgish-easter-vocabulary
+---
+<p>Easter is a good opportunity to speak a little Luxembourgish, even if you are a beginner. Schéin Ouschteren! means Happy Easter! You can use this short greeting with neighbours, colleagues or friends shortly before the Easter weekend.</p>
+<h2>The names of familiar Easter objects</h2>
+<p>Ouschteren is the Luxembourgish word for Easter. An Ouschteree is an Easter egg, and the plural form is Ouschtereeër. If you hear Ouschterhues, someone is talking about the Easter bunny. Try saying these words when you see decorations in a shop window or at home.</p>
+<p>In Luxembourg, children take part in Easter egg hunts. There is also a custom for couples linked to Bretzelsonndeg, or Pretzel Sunday. Someone who received a pretzel on that day traditionally gives an egg in return at Easter. The egg is therefore also a sign of affection.</p>
+<h2>Which words should you use?</h2>
+<p>Eeër is the general word for eggs. Ouschtereeër specifically means Easter eggs. Another word you may hear in conversations or on the news is Ouschtervakanz. It means the Easter school holidays. In 2027, these run from 27 March to 11 April inclusive for Luxembourg's schools.</p>
+<h2>Practical information</h2>
+<p>Practise two expressions before visiting friends or relatives: Schéin Ouschteren! and villmools Merci, which means thank you very much. When you see Easter decorations, name the objects in Luxembourgish and repeat the words aloud.</p>
+<div class="encadre"><b>Remember</b><p>Schéin Ouschteren! is the Easter greeting. Learn the difference between one Ouschteree and several Ouschtereeër.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: Easter</li>
+<li><strong>d'Ouschteree</strong>: the Easter egg</li>
+<li><strong>den Ouschterhues</strong>: the Easter bunny</li>
+<li><strong>de Schockela</strong>: the chocolate</li>
+<li><strong>de Kaddo</strong>: the gift</li>
+<li><strong>d'Famill</strong>: the family</li>
+<li><strong>d'Ouschtervakanz</strong>: the Easter holidays</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Schéin Ouschteren!</em> Happy Easter!</li>
+<li><em>Wëllt Dir e Stéck Schockela?</em> Would you like a piece of chocolate?</li>
+<li><em>D'Kanner sichen d'Ouschtereeër.</em> The children are looking for the Easter eggs.</li>
+</ul>
+<p>You can hear seasonal greetings and vocabulary in Easter reports on Luxembourgish radio and television, available live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

@@ -1,0 +1,30 @@
+titre: Drauwen- a Wäifest: die Luxemburger Mosel und ihre Weine
+description: Entdecken Sie die Weinfeste an der Luxemburger Mosel im Jahr 2027, die Termine, die Bräuche von Grevenmacher und Schengen sowie sechs Wörter zur Weinlese.
+chapo: Eine Weinkönigin, Festwagen und ein Hahn aus Ton: begleiten Sie die Weinlese an der Mosel.
+slug: drauwen-waifest-luxemburger-mosel-weine
+---
+<p>Vom 10. bis zum 12. September 2027 findet in Grevenmacher wieder das Trauben- und Weinfest statt. Auf Luxemburgisch heißt es <em>Drauwen- a Wäifest</em>. Im Namen stecken zwei Wörter, die man bei einem Besuch an der Mosel gut gebrauchen kann.</p>
+<h2>Eine Königin im Weinberg</h2>
+<p>Grevenmacher feiert jedes Jahr im September drei Tage lang. Das regionale Tourismusbüro nennt als traditionelle Attraktionen die Krönung der Weinkönigin, einen Festzug mit geschmückten Wagen und ein Feuerwerk am Flussufer. Ein besonderer Wein trägt den Namen der Königin. Wer nicht an einer Weinprobe teilnehmen möchte, kann sich den Festzug ansehen und der Musik zuhören.</p>
+<p>Die Luxemburger Rebflächen liegen an den Hängen entlang der Mosel. Die hügelige Landschaft mit Kalkgestein bietet günstige Bedingungen für den Weinbau. An der geschützten Herkunftsbezeichnung « Moselle luxembourgeoise » erkennt man Weine aus der Region.</p>
+<h2>Der Hahn von Schengen</h2>
+<p>Mit der Hunnefeier feiert Schengen das Ende der Weinlese. Früher bekam der Winzer, der seine Ernte zuerst beendet hatte, einen Hahn. Heute gibt es statt eines lebenden Tieres einen Hahn aus Ton. Jedes Jahr gestaltet ein anderer Künstler diese Figur. Der regionale Veranstaltungskalender nennt für 2027 den 17. Oktober als Termin.</p>
+<h2>In der Praxis</h2>
+<p>Den 17. bis 19. September für das Riesling Open in Wormeldange und den 19. September für das Crémant- und Kulturfestival in Remich können Sie ebenfalls vormerken. Prüfen Sie vor der Abfahrt das Programm und planen Sie bei einer Verkostung die Heimfahrt mit öffentlichen Verkehrsmitteln.</p>
+<div class="encadre"><b>Zum Merken</b><p>Das Trauben- und Weinfest ist vom 10. bis zum 12. September in Grevenmacher vorgesehen. Die Hunnefeier folgt am 17. Oktober in Schengen. Das Wort <em>d'Lies</em> bezeichnet die Weinlese.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Drauf</strong>: die Traube</li>
+<li><strong>de Wäin</strong>: der Wein</li>
+<li><strong>de Wéngert</strong>: der Weinberg</li>
+<li><strong>de Wënzer</strong>: der Winzer</li>
+<li><strong>d'Lies</strong>: die Weinlese</li>
+<li><strong>den Hierscht</strong>: der Herbst</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini ass d'Wäifest?</em> Wann findet das Weinfest statt?</li>
+<li><em>Mir ginn op Gréiwemaacher.</em> Wir fahren nach Grevenmacher.</li>
+<li><em>Wou ass de Wéngert?</em> Wo ist der Weinberg?</li>
+</ul>
+<p>Hören Sie sich auf <a href="{{home}}">der Startseite von Kuck mol!</a> die Berichte über die Weinlese an und versuchen Sie, diese Wörter in Interviews herauszuhören.</p>

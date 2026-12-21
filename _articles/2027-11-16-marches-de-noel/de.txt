@@ -1,0 +1,29 @@
+titre: Weihnachtsmärkte: Termine, Glüwäin und Gromperekichelcher
+description: Planen Sie den Besuch der Luxemburger Weihnachtsmärkte: Termine für 2027, bekannte Standorte, kostenlose Verkehrsmittel und Wörter für die Bestellung vor Ort.
+chapo: Für Luxemburg-Stadt sind die Weihnachtsmärkte vom 19. November 2027 bis zum 2. Januar 2028 geplant. Änderungen sind möglich.
+slug: weihnachtsmaerkte-luxemburg-2027
+---
+<p>In Luxemburg-Stadt sind die Weihnachtsmärkte und begleitenden Veranstaltungen vom Freitag, dem 19. November 2027, bis Sonntag, dem 2. Januar 2028, vorgesehen. Diese Daten stehen im offiziellen Bewerbungsformular der Stadt für die Marktteilnehmer. Die Stadt behält sich Änderungen der Termine und Standorte vor.</p>
+<h2>Bekannte Märkte und Spezialitäten</h2>
+<p>Die Place d'Armes ist seit 1984 der historische Standort des Weihnachtsmarktes der Hauptstadt. Beim Lëtzebuerger Chrëschtmaart 2026 standen Buden rund um den Weihnachtsbaum und die Krippe. Auf der Place de la Constitution fand der Wantermaart statt. Vom Riesenrad aus konnte man das Tal der Pétrusse überblicken.</p>
+<p>Im Bahnhofsviertel war die Place de Paris Standort des Niklosmaart, mit Imbissständen, Weihnachtsartikeln und Nikolausveranstaltungen. Außerhalb der Hauptstadt gibt es den Escher Krëschtmoart in Esch-sur-Alzette. Er fand 2026 auf dem Rathausplatz statt. Prüfen Sie für alle Standorte das neue Programm, bevor Sie Ihren Besuch planen.</p>
+<p>Glühwein heißt laut dem luxemburgischen Wörterbuch Glüwäin. Auf den Märkten gibt es auch alkoholfreie Heißgetränke. Gromperekichelcher sind kleine Kartoffelpuffer, die in Öl ausgebacken und warm gegessen werden. Dazu kann man Apfelkompott essen. Sie finden das Gericht auch auf anderen luxemburgischen Volksfesten.</p>
+<h2>Praktische Hinweise</h2>
+<p>Für den Weg zu den Weihnachtsmärkten der Hauptstadt bietet sich die kostenlose Straßenbahn an. Im gesamten Land sind Busfahrten und Zugfahrten in der zweiten Klasse ebenfalls kostenlos. Prüfen Sie den Lageplan und die Öffnungszeiten der Winterlights, besonders an den Weihnachtstagen. 2026 blieben einige Weihnachtsmärkte am 25. Dezember geschlossen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Merken Sie sich die Namen der Plätze und der Märkte. Prüfen Sie die Öffnungszeiten für 2027 und üben Sie eine Bestellung auf Luxemburgisch.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Chrëschtmaart</strong>: der Weihnachtsmarkt</li>
+<li><strong>de Glüwäin</strong>: der Glühwein</li>
+<li><strong>d'Gromperekichelcher</strong>: die Kartoffelpuffer</li>
+<li><strong>de Becher</strong>: der Becher</li>
+<li><strong>de Chrëschtkaddo</strong>: das Weihnachtsgeschenk</li>
+<li><strong>de Wanter</strong>: der Winter</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wou ass de Chrëschtmaart?</em> Wo ist der Weihnachtsmarkt?</li>
+<li><em>Hutt Dir Gromperekichelcher?</em> Haben Sie Kartoffelpuffer?</li>
+<li><em>Wat kascht e Glüwäin?</em> Was kostet ein Glühwein?</li>
+</ul>
+<p>In der Adventszeit können Sie diese Wörter in Radio- und Fernsehsendungen auf <a href="{{home}}">der Startseite von Kuck mol!</a> wiedererkennen.</p>

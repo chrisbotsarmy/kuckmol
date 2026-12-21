@@ -1,0 +1,29 @@
+titre: Trauliicht : le Halloween luxembourgeois taillé dans la betterave
+description: Découvrez le Trauliicht luxembourgeois, la lanterne sculptée dans une betterave, son histoire dans les Ardennes et les mots pour en parler à la Toussaint.
+chapo: Avant les citrouilles d'Halloween, les habitants du nord fabriquaient déjà leurs propres lanternes avec des betteraves.
+slug: trauliicht-halloween-betterave
+---
+<p>Au Luxembourg, à l'approche de la Toussaint, les citrouilles d'Halloween côtoient une lanterne ancienne : le Trauliicht. Cette tradition se distingue par le légume utilisé. Au lieu d'une citrouille, les habitants creusaient une grosse betterave. Le pluriel luxembourgeois est <em>Trauliichter</em>.</p>
+<h2>Des lanternes pour éloigner les esprits</h2>
+<p>Le portail officiel du Grand-Duché situe cette coutume surtout dans les Ardennes luxembourgeoises, au nord du pays. On taillait un visage inquiétant dans une betterave évidée. Une flamme à l'intérieur éclairait les traits du visage. Les lanternes étaient installées sur les murs et aux fenêtres pour écarter les esprits malfaisants. Elles servaient autrefois à ramener les vaches à l'étable. On en suspendait près de l'entrée en espérant aussi protéger le bétail contre les maladies.</p>
+<p>La coutume était encore répandue jusqu'aux années 1970 dans cette région. Selon le portail gouvernemental, elle a retrouvé une nouvelle popularité dans les années 1990 avec l'essor d'Halloween. La Toussaint, le 1er novembre, est quant à elle un jour férié légal.</p>
+<h2>En pratique</h2>
+<p>Le centre nature Robbesscheier à Munshausen organise des ateliers autour de la sculpture des betteraves. Consultez le programme de l'organisateur pour connaître les rendez-vous de 2027. Le <a href="https://luxembourg.public.lu/fr/societe-et-culture/fetes-et-traditions/toussaint-tradition-luxembourg.html" target="_blank" rel="noopener">portail officiel</a> propose aussi un tutoriel de fabrication avec ce centre. Si vous souhaitez fabriquer votre lanterne, préparez une grosse betterave et laissez un adulte manipuler les outils tranchants. Une petite lampe électrique constitue une alternative à la flamme.</p>
+<p>Pour les courses autour de la Toussaint, vérifiez les horaires de votre commerce : le lundi 1er novembre 2027 est férié.</p>
+<div class="encadre"><b>À retenir</b><p>Le Trauliicht traditionnel est une betterave creusée et éclairée, et non une citrouille. Son histoire est particulièrement liée au nord du Luxembourg.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Trauliicht</strong> : la lanterne traditionnelle</li>
+<li><strong>d'Rommel</strong> : la betterave</li>
+<li><strong>d'Liicht</strong> : la lumière</li>
+<li><strong>d'Fënster</strong> : la fenêtre</li>
+<li><strong>d'Gesiicht</strong> : le visage</li>
+<li><strong>d'Séil</strong> : l'âme</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Mir maachen eng Luucht aus enger Rommel.</em> Nous fabriquons une lanterne avec une betterave.</li>
+<li><em>D'Trauliicht steet an der Fënster.</em> La lanterne est à la fenêtre.</li>
+<li><em>Allerhellegen ass den éischten November.</em> La Toussaint est le premier novembre.</li>
+</ul>
+<p>Écoutez les reportages d'automne sur les traditions locales à la télé et à la radio <a href="{{home}}">en direct ici</a>.</p>

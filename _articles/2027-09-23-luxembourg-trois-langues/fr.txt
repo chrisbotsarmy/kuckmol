@@ -1,0 +1,30 @@
+titre: Le Luxembourg, pays aux trois langues : qui parle quoi, et quand ?
+description: Au Luxembourg, découvrez le rôle du luxembourgeois, du français et de l'allemand dans la vie quotidienne. Des chiffres, des conseils et six mots pour débuter.
+chapo: À la commune, au travail ou pendant vos courses, la langue utilisée dépend de la situation.
+slug: luxembourg-trois-langues-usages
+---
+<p>Vous pouvez entendre du luxembourgeois le matin, passer au français dans un magasin, puis lire un journal en allemand. Le Luxembourg reconnaît légalement trois langues dans son administration. Mais leur statut ne dit pas tout sur la façon dont les habitants les utilisent.</p>
+<h2>Trois langues, des rôles différents</h2>
+<p>La loi du 24 février 1984 désigne le luxembourgeois comme langue nationale. Le français est utilisé pour rédiger les lois et leurs règlements d'exécution. En cas de traduction de ces textes, c'est la version française qui fait foi.</p>
+<p>Dans les démarches administratives et judiciaires, les trois langues sont admises, sauf règles particulières. Si vous écrivez à une administration en luxembourgeois, en français ou en allemand, elle doit, dans la mesure du possible, vous répondre dans la langue choisie. Cette nuance est importante : le choix du citoyen n'est pas une garantie absolue de réponse dans cette langue.</p>
+<h2>Les langues de la vie quotidienne</h2>
+<p>Le recensement de 2021 apporte des indications concrètes. Parmi les résidents travaillant au Luxembourg qui ont répondu à la question sur les langues utilisées au travail, 69,2 % ont indiqué le français, 54,4 % le luxembourgeois, 40 % l'anglais et 29,5 % l'allemand. Plusieurs réponses étaient possibles. Ces résultats ne mesurent pas la maîtrise des langues. Le portail officiel indique aussi que le français est particulièrement présent dans le commerce et la restauration, tandis que l'allemand est fréquent dans la presse écrite.</p>
+<h2>En pratique</h2>
+<p>Commencez une conversation par « Moien ». Si les mots vous manquent, demandez à votre interlocuteur de répéter ou de parler plus lentement. Pour préparer une démarche, rédigez votre question dans l'une des trois langues administratives.</p>
+<div class="encadre"><b>À retenir</b><p>Le luxembourgeois est la langue nationale. Le français, l'allemand et le luxembourgeois sont les langues administratives, mais les pratiques dépendent du contexte.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Sprooch</strong> : la langue</li>
+<li><strong>d'Aarbecht</strong> : le travail</li>
+<li><strong>d'Gemeng</strong> : la commune</li>
+<li><strong>d'Fro</strong> : la question</li>
+<li><strong>d'Äntwert</strong> : la réponse</li>
+<li><strong>d'Gespréich</strong> : la conversation</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Parlez-vous luxembourgeois ?</li>
+<li><em>Kënnt Dir dat widderhuelen?</em> Pouvez-vous répéter ?</li>
+<li><em>Wat heescht dat?</em> Qu'est-ce que cela signifie ?</li>
+</ul>
+<p>Écoutez les débats et les journaux <a href="{{home}}">en direct ici</a> pour vous familiariser avec le rythme du luxembourgeois.</p>

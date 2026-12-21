@@ -1,0 +1,31 @@
+titre: Le vocabulaire du carnaval en luxembourgeois
+description: Apprenez à nommer un déguisement, un masque, un bal et les beignets de la Fuesent en luxembourgeois. Sept mots utiles et trois phrases pour vous exercer.
+chapo: Préparez vos conversations de carnaval avec les mots du costume, du défilé et des pâtisseries.
+slug: vocabulaire-carnaval-luxembourgeois
+---
+<p>Vous entendez parler de Fuesgecken ou de Fueskichelcher sans savoir ce que ces mots désignent ? Le vocabulaire du carnaval permet de comprendre les conversations autour des bals masqués et de choisir une pâtisserie à la boulangerie.</p>
+<h2>Les mots du déguisement</h2>
+<p>Dans le dictionnaire luxembourgeois LOD, Fuesgeck désigne une personne costumée pour le carnaval. Fueskostüm désigne son costume ; Fueskostümer est l'une des formes du pluriel. Le mot Bok peut désigner un masque de carnaval. Vous pouvez donc parler du costume complet ou seulement du masque.</p>
+<p>Pour savoir où les participants se rendent, distinguez Fuesbal, le bal de carnaval, et Kavalkad, le cortège. Apprenez chaque terme avec son article : de Fuesbal est masculin, tandis que d'Kavalkad est féminin.</p>
+<h2>Au comptoir de la boulangerie</h2>
+<p>Fueskichelchen désigne un beignet de carnaval au singulier. Au pluriel, vous demanderez des Fueskichelcher. Les Verwurrelter portent un nom évoquant des choses emmêlées : le beignet torsadé ou noué est recouvert de sucre glace. Les Nonnefäscht et les Maisercher sont d'autres pâtisseries de la saison. Observez les formes avant de mémoriser les noms.</p>
+<h2>En pratique</h2>
+<p>Préparez une question pour un commerçant, une pour un organisateur et une pour un ami. Écoutez la prononciation dans le dictionnaire <a href="https://lod.lu/" target="_blank" rel="noopener">LOD</a>. Dans une conversation, si un mot manque, montrez simplement le costume ou le beignet en demandant son nom.</p>
+<div class="encadre"><b>À retenir</b><p>Associez chaque mot à un objet précis. Un Fuesgeck porte un Fueskostüm ; un défilé n'est pas un bal.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Fuesgeck</strong> : la personne costumée</li>
+<li><strong>de Fueskostüm</strong> : le déguisement</li>
+<li><strong>de Bok</strong> : le masque de carnaval</li>
+<li><strong>de Fuesbal</strong> : le bal de carnaval</li>
+<li><strong>d'Kavalkad</strong> : la cavalcade</li>
+<li><strong>d'Fueskichelchen</strong> : le beignet de carnaval</li>
+<li><strong>déi Verwurrelter</strong> : les beignets en nœuds</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéi ee Fueskostüm hues du un?</em> Quel déguisement portes-tu ?</li>
+<li><em>Gi mir op de Fuesbal?</em> Allons-nous au bal de carnaval ?</li>
+<li><em>Wéi heescht dat op Lëtzebuergesch?</em> Comment appelle-t-on cela en luxembourgeois ?</li>
+</ul>
+<p>Repérez ces sept termes dans les émissions de carnaval diffusées à la radio ou à la télévision <a href="{{home}}">en direct ici</a>.</p>

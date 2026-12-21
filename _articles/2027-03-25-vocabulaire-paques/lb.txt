@@ -1,0 +1,31 @@
+titre: Schéin Ouschteren! De Vocabulaire fir Ouschteren
+description: Wéi wënscht een engem schéin Ouschteren? Léiert déi lëtzebuergesch Wierder fir d'Eeër, den Hues an de Schockela mat dräi praktesche Sätz fir den Alldag.
+chapo: Schéin Ouschteren! Mat dësem Saz kënnt Dir den Nopere schéi Feierdeeg wënschen. Léiert och d'Wierder fir déi wichtegst Saachen op Ouschteren.
+slug: schein-ouschteren-vocabulaire
+---
+<p>Ouschteren ass eng gutt Geleeënheet, fir e bësse Lëtzebuergesch ze schwätzen. Mat de Wierder Schéin Ouschteren! wënscht Dir de Leit schéi Feierdeeg. Dir kënnt dee Saz virun de Feierdeeg bei den Nopere benotzen.</p>
+<h2>Nimm fir déi typesch Saachen</h2>
+<p>Ouschteren ass den Numm vum Fest. En Ouschteree ass en Ee fir Ouschteren. Wann et der méi sinn, schwätze mer vun Ouschtereeër. Den Ouschterhues ass den Hues, deen ee mat dësem Fest verbënnt. Dir kënnt dës Wierder benotzen, wann Dir d'Dekoratiounen an de Fënstere kuckt.</p>
+<p>Zu Lëtzebuerg siche Kanner op Ouschteren no Eeër. Et gëtt och e Brauch fir Leit, déi verléift sinn. Um Bretzelsonndeg gëtt e Bretzel verschenk. Op Ouschteren ass et Traditioun, en Ee als Äntwert op dee Bretzel ze verschenken.</p>
+<h2>Wierder am richtege Moment benotzen</h2>
+<p>D'Wuert Eeër kënnt Dir och fir normal Eeër benotzen. Mat Ouschtereeër schwätzt Dir speziell iwwer d'Eeër fir d'Fest. D'Ouschtervakanz ass d'Zäit, an där d'Kanner ëm Ouschtere schoulfräi hunn. 2027 dauert se an de Schoulen zu Lëtzebuerg vum 27. Mäerz bis den 11. Abrëll.</p>
+<h2>Fir den Alldag</h2>
+<p>Ier Dir bei d'Famill gitt, übt zwee kuerz Ausdréck: Schéin Ouschteren! a villmools Merci. Kuckt och d'Eeër an d'Dekoratioun an de Fënsteren un. Nennt all Saach op Lëtzebuergesch a seet d'Wierder haart.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Schéin Ouschteren! ass e Wonsch fir d'Fest. D'Wuert Ouschteree huet als Pluriel Ouschtereeër.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: e Fest am Fréijoer</li>
+<li><strong>d'Ouschteree</strong>: en Ee, dat zum Ouschterfest gehéiert</li>
+<li><strong>den Ouschterhues</strong>: den Hues, deen ee mat Ouschtere verbënnt</li>
+<li><strong>de Schockela</strong>: eng séiss Saach aus Kakao</li>
+<li><strong>de Kaddo</strong>: eppes, wat ee geschenkt kritt</li>
+<li><strong>d'Famill</strong>: d'Leit, déi matenee Famill sinn</li>
+<li><strong>d'Ouschtervakanz</strong>: d'Zäit, an där ëm Ouschtere keng Schoul ass</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Schéin Ouschteren!</em></li>
+<li><em>Wëllt Dir e Stéck Schockela?</em></li>
+<li><em>D'Kanner sichen d'Ouschtereeër.</em></li>
+</ul>
+<p>Lauschtert no, wann op der Tëlee oder um Radio iwwer Ouschtere geschwat gëtt. Dir fannt d'Medië live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

@@ -1,0 +1,31 @@
+titre: Boxemännchen: das Gebäck des Kleeschen
+description: Das Boxemännchen ist ein kleines Briochemännchen zum Nikolaustag. Entdecken Sie den Luxemburger Brauch, das Gebäck und Wortschatz für den Besuch beim Bäcker.
+chapo: Erkennen Sie das traditionelle Nikolausgebäck im Schaufenster und bestellen Sie es auf Luxemburgisch.
+slug: boxemaennchen-nikolausgebaeck
+---
+<p>In der Adventszeit bieten Luxemburgs Bäckereien ein süßes Gebäck in Form eines kleinen Männchens an. Es heißt Boxemännchen. Die Mehrzahl lautet Boxemännercher. Die kleinen Figuren gehören zu den traditionellen Leckereien zum Nikolaustag.</p>
+<h2>Das Nikolausmännchen erkennen</h2>
+<p>Das Gebäck findet man zum Beispiel auf dem Teller, den Kinder für den Nikolaus bereitstellen. In der Nacht vom 5. auf den 6. Dezember füllt der Kleeschen ihn mit Überraschungen. Boxemännercher schmecken auch zum Frühstück und werden verschenkt.</p>
+<p>Die Figuren sind gewöhnlich zwischen zehn und dreißig Zentimeter groß. Bäckereien verzieren sie manchmal mit Rosinen, Süßigkeiten oder einer kleinen Pfeife. Manche bekommen einen Zuckerguss, andere einen Schokoladenüberzug. Für mehrere Personen gibt es auch größere Varianten zum Teilen.</p>
+<h2>Einen Hefeteig selbst zubereiten</h2>
+<p>Das Rezept auf dem offiziellen Luxemburger Portal verwendet Mehl, Hefe, Milch, Eier, Butter sowie Zucker und Salz. Der Teig ruht mehrmals, bevor man daraus kleine Figuren formt. Vor dem Backen werden sie mit Ei bestrichen, damit sie goldbraun werden. Die Mengenangaben und Zubereitungszeiten stehen im <a href="https://luxembourg.public.lu/fr/societe-et-culture/a-table/boxemannercher-brioche-bons-hommes-luxembourg.html" target="_blank" rel="noopener">offiziellen Rezept</a>.</p>
+<h2>Praktische Hinweise</h2>
+<p>Nutzen Sie in der Bäckerei die Einzahl, wenn Sie ein Gebäck bestellen möchten, und die Mehrzahl für mehrere Exemplare. Sie können auch fragen, ob der Teig Milch enthält oder ob das Männchen mit Schokolade überzogen ist. Bei einer Allergie sollten Sie sich in der Bäckerei nach den Zutaten erkundigen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Ein Boxemännchen ist kein Keks, sondern ein Männchen aus süßem Hefeteig. Wenn Sie mehrere kaufen möchten, bestellen Sie Boxemännercher.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Boxemännercher</strong>: die kleinen Briochemännchen</li>
+<li><strong>d'Bäckerei</strong>: die Bäckerei</li>
+<li><strong>den Deeg</strong>: der Teig</li>
+<li><strong>d'Miel</strong>: das Mehl</li>
+<li><strong>d'Mëllech</strong>: die Milch</li>
+<li><strong>d'Séissegkeet</strong>: die Süßigkeit</li>
+<li><strong>den Teller</strong>: der Teller</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech hätt gär e Boxemännchen, wannechgelift.</em> Ich hätte gerne ein Boxemännchen, bitte.</li>
+<li><em>Ass Mëllech am Deeg?</em> Ist Milch im Teig?</li>
+<li><em>Mir bake Boxemännercher.</em> Wir backen Boxemännercher.</li>
+</ul>
+<p>Verfolgen Sie Reportagen über die kulinarischen Bräuche zum Nikolaustag live auf <a href="{{home}}">der Startseite von Kuck mol!</a> und versuchen Sie, die neuen Wörter in den Sendungen wiederzuerkennen.</p>

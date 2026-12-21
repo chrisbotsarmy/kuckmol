@@ -1,0 +1,31 @@
+titre: Carnival vocabulary in Luxembourgish
+description: Learn the Luxembourgish words for a costume, mask, carnival ball and carnival pastries. Seven practical words and three useful phrases help you to practise.
+chapo: Prepare for conversations about carnival costumes, parades and local pastries in Luxembourgish.
+slug: carnival-vocabulary-luxembourgish
+---
+<p>Have you heard people talking about Fuesgecken or Fueskichelcher without knowing what they meant? Carnival vocabulary will help you follow conversations about fancy dress balls and choose something at the bakery during the Fuesent season.</p>
+<h2>Words for dressing up</h2>
+<p>The Luxembourgish dictionary LOD defines Fuesgeck as a person dressed up for carnival. Fueskostüm is the costume, and Fueskostümer is one plural form. The word Bok can refer to a carnival mask. You can therefore distinguish between the whole outfit and just the mask.</p>
+<p>When discussing where to go with friends, distinguish Fuesbal, a carnival ball, from Kavalkad, a carnival procession. Memorise the article together with the noun: de Fuesbal is masculine and d'Kavalkad is feminine.</p>
+<h2>At the bakery counter</h2>
+<p>Fueskichelchen means one carnival fritter. When you want several, use Fueskichelcher. Verwurrelter are twisted or knotted pastries sprinkled with icing sugar; their name is related to the idea of things being tangled. Nonnefäscht and Maisercher are other traditional varieties. Learn their names by looking at the shapes.</p>
+<h2>Practical information</h2>
+<p>Prepare a question to ask at a bakery, another for a carnival organiser and a third for a friend. Listen to the pronunciation in the <a href="https://lod.lu/" target="_blank" rel="noopener">LOD dictionary</a>. If you forget the correct word during a conversation, point to the costume or pastry and ask what it is called.</p>
+<div class="encadre"><b>Remember</b><p>Associate each word with something specific. A Fuesgeck wears a Fueskostüm; a carnival procession is not a fancy dress ball.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Fuesgeck</strong>: a person in fancy dress</li>
+<li><strong>de Fueskostüm</strong>: the carnival costume</li>
+<li><strong>de Bok</strong>: the carnival mask</li>
+<li><strong>de Fuesbal</strong>: the carnival ball</li>
+<li><strong>d'Kavalkad</strong>: the carnival parade</li>
+<li><strong>d'Fueskichelchen</strong>: the carnival fritter</li>
+<li><strong>déi Verwurrelter</strong>: sweet dough knots</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéi ee Fueskostüm hues du un?</em> Which carnival costume are you wearing?</li>
+<li><em>Gi mir op de Fuesbal?</em> Are we going to the carnival ball?</li>
+<li><em>Wéi heescht dat op Lëtzebuergesch?</em> What is this called in Luxembourgish?</li>
+</ul>
+<p>Listen for the seven words in carnival reports on television and radio, live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

@@ -1,0 +1,31 @@
+titre: Éimaischen: de Maart vun de Péckvillercher an der Stad an zu Nouspelt
+description: Entdeckt d'Éimaischen op Ouschterméindeg: d'Péckvillercher aus Leem, de Maart an der Stad an zu Nouspelt, an déi Wierder, déi Dir op de Stänn braucht.
+chapo: Op Ouschterméindeg ginn op der Éimaischen traditionell kleng Päifen a Form vu Villercher verkaaft. Entdeckt de Maart an der Stad an zu Nouspelt.
+slug: eimaischen-peckvillercher
+---
+<p>Op Ouschterméindeg ass d'Éimaischen, en traditionelle Maart zu Lëtzebuerg. 2027 ass Ouschterméindeg den 29. Mäerz. D'Éimaische gëtt an der Alstad an zu Nouspelt gefeiert.</p>
+<h2>Kleng Villercher, déi päifen</h2>
+<p>E Péckvillchen ass e klengt Villchen aus gebranntem Leem. Wann een dra bléist, mécht et e Klang wéi e Vull. Verschidde Péckvillercher klénge bal wéi e Kuckuck. Am Pluriel seet ee Péckvillercher. Si hu verschidde Formen a Faarwen. All Joer kënnen nei Modeller dobäikommen. Dowéinst sammele verschidde Leit se.</p>
+<p>An der Stad gëtt et dësen Handwierksmaart op d'mannst zanter 1827. D'Keramik an Objeten aus Leem spillen eng grouss Roll. Och Nouspelt huet eng laang Traditioun am Handwierk mat Leem. 1957 hunn d'Pompjeeën do d'Duerffest nees organiséiert.</p>
+<h2>Wou ass de Maart?</h2>
+<p>An der Stad fënnt de Maart all Joer an de Stroosse vun der Alstad statt, zum Beispill ronderëm de Fëschmaart. De Maart zu Nouspelt heescht Nouspelter Emaischen. Op de Stänn kënnt Dir Iech d'Péckvillercher ukucken. Vergläicht d'Formen an d'Faarwen a lauschtert, wéi ënnerschiddlech si kléngen.</p>
+<h2>Fir den Alldag</h2>
+<p>Ouschterméindeg ass e gesetzleche Feierdag. Fir d'Ëffnungszäiten an den Accès 2027 sollt Dir de Programm vun der Stad oder vun der Gemeng Kielen nokucken. An der Stad kommen d'Sammler traditionell scho fréi moies op de Maart.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Éimaischen ass op Ouschterméindeg. De Péckvillchen ass eng Päif a Form vun engem Villchen.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Éimaischen</strong>: en traditionelle Maart an der Stad an zu Nouspelt</li>
+<li><strong>d'Péckvillchen</strong>: e klengt Villchen aus Leem, dat päift</li>
+<li><strong>de Maart</strong>: eng Plaz mat Stänn, wou Saache verkaaft ginn</li>
+<li><strong>de Vull</strong>: en Déier mat Flilleken a Fiederen</li>
+<li><strong>de Leem</strong>: e Material aus dem Buedem, fir Keramik ze maachen</li>
+<li><strong>d'Päif</strong>: en Instrument, dat e Klang mécht, wann een drabliest</li>
+<li><strong>den Ouschterméindeg</strong>: den Dag nom Ouschterdag</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéi vill kascht dëst Péckvillchen?</em></li>
+<li><em>Kënnt Dir mir weisen, wéi et funktionéiert?</em></li>
+<li><em>Mir ginn op d'Éimaischen.</em></li>
+</ul>
+<p>Lauschtert d'Reportagen iwwer d'Éimaischen um Radio oder kuckt se op der Tëlee live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>

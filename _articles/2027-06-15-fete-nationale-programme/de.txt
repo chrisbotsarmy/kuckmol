@@ -1,0 +1,29 @@
+titre: Nationalfeiertag: das Programm vom Fackelzug bis zum Feuerwerk
+description: Entdecken Sie die Traditionen zum Nationalfeiertag in Luxemburg, die Veranstaltungen am 22. und 23. Juni, die bestätigten City Sounds 2027 und wichtige Wörter.
+chapo: Luxemburg feiert am 22. und 23. Juni. Was gehört traditionell dazu und was wurde für 2027 bereits angekündigt?
+slug: nationalfeiertag-programm
+---
+<p>Die Feierlichkeiten zum Nationalfeiertag beginnen in Luxemburg schon am 22. Juni. Mittwoch, der 23. Juni 2027, ist der gesetzliche Feiertag. In der Hauptstadt gehören Volksfeste, offizielle Zeremonien und Musik zu den beiden Festtagen.</p>
+<h2>Vom Fackelzug zum Te Deum</h2>
+<p>Am Vorabend beteiligen sich traditionell die Vereine am Fackelzug, auf Luxemburgisch Fakelzuch. Auch das großherzogliche Paar besucht gewöhnlich eine Gemeinde außerhalb der Hauptstadt. Das Feuerwerk wird traditionell von der Adolphe-Brücke aus abgebrannt. Die genauen Einzelheiten und Uhrzeiten für 2027 müssen noch überprüft werden.</p>
+<p>Am 23. Juni gehören eine offizielle Zeremonie in der Philharmonie, eine zivile und militärische Parade sowie das Te Deum in der Kathedrale Notre-Dame zum traditionellen Ablauf. Für 2027 hat die Stadt Luxemburg bereits die Konzerte City Sounds auf dem Glacis angekündigt. Sie finden am 22. und 23. Juni statt. Die Band Bastille ist für den 23. Juni als Hauptact angekündigt.</p>
+<h2>Praktische Hinweise</h2>
+<p>Prüfen Sie vor der Abfahrt das Programm der Stadt oder Ihrer Gemeinde. Informieren Sie sich über Umleitungen und eventuell verlegte Haltestellen. Denken Sie auch daran, wie Sie nach den Veranstaltungen nach Hause kommen. Planen Sie genügend Zeit ein, wenn Sie einen gut besuchten Fackelzug oder ein Konzert sehen möchten. Das Programm von 2026 ist nicht automatisch das Programm für 2027.</p>
+<div class="encadre"><b>Zum Merken</b><p>Der Fackelzug gehört zu den Feierlichkeiten am 22. Juni. Der Nationalfeiertag selbst ist der 23. Juni. Die City Sounds sind 2027 für beide Tage angekündigt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Nationalfeierdag</strong>: der Nationalfeiertag</li>
+<li><strong>de Fakelzuch</strong>: der Fackelzug</li>
+<li><strong>d'Freedefeier</strong>: das Feuerwerk</li>
+<li><strong>de Concert</strong>: das Konzert</li>
+<li><strong>d'Parad</strong>: die Parade</li>
+<li><strong>de Fändel</strong>: die Fahne</li>
+<li><strong>de Feierdag</strong>: der Feiertag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini fänkt de Fakelzuch un?</em> Wann beginnt der Fackelzug?</li>
+<li><em>Wou ass d'Freedefeier?</em> Wo findet das Feuerwerk statt?</li>
+<li><em>Mir ginn op e Concert.</em> Wir gehen auf ein Konzert.</li>
+</ul>
+<p>Verfolgen Sie die Berichterstattung zum Nationalfeiertag auf <a href="{{home}}">der Startseite von Kuck mol!</a>. Achten Sie auf die Namen der Veranstaltungen und die Zeitangaben.</p>

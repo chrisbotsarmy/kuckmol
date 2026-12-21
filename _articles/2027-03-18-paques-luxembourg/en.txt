@@ -1,0 +1,31 @@
+titre: Easter in Luxembourg: key dates and public holidays
+description: When is Easter 2027 in Luxembourg? Find the Easter weekend dates, the official public holiday, school holidays and useful Luxembourgish words for planning.
+chapo: Easter Sunday and Easter Monday fall on 28 and 29 March 2027. Learn which day is a public holiday and when schools close for Easter.
+slug: easter-luxembourg-public-holidays
+---
+<p>Easter is a movable feast. In 2027, Easter Sunday falls on 28 March. The Easter celebrations in the Christian calendar, however, begin before that date.</p>
+<h2>Which days are public holidays?</h2>
+<p>Good Friday is 26 March. It is not one of Luxembourg's eleven official public holidays. Do not assume that you will have a day off in Luxembourg simply because Good Friday is a public holiday somewhere else.</p>
+<p>Sunday 28 March is Easter Sunday. Monday 29 March, known as Ouschterméindeg in Luxembourgish, is the country's official Easter public holiday. You can find it in the official calendar published by the Labour and Mines Inspectorate, the ITM.</p>
+<h2>When are the school holidays?</h2>
+<p>The Ministry of Education's calendar gives the Easter school holiday dates as Saturday 27 March to Sunday 11 April 2027, inclusive. Make a note of both dates if you are arranging childcare or planning a trip with children. School holidays are different from public holidays. Adults are not automatically entitled to time off work whenever schools are closed.</p>
+<h2>Practical information</h2>
+<p>Check your local shop's actual opening hours before going shopping on Easter Monday. A shop may choose to close even when the law permits it to open. If you normally work on a public holiday, ask your employer about the arrangements that apply to you.</p>
+<div class="encadre"><b>Remember</b><p>Monday 29 March is the official Easter public holiday. Good Friday is not a public holiday in Luxembourg.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: Easter</li>
+<li><strong>de Karfreideg</strong>: Good Friday</li>
+<li><strong>den Ouschterdag</strong>: Easter Sunday</li>
+<li><strong>den Ouschterméindeg</strong>: Easter Monday</li>
+<li><strong>de Feierdag</strong>: public holiday</li>
+<li><strong>d'Ouschtervakanz</strong>: Easter holidays</li>
+<li><strong>de Schaffdag</strong>: working day</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass Ouschteren?</em> When is Easter?</li>
+<li><em>Ass Ouschterméindeg e Feierdag?</em> Is Easter Monday a public holiday?</li>
+<li><em>D'Kanner hunn Ouschtervakanz.</em> The children are on their Easter holidays.</li>
+</ul>
+<p>Listen for the dates and local announcements on Luxembourgish radio and television, available live on <a href="{{home}}">the Kuck mol! home page</a>.</p>

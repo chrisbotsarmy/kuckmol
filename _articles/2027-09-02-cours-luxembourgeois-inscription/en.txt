@@ -1,0 +1,28 @@
+titre: Enrolling on a Luxembourgish course: INLL, local councils and online
+description: Ready to learn Luxembourgish this autumn? Find out how to enrol through MyINL, explore local council language courses and study with the free LLO.LU platform.
+chapo: Choose between an INLL course, a local council class and independent study.
+slug: enrol-luxembourgish-course-inll
+---
+<p>If you want to start learning Luxembourgish this autumn, you can enrol at the Institut national des langues Luxembourg (INLL), look for a class run by a local council or learn online. The three options have different timetables and enrolment procedures.</p>
+<h2>INLL and local council courses</h2>
+<p>You need to be at least 18 years old to enrol at the INLL. First create an account on <a href="https://myinl.inll.lu/fr_FR/language/luxembourgeois-85" target="_blank" rel="noopener">MyINL</a>. The section called Mes niveaux helps you obtain a recommendation for the appropriate level. If you have some prior knowledge of Luxembourgish, complete the preliminary online test and book an appointment. Complete beginners can select a recommended introductory level directly.</p>
+<p>Luxembourg City offers classes from A1 to B2. Each semester consists of 55 hours of tuition, with two lessons lasting one hour and 40 minutes each week. Since 2026, the city's course periods have run from January to May and June to December. Participants who attend at least 70 per cent of their classes receive a certificate from the education ministry. Contact your own local council to ask about any courses it offers.</p>
+<h2>Practical information</h2>
+<p>Check whether places are available and confirm the timetable, enrolment dates and fees with your chosen provider. Before your course begins, use the free public learning platform <a href="https://llo.lu/project" target="_blank" rel="noopener">LLO.LU</a> to study vocabulary and grammar on a computer. It is available worldwide to learners of all ages. Note down two unfamiliar words after each study session and try using them in sentences aloud.</p>
+<div class="encadre"><b>Remember</b><p>For an INLL course, start with a MyINL account and a recommended level. Local councils have their own course options. LLO.LU lets you study independently.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Cours</strong>: the course</li>
+<li><strong>d'Aschreiwung</strong>: the enrolment</li>
+<li><strong>den Niveau</strong>: the level</li>
+<li><strong>d'Gemeng</strong>: the local council or municipality</li>
+<li><strong>d'Sprooch</strong>: the language</li>
+<li><strong>den Exercice</strong>: the exercise</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech wëll Lëtzebuergesch léieren.</em> I want to learn Luxembourgish.</li>
+<li><em>Wéini fänkt de Cours un?</em> When does the course start?</li>
+<li><em>Gëtt et nach fräi Plazen?</em> Are there any places left?</li>
+</ul>
+<p>Train your listening between classes with television and radio on <a href="{{home}}">the Kuck mol! home page</a>.</p>

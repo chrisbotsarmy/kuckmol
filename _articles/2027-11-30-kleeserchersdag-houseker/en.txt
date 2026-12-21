@@ -1,0 +1,32 @@
+titre: Kleeserchersdag: the Kleeschen, the Houseker and the day off school
+description: On 6 December, Luxembourg celebrates St Nicholas with the Kleeschen and the Houseker. Discover the school holiday, local customs and useful vocabulary.
+chapo: Why do primary school children have St Nicholas's Day off? Meet the Kleeschen and his companion.
+slug: st-nicholas-day-luxembourg-kleeschen-houseker
+---
+<p>In Luxembourg, St Nicholas's Day is celebrated on 6 December. Its Luxembourgish name is Kleeserchersdag. There are two traditional characters: the Kleeschen, who brings presents, and his companion, the Houseker.</p>
+<h2>Who is the Kleeschen?</h2>
+<p>The character is based on Nicholas of Myra, a fourth-century Christian bishop renowned for his generosity. The Houseker accompanies him. Traditionally, the Houseker reminds children who misbehave that a twig could replace their sweets.</p>
+<p>In Wiltz, a historical event gave the celebration an additional significance. On 5 December 1944, American soldiers organised a St Nicholas celebration for the town's children. One of them played the role of the Kleeschen. The local tradition still commemorates this gesture.</p>
+<h2>A plate and a day off school</h2>
+<p>On the evening of 5 December, children set out a plate for St Nicholas. The following morning they find it filled with sweets and presents. One traditional treat is the Boxemännchen, a little figure made from brioche dough.</p>
+<p>Primary school children have Monday 6 December 2027 off. St Nicholas's Day is not a legal public holiday for all employees.</p>
+<h2>Practical information</h2>
+<p>Arrange childcare for primary school children on that day. Every year, POST Luxembourg offers a free letter service from November until 6 December for children writing to St Nicholas. Check the <a href="https://www.post.lu/en/particuliers/support/courrier/courrier/affranchir/comment-envoyer-une-lettre-au-kleeschen" target="_blank" rel="noopener">POST instructions</a> before sending a letter.</p>
+<div class="encadre"><b>Remember</b><p>The Kleeschen brings presents, while the Houseker is a reminder to behave well. Only primary school children have the official St Nicholas's Day school holiday.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Kleeserchersdag</strong>: St Nicholas's Day</li>
+<li><strong>de Kleeschen</strong>: St Nicholas</li>
+<li><strong>den Houseker</strong>: St Nicholas's companion</li>
+<li><strong>den Teller</strong>: the plate</li>
+<li><strong>de Bréif</strong>: the letter</li>
+<li><strong>d'Séissegkeet</strong>: the sweet</li>
+<li><strong>de Congé</strong>: time off</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass Kleeserchersdag?</em> When is St Nicholas's Day?</li>
+<li><em>Hues du dem Kleeschen e Bréif geschriwwen?</em> Have you written a letter to St Nicholas?</li>
+<li><em>D'Kanner hunn de 6. Dezember schoulfräi.</em> The children have no school on 6 December.</li>
+</ul>
+<p>Listen to St Nicholas reports on Luxembourgish radio or television, live from <a href="{{home}}">the Kuck mol! home page</a>, and try to recognise the names of the characters.</p>

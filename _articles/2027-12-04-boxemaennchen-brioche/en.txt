@@ -1,0 +1,31 @@
+titre: Boxemännchen: the Kleeschen's brioche man
+description: A Boxemännchen is a little brioche man given on St Nicholas's Day. Discover its Luxembourgish tradition, how it is made and useful words for ordering one.
+chapo: Spot Luxembourg's traditional St Nicholas pastry in bakery windows and learn how to order one in Luxembourgish.
+slug: boxemaennchen-st-nicholas-brioche
+---
+<p>During Advent, bakeries in Luxembourg sell a sweet pastry in the shape of a little man. Its name is Boxemännchen. The plural is Boxemännercher. These pastries are among the treats traditionally given for St Nicholas's Day.</p>
+<h2>Recognising a St Nicholas brioche man</h2>
+<p>You may find one of these little figures on the plate children set out for the Kleeschen. Traditionally, the plate is filled with surprises during the night of 5 to 6 December. The pastries can also be eaten at breakfast or offered as gifts.</p>
+<p>They are usually between ten and thirty centimetres tall. Bakers sometimes decorate them with raisins, sweets or a small pipe. Some are covered with sugar icing, and others with chocolate. Larger versions are also available for sharing.</p>
+<h2>Making the dough at home</h2>
+<p>The recipe published on Luxembourg's official portal uses flour, yeast, milk, eggs, butter, sugar and salt. The dough is left to rise several times before being shaped into little figures. Before baking, egg is brushed onto the figures so that they turn golden. See the <a href="https://luxembourg.public.lu/fr/societe-et-culture/a-table/boxemannercher-brioche-bons-hommes-luxembourg.html" target="_blank" rel="noopener">official recipe</a> for quantities, rising times and baking instructions.</p>
+<h2>Practical information</h2>
+<p>At the bakery, use the singular when ordering one pastry and the plural when asking for several. You can also ask whether milk is used in the dough or whether the brioche man has a chocolate coating. If you have an allergy, check the ingredients with the baker before ordering.</p>
+<div class="encadre"><b>Remember</b><p>A Boxemännchen is not a biscuit. It is a figure made from sweet brioche dough. Use Boxemännercher when you want to order more than one.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Boxemännercher</strong>: little brioche men</li>
+<li><strong>d'Bäckerei</strong>: the bakery</li>
+<li><strong>den Deeg</strong>: the dough</li>
+<li><strong>d'Miel</strong>: the flour</li>
+<li><strong>d'Mëllech</strong>: the milk</li>
+<li><strong>d'Séissegkeet</strong>: the sweet</li>
+<li><strong>den Teller</strong>: the plate</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech hätt gär e Boxemännchen, wannechgelift.</em> I would like a Boxemännchen, please.</li>
+<li><em>Ass Mëllech am Deeg?</em> Is there milk in the dough?</li>
+<li><em>Mir bake Boxemännercher.</em> We are baking brioche men.</li>
+</ul>
+<p>Follow seasonal food reports on Luxembourgish television and radio, live from <a href="{{home}}">the Kuck mol! home page</a>. Try to recognise the new words when you hear them.</p>

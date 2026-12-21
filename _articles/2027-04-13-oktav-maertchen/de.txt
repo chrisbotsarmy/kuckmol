@@ -1,0 +1,31 @@
+titre: Die Oktav und der Oktavmäertchen: zwei Wochen Wallfahrt und Markt
+description: Was sind die Oktav und der Mäertchen in Luxemburg? Lernen Sie die Geschichte der Wallfahrt zur Kathedrale, die Markttermine 2027 und den Wortschatz kennen.
+chapo: Die Wallfahrt zur Kathedrale Notre-Dame und der Markt auf der Place Guillaume II gehören im Frühling zusammen.
+slug: oktav-wallfahrt-maertchen
+---
+<p>Im Frühling kommen zur Oktav zahlreiche Pilger nach Luxemburg-Stadt. Die katholische Wallfahrt ehrt die Jungfrau Maria als Schutzpatronin der Stadt und des Großherzogtums. Gleichzeitig findet der traditionelle Markt, der Mäertchen, statt.</p>
+<h2>Woher stammt der Name Oktav?</h2>
+<p>Der Name bezeichnet ursprünglich einen Zeitraum von acht Tagen. Heute erstreckt sich die Wallfahrt über etwa zwei Wochen, zwischen Ostern und Pfingsten. Pilgergruppen kommen aus Luxemburg und aus den Nachbarregionen in die Hauptstadt. Sie besuchen die Kathedrale Notre-Dame zur Verehrung der Muttergottes als Trösterin der Betrübten. Eine feierliche Prozession bildet traditionell den Abschluss der Oktav.</p>
+<h2>Ein Markt rund um die Wallfahrt</h2>
+<p>Früher konnten sich die Pilger, von denen viele aus ländlichen Gegenden kamen, nach dem Gottesdienst am Markt stärken. Sie erledigten zugleich ihre Einkäufe in der Stadt. Der Name Mäertchen bedeutet kleiner Markt. Heute gehören auch Jahrmarktsspiele und Fahrgeschäfte zum Angebot.</p>
+<p>Die Stadt Luxemburg hat den Termin der Ausgabe 2027 bekannt gegeben: Der Mäertchen findet von Samstag, dem 17. April, bis Sonntag, dem 2. Mai, an der Place Guillaume II statt. Das sind die Markttermine. Die genauen Gottesdienstzeiten und Prozessionen entnehmen Sie bitte dem Programm des Erzbistums.</p>
+<h2>Praktische Hinweise</h2>
+<p>Die Stadt empfiehlt unter anderem die Straßenbahnhaltestelle Hamilius der Linie T1. Von dort können Sie zum Markt gehen. Auch die Kathedrale liegt in der Nähe. Prüfen Sie die Besuchszeiten während eines Gottesdienstes.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Oktav ist die Wallfahrt, der Mäertchen der begleitende Markt. 2027 findet der Markt laut Ankündigung vom 17. April bis 2. Mai statt.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Oktav</strong>: die Oktav</li>
+<li><strong>d'Wallfaart</strong>: die Wallfahrt</li>
+<li><strong>d'Kathedral</strong>: die Kathedrale</li>
+<li><strong>d'Mass</strong>: die Messe</li>
+<li><strong>de Pilger</strong>: der Pilger</li>
+<li><strong>d'Pressessioun</strong>: die Prozession</li>
+<li><strong>de Mäertchen</strong>: der kleine Markt</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wou ass d'Kathedral?</em> Wo ist die Kathedrale?</li>
+<li><em>Mir ginn op de Mäertchen.</em> Wir gehen zum Mäertchen.</li>
+<li><em>Wéini fänkt d'Pressessioun un?</em> Wann beginnt die Prozession?</li>
+</ul>
+<p>Verfolgen Sie lokale Berichte über die Oktav und den Mäertchen im Radio oder im luxemburgischen Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>

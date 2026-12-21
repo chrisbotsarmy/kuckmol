@@ -1,0 +1,21 @@
+titre: Mir wëlle bleiwe wat mir sinn: d'Geschicht vun der Devise
+description: Entdeckt d'Geschicht vun der Lëtzebuerger Devise, vum Michel Lentz sengem Feierwon bis bei déi éischt Zuchlinnen. Léiert och nei Wierder fir Ären Alldag.
+chapo: De Feierwon vum Michel Lentz ass mat den éischten Zuchlinne vu Lëtzebuerg verbonnen. Wat bedeiten d'Wierder vun der Devise?
+slug: devise-letzebuerg-geschicht
+---
+<p>Zu Lëtzebuerg kann een d'Devise vum Land op verschiddene Gebaier gesinn. Si dréckt de Wonsch aus, dat ze behalen, wat een ass. Déi bekannt Wierder hunn eppes mam Dichter Michel Lentz a mam Ufank vun der Eisebunn am Land ze dinn.</p>
+<h2>E Lidd aus dem Joer 1859</h2>
+<p>De Michel Lentz huet 1859 d'Lidd <em>De Feierwon</em> geschriwwen. De 4. an de 5. Oktober vum selwechte Joer goufen déi éischt zwou Zuchlinne vu Lëtzebuerg ageweit. Eng goung op Arel an der Belsch. Déi aner goung op Diddenuewen a Frankräich. D'Regierung wollt d'Land mat den Eisebunnsnetzer vun den Nopere verbannen. Esou konnt Lëtzebuerg un den neie wirtschaftleche Méiglechkeeten deelhuelen. Mam Feierwon ass d'Damplokomotiv gemengt.</p>
+<p>An der Devise geet et ëm d'Identitéit an d'Onofhängegkeet vum Land. D'Geschicht vun der Eisebunn weist, datt een och mat den Nopere verbonne ka sinn.</p>
+<h2>An der Praxis: d'Wierder erkennen</h2>
+<p>Am Titel vun dësem Artikel steet <em>mir</em> fir méi wéi eng Persoun. Mat <em>wëllen</em> dréckt een e Wonsch aus. <em>Bleiwen</em> ass de Contraire vu fortgoen. <em>Sinn</em> benotze mir, wa mir zum Beispill soen, wou mir grad sinn. Bei verschiddene Wierder fält den n um Enn ewech, jee nodeem wéi dat nächst Wuert ufänkt. Op der Internetsäit vun der Stad Lëtzebuerg iwwer de Michel Lentz fannt Dir eng Opnam vum Lidd. Mëttwoch, den 23. Juni, ass e Feierdag. Dir kënnt bei der Place d'Armes de Monument fir de Lentz an den Dicks kucke goen.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>D'Devise staamt aus engem Lidd vun 1859. Si ass net den Titel vun der Nationalhymn.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul><li><strong>d'Heemecht</strong>: d'Land, aus deem een kënnt</li><li><strong>d'Onofhängegkeet</strong>: wann ee selwer decidéiere kann</li><li><strong>d'Sprooch</strong>: domat verständegen d'Mënsche sech</li><li><strong>de Noper</strong>: eng Persoun, déi niewendru wunnt</li><li><strong>d'Gare</strong>: d'Plaz, wou een den Zuch hëlt</li><li><strong>den Zuch</strong>: e Gefier op Schinnen</li></ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Mir wëllen doheem bleiwen.</em></li>
+<li><em>Mir sinn op der Gare.</em></li>
+<li><em>D'Sprooch ass wichteg fir eis.</em></li>
+</ul>
+<p>Lauschtert d'Reportagen iwwer den Nationalfeierdag op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, d'Verb <em>sinn</em> an dräi verschiddene Sätz ze erkennen.</p>

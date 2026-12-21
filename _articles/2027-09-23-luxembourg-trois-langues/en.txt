@@ -1,0 +1,30 @@
+titre: Luxembourg, a country with three languages: who speaks what and when?
+description: Find out how Luxembourgish, French and German are used in Luxembourg's administration, workplaces and daily life, with statistics, practical tips and six words.
+chapo: At the local council, at work and in the shops, the language you hear depends on the situation.
+slug: luxembourg-three-languages-daily-life
+---
+<p>You might hear Luxembourgish in the morning, speak French in a shop and then read a newspaper in German. Luxembourg recognises three administrative languages in law. But their legal status does not tell you everything about the languages people use in their daily lives.</p>
+<h2>Three languages, different roles</h2>
+<p>The law of 24 February 1984 identifies Luxembourgish as the national language. Legislation and its implementing regulations are written in French. When translations of these texts exist, the French version is authoritative.</p>
+<p>The three languages may be used for administrative and judicial matters, subject to specific rules. If you send a request to a public administration in Luxembourgish, French or German, it must reply in the chosen language wherever possible. This is not an absolute guarantee that every reply will be in the language you selected.</p>
+<h2>Languages in everyday life</h2>
+<p>The 2021 census provides some concrete figures. Among residents employed in Luxembourg who answered the question about languages they usually spoke at work, 69.2% reported French, 54.4% Luxembourgish, 40% English and 29.5% German. Respondents could give more than one answer. These figures do not measure language proficiency. According to the official country portal, French is particularly common in shops and the hospitality sector, while German plays an important part in the written press.</p>
+<h2>In practice</h2>
+<p>Begin a conversation with « Moien ». If you cannot understand what the other person says, ask them to repeat it or speak more slowly. When preparing a written request to an administration, choose whichever of the three administrative languages you feel most comfortable using.</p>
+<div class="encadre"><b>Remember</b><p>Luxembourgish is the national language. French, German and Luxembourgish are the three administrative languages. Actual language use depends on the context.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Sprooch</strong>: language</li>
+<li><strong>d'Aarbecht</strong>: work</li>
+<li><strong>d'Gemeng</strong>: local council</li>
+<li><strong>d'Fro</strong>: question</li>
+<li><strong>d'Äntwert</strong>: answer</li>
+<li><strong>d'Gespréich</strong>: conversation</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Schwätzt Dir Lëtzebuergesch?</em> Do you speak Luxembourgish?</li>
+<li><em>Kënnt Dir dat widderhuelen?</em> Could you repeat that?</li>
+<li><em>Wat heescht dat?</em> What does that mean?</li>
+</ul>
+<p>Listen to the daily news and discussions on <a href="{{home}}">the Kuck mol! home page</a> to familiarise yourself with the sounds and rhythm of Luxembourgish.</p>
