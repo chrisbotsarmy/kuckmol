@@ -1,0 +1,30 @@
+titre: Drauwen- a Wäifest : la Moselle luxembourgeoise et ses vins
+description: Découvrez les fêtes des vendanges sur la Moselle luxembourgeoise en 2027, leurs dates, les traditions de Grevenmacher et Schengen et six mots utiles à retenir.
+chapo: Une reine du vin, des cortèges et un coq de terre cuite : suivez les vendanges le long de la Moselle.
+slug: drauwen-waifest-moselle-vins
+---
+<p>Du 10 au 12 septembre 2027, la fête du raisin et du vin revient à Grevenmacher. Ce rendez-vous de la Moselle luxembourgeoise s'appelle <em>Drauwen- a Wäifest</em>. Son nom associe les raisins et le vin.</p>
+<h2>Une reine au milieu des vignes</h2>
+<p>Grevenmacher accueille chaque septembre cette fête de trois jours. Parmi ses traditions, l'office de tourisme régional cite le couronnement de la reine du vin, un cortège de chars décorés et des feux d'artifice au bord de la rivière. Une cuvée porte le nom de la reine. La visite permet donc de rencontrer le vocabulaire de la vigne sans suivre une dégustation.</p>
+<p>Le vignoble du Grand-Duché s'étend sur les coteaux de la Moselle. Le paysage vallonné aux roches calcaires est favorable à la culture du raisin. La mention d'origine protégée « Moselle luxembourgeoise » permet d'identifier les vins de cette région.</p>
+<h2>Le coq de Schengen</h2>
+<p>À Schengen, la Hunnefeier marque la fin des vendanges. Autrefois, le premier vigneron à terminer sa récolte recevait un coq. Le coq vivant a été remplacé par une figurine en terre cuite, créée chaque année par un artiste différent. En 2027, le calendrier touristique régional annonce cette fête le 17 octobre.</p>
+<h2>En pratique</h2>
+<p>Notez aussi le Riesling Open à Wormeldange du 17 au 19 septembre et le festival du Crémant et de la culture à Remich le 19 septembre. Vérifiez les horaires des animations sur les sites des organisateurs avant de partir, et prévoyez un retour en transports publics si vous dégustez du vin.</p>
+<div class="encadre"><b>À retenir</b><p>Le calendrier de la Moselle annonce Grevenmacher du 10 au 12 septembre et Schengen le 17 octobre. Les vendanges se disent <em>d'Lies</em>.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Drauf</strong> : le raisin</li>
+<li><strong>de Wäin</strong> : le vin</li>
+<li><strong>de Wéngert</strong> : le vignoble</li>
+<li><strong>de Wënzer</strong> : le vigneron</li>
+<li><strong>d'Lies</strong> : les vendanges</li>
+<li><strong>den Hierscht</strong> : l'automne</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass d'Wäifest?</em> Quand a lieu la fête du vin ?</li>
+<li><em>Mir ginn op Gréiwemaacher.</em> Nous allons à Grevenmacher.</li>
+<li><em>Wou ass de Wéngert?</em> Où se trouve le vignoble ?</li>
+</ul>
+<p>Écoutez les reportages sur les vendanges <a href="{{home}}">en direct ici</a> pour vous entraîner à comprendre ces mots dans des conversations réelles.</p>
