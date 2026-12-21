@@ -1,0 +1,29 @@
+titre: Mammendag zu Lëtzebuerg: firwat am Juni, a wéi seet ee Merci?
+description: Wéini ass Mammendag zu Lëtzebuerg? Hei fannt Dir den Datum vum Sonndeg, den 13. Juni 2027, an einfach Wierder fir eng Kaart ze schreiwen a Merci ze soen.
+chapo: Am Juni gi vill Mamme gefeiert. Léiert eng kuerz Formel, mat där Dir Ärer Mamm op Lëtzebuergesch Merci soe kënnt.
+slug: mammendag-merci
+---
+<p>Zu Lëtzebuerg ass Mammendag traditionell den zweete Sonndeg am Juni. 2027 ass dëse Sonndeg den 13. Juni. Op deem Dag kënnt Dir Ärer Mamm mat e puer schéine Wierder eng Freed maachen.</p>
+<h2>Den Datum an déi passend Wierder</h2>
+<p>Am Lëtzebuerger Online Dictionnaire steet d'Reegel vum zweete Sonndeg am Juni. Den Datum ass also net all Joer de selwechten. Mammendag steet net op der offizieller Lëscht vun de gesetzleche Feierdeeg. An den offiziellen Informatiounen ass net kloer erkläert, firwat de Mount Juni erausgesicht gouf.</p>
+<p>Am Dictionnaire gëtt och e Beispill genannt, bei deem d'Kanner an der Schoul e Kaddo fir Mammendag maachen. Fir Ärer Mamm Merci ze soen, braucht Dir net vill komplizéiert Sätz. Villmools merci ass e bëssen méi staark wéi just Merci. Dir kënnt och Schéine Mammendag wënschen. D'Wuert Mamm ass d'Bezeechnung fir d'Mamm. Bomi ass eng léif Bezeechnung fir d'Groussmamm. Dës Wierder si praktesch, wann Dir mat der Famill iwwer eng kleng Feier schwätze wëllt.</p>
+<h2>An der Praxis</h2>
+<p>Maacht Iech eng kleng Kaart mat zwee Sätz prett: engem Wonsch an engem Saz, fir Merci ze soen. Wann Dir wëllt, kënnt Dir eng perséinlech Erënnerung dobäischreiwen. Liest den Text e puer Mol haart. Den 13. Juni kënnt Dir d'Kaart ginn oder de Message per Telefon schécken. E klenge Message mat engem léiwe Wuert ass genuch.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Mammendag ass den zweete Sonndeg am Juni. 2027 ass dat den 13. Juni. Mat Villmools merci dréckt Dir Är Dankbarkeet aus.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Mammendag</strong>: den Dag, wou d'Mamme gefeiert ginn</li>
+<li><strong>d'Mamm</strong>: eng Fra, déi e Kand huet</li>
+<li><strong>d'Bomi</strong>: eng Mamm vun engem Elterendeel</li>
+<li><strong>d'Blumm</strong>: eng Planz mat enger faarweger Bléi</li>
+<li><strong>de Kaddo</strong>: eppes, wat ee geschenkt kritt</li>
+<li><strong>d'Kaart</strong>: e Stéck Pabeier fir e Message</li>
+<li><strong>de Sonndeg</strong>: de leschten Dag vun der Woch</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Schéine Mammendag!</em></li>
+<li><em>Villmools merci, Mamm!</em></li>
+<li><em>De Mammendag ass den 13. Juni.</em></li>
+</ul>
+<p>Op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a> kënnt Dir Radio an Tëlee lauschteren. Probéiert bei Interviewen iwwer d'Famill d'Wierder ze erkennen, déi Dir elo kennt.</p>

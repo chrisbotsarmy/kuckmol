@@ -1,0 +1,29 @@
+titre: Fête des mères au Luxembourg : pourquoi en juin, et comment dire merci
+description: Quand souhaiter la fête des mères au Luxembourg ? Repérez le dimanche 13 juin 2027 et apprenez à écrire une carte ou à remercier votre maman en luxembourgeois.
+chapo: En juin, apprenez les mots du Mammendag pour adresser un message personnel et remercier votre maman.
+slug: fete-des-meres-luxembourg
+---
+<p>Au Luxembourg, la fête des mères se dit Mammendag. Elle se célèbre traditionnellement le deuxième dimanche de juin. En 2027, ce dimanche est le 13 juin.</p>
+<h2>Un rendez-vous au calendrier et des mots affectueux</h2>
+<p>Le Lëtzebuerger Online Dictionnaire donne cette règle du deuxième dimanche de juin. La date change donc d'une année à l'autre. Contrairement à un jour férié légal, le Mammendag n'ajoute pas un jour férié au calendrier officiel. Les sources officielles consultées établissent la règle, mais ne permettent pas de confirmer avec certitude la raison historique du choix de juin.</p>
+<p>Le dictionnaire illustre aussi l'usage du mot avec l'exemple d'un cadeau confectionné par les enfants à l'école. Pour remercier votre maman, les expressions simples sont très utiles. Merci fonctionne en luxembourgeois, et Villmools merci signifie merci beaucoup. Pour un souhait de bonne fête, utilisez Schéine Mammendag ! Le mot Mamm désigne la mère ; Bomi est un mot affectueux pour la grand-mère. Ces expressions peuvent servir à l'oral ou accompagner une carte.</p>
+<h2>En pratique</h2>
+<p>Écrivez un petit message avec une formule de souhait, puis une formule de remerciement. Vous pouvez ajouter une phrase personnelle à propos d'un souvenir commun. Le 13 juin, lisez votre message à voix haute ou envoyez-le. Si vous préparez un cadeau ou une fleur, n'oubliez pas que l'attention compte davantage que la longueur du texte.</p>
+<div class="encadre"><b>À retenir</b><p>Le Mammendag se célèbre le deuxième dimanche de juin, soit le 13 juin en 2027. Une formule courte permet déjà d'exprimer sa gratitude.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Mammendag</strong> : la fête des mères</li>
+<li><strong>d'Mamm</strong> : la mère, maman</li>
+<li><strong>d'Bomi</strong> : la grand-mère</li>
+<li><strong>d'Blumm</strong> : la fleur</li>
+<li><strong>de Kaddo</strong> : le cadeau</li>
+<li><strong>d'Kaart</strong> : la carte</li>
+<li><strong>de Sonndeg</strong> : le dimanche</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Schéine Mammendag!</em> Bonne fête des mères !</li>
+<li><em>Villmools merci, Mamm!</em> Merci beaucoup, maman !</li>
+<li><em>De Mammendag ass den 13. Juni.</em> La fête des mères est le 13 juin.</li>
+</ul>
+<p>Écoutez les reportages et conversations du jour <a href="{{home}}">en direct ici</a>. Essayez de reconnaître le vocabulaire familial et les différentes manières de dire merci.</p>

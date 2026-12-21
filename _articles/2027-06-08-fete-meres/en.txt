@@ -1,0 +1,29 @@
+titre: Mother's Day in Luxembourg: why June and how to say thank you
+description: When is Mother's Day celebrated in Luxembourg? Note Sunday 13 June 2027 and learn simple Luxembourgish expressions for a greeting card or a heartfelt thank you.
+chapo: Mother's Day falls in June in Luxembourg. Discover how to wish your mum a happy Mother's Day and thank her in Luxembourgish.
+slug: mothers-day-luxembourg
+---
+<p>Mother's Day in Luxembourg is called Mammendag. It is traditionally celebrated on the second Sunday in June. In 2027, that Sunday falls on 13 June.</p>
+<h2>The date and words for the occasion</h2>
+<p>The Lëtzebuerger Online Dictionnaire gives the second Sunday in June as the traditional date. This means the exact date varies each year. Mother's Day itself is not on Luxembourg's official list of statutory public holidays. The official sources consulted establish the tradition but do not confirm why June was originally chosen.</p>
+<p>The dictionary also gives an example of children making a Mother's Day gift at school. You do not need complicated sentences to express your thanks. Merci means thank you, and Villmools merci expresses a more emphatic thank you very much. Say Schéine Mammendag to wish someone a happy Mother's Day. Mamm means mother or mum; Bomi is an affectionate word for grandmother. These everyday words are helpful when writing a short message to someone in your family.</p>
+<h2>Practical information</h2>
+<p>Prepare a card with two simple sentences, beginning with a greeting and following it with a personal thank you. You could write about a memory you share. Read the message aloud before giving it to your mum or sending it on 13 June. Practise speaking clearly if you plan to phone her. A meaningful sentence is more important than a long one.</p>
+<div class="encadre"><b>Remember</b><p>Mother's Day falls on the second Sunday in June, 13 June in 2027. A few simple Luxembourgish words can express your gratitude.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Mammendag</strong>: Mother's Day</li>
+<li><strong>d'Mamm</strong>: the mother, mum</li>
+<li><strong>d'Bomi</strong>: the grandmother</li>
+<li><strong>d'Blumm</strong>: the flower</li>
+<li><strong>de Kaddo</strong>: the gift</li>
+<li><strong>d'Kaart</strong>: the card</li>
+<li><strong>de Sonndeg</strong>: Sunday</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Schéine Mammendag!</em> Happy Mother's Day!</li>
+<li><em>Villmools merci, Mamm!</em> Thank you very much, Mum!</li>
+<li><em>De Mammendag ass den 13. Juni.</em> Mother's Day is on 13 June.</li>
+</ul>
+<p>Follow Mother's Day interviews on Luxembourgish television and radio via <a href="{{home}}">the Kuck mol! home page</a>. Listen for familiar family vocabulary and different ways of saying thank you.</p>
