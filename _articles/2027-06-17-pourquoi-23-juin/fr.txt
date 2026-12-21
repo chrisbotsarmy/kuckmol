@@ -1,0 +1,29 @@
+titre: Pourquoi la fête nationale est-elle le 23 juin ?
+description: Pourquoi le Luxembourg célèbre-t-il sa fête nationale le 23 juin ? De l'anniversaire de Charlotte au décret de 1961, découvrez l'origine de cette date fixe.
+chapo: La fête nationale rappelle l'anniversaire du souverain, mais sa date n'est plus celle de sa naissance. Retour sur une décision prise en 1961.
+slug: pourquoi-fete-nationale-23-juin
+---
+<p>Le 23 juin, le Luxembourg célèbre sa fête nationale. Son autre nom luxembourgeois, Groussherzogsgebuertsdag, signifie littéralement anniversaire du grand-duc. Pourtant, la date officielle ne change pas lorsque le souverain change.</p>
+<h2>De l'anniversaire du souverain au 23 juin</h2>
+<p>La célébration publique de l'anniversaire du souverain remonte au XVIIIe siècle. La tradition est maintenue après 1815. À partir de l'accession au trône de la grande-duchesse Charlotte en 1919, la fête se tient le jour de son anniversaire, le 23 janvier, en plein hiver. Le jour obtient le statut de jour férié légal en 1947.</p>
+<p>Pour bénéficier d'une saison plus clémente, un arrêté grand-ducal du 23 décembre 1961 fixe la célébration au 23 juin. La première fête nationale à cette nouvelle date a lieu en 1962. La journée reste fixée au 23 juin sous les règnes de Jean et d'Henri. Le nom Groussherzogsgebuertsdag rappelle donc l'origine de la tradition, même si le 23 juin est désormais une date de célébration indépendante de l'anniversaire réel du souverain. On emploie aussi le terme Nationalfeierdag.</p>
+<h2>En pratique</h2>
+<p>Inscrivez le mercredi 23 juin 2027 au calendrier : il s'agit d'un jour férié légal. Anticipez les courses et démarches administratives habituelles. Dans la capitale, les festivités commencent traditionnellement la veille, le 22 juin. Vérifiez le programme municipal et les annonces de mobilité avant de vous déplacer. Les deux noms de la fête désignent le même jour.</p>
+<div class="encadre"><b>À retenir</b><p>Le 23 juin est fixé par un arrêté de 1961. Il remplace la fête du 23 janvier et reste la date nationale depuis 1962.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Groussherzogsgebuertsdag</strong> : l'anniversaire du grand-duc</li>
+<li><strong>de Nationalfeierdag</strong> : la fête nationale</li>
+<li><strong>de Gebuertsdag</strong> : l'anniversaire</li>
+<li><strong>de Groussherzog</strong> : le grand-duc</li>
+<li><strong>d'Groussherzogin</strong> : la grande-duchesse</li>
+<li><strong>de Wanter</strong> : l'hiver</li>
+<li><strong>de Summer</strong> : l'été</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Den 23. Juni ass Nationalfeierdag.</em> Le 23 juin est la fête nationale.</li>
+<li><em>Wéini ass de Groussherzogsgebuertsdag?</em> Quand a lieu l'anniversaire officiel du grand-duc ?</li>
+<li><em>Am Summer ass et méi waarm.</em> En été, il fait plus chaud.</li>
+</ul>
+<p>Retrouvez les reportages sur la fête nationale <a href="{{home}}">en direct ici</a> et prêtez attention aux deux noms luxembourgeois de cette journée.</p>

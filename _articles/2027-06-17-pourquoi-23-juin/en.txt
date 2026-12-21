@@ -1,0 +1,29 @@
+titre: Why is National Day on 23 June?
+description: Why does Luxembourg celebrate National Day on 23 June? Discover the history from Grand Duchess Charlotte's birthday to the official change of date in 1961.
+chapo: National Day has its roots in the birthday of Luxembourg's sovereign. The date we know today was fixed in 1961.
+slug: why-national-day-23-june
+---
+<p>Luxembourg celebrates National Day on 23 June. Another Luxembourgish name for it is Groussherzogsgebuertsdag, literally the Grand Duke's birthday. But the date of the celebration does not change whenever a new sovereign takes the throne.</p>
+<h2>From the sovereign's birthday to 23 June</h2>
+<p>The public celebration of the sovereign's birthday dates back to the eighteenth century. The tradition continued after 1815. When Grand Duchess Charlotte ascended the throne in 1919, the celebration took place on her birthday, 23 January, in the middle of winter. The occasion became a statutory public holiday in 1947.</p>
+<p>To allow for celebrations in warmer weather, a grand ducal decree dated 23 December 1961 moved the celebrations to 23 June. The first National Day on the new date took place in 1962. The date was retained under Grand Dukes Jean and Henri. The word Groussherzogsgebuertsdag therefore recalls the origin of the tradition, but no longer indicates the actual date of the reigning Grand Duke's birth. The day is also known as Nationalfeierdag.</p>
+<h2>Practical information</h2>
+<p>Mark Wednesday, 23 June 2027, in your calendar: it is a statutory public holiday. Plan shopping and administrative appointments around it. The festivities in the capital traditionally begin on the previous evening, 22 June, so check the local event programme and transport announcements before you travel. Both Luxembourgish names for the holiday will appear in coverage of the celebrations.</p>
+<div class="encadre"><b>Remember</b><p>The date was officially moved to summer in 1961. National Day has been celebrated on 23 June instead of 23 January since 1962.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Groussherzogsgebuertsdag</strong>: the Grand Duke's birthday</li>
+<li><strong>de Nationalfeierdag</strong>: National Day</li>
+<li><strong>de Gebuertsdag</strong>: the birthday</li>
+<li><strong>de Groussherzog</strong>: the Grand Duke</li>
+<li><strong>d'Groussherzogin</strong>: the Grand Duchess</li>
+<li><strong>de Wanter</strong>: winter</li>
+<li><strong>de Summer</strong>: summer</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Den 23. Juni ass Nationalfeierdag.</em> 23 June is National Day.</li>
+<li><em>Wéini ass de Groussherzogsgebuertsdag?</em> When is the Grand Duke's official birthday?</li>
+<li><em>Am Summer ass et méi waarm.</em> It is warmer in summer.</li>
+</ul>
+<p>Follow reports about National Day on <a href="{{home}}">the Kuck mol! home page</a>. Listen carefully to recognise both Luxembourgish names for the country's national holiday.</p>
