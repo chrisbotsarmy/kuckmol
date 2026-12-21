@@ -1,0 +1,31 @@
+titre: Éimaischen: the Péckvillercher market in Luxembourg City and Nospelt
+description: Discover Luxembourg's Éimaischen market on Easter Monday, the little ceramic bird whistles known as Péckvillercher and useful words for exploring the stalls.
+chapo: Each Easter Monday, pottery markets take place in Luxembourg City and Nospelt. Discover why the small bird whistles are so popular.
+slug: eimaischen-bird-whistles-luxembourg
+---
+<p>Easter Monday brings the traditional Éimaischen pottery market to Luxembourg. In 2027, the public holiday falls on 29 March. The festival takes place in the old part of Luxembourg City and in the village of Nospelt.</p>
+<h2>Birds that whistle</h2>
+<p>A Péckvillchen is a small fired clay bird that you can blow into. The sound resembles a bird call, sometimes that of a cuckoo. The plural form of the word is Péckvillercher. The little whistles come in different shapes and colours. New designs appear from year to year, which makes them appealing to collectors.</p>
+<p>In Luxembourg City, the market has existed since at least 1827, with pottery and ceramics at its heart. Nospelt also has a long history of pottery making. The village festival was revived by the fire brigade in 1957.</p>
+<h2>Where can you discover the markets?</h2>
+<p>In the capital, the annual market takes place in the streets of the old town, including around the Fish Market. Nospelt has its own village festival, the Nouspelter Emaischen. At the stalls you can look at the different patterns and shapes of bird whistles, and compare the sounds they make.</p>
+<h2>Practical information</h2>
+<p>Easter Monday is a public holiday in Luxembourg. Check the latest programme on the websites of Luxembourg City or the municipality of Kehlen for opening hours and access arrangements in 2027. In the capital, collectors traditionally arrive very early.</p>
+<div class="encadre"><b>Remember</b><p>The Éimaischen takes place on Easter Monday. A Péckvillchen is a small clay bird whistle.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Éimaischen</strong>: the Emmaus market</li>
+<li><strong>d'Péckvillchen</strong>: the bird whistle</li>
+<li><strong>de Maart</strong>: the market</li>
+<li><strong>de Vull</strong>: the bird</li>
+<li><strong>de Leem</strong>: the clay</li>
+<li><strong>d'Päif</strong>: the whistle</li>
+<li><strong>den Ouschterméindeg</strong>: Easter Monday</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéi vill kascht dëst Péckvillchen?</em> How much does this bird whistle cost?</li>
+<li><em>Kënnt Dir mir weisen, wéi et funktionéiert?</em> Can you show me how it works?</li>
+<li><em>Mir ginn op d'Éimaischen.</em> We are going to the Éimaischen.</li>
+</ul>
+<p>Watch local reports about the markets and listen for the names of the little birds on Luxembourgish radio and television, live via <a href="{{home}}">the Kuck mol! home page</a>.</p>

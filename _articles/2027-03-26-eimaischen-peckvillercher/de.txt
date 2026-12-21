@@ -1,0 +1,31 @@
+titre: Éimaischen: der Markt der Péckvillercher in Luxemburg-Stadt und Nospelt
+description: Entdecken Sie den Osterbrauch Éimaischen: den Markt am Ostermontag in Luxemburg-Stadt und Nospelt, die Vogelpfeifen aus Ton und den passenden Wortschatz.
+chapo: Die Éimaischen findet am Ostermontag statt. Kleine Vogelpfeifen aus Ton prägen die Handwerksmärkte in Luxemburg-Stadt und Nospelt.
+slug: eimaischen-vogelpfeifen-luxemburg
+---
+<p>Am Ostermontag steht in Luxemburg das Töpferhandwerk im Mittelpunkt der Éimaischen. 2027 fällt der Feiertag auf den 29. März. Der traditionelle Markt findet in der Luxemburger Altstadt und im Dorf Nospelt statt.</p>
+<h2>Vögel, die pfeifen</h2>
+<p>Das Péckvillchen ist eine kleine Vogelpfeife aus gebranntem Ton. Wenn man hineinbläst, erinnert der Klang an einen Vogelruf, manchmal an einen Kuckuck. Die Mehrzahl lautet Péckvillercher. Es gibt unterschiedliche Formen und Farben. Jedes Jahr können neue Modelle hinzukommen, was die kleinen Vögel für Sammler interessant macht.</p>
+<p>In Luxemburg-Stadt ist der Handwerksmarkt seit mindestens 1827 belegt. Keramik und Töpferwaren stehen im Mittelpunkt. Auch Nospelt hat eine lange Töpfertradition. Dort belebte die Feuerwehr im Jahr 1957 das Dorffest wieder.</p>
+<h2>Wo findet der Markt statt?</h2>
+<p>In der Hauptstadt findet der jährliche Markt in der Altstadt statt, unter anderem rund um den Fischmarkt. In Nospelt trägt die Veranstaltung den Namen Nouspelter Emaischen. An den Ständen können Sie die verschiedenen Vogelpfeifen ansehen und die Modelle miteinander vergleichen. Achten Sie auf die Farben, die Formen und die Unterschiede im Klang.</p>
+<h2>Praktische Hinweise</h2>
+<p>Der Ostermontag ist ein gesetzlicher Feiertag. Informieren Sie sich bei der Stadt Luxemburg oder der Gemeinde Kehlen über die aktuellen Öffnungszeiten und Zugangsmöglichkeiten für das Jahr 2027. In Luxemburg-Stadt kommen die Sammler traditionell schon früh am Morgen.</p>
+<div class="encadre"><b>Zum Merken</b><p>Die Éimaischen findet am Ostermontag statt. Ein Péckvillchen ist eine Vogelpfeife aus Ton.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Éimaischen</strong>: der traditionelle Emmausmarkt</li>
+<li><strong>d'Péckvillchen</strong>: die Vogelpfeife</li>
+<li><strong>de Maart</strong>: der Markt</li>
+<li><strong>de Vull</strong>: der Vogel</li>
+<li><strong>de Leem</strong>: der Lehm oder Ton</li>
+<li><strong>d'Päif</strong>: die Pfeife</li>
+<li><strong>den Ouschterméindeg</strong>: der Ostermontag</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéi vill kascht dëst Péckvillchen?</em> Wie viel kostet diese Vogelpfeife?</li>
+<li><em>Kënnt Dir mir weisen, wéi et funktionéiert?</em> Können Sie mir zeigen, wie sie funktioniert?</li>
+<li><em>Mir ginn op d'Éimaischen.</em> Wir gehen zur Éimaischen.</li>
+</ul>
+<p>Hören Sie die Berichte über den Markt im Radio oder im luxemburgischen Fernsehen live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
