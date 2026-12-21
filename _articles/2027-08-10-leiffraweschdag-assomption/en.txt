@@ -1,0 +1,31 @@
+titre: Léiffrawëschdag: the Assumption and the Krautwësch herb bouquet
+description: Discover Léiffrawëschdag, Luxembourg's 15 August public holiday, the tradition of blessing a bouquet of herbs and the annual harvest festival in Greiveldange.
+chapo: Why are herbs blessed in August? Explore this old Luxembourgish custom in Greiveldange.
+slug: leiffraweschdag-assumption-herb-bouquet
+---
+<p>On 15 August, Luxembourg celebrates the Assumption, known in Luxembourgish as Léiffrawëschdag. The Catholic feast is linked to an old agricultural custom. Plants from gardens and fields are gathered and tied into a bouquet called a Wësch or Krautwësch.</p>
+<h2>A bouquet to protect the farm</h2>
+<p>The name Léiffrawëschdag refers to Mary, the bouquet and the day of the feast. Luxembourg's official country portal explains that a Wësch may contain up to 35 different plants, including cereals and vegetables. It is not simply a bunch of decorative flowers.</p>
+<p>In the past, villagers brought these bouquets to church to be blessed by the priest. Afterwards, the bouquets were hung up in the cattle shed. According to the traditional belief, they would protect the animals. The custom reflects the importance of a successful harvest in farming communities.</p>
+<h2>A festival in the Moselle valley</h2>
+<p>The Luxembourgish Moselle village of Greiveldange has revived the custom. Its traditional harvest festival features a church service with a blessing of the bouquet and a craft market. Local food is part of the celebration too. The government's country portal cites the Wënzerteller, a winegrower's platter featuring cold meats and cheese, as an example.</p>
+<h2>In practice</h2>
+<p>The Assumption falls on a Sunday in 2027. Employees who would not normally have worked that Sunday are generally entitled to a compensatory day off. Check the rules from Luxembourg's labour inspectorate, the ITM, and discuss arrangements with your employer. Do your shopping in advance and check shops' opening hours.</p>
+<div class="encadre"><b>Remember</b><p>The Krautwësch connects a religious feast with agricultural life. The Assumption is one of Luxembourg's statutory public holidays.</p></div>
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Léiffrawëschdag</strong>: the Assumption</li>
+<li><strong>de Krautwësch</strong>: the herb bouquet</li>
+<li><strong>de Wësch</strong>: the ritual bouquet</li>
+<li><strong>d'Kraider</strong>: herbs</li>
+<li><strong>d'Geméis</strong>: vegetables</li>
+<li><strong>d'Kierch</strong>: the church</li>
+<li><strong>de Feierdag</strong>: the public holiday</li>
+</ul>
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Wéini ass Léiffrawëschdag?</em> When is the Assumption?</li>
+<li><em>Wat ass am Wësch?</em> What is in the bouquet?</li>
+<li><em>Mir ginn op Greiweldeng.</em> We are going to Greiveldange.</li>
+</ul>
+<p>To hear reports about the festival and its preparations, tune in to live Luxembourgish TV and radio on <a href="{{home}}">the Kuck mol! home page</a>.</p>

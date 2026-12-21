@@ -1,0 +1,31 @@
+titre: Léiffrawëschdag: Maria Himmelfaart an de Krautwësch
+description: Entdeckt de Léiffrawëschdag, de Feierdag vum 15. August zu Lëtzebuerg, de Krautwësch an dat traditionellt Fest ronderëm d'Recolte am Muselduerf Greiweldeng.
+chapo: Wat fir Planze kommen an de Wësch, a wat geschitt mat him? Zu Greiweldeng gëtt et eng Traditioun z'entdecken.
+slug: leiffraweschdag-krautwesch
+---
+<p>De 15. August ass zu Lëtzebuerg Léiffrawëschdag. De kathoulesche Feierdag heescht och Maria Himmelfaart. Zu deem Dag gehéiert en ale Brauch aus der Landwirtschaft. Aus verschiddene Planzen aus dem Gaart a vum Feld gëtt e Wësch oder e Krautwësch gebonnen.</p>
+<h2>E Wësch fir de Stall</h2>
+<p>Am Numm Léiffrawëschdag kënnt d'Léif Fra vir, also d'Maria, an och de Wësch an den Dag. Um offizielle Site vum Lëtzebuerger Staat steet, datt bis zu 35 verschidden Zorte Planzen an esou engem Wësch kënne sinn. Et sinn net nëmme Blummen. Et si beispillsweis och Kraider, Kären a Geméis dran.</p>
+<p>Fréier sinn d'Leit mam Wësch an d'Kierch gaangen. De Paschtouer huet de Wësch geseent an d'Leit hunn en duerno am Stall opgehaangen. Si hu gemengt, datt en hir Déiere kéint schützen.</p>
+<h2>E Fest un der Musel</h2>
+<p>Zu Greiweldeng un der Musel hunn d'Leit déi al Traditioun erëm opgeholl. Normalerweis gehéieren eng Mass mat der Seenung vum Wësch an en Handwierksmaart zum Fest. An deem Duerf kann een och typescht Iesse vun der Musel entdecken. Um offizielle Site vum Land gëtt de Wënzerteller als Beispill genannt. Op deem Teller fannt Dir ënner anerem Ham, Zoossiss a Kéis.</p>
+<h2>An der Praxis</h2>
+<p>De 15. August 2027 ass e Sonndeg. Wann Dir Salarié sidd an Dir normalerweis deen Dag net schafft, hutt Dir am Prinzip d'Recht op ee Kompensatiounsdag. Informéiert Iech bei Ärem Patron an der ITM. Maacht Är Akeef am Viraus a kuckt, wéini d'Geschäfter op sinn.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>De Wësch verbënnt de kathoulesche Feierdag mat der Landwirtschaft. Léiffrawëschdag ass e gesetzleche Feierdag.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Léiffrawëschdag</strong>: Maria Himmelfaart, de 15. August</li>
+<li><strong>de Krautwësch</strong>: eng Zesummesetzung vu verschiddene Planzen</li>
+<li><strong>de Wësch</strong>: e Krautwësch</li>
+<li><strong>d'Kraider</strong>: Planzen, déi ee fir verschidden Zwecker benotzt</li>
+<li><strong>d'Geméis</strong>: zum Beispill Muerten oder Bounen</li>
+<li><strong>d'Kierch</strong>: d'Gebai, wou d'Mass ass</li>
+<li><strong>de Feierdag</strong>: en Dag, deen een aus engem bestëmmte Grond feiert</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass Léiffrawëschdag?</em></li>
+<li><em>Wat ass am Wësch?</em></li>
+<li><em>Mir ginn op Greiweldeng.</em></li>
+</ul>
+<p>Lauschtert, wat iwwer d'Fest erzielt gëtt, um Radio an op der Tëlee op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>.</p>
