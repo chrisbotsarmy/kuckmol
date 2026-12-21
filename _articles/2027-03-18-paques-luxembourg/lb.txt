@@ -1,0 +1,31 @@
+titre: Ouschteren zu Lëtzebuerg: Datumer a Feierdeeg
+description: Wéini ass Ouschteren 2027 zu Lëtzebuerg? Hei fannt Dir d'Datumer vum Weekend, de gesetzleche Feierdag, d'Schoulvakanz an déi wichtegst Wierder fir Iech.
+chapo: Ouschterdag ass den 28. Mäerz, Ouschterméindeg den 29. Mäerz. Wat bedeiten dës Datumer fir d'Aarbecht, d'Geschäfter an d'Schoul?
+slug: ouschteren-letzebuerg-feierdeeg
+---
+<p>Ouschtere falen net all Joer op dee selwechten Datum. 2027 ass Ouschterdag den 28. Mäerz. An der Kierch fänken d'Feieren awer schonn éischter un.</p>
+<h2>Wéi eng Deeg si fräi?</h2>
+<p>Karfreideg ass de 26. Mäerz. Hie steet net op der Lëscht vun den eelef gesetzleche Feierdeeg zu Lëtzebuerg. E Feierdag an engem anere Land heescht also net automatesch, datt Dir och hei fräi hutt.</p>
+<p>Sonndes, den 28. Mäerz, ass Ouschterdag. Méindes, den 29. Mäerz, ass Ouschterméindeg. Dat ass de gesetzleche Feierdag vun Ouschteren. Den Datum steet um offizielle Kalenner vun der ITM.</p>
+<h2>Wéini ass d'Schoulvakanz?</h2>
+<p>D'Ouschtervakanz an de Schoule geet vum Samschdeg, 27. Mäerz, bis Sonndeg, 11. Abrëll 2027. Dat steet am Kalenner vum Educatiounsministère. D'Eltere sollen déi Datumer net mat de gesetzleche Feierdeeg verwiesselen. D'Kanner hunn an där Zäit Schoulvakanz. Dat heescht awer net, datt d'Elteren och automatesch esou laang Congé hunn.</p>
+<h2>Fir den Alldag</h2>
+<p>Informéiert Iech virum Akafen iwwer d'Ëffnungszäite vun Ärem Buttek. D'Gesetz seet, wéini e Buttek dierf op sinn. Dat heescht awer net, datt e wierklech op ass. Wann Dir op engem Feierdag schaffe musst, frot bei Ärem Patron no. Notéiert Ouschterméindeg och an Ärem perséinleche Kalenner.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>Den 29. Mäerz ass e gesetzleche Feierdag. Karfreideg ass zu Lëtzebuerg kee gesetzleche Feierdag.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Ouschteren</strong>: e chrëschtlecht Fest am Fréijoer</li>
+<li><strong>de Karfreideg</strong>: de Freideg virun Ouschteren</li>
+<li><strong>den Ouschterdag</strong>: de Sonndeg vun Ouschteren</li>
+<li><strong>den Ouschterméindeg</strong>: den Dag nom Ouschterdag</li>
+<li><strong>de Feierdag</strong>: en Dag, deen am Gesetz als fräi Dag festgeluecht ass</li>
+<li><strong>d'Ouschtervakanz</strong>: déi fräi Zäit vun der Schoul ëm Ouschteren</li>
+<li><strong>de Schaffdag</strong>: en Dag, op deem ee schafft</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass Ouschteren?</em></li>
+<li><em>Ass Ouschterméindeg e Feierdag?</em></li>
+<li><em>D'Kanner hunn Ouschtervakanz.</em></li>
+</ul>
+<p>Lauschtert de lokale Radio oder kuckt d'Televisioun live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Passt op d'Datumer an de Noriichten op.</p>

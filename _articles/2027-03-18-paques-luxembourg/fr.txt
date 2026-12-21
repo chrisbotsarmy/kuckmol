@@ -1,0 +1,31 @@
+titre: Pâques au Luxembourg : les dates clés et les jours fériés
+description: Pâques 2027 au Luxembourg : retrouvez les dates du week-end pascal, le jour férié, les vacances scolaires et les mots utiles pour organiser vos sorties.
+chapo: Le dimanche de Pâques et le lundi de Pâques tombent les 28 et 29 mars 2027. Découvrez ce qui change dans le calendrier du travail et des écoles.
+slug: paques-luxembourg-jours-feries
+---
+<p>Pâques est une fête mobile. En 2027, le dimanche de Pâques tombe le 28 mars. Le week-end pascal commence cependant avant cette date dans le calendrier religieux.</p>
+<h2>Quels jours sont fériés ?</h2>
+<p>Le vendredi saint, le 26 mars, précède le dimanche de Pâques. Il ne fait pas partie des onze jours fériés légaux luxembourgeois. Ne déduisez donc pas d'un calendrier français ou allemand que vous serez nécessairement en congé ce vendredi-là.</p>
+<p>Le dimanche 28 mars marque la fête de Pâques. Le lundi 29 mars, appelé Ouschterméindeg, est le jour férié légal de Pâques. Il figure sur la liste officielle de l'Inspection du travail et des mines.</p>
+<h2>Et les vacances scolaires ?</h2>
+<p>Le calendrier du ministère de l'Éducation nationale prévoit les vacances du samedi 27 mars au dimanche 11 avril 2027 inclus. Les familles peuvent noter ces deux dates distinctes de celles des jours fériés. Le congé scolaire ne signifie pas que les adultes disposent automatiquement d'un congé professionnel.</p>
+<h2>En pratique</h2>
+<p>Avant d'aller faire vos courses le lundi de Pâques, consultez les horaires de votre commerce. Les horaires maximaux autorisés ne garantissent pas qu'un magasin ouvre. Si vous travaillez normalement un jour férié, renseignez-vous auprès de votre employeur sur les règles applicables.</p>
+<div class="encadre"><b>À retenir</b><p>Le 29 mars est le jour férié légal au titre de Pâques. Le 26 mars n'est pas férié légal.</p></div>
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Ouschteren</strong> : Pâques</li>
+<li><strong>de Karfreideg</strong> : le vendredi saint</li>
+<li><strong>den Ouschterdag</strong> : le dimanche de Pâques</li>
+<li><strong>den Ouschterméindeg</strong> : le lundi de Pâques</li>
+<li><strong>de Feierdag</strong> : le jour férié</li>
+<li><strong>d'Ouschtervakanz</strong> : les vacances de Pâques</li>
+<li><strong>de Schaffdag</strong> : le jour travaillé</li>
+</ul>
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Wéini ass Ouschteren?</em> Quand est Pâques ?</li>
+<li><em>Ass Ouschterméindeg e Feierdag?</em> Le lundi de Pâques est-il férié ?</li>
+<li><em>D'Kanner hunn Ouschtervakanz.</em> Les enfants ont leurs vacances de Pâques.</li>
+</ul>
+<p>Pour entendre les annonces de vacances et les bulletins locaux, retrouvez les radios et télévisions luxembourgeoises <a href="{{home}}">en direct ici</a>.</p>
