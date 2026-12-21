@@ -1,0 +1,31 @@
+titre: Schueberfouer: Termine, Geschichte und Tipps für das größte Volksfest des Landes
+description: Entdecken Sie die offiziellen Termine der Schueberfouer 2027, die mittelalterliche Geschichte der Kirmes und praktische Tipps für Ihren Besuch auf dem Glacis.
+chapo: Die Fouer findet vom 20. August bis zum 8. September 2027 statt. So planen Sie Ihren Besuch.
+slug: schueberfouer-termine-geschichte-tipps
+---
+<p>Vom Freitag, dem 20. August, bis Mittwoch, dem 8. September 2027 findet die Schueberfouer auf dem Glacis in Luxemburg-Stadt statt. Die Stadtverwaltung hat diese Termine veröffentlicht. Die Luxemburger nennen das große Volksfest auch einfach Fouer.</p>
+<h2>Vom mittelalterlichen Markt zum Volksfest</h2>
+<p>Johann der Blinde, Graf von Luxemburg und König von Böhmen, gründete die Schueberfouer im Jahr 1340. Der ursprüngliche Markt dauerte acht Tage. Damals wurden Vieh und andere Waren verkauft. Es war also noch kein Vergnügungspark mit Fahrgeschäften.</p>
+<p>Für den Namen Schueberfouer gibt es zwei mögliche Erklärungen: das frühere Heilig-Geist-Plateau mit dem Namen Schadebourg oder das Wort Schober, das mit der Erntezeit zusammenhängt. Die genaue Herkunft des Namens ist dem offiziellen Länderportal zufolge nicht bekannt.</p>
+<h2>Was gibt es auf dem Glacis?</h2>
+<p>Die Stadt bezeichnet die Schueberfouer als das größte Volksfest der Großregion. Sie nimmt auf dem Glacis vier Hektar ein. Zu ihren kulinarischen Spezialitäten zählen die Gromperekichelcher, luxemburgische Kartoffelpuffer. Sie können einen Besuch an den Fahrgeschäften also gut mit einer Essenspause verbinden.</p>
+<p>Zur Eröffnung gehört der traditionelle Hämmelsmarsch: Musiker ziehen hinter einem Schäfer und Schafen her und spielen die Melodie.</p>
+<h2>In der Praxis</h2>
+<p>Planen Sie ein Budget für Fahrgeschäfte und Verpflegung ein. Busse und Straßenbahnen sind in Luxemburg auch für Besucher kostenlos. Informieren Sie sich auf der Webseite der Stadt über die bestätigten Öffnungszeiten und Verkehrsanbindungen für 2027. Prüfen Sie bereits vor Ihrem Besuch die Möglichkeiten der Heimfahrt.</p>
+<div class="encadre"><b>Zum Merken</b><p>Merken Sie sich den Zeitraum vom 20. August bis 8. September und den Veranstaltungsort Glacis. Aus einem mittelalterlichen Markt entstand das heutige Volksfest.</p></div>
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Fouer</strong>: die Schueberfouer</li>
+<li><strong>d'Kiermes</strong>: die Kirmes</li>
+<li><strong>d'Riserad</strong>: das Riesenrad</li>
+<li><strong>d'Achterban</strong>: die Achterbahn</li>
+<li><strong>d'Päerderchersspill</strong>: das Karussell</li>
+<li><strong>de Beignet</strong>: das Siedegebäck</li>
+</ul>
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Wéini fänkt d'Fouer un?</em> Wann beginnt die Kirmes?</li>
+<li><em>Wou ass d'Riserad?</em> Wo ist das Riesenrad?</li>
+<li><em>Wéi vill kascht dat?</em> Wie viel kostet das?</li>
+</ul>
+<p>Aktuelle Berichte über die Schueberfouer finden Sie im luxemburgischen Fernsehen und Radio live auf <a href="{{home}}">der Startseite von Kuck mol!</a>.</p>
