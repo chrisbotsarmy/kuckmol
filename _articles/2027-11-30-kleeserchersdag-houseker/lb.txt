@@ -1,0 +1,32 @@
+titre: Kleeserchersdag: de Kleeschen, den Houseker an den Dag ouni Schoul
+description: De Kleeschen an den Houseker kommen de 6. Dezember. Entdeckt d'Traditioun zu Lëtzebuerg, de Schoulcongé am Fondamental an déi wichtegst Wierder fir d'Fest.
+chapo: Firwat hunn d'Kanner am Fondamental de 6. Dezember schoulfräi? Léiert de Kleeschen a säi Begleeder kennen.
+slug: kleeserchersdag-kleeschen-houseker-schoul
+---
+<p>Zu Lëtzebuerg ass Kleeserchersdag de 6. Dezember. De Kleeschen an den Houseker gehéieren zu dësem Fest fir d'Kanner. De Kleesche kënnt mat Kaddoen.</p>
+<h2>Wien ass de Kleeschen?</h2>
+<p>De Kleesche geet op den Niklos vu Myra zréck. Hie war am véierte Joerhonnert e chrëschtleche Bëschof. Hie war bekannt, well hie gär anere Leit gehollef huet. Den Houseker begleet de Kleeschen. Der Traditioun no erënnert hien d'Kanner dorun, datt si och eng Rutt amplaz vu Séissegkeete kréie kéinten.</p>
+<p>Zu Wooltz huet d'Fest och eng aner Geschicht. De 5. Dezember 1944 hunn amerikanesch Zaldoten e Fest fir d'Kanner aus der Stad organiséiert. Ee vun hinnen huet de Kleesche gespillt. Haut erënnert déi lokal Traditioun nach un dëse Geste.</p>
+<h2>En Teller an en Dag ouni Schoul</h2>
+<p>De 5. Dezember owes bereeden d'Kanner en Teller fir de Kleesche vir. Den nächste Moie fanne si Séissegkeeten a Kaddoen drop. Dozou gehéiert och de Boxemännchen, e klengt Männchen aus séissem Deeg.</p>
+<p>2027 ass de 6. Dezember e Méindeg. An der Grondschoul hunn d'Kanner dann schoulfräi. Dat ass kee gesetzleche Feierdag.</p>
+<h2>Fir den Alldag</h2>
+<p>Plangt d'Betreiung vun de Grondschoulkanner fir deen Dag. Bei der POST gëtt et all Joer vun November bis de 6. Dezember e gratis Service fir d'Bréiwer un de Kleeschen. Liest déi aktuell Informatioune bei <a href="https://www.post.lu/fr/particuliers/support/courrier/courrier/affranchir/comment-envoyer-une-lettre-au-kleeschen" target="_blank" rel="noopener">POST Luxembourg</a>, éier Dir e Bréif schéckt.</p>
+<div class="encadre"><b>Fir ze verhalen</b><p>De Kleesche bréngt Kaddoen. Den Houseker ass säi Begleeder. Nëmmen d'Kanner am Fondamental hu fir Kleeserchersdag schoulfräi.</p></div>
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Kleeserchersdag</strong>: de 6. Dezember, den Dag vum Kleeschen</li>
+<li><strong>de Kleeschen</strong>: den hellegen Niklos, dee Kaddoe bréngt</li>
+<li><strong>den Houseker</strong>: de Begleeder vum Kleeschen</li>
+<li><strong>den Teller</strong>: eppes, op deem een Iesse servéiert</li>
+<li><strong>de Bréif</strong>: en Text, deen ee mat der Post schéckt</li>
+<li><strong>d'Séissegkeet</strong>: eppes Séisses fir z'iessen</li>
+<li><strong>de Congé</strong>: Zäit, an där een net schafft oder net an d'Schoul geet</li>
+</ul>
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Wéini ass Kleeserchersdag?</em></li>
+<li><em>Hues du dem Kleeschen e Bréif geschriwwen?</em></li>
+<li><em>D'Kanner hunn de 6. Dezember schoulfräi.</em></li>
+</ul>
+<p>Kuckt Reportagen iwwer de Kleeschen op der Tëlee oder lauschtert se um Radio live op <a href="{{home}}">der Haaptsäit vu Kuck mol!</a>. Probéiert, déi zwee Nimm ze verstoen.</p>
