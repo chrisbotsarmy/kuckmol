@@ -1,0 +1,20 @@
+titre: Hellegowend : c'est le réveillon de Noël au Luxembourg
+description: Le 24 décembre au Luxembourg : l'après-midi libre pour beaucoup, les bus jusqu'à 20 heures environ, et deux formules pour souhaiter de bonnes fêtes en luxembourgeois.
+chapo: Ce soir, c'est Hellegowend. Kuck mol! souhaite de belles fêtes à toutes et à tous !
+slug: hellegowend-reveillon-de-noel-au-luxembourg
+image_alt: Marché de Noël de Mondorf-les-Bains : un sapin décoré, des chalets en bois et des guirlandes lumineuses
+legende: Marché de Noël de Mondorf-les-Bains, 2025.
+---
+<p>Aujourd'hui, 24 décembre, c'est <strong>Hellegowend</strong>, le réveillon de Noël. Au Luxembourg, le pays ralentit dès midi.</p>
+
+<h2>Un après-midi libre pour beaucoup</h2>
+<p>Le 24 décembre n'est pas un jour férié légal. Mais l'après-midi est libre pour les agents de l'État et dans les banques, et beaucoup d'entreprises font de même. Le soir, comme chaque année, les bus s'arrêtent vers 20 heures, jusqu'au 25 au matin. Les vrais jours fériés, ce sont demain, <strong>Chrëschtdag</strong> (25 décembre), et après-demain, <strong>Stiefesdag</strong> (26 décembre).</p>
+
+<div class="encadre"><b>À retenir</b><p>Hellegowend (24 décembre), c'est le réveillon, avec l'après-midi libre pour beaucoup. Chrëschtdag (25) et Stiefesdag (26) sont des jours fériés.</p></div>
+
+<h2>Le mot du jour</h2>
+<p>Pour souhaiter de bonnes fêtes : <strong>Schéi Chrëschtdeeg!</strong> (Joyeux Noël !). Pour répondre : <strong>Merci, gläichfalls!</strong> (Merci, pareillement !).</p>
+
+<p>Pour tout savoir, relisez nos articles : <a href="{{blog}}noel-au-luxembourg-dates-cles/">les dates clés des fêtes</a>, <a href="{{blog}}comment-fete-t-on-noel-au-luxembourg/">les traditions de Noël</a>, <a href="{{blog}}joyeux-noel-bonne-annee-en-luxembourgeois/">les vœux en luxembourgeois</a> et <a href="{{blog}}playlist-chansons-kleeschen-noel-luxembourgeois/">notre playlist de chansons</a>.</p>
+
+<p>Et ce soir, pour écouter du luxembourgeois en famille, la télé et la radio sont en direct sur <a href="{{home}}">Kuck mol!</a>. Schéi Chrëschtdeeg!</p>

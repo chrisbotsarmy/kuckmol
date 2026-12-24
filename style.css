@@ -424,3 +424,9 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 .article thead th{background:var(--card);font-weight:800}
 .article code{font-family:ui-monospace,Consolas,monospace;font-size:.92em}
 @media (max-width:600px){.article table{min-width:560px}}
+
+/* Photo d'article, avec crédit et licence sous l'image */
+.article .b-photo{margin:0 0 30px}
+.article .b-photo img{display:block;width:100%;height:auto;border-radius:14px;background:var(--ink-line)}
+.article .b-photo figcaption{font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:8px}
+.article .b-photo figcaption a{color:inherit}

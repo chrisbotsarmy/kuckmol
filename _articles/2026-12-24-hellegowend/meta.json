@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "heure": "15:13",
+  "maj": "2026-12-24",
+  "categorie": "actu",
+  "image": {
+    "fichier": "img/blog/marche-noel-mondorf.webp",
+    "partage": "img/blog/marche-noel-mondorf.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "GilPe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mondorf-les-Bains,_March%C3%A9_de_No%C3%ABl_2025_(106).jpg"
+  }
+}

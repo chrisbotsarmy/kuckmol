@@ -1,0 +1,20 @@
+titre: Haut ass Hellegowend: schéi Feierdeeg vu Kuck mol!
+description: De 24. Dezember zu Lëtzebuerg: de Nomëtteg ass fir vill Leit fräi, d'Busse fuere bis ongeféier 20 Auer, an zwee Sätz, fir schéi Feierdeeg op Lëtzebuergesch ze wënschen.
+chapo: Haut den Owend ass Hellegowend. Kuck mol! wënscht Iech all schéi Feierdeeg!
+slug: haut-ass-hellegowend
+image_alt: Chrëschtmaart zu Munneref: e geschmaachte Chrëschtbeemchen, Holzbuden a Liichterketten
+legende: Chrëschtmaart zu Munneref, 2025.
+---
+<p>Haut, de 24. Dezember, ass <strong>Hellegowend</strong>. Vun 12 Auer un ass et méi roueg am Land.</p>
+
+<h2>De Nomëtteg ass fir vill Leit fräi</h2>
+<p>De 24. Dezember ass keen offizielle Feierdag. Mee wien beim Staat schafft, huet de Nomëtteg fräi. Och an de Banken ass de Nomëtteg fräi, a vill Firme maachen et d'selwecht. Owes fueren d'Bussen, wéi all Joer, nëmme bis ongeféier 20 Auer. De 25. moies géint 8 Auer fuere se erëm. Déi richteg Feierdeeg si muer, <strong>Chrëschtdag</strong> (25. Dezember), an iwwermuer, <strong>Stiefesdag</strong> (26. Dezember).</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Hellegowend (24. Dezember): de Nomëtteg ass fir vill Leit fräi. Chrëschtdag (25.) a Stiefesdag (26.) si Feierdeeg.</p></div>
+
+<h2>D'Wuert vum Dag</h2>
+<p>Fir schéi Feierdeeg ze wënschen, seet een: <strong>Schéi Chrëschtdeeg!</strong> An d'Äntwert: <strong>Merci, gläichfalls!</strong></p>
+
+<p>Méi Informatioune fannt Dir an eisen Artikelen: <a href="{{blog}}chreschtdag-zu-letzebuerg-wichteg-datumer/">déi wichteg Datumer vun de Feierdeeg</a>, <a href="{{blog}}wei-feiert-ee-chreschtdag-zu-letzebuerg/">d'Traditiounen op Chrëschtdag</a>, <a href="{{blog}}schei-chreschtdeeg-wat-seet-een/">d'Wënsch op Lëtzebuergesch</a> an <a href="{{blog}}playlist-lidder-fir-de-kleeschen-a-chreschtdag/">eis Playlist mat Lidder</a>.</p>
+
+<p>An haut den Owend kënnt Dir mat der Famill Lëtzebuergesch lauschteren: d'Tëlee an de Radio lafe live op <a href="{{home}}">Kuck mol!</a>. Schéi Chrëschtdeeg!</p>

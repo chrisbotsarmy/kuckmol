@@ -167,6 +167,11 @@ function lireArticles(){
     if (!KM.T['cat_' + meta.categorie]) throw new Error('Catégorie inconnue dans _articles/' + id + '/meta.json : ' + meta.categorie);
     if (meta.heure && !/^\d\d:\d\d$/.test(meta.heure)) throw new Error('Heure mal écrite (HH:MM) : _articles/' + id + '/meta.json');
     const a = { id, date: meta.date, heure: meta.heure || '08:00', maj: meta.maj || meta.date, categorie: meta.categorie };
+    if (meta.image) {   /* photo facultative : fichier sur le site, auteur et licence obligatoires */
+      ['fichier', 'partage', 'largeur', 'hauteur', 'auteur', 'licence', 'licenceUrl', 'source'].forEach(k => { if (!meta.image[k]) throw new Error('Champ image.' + k + ' manquant dans _articles/' + id + '/meta.json'); });
+      ['fichier', 'partage'].forEach(k => { if (!fs.existsSync(path.join(__dirname, meta.image[k]))) throw new Error('Photo introuvable : ' + meta.image[k]); });
+      a.image = meta.image;
+    }
     a.quand = a.date + 'T' + a.heure + ':00' + decalage(a.date);   /* date et heure de publication, heure du Luxembourg */
     LANGS.forEach(l => {
       const f = '_articles/' + id + '/' + l + '.txt';
@@ -177,6 +182,7 @@ function lireArticles(){
       brut.slice(0, i).split(/\r?\n/).forEach(x => { const m = /^(\w+)\s*:\s*(.+)$/.exec(x.trim()); if (m) v[m[1]] = m[2].trim(); });
       ['titre', 'description', 'chapo', 'slug'].forEach(k => { if (!v[k]) throw new Error('Champ "' + k + '" manquant dans ' + f); });
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(v.slug)) throw new Error('Slug invalide dans ' + f + ' (minuscules, chiffres et tirets uniquement) : ' + v.slug);
+      if (a.image) ['image_alt', 'legende'].forEach(k => { if (!v[k]) throw new Error('Champ "' + k + '" manquant dans ' + f + ' (obligatoire avec une photo)'); });
       v.minutes = Math.max(1, Math.round(v.corps.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
       a[l] = v;
     });
@@ -198,7 +204,9 @@ function teteBlog(l, o){
     '<meta property="og:type" content="' + (o.article ? 'article' : 'website') + '">', '<meta property="og:site_name" content="Kuck mol!">',
     '<meta property="og:url" content="' + ici + '">', '<meta property="og:locale" content="' + LOCALE[l] + '">',
     '<meta property="og:title" content="' + att(o.titre) + '">', '<meta property="og:description" content="' + att(o.desc) + '">',
-    '<meta property="og:image" content="' + SITE + '/og-image.png">'])
+    '<meta property="og:image" content="' + SITE + (o.image ? '/' + o.image.partage : '/og-image.png') + '">'])
+    .concat(o.image ? ['<meta property="og:image:width" content="' + o.image.largeur + '">', '<meta property="og:image:height" content="' + o.image.hauteur + '">',
+      '<meta property="og:image:alt" content="' + att(o.imageAlt) + '">'] : [])
     .concat(o.article ? ['<meta property="article:published_time" content="' + o.article.quand + '">', '<meta property="article:modified_time" content="' + o.article.maj + '">'] : [])
     .concat(['<meta name="twitter:card" content="summary_large_image">']).join('\n');
 }
@@ -209,6 +217,15 @@ const EDITEUR_LD = { '@type': 'Organization', '@id': SITE + '/#editeur', name: '
 const carte = (a, l) => '<li class="b-carte"><a href="' + artUrl(a, l) + '"><span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><h3>' + esc(a[l].titre) +
   '</h3><p>' + esc(a[l].chapo) + '</p><span class="b-pied"><time datetime="' + a.date + '">' + esc(dateTexte(a.date, l)) + '</time><span>' + a[l].minutes + ' ' + esc(t('blog_read', l)) +
   '</span></span></a></li>';
+
+/* Photo d'un article : affichage avec crédit visible, et description pour les moteurs (auteur, licence) */
+const MOT_PHOTO = { lb: 'Foto:', fr: 'Photo :', de: 'Foto:', en: 'Photo:' };
+const figure = (im, v, l) => '<figure class="b-photo"><img src="/' + att(im.fichier) + '" width="' + im.largeur + '" height="' + im.hauteur + '" alt="' + att(v.image_alt) +
+  '" fetchpriority="high" decoding="async"><figcaption>' + esc(v.legende) + ' ' + MOT_PHOTO[l] + ' <a href="' + att(im.source) + '" rel="noopener">' + esc(im.auteur) +
+  '</a>, <a href="' + att(im.licenceUrl) + '" rel="license noopener">' + esc(im.licence) + '</a>, via Wikimedia Commons.</figcaption></figure>';
+const imageLd = (im, v, l) => ({ '@type': 'ImageObject', url: SITE + '/' + im.partage, contentUrl: SITE + '/' + im.partage, width: im.largeur, height: im.hauteur,
+  caption: v.legende, description: v.image_alt, creator: { '@type': 'Person', name: im.auteur }, creditText: im.auteur + ' / Wikimedia Commons', copyrightNotice: im.auteur + ', ' + im.licence,
+  license: im.licenceUrl, acquireLicensePage: im.source, inLanguage: l });
 
 function pagesBlog(l){
   /* la liste des articles */
@@ -227,14 +244,14 @@ function pagesBlog(l){
     const v = a[l], alt = {}; LANGS.forEach(x => { alt[x] = artUrl(a, x); });
     const adr = SITE + artUrl(a, l), src = '_articles/' + a.id + '/' + l + '.txt';
     let p = R('modeles/article.html')
-      .replace('<!--SEO-->', teteBlog(l, { titre: (v.titre + ' - Kuck mol!').length <= 60 ? v.titre + ' - Kuck mol!' : v.titre, desc: v.description, autres: alt, article: a }))
+      .replace('<!--SEO-->', teteBlog(l, { titre: (v.titre + ' - Kuck mol!').length <= 60 ? v.titre + ' - Kuck mol!' : v.titre, desc: v.description, autres: alt, article: a, image: a.image, imageAlt: v.image_alt }))
       .replace('<!--JSONLD-->', jsonld([SITE_LD(l), EDITEUR_LD,
         { '@type': 'BlogPosting', '@id': adr + '#article', mainEntityOfPage: adr, url: adr, headline: v.titre, description: v.description, inLanguage: l,
-          datePublished: a.quand, dateModified: a.maj, author: { '@id': SITE + '/#editeur' }, publisher: { '@id': SITE + '/#editeur' }, image: SITE + '/og-image.png',
+          datePublished: a.quand, dateModified: a.maj, author: { '@id': SITE + '/#editeur' }, publisher: { '@id': SITE + '/#editeur' }, image: a.image ? imageLd(a.image, v, l) : SITE + '/og-image.png',
           articleSection: t('cat_' + a.categorie, l), isPartOf: { '@id': SITE + blogUrl(l) } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
           { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
-    p = habiller(p, l, alt).replace('<!--CORPS-->', v.corps.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)));
+    p = habiller(p, l, alt).replace('<!--CORPS-->', (a.image ? figure(a.image, v, l) + '\n' : '') + v.corps.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)));
     p = remplir(p, 'b-meta', '<span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><time datetime="' + a.date + '">' + esc(dateTexte(a.date, l)) + '</time><span>' +
       v.minutes + ' ' + esc(t('blog_read', l)) + '</span>');
     p = remplir(remplir(p, 'b-titre', esc(v.titre)), 'b-chapo', esc(v.chapo));

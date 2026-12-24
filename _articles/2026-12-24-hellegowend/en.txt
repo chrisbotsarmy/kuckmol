@@ -1,0 +1,20 @@
+titre: It's Hellegowend: Christmas Eve in Luxembourg
+description: 24 December in Luxembourg: a free afternoon for many, buses only until about 8 pm, and two phrases to wish happy holidays in Luxembourgish.
+chapo: Tonight is Hellegowend. Kuck mol! wishes everyone happy holidays!
+slug: christmas-eve-hellegowend-in-luxembourg
+image_alt: Christmas market in Mondorf-les-Bains: a decorated Christmas tree, wooden stalls and string lights
+legende: Christmas market in Mondorf-les-Bains, 2025.
+---
+<p>Today, 24 December, is <strong>Hellegowend</strong>, Christmas Eve in Luxembourgish. From noon, the country slows down.</p>
+
+<h2>A free afternoon for many</h2>
+<p>24 December is not an official public holiday. But people who work for the State have the afternoon off, and for banks the afternoon is a bank holiday. Many companies do the same. In the evening, as every year, buses only run until about 8 pm and start again around 8 am on the 25th. The real public holidays are tomorrow, <strong>Chrëschtdag</strong> (25 December), and the day after, <strong>Stiefesdag</strong> (26 December).</p>
+
+<div class="encadre"><b>Remember</b><p>Hellegowend (24 December) is Christmas Eve, with a free afternoon for many. Chrëschtdag (25th) and Stiefesdag (26th) are public holidays.</p></div>
+
+<h2>Word of the day</h2>
+<p>Merry Christmas in Luxembourgish: <strong>Schéi Chrëschtdeeg!</strong> And the answer: <strong>Merci, gläichfalls!</strong> (Thanks, same to you!)</p>
+
+<p>Find out more in our articles: <a href="{{blog}}christmas-in-luxembourg-key-dates/">the key dates of the holidays</a>, <a href="{{blog}}how-christmas-is-celebrated-in-luxembourg/">Christmas traditions</a>, <a href="{{blog}}merry-christmas-happy-new-year-in-luxembourgish/">holiday wishes in Luxembourgish</a> and <a href="{{blog}}playlist-luxembourgish-songs-kleeschen-christmas/">our song playlist</a>.</p>
+
+<p>And tonight, listen to Luxembourgish with the whole family: TV and radio are live on <a href="{{home}}">Kuck mol!</a>. Schéi Chrëschtdeeg!</p>
