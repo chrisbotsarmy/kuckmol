@@ -1,0 +1,20 @@
+titre: Heute ist Hellegowend: Heiligabend in Luxemburg
+description: Der 24. Dezember in Luxemburg: für viele ein freier Nachmittag, Busse nur bis etwa 20 Uhr und zwei Formeln, um auf Luxemburgisch schöne Feiertage zu wünschen.
+chapo: Heute Abend ist Hellegowend. Kuck mol! wünscht allen schöne Feiertage!
+slug: heute-ist-heiligabend-in-luxemburg
+image_alt: Weihnachtsmarkt in Bad Mondorf: ein geschmückter Tannenbaum, Holzbuden und Lichterketten
+legende: Weihnachtsmarkt in Bad Mondorf, 2025.
+---
+<p>Heute, am 24. Dezember, ist <strong>Hellegowend</strong>, so heißt Heiligabend auf Luxemburgisch. Ab Mittag wird es im Land ruhiger.</p>
+
+<h2>Für viele ein freier Nachmittag</h2>
+<p>Der 24. Dezember ist kein gesetzlicher Feiertag. Doch wer beim Staat arbeitet, hat nachmittags frei, und für die Banken ist der Nachmittag ein Bankfeiertag. Viele Unternehmen machen es genauso. Am Abend fahren die Busse wie jedes Jahr nur bis etwa 20 Uhr, am 25. gegen 8 Uhr geht es weiter. Die eigentlichen Feiertage sind morgen, <strong>Chrëschtdag</strong> (25. Dezember), und übermorgen, <strong>Stiefesdag</strong> (26. Dezember).</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Hellegowend (24. Dezember) ist Heiligabend, für viele mit freiem Nachmittag. Chrëschtdag (25.) und Stiefesdag (26.) sind Feiertage.</p></div>
+
+<h2>Das Wort des Tages</h2>
+<p>Frohe Weihnachten auf Luxemburgisch: <strong>Schéi Chrëschtdeeg!</strong> Und die Antwort: <strong>Merci, gläichfalls!</strong> (Danke, gleichfalls!)</p>
+
+<p>Mehr dazu in unseren Artikeln: <a href="{{blog}}weihnachten-in-luxemburg-wichtige-daten/">die wichtigen Daten der Feiertage</a>, <a href="{{blog}}wie-feiert-man-weihnachten-in-luxemburg/">die Weihnachtstraditionen</a>, <a href="{{blog}}frohe-weihnachten-gutes-neues-jahr-auf-luxemburgisch/">die Wünsche auf Luxemburgisch</a> und <a href="{{blog}}playlist-lieder-kleeschen-weihnachten-luxemburgisch/">unsere Playlist mit Liedern</a>.</p>
+
+<p>Und heute Abend mit der ganzen Familie Luxemburgisch hören: Fernsehen und Radio laufen live auf <a href="{{home}}">Kuck mol!</a>. Schéi Chrëschtdeeg!</p>
