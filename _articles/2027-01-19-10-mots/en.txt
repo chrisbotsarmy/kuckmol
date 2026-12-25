@@ -1,0 +1,47 @@
+titre: Moien, Äddi, Merci villmools: the 10 essential words to start learning Luxembourgish
+description: The first 10 words to know in Luxembourgish: hello, goodbye, thank you, please, sorry, yes, no. With simple sentences to practise.
+chapo: Ten words are enough to make a good impression. And Luxembourgers really appreciate the effort.
+slug: 10-essential-luxembourgish-words
+---
+<p>In Luxembourg, many people speak French, German or English. But a simple "Moien" often changes the mood. Here are the ten words to learn first. You will use them every day, at work and in shops.</p>
+
+<h2>How do you greet people in Luxembourgish?</h2>
+<ul>
+<li><strong>Moien</strong>: hello. People say it at any time of day, from morning to night.</li>
+<li><strong>Äddi</strong>: goodbye.</li>
+<li><strong>Wéi geet et?</strong>: how are you?</li>
+<li><strong>Gutt</strong>: fine, good. The most common answer is "Gutt, merci."</li>
+<li><strong>Bis geschwënn</strong>: see you soon.</li>
+</ul>
+
+<h2>How do you stay polite?</h2>
+<ul>
+<li><strong>Merci</strong> and <strong>Merci villmools</strong>: thank you, thank you very much.</li>
+<li><strong>Wann ech gelift</strong>: please. In writing, you often see the short form "w.e.g.".</li>
+<li><strong>Entschëllegt</strong>: excuse me, sorry.</li>
+<li><strong>Jo</strong>: yes.</li>
+<li><strong>Neen</strong>: no. You also hear "Nee".</li>
+</ul>
+<p>One more useful point: colleagues and friends quickly switch to the informal "du". To return the question "Wéi geet et?", say "An dir?", and you? The formal version is "An Iech?".</p>
+
+<div class="encadre"><b>Remember</b><p>One word of Luxembourgish opens doors. Even if the conversation carries on in French or German, starting with "Moien" always goes down well.</p></div>
+
+<h2>Seven words to go further</h2>
+<ul>
+<li><strong>Gudde Moien</strong>: good morning</li>
+<li><strong>Gudden Owend</strong>: good evening</li>
+<li><strong>Schéinen Dag</strong>: have a nice day</li>
+<li><strong>Bis muer</strong>: see you tomorrow</li>
+<li><strong>Gär geschitt</strong>: you're welcome</li>
+<li><strong>Pardon</strong>: pardon, sorry</li>
+<li><strong>Ech verstinn net</strong>: I don't understand</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Moien, wéi geet et?</em> Hello, how are you?</li>
+<li><em>Gutt, merci. An dir?</em> Fine, thanks. And you?</li>
+<li><em>Entschëllegt, ech verstinn net.</em> Sorry, I don't understand.</li>
+</ul>
+
+<p>To hear these words in real life: Luxembourgish TV and radio are <a href="{{home}}">live here</a>, for free.</p>

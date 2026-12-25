@@ -1,0 +1,42 @@
+titre: Learn Luxembourgish with the RTL news: how to watch "De Journal" and the key words
+description: Watch "De Journal" on RTL Télé Lëtzebuerg to learn Luxembourgish: live, as a podcast, the right method and 7 news words to know.
+chapo: Every evening, the RTL TV news speaks Luxembourgish. It is one of the best free courses in the country.
+slug: learn-luxembourgish-with-rtl-news
+---
+<p>The TV news on RTL Télé Lëtzebuerg is called "De Journal". It airs every evening and covers what is happening in Luxembourg: politics, local councils, sport, culture. For learners, it is an excellent exercise. You already know the topics, the pictures help you follow, and the same words come back every day.</p>
+
+<h2>Where can you watch the RTL news?</h2>
+<ul>
+<li><strong>Live</strong>: RTL Télé Lëtzebuerg is on the <a href="{{home}}">Kuck mol! home page</a>, free and with no sign-up.</li>
+<li><strong>Later</strong>: the news is also available as a podcast called "Journal (TV)" in podcast apps. Handy for listening to a part again.</li>
+<li><strong>On the radio</strong>: RTL Radio Lëtzebuerg has its own news too. Without pictures it is harder, so keep it for later.</li>
+</ul>
+
+<h2>How should you watch it to make progress?</h2>
+<ul>
+<li><strong>Read the day's headlines first</strong> on rtl.lu. Then you know what the news will be about.</li>
+<li><strong>Watch one story only</strong>, not the whole programme. Two or three minutes are enough.</li>
+<li><strong>Write down the words that keep coming back.</strong> The next day, you will recognise them easily.</li>
+</ul>
+
+<div class="encadre"><b>Remember</b><p>The RTL news is a free lesson every evening. One story a day, well understood thanks to the pictures, beats a whole programme you cannot follow.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Aktualitéit</strong>: current affairs, the news</li>
+<li><strong>d'Regierung</strong>: the government</li>
+<li><strong>de Minister</strong>: the minister</li>
+<li><strong>d'Gemeng</strong>: the local council, the municipality</li>
+<li><strong>d'Police</strong>: the police</li>
+<li><strong>den Accident</strong>: the accident</li>
+<li><strong>haut</strong>: today</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech kucken all Owend de Journal.</em> I watch the news every evening.</li>
+<li><em>Wat ass haut geschitt?</em> What happened today?</li>
+<li><em>Ech hunn dat net verstanen.</em> I didn't understand that.</li>
+</ul>
+
+<p>Try it tonight with just one story: RTL Télé Lëtzebuerg is <a href="{{home}}">live here</a>, along with every Luxembourgish radio station.</p>

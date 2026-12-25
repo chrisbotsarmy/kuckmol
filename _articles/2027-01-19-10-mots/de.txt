@@ -1,0 +1,47 @@
+titre: Moien, Äddi, Merci villmools: die 10 wichtigsten Wörter für den Einstieg ins Luxemburgische
+description: Die ersten 10 Wörter auf Luxemburgisch: Hallo, Tschüss, danke, bitte, Entschuldigung, ja, nein. Mit einfachen Sätzen zum Üben.
+chapo: Zehn Wörter reichen für einen guten Eindruck. Und die Luxemburger schätzen die Mühe wirklich.
+slug: 10-wichtigste-woerter-luxemburgisch
+---
+<p>In Luxemburg sprechen viele Menschen Französisch, Deutsch oder Englisch. Aber ein einfaches „Moien“ verändert oft die Stimmung. Hier sind die zehn Wörter, die Sie zuerst lernen sollten. Sie brauchen sie jeden Tag, bei der Arbeit wie im Geschäft, beim Bäcker wie beim Arzt. Und sie sind leicht zu behalten.</p>
+
+<h2>Wie grüßt man auf Luxemburgisch?</h2>
+<ul>
+<li><strong>Moien</strong>: Hallo, guten Tag. Man sagt es zu jeder Tageszeit, von morgens bis abends.</li>
+<li><strong>Äddi</strong>: Tschüss, auf Wiedersehen.</li>
+<li><strong>Wéi geet et?</strong>: Wie geht's?</li>
+<li><strong>Gutt</strong>: gut. Die häufigste Antwort: „Gutt, merci.“</li>
+<li><strong>Bis geschwënn</strong>: bis bald.</li>
+</ul>
+
+<h2>Wie ist man höflich?</h2>
+<ul>
+<li><strong>Merci</strong> und <strong>Merci villmools</strong>: danke, vielen Dank.</li>
+<li><strong>Wann ech gelift</strong>: bitte. Schriftlich sieht man oft die Abkürzung „w.e.g.“.</li>
+<li><strong>Entschëllegt</strong>: Entschuldigung, wenn man etwas falsch gemacht hat oder jemanden etwas fragen möchte.</li>
+<li><strong>Jo</strong>: ja.</li>
+<li><strong>Neen</strong>: nein. Man hört auch „Nee“.</li>
+</ul>
+<p>Noch ein nützlicher Hinweis: Unter Kollegen und Freunden duzt man sich schnell. Um die Frage „Wéi geet et?“ zurückzugeben, sagt man „An dir?“, also „Und dir?“. Beim Siezen heißt es „An Iech?“.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Ein Wort auf Luxemburgisch öffnet Türen. Auch wenn das Gespräch auf Französisch oder Deutsch weitergeht: Mit „Moien“ anzufangen, freut immer.</p></div>
+
+<h2>Sieben Wörter für den nächsten Schritt</h2>
+<ul>
+<li><strong>Gudde Moien</strong>: guten Morgen</li>
+<li><strong>Gudden Owend</strong>: guten Abend</li>
+<li><strong>Schéinen Dag</strong>: schönen Tag</li>
+<li><strong>Bis muer</strong>: bis morgen</li>
+<li><strong>Gär geschitt</strong>: gern geschehen</li>
+<li><strong>Pardon</strong>: Verzeihung</li>
+<li><strong>Ech verstinn net</strong>: ich verstehe nicht</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Moien, wéi geet et?</em> Hallo, wie geht's?</li>
+<li><em>Gutt, merci. An dir?</em> Gut, danke. Und dir?</li>
+<li><em>Entschëllegt, ech verstinn net.</em> Entschuldigung, ich verstehe nicht.</li>
+</ul>
+
+<p>Um diese Wörter im echten Leben zu hören: Fernsehen und Radios auf Luxemburgisch laufen <a href="{{home}}">hier live</a>, kostenlos.</p>

@@ -1,0 +1,37 @@
+titre: At the café, the bakery, the supermarket: everyday phrases in Luxembourgish
+description: Order a coffee, buy bread, pay by card: simple everyday phrases in Luxembourgish for the café, the bakery and the supermarket.
+chapo: Ordering a coffee in Luxembourgish is the first real step. And often the easiest.
+slug: everyday-luxembourgish-phrases-cafe-bakery
+---
+<p>Everyday shopping is the best chance to speak Luxembourgish. The exchanges are short, nearly always the same, and nobody expects a perfect conversation. With one phrase and a few words, you can already get by. And most of the time, people are happy to answer in Luxembourgish.</p>
+
+<h2>How do you order at a café?</h2>
+<p>The magic phrase is <em>Ech hätt gär…</em>, "I would like…". It works everywhere. Then add what you want: <strong>e Kaffi</strong> (a coffee), <strong>en Téi</strong> (a tea), <strong>eng Fläsch Waasser</strong> (a bottle of water). To pay, ask for <em>d'Rechnung, wann ech gelift</em>, the bill, please.</p>
+
+<h2>What do you say at the bakery?</h2>
+<p>There you buy <strong>e Brout</strong> (a loaf of bread), <strong>e Bréitchen</strong> (a bread roll) or <strong>eng Schmier</strong> (a sandwich). The shop assistant often asks <em>Soss nach eppes?</em>, "anything else?". A simple answer: <em>Dat ass alles, merci</em>, "that's all, thanks".</p>
+
+<h2>And at the supermarket?</h2>
+<p>At the checkout, you may be offered <strong>eng Tut</strong>, a bag. To pay, one question is enough: see the sentences below. And to leave: <em>Äddi, schéinen Dag!</em></p>
+
+<div class="encadre"><b>Remember</b><p>"Ech hätt gär", then what you want, then "wann ech gelift": this formula covers almost every purchase.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Kaffi</strong>: coffee</li>
+<li><strong>d'Brout</strong>: bread</li>
+<li><strong>d'Bréitchen</strong>: bread roll</li>
+<li><strong>d'Rechnung</strong>: the bill</li>
+<li><strong>d'Kaart</strong>: the card</li>
+<li><strong>bezuelen</strong>: to pay</li>
+<li><strong>kaschten</strong>: to cost</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech hätt gär e Kaffi, wann ech gelift.</em> I'd like a coffee, please.</li>
+<li><em>Wat kascht dat?</em> How much is it?</li>
+<li><em>Kann ech mat der Kaart bezuelen?</em> Can I pay by card?</li>
+</ul>
+
+<p>To train your ear before you go to the café: Luxembourgish TV and radio are <a href="{{home}}">live here</a>, for free.</p>

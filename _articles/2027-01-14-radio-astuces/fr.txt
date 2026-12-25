@@ -1,0 +1,40 @@
+titre: Écouter la radio en luxembourgeois : 5 astuces pour comprendre plus vite
+description: Cinq astuces simples pour comprendre la radio en luxembourgeois : le bon moment, les infos d'abord, les mots connus, la réécoute. Avec les radios en direct.
+chapo: À la radio, il n'y a pas d'images pour aider. Avec la bonne méthode, l'oreille progresse quand même très vite.
+slug: ecouter-la-radio-en-luxembourgeois-5-astuces
+---
+<p>La radio est le meilleur entraînement pour l'oreille. Elle parle toute la journée, elle est gratuite et on peut l'écouter en faisant autre chose. La difficulté : sans images, on décroche vite. Voici cinq astuces pour suivre plus longtemps.</p>
+
+<h2>Comment mieux comprendre la radio ?</h2>
+<ul>
+<li><strong>1. Commencez par les informations.</strong> Les flashs sont courts et parlent de sujets que vous connaissez déjà. Le sens se devine plus facilement.</li>
+<li><strong>2. Écoutez la météo et la circulation.</strong> Ce sont toujours les mêmes mots. Au bout d'une semaine, vous les reconnaissez.</li>
+<li><strong>3. Gardez la même heure.</strong> Au café du matin ou en voiture, par exemple. L'habitude compte plus que la durée.</li>
+<li><strong>4. Cherchez les mots connus, pas les phrases.</strong> Un nom de commune, un chiffre, un mot proche de l'allemand ou du français : cela suffit pour suivre le sujet.</li>
+<li><strong>5. Réécoutez.</strong> Le journal télévisé de RTL existe en podcast, « Journal (TV) ». On l'écoute comme la radio, et on peut repasser un passage autant de fois que nécessaire.</li>
+</ul>
+
+<h2>Quelle radio choisir pour commencer ?</h2>
+<p>RTL Radio Lëtzebuerg et Radio 100,7, la radio de service public, parlent luxembourgeois toute la journée. Eldoradio aussi, avec plus de musique. Pour débuter, choisissez une radio avec beaucoup de paroles : chaque minute compte.</p>
+
+<div class="encadre"><b>À retenir</b><p>Ne cherchez pas à tout comprendre. Comprendre de quoi on parle, c'est déjà réussir. Le reste vient avec l'habitude.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Noriichten</strong> : les informations</li>
+<li><strong>d'Sendung</strong> : l'émission</li>
+<li><strong>de Verkéier</strong> : la circulation</li>
+<li><strong>de Stau</strong> : le bouchon</li>
+<li><strong>verstoen</strong> : comprendre</li>
+<li><strong>nach eng Kéier</strong> : encore une fois</li>
+<li><strong>lues</strong> : lentement</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech lauschteren all Moie Radio.</em> J'écoute la radio tous les matins.</li>
+<li><em>Op der Autobunn ass Stau.</em> Il y a un bouchon sur l'autoroute.</li>
+<li><em>Méi lues, wann ech gelift!</em> Plus lentement, s'il vous plaît !</li>
+</ul>
+
+<p>Toutes les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>. Choisissez-en une et gardez-la une semaine.</p>

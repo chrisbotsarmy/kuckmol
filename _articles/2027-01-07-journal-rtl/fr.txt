@@ -1,0 +1,42 @@
+titre: Le journal de RTL pour apprendre le luxembourgeois : comment le regarder et les mots de l'actualité
+description: Regarder « De Journal » de RTL Télé Lëtzebuerg pour apprendre le luxembourgeois : en direct, en podcast, la bonne méthode et 7 mots de l'actualité.
+chapo: Chaque soir, le journal télévisé de RTL parle luxembourgeois. C'est l'un des meilleurs cours gratuits du pays.
+slug: journal-rtl-apprendre-le-luxembourgeois
+---
+<p>Le journal télévisé de RTL Télé Lëtzebuerg s'appelle « De Journal ». Il passe chaque soir et raconte l'actualité du Luxembourg : politique, communes, sport, culture. Pour un apprenant, c'est un excellent exercice. Les sujets sont connus, les images aident à comprendre, et les mêmes mots reviennent tous les jours.</p>
+
+<h2>Où regarder le journal de RTL ?</h2>
+<ul>
+<li><strong>En direct</strong> : RTL Télé Lëtzebuerg est sur la <a href="{{home}}">page d'accueil de Kuck mol!</a>, gratuitement et sans inscription.</li>
+<li><strong>Plus tard</strong> : le journal existe aussi en podcast, sous le nom « Journal (TV) », dans les applications de podcasts. Pratique pour réécouter un passage.</li>
+<li><strong>À la radio</strong> : RTL Radio Lëtzebuerg a aussi ses informations. Sans images, c'est plus difficile : gardez-les pour plus tard.</li>
+</ul>
+
+<h2>Comment le regarder pour progresser ?</h2>
+<ul>
+<li><strong>Lisez d'abord les titres du jour</strong> sur rtl.lu. Vous saurez de quoi parle le journal avant de l'écouter.</li>
+<li><strong>Regardez un seul sujet</strong>, pas tout le journal. Deux ou trois minutes suffisent.</li>
+<li><strong>Notez les mots qui reviennent.</strong> Le lendemain, vous les reconnaîtrez sans effort.</li>
+</ul>
+
+<div class="encadre"><b>À retenir</b><p>Le journal de RTL, c'est un cours gratuit tous les soirs. Un sujet par jour, bien compris grâce aux images, vaut mieux qu'un journal entier écouté sans rien suivre.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Aktualitéit</strong> : l'actualité</li>
+<li><strong>d'Regierung</strong> : le gouvernement</li>
+<li><strong>de Minister</strong> : le ministre</li>
+<li><strong>d'Gemeng</strong> : la commune</li>
+<li><strong>d'Police</strong> : la police</li>
+<li><strong>den Accident</strong> : l'accident</li>
+<li><strong>haut</strong> : aujourd'hui</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech kucken all Owend de Journal.</em> Je regarde le journal tous les soirs.</li>
+<li><em>Wat ass haut geschitt?</em> Que s'est-il passé aujourd'hui ?</li>
+<li><em>Ech hunn dat net verstanen.</em> Je n'ai pas compris.</li>
+</ul>
+
+<p>Ce soir, essayez avec un seul sujet : RTL Télé Lëtzebuerg est <a href="{{home}}">en direct ici</a>, avec toutes les radios en luxembourgeois.</p>
