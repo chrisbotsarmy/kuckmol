@@ -1,0 +1,40 @@
+titre: Listening to Luxembourgish radio: 5 tips to understand faster
+description: Five simple tips to understand Luxembourgish radio: the right time of day, news first, familiar words, listening again. With every station live.
+chapo: On the radio, there are no pictures to help. With the right method, your ear still improves very quickly.
+slug: luxembourgish-radio-5-tips
+---
+<p>Radio is the best training for your ear. It runs all day, it costs nothing, and you can listen while doing something else. The catch: without pictures, it is easy to lose track. Here are five tips to keep up for longer.</p>
+
+<h2>How can you understand the radio better?</h2>
+<ul>
+<li><strong>1. Start with the news.</strong> Bulletins are short and cover topics you already know, so the meaning is easier to guess.</li>
+<li><strong>2. Listen to the weather and traffic.</strong> They always use the same words. After a week, you will recognise them.</li>
+<li><strong>3. Keep the same time.</strong> With your morning coffee or in the car, for example. The habit matters more than the length.</li>
+<li><strong>4. Listen for familiar words, not whole sentences.</strong> A town name, a number, a word that sounds like German or French: that is enough to follow the story.</li>
+<li><strong>5. Listen again.</strong> The RTL TV news is available as a podcast, "Journal (TV)". You can listen to it like radio and replay a part as often as you need.</li>
+</ul>
+
+<h2>Which station should you start with?</h2>
+<p>RTL Radio Lëtzebuerg and Radio 100,7, the public service station, speak Luxembourgish all day. So does Eldoradio, with more music. To begin, pick a station with lots of talk: every minute counts.</p>
+
+<div class="encadre"><b>Remember</b><p>You don't need to understand everything. Knowing what the topic is already counts as success. The rest comes with habit.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Noriichten</strong>: the news</li>
+<li><strong>d'Sendung</strong>: the programme, the show</li>
+<li><strong>de Verkéier</strong>: traffic</li>
+<li><strong>de Stau</strong>: the traffic jam</li>
+<li><strong>verstoen</strong>: to understand</li>
+<li><strong>nach eng Kéier</strong>: once more, again</li>
+<li><strong>lues</strong>: slowly</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech lauschteren all Moie Radio.</em> I listen to the radio every morning.</li>
+<li><em>Op der Autobunn ass Stau.</em> There's a traffic jam on the motorway.</li>
+<li><em>Méi lues, wann ech gelift!</em> More slowly, please!</li>
+</ul>
+
+<p>Every Luxembourgish radio station is <a href="{{home}}">live here</a>. Pick one and stick with it for a week.</p>

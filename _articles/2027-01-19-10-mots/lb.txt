@@ -1,0 +1,47 @@
+titre: Moien, Äddi, Merci villmools: déi 10 wichtegst Wierder fir unzefänken
+description: Déi éischt 10 Wierder op Lëtzebuergesch: Moien, Äddi, Merci, wann ech gelift, Entschëllegt, jo, neen. Mat einfache Sätz fir ze üben.
+chapo: Zéng Wierder ginn duer, fir e gudden Androck ze maachen. An d'Lëtzebuerger schätzen den Effort wierklech.
+slug: 10-wichtegst-wierder-letzebuergesch
+---
+<p>Zu Lëtzebuerg schwätze vill Leit Franséisch, Däitsch oder Englesch. Mee en einfache „Moien“ mécht dacks eng aner Stëmmung. Hei sinn déi zéng Wierder, déi Dir fir d'éischt léiere sollt. Dir braucht se all Dag, op der Aarbecht an an de Geschäfter.</p>
+
+<h2>Wéi begréisst een een op Lëtzebuergesch?</h2>
+<ul>
+<li><strong>Moien</strong>: Bonjour, Hallo. Dat seet een de ganzen Dag, vu moies bis owes.</li>
+<li><strong>Äddi</strong>: Au revoir, bis eng aner Kéier.</li>
+<li><strong>Wéi geet et?</strong>: Dir frot, ob et engem gutt geet.</li>
+<li><strong>Gutt</strong>: déi heefegst Äntwert ass „Gutt, merci.“</li>
+<li><strong>Bis geschwënn</strong>: mir gesinn eis geschwënn erëm.</li>
+</ul>
+
+<h2>Wéi ass een héiflech?</h2>
+<ul>
+<li><strong>Merci</strong> a <strong>Merci villmools</strong>: wann een eppes kritt huet.</li>
+<li><strong>Wann ech gelift</strong>: wann een eppes freet. Geschriwwe gesäit een dacks „w.e.g.“.</li>
+<li><strong>Entschëllegt</strong>: wann een e Feeler gemaach huet oder eppes froe wëll.</li>
+<li><strong>Jo</strong>: d'Géigendeel vun „neen“.</li>
+<li><strong>Neen</strong>: d'Géigendeel vu „jo“. Et héiert een och „Nee“.</li>
+</ul>
+<p>Nach en Tipp: ënner Kolleegen a Frënn seet een séier „du“. Fir d'Fro „Wéi geet et?“ zeréckzeginn, seet een „An dir?“. Wann een „Dir“ seet, heescht et „An Iech?“.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Ee Wuert op Lëtzebuergesch mécht d'Dier op. Och wann d'Gespréich op Franséisch oder op Däitsch weidergeet, „Moien“ mécht ëmmer Freed.</p></div>
+
+<h2>Siwe Wierder, fir méi wäit ze kommen</h2>
+<ul>
+<li><strong>Gudde Moien</strong>: moies, fir Moien ze soen</li>
+<li><strong>Gudden Owend</strong>: owes, fir Moien ze soen</li>
+<li><strong>Schéinen Dag</strong>: wann een am Dag fortgeet</li>
+<li><strong>Bis muer</strong>: mir gesinn eis den nächsten Dag</li>
+<li><strong>Gär geschitt</strong>: d'Äntwert op „Merci“</li>
+<li><strong>Pardon</strong>: wéi „Entschëllegt“</li>
+<li><strong>Ech verstinn net</strong>: wann een net weess, wat deen anere seet</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Moien, wéi geet et?</em></li>
+<li><em>Gutt, merci. An dir?</em></li>
+<li><em>Entschëllegt, ech verstinn net.</em></li>
+</ul>
+
+<p>Fir dës Wierder am richtege Liewen ze héieren: d'Tele an d'Radioen op Lëtzebuergesch lafe <a href="{{home}}">live hei</a>, gratis.</p>

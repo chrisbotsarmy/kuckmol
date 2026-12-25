@@ -1,0 +1,40 @@
+titre: Radio op Lëtzebuergesch lauschteren: 5 Tipps, fir méi séier ze verstoen
+description: Fënnef einfach Tipps, fir de Radio op Lëtzebuergesch ze verstoen: déi richteg Zäit, fir d'éischt d'Noriichten, bekannt Wierder, nach eng Kéier lauschteren.
+chapo: Am Radio gëtt et keng Biller, déi hëllefen. Mat der richteger Method gëtt d'Ouer awer ganz séier besser.
+slug: radio-letzebuergesch-5-tipps
+---
+<p>De Radio ass dat bescht Training fir d'Ouer. Hie leeft de ganzen Dag, e kascht näischt, an Dir kënnt en lauschteren, wärend Dir eppes anescht maacht. De Problem: ouni Biller verléiert een sech séier. Hei si fënnef Tipps, fir méi laang matzekommen.</p>
+
+<h2>Wéi versteet een de Radio besser?</h2>
+<ul>
+<li><strong>1. Fänkt mat den Noriichten un.</strong> D'Noriichte si kuerz a schwätzen iwwer Theemen, déi Dir scho kennt. Da kënnt Dir de Sënn méi einfach erroden.</li>
+<li><strong>2. Lauschtert de Wiederbericht an de Verkéier.</strong> Dat si ëmmer déi selwecht Wierder. No enger Woch erkennt Dir se.</li>
+<li><strong>3. Ëmmer zur selwechter Zäit.</strong> Zum Beispill moies beim Kaffi oder am Auto. D'Gewunnecht zielt méi wéi d'Dauer.</li>
+<li><strong>4. Sicht bekannt Wierder, net ganz Sätz.</strong> E Gemengennumm, eng Zuel, e Wuert, dat wéi Däitsch oder Franséisch klénkt: dat geet duer, fir de Sujet ze verfollegen.</li>
+<li><strong>5. Lauschtert nach eng Kéier.</strong> Den Tele-Journal vun RTL gëtt et als Podcast, „Journal (TV)“. Dir lauschtert en wéi de Radio, an Dir kënnt een Deel esou dacks widderhuelen, wéi Dir wëllt.</li>
+</ul>
+
+<h2>Wéi ee Radio passt fir den Ufank?</h2>
+<p>RTL Radio Lëtzebuerg an de Radio 100,7, den ëffentleche Radio, schwätzen de ganzen Dag Lëtzebuergesch. Eldoradio och, mat méi Musek. Fir unzefänken, huelt e Radio, wou vill geschwat gëtt: all Minutt zielt.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Dir musst net alles verstoen. Wann Dir wësst, wouriwwer geschwat gëtt, dann ass dat schonn e Succès. De Rescht kënnt mat der Gewunnecht.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Noriichten</strong>: d'Informatiounen am Radio oder op der Tele</li>
+<li><strong>d'Sendung</strong>: e Programm am Radio oder op der Tele</li>
+<li><strong>de Verkéier</strong>: d'Autoen, d'Bussen an d'Camionen op der Strooss</li>
+<li><strong>de Stau</strong>: vill Autoen, déi net méi weiderkommen</li>
+<li><strong>verstoen</strong>: wëssen, wat een anere seet</li>
+<li><strong>nach eng Kéier</strong>: nach eemol, vu vir un</li>
+<li><strong>lues</strong>: net séier</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech lauschteren all Moie Radio.</em></li>
+<li><em>Op der Autobunn ass Stau.</em></li>
+<li><em>Méi lues, wann ech gelift!</em></li>
+</ul>
+
+<p>All d'Radioen op Lëtzebuergesch lafe <a href="{{home}}">live hei</a>. Sicht Iech een eraus a bleift eng Woch dobäi.</p>

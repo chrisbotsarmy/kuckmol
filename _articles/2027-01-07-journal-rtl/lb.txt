@@ -1,0 +1,42 @@
+titre: De Journal vun RTL fir Lëtzebuergesch ze léieren: wéi kucken an d'Wierder vun der Aktualitéit
+description: „De Journal“ vun RTL Télé Lëtzebuerg kucken, fir Lëtzebuergesch ze léieren: live, als Podcast, déi gutt Method a 7 Wierder aus der Aktualitéit.
+chapo: All Owend schwätzt den Tele-Journal vun RTL Lëtzebuergesch. Dat ass ee vun de beschte gratis Coursen am Land.
+slug: journal-rtl-letzebuergesch-leieren
+---
+<p>Den Tele-Journal vun RTL Télé Lëtzebuerg heescht „De Journal“. E leeft all Owend a weist d'Aktualitéit vu Lëtzebuerg: Politik, Gemengen, Sport a Kultur. Fir een, deen d'Sprooch léiert, ass dat eng super Übung. D'Theme si bekannt, d'Biller hëllefen, an déi selwecht Wierder kommen all Dag erëm.</p>
+
+<h2>Wou kann ee de Journal vun RTL kucken?</h2>
+<ul>
+<li><strong>Live</strong>: RTL Télé Lëtzebuerg ass op der <a href="{{home}}">Haaptsäit vu Kuck mol!</a>, gratis an ouni Umeldung.</li>
+<li><strong>Méi spéit</strong>: De Journal gëtt et och als Podcast, ënner dem Numm „Journal (TV)“, an de Podcast-Appen. Praktesch, fir een Deel nach eng Kéier ze lauschteren.</li>
+<li><strong>Am Radio</strong>: RTL Radio Lëtzebuerg huet och seng Noriichten. Ouni Biller ass et méi schwéier: dat kënnt méi spéit.</li>
+</ul>
+
+<h2>Wéi kuckt een de Journal, fir besser ze ginn?</h2>
+<ul>
+<li><strong>Liest fir d'éischt d'Titele vum Dag</strong> op rtl.lu. Da wësst Dir, wouriwwer de Journal schwätzt.</li>
+<li><strong>Kuckt just ee Sujet</strong>, net de ganze Journal. Zwou oder dräi Minutte ginn duer.</li>
+<li><strong>Schreift d'Wierder op, déi ëmmer erëmkommen.</strong> Den Dag drop erkennt Dir se ganz einfach.</li>
+</ul>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>De Journal vun RTL ass all Owend e gratis Cours. Ee Sujet den Dag, dee Dir duerch d'Biller gutt versteet, ass besser wéi e ganze Journal, bei deem Dir net matkommt.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Aktualitéit</strong>: dat, wat haut am Land an an der Welt geschitt</li>
+<li><strong>d'Regierung</strong>: d'Ministeren, déi d'Land féieren</li>
+<li><strong>de Minister</strong>: e Member vun der Regierung</li>
+<li><strong>d'Gemeng</strong>: d'Stad oder d'Duerf an hir Verwaltung</li>
+<li><strong>d'Police</strong>: si passt op, datt d'Gesetzer respektéiert ginn</li>
+<li><strong>den Accident</strong>: zwee Autoen, déi sech touchéieren, dat ass en Accident</li>
+<li><strong>haut</strong>: net gëschter, net muer</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech kucken all Owend de Journal.</em></li>
+<li><em>Wat ass haut geschitt?</em></li>
+<li><em>Ech hunn dat net verstanen.</em></li>
+</ul>
+
+<p>Probéiert et haut den Owend mat engem Sujet: RTL Télé Lëtzebuerg leeft <a href="{{home}}">live hei</a>, mat alle Radioen op Lëtzebuergesch.</p>

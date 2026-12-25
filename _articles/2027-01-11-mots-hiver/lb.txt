@@ -1,0 +1,34 @@
+titre: Schnéi, Äis, Glatäis: d'Wierder vum Wanter a vum Wieder op Lëtzebuergesch
+description: Schnéi, Äis, Glatäis, Niwwel: d'Wierder vum Wanter op Lëtzebuergesch, fir de Wiederbericht an d'Verkéiersinfoen am Radio an op der Tele ze verstoen.
+chapo: Am Januar ass d'Wieder iwwerall an den Noriichten. Mat e puer Wierder gëtt de Radio moies vill méi kloer.
+slug: wierder-wanter-wieder-letzebuergesch
+---
+<p>Am Wanter sinn d'Wieder an d'Stroossen an allen Noriichten. Am Radio héiert een moies dacks déi selwecht Wierder: Schnéi, Glatäis, Stau. Wann een se kennt, versteet een dat Wichtegst an e puer Sekonnen. An et weess een, ob et besser ass, méi fréi op d'Aarbecht ze fueren.</p>
+
+<h2>Wéi eng Wierder héiert een am Wiederbericht?</h2>
+<p>De <strong>Wiederbericht</strong> ass kuerz a kënnt e puer Mol den Dag: eng ganz gutt Übung fir d'Ouer. Passt op bei zwee Wierder, déi sech gläichen: <strong>d'Äis</strong> an <strong>d'Glatäis</strong>. <em>Glat</em> heescht, datt een ausrëtscht. Wann de Schnéi schmëlzt a gro a naass gëtt, dann ass dat de <strong>Schnéimatsch</strong>.</p>
+
+<h2>Firwat sinn dës Wierder op der Strooss wichteg?</h2>
+<p>Zu Lëtzebuerg si Wanterpneuen oder „all weather“-Pneuen obligatoresch, wann et wanterlech Konditioune gëtt: Glatäis, Schnéi, Schnéimatsch, Äisplacken oder Räif. Et gëtt keen fixen Datum, alles hänkt vum Wieder of. Wann de Radio <em>Glatäis</em> mellt, sollt Dir also déi richteg Pneuen hunn a méi fréi fortfueren.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Äis ass haart a kal. Glatäis ass Äis op der Strooss: dann ass et glat a geféierlech. Wann de Radio moies dat Wuert seet, gutt lauschteren!</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>de Wanter</strong>: d'Joreszäit tëscht dem Hierscht an dem Fréijoer</li>
+<li><strong>de Schnéi</strong>: wäiss a kal, fällt am Wanter vum Himmel</li>
+<li><strong>d'Äis</strong>: haart a kal, zum Beispill op engem Weier am Wanter</li>
+<li><strong>d'Glatäis</strong>: Äis op der Strooss</li>
+<li><strong>de Frascht</strong>: wann et ënner null Grad ass</li>
+<li><strong>den Niwwel</strong>: wann een net wäit gesäit</li>
+<li><strong>kal</strong>: net waarm</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Et schneit.</em></li>
+<li><em>Haut ass et ganz kal.</em></li>
+<li><em>Opgepasst, d'Strooss ass glat!</em></li>
+</ul>
+
+<p>Fir dës Wierder muer de Moien ze héieren: d'Radioen op Lëtzebuergesch lafe <a href="{{home}}">live hei</a>, gratis.</p>

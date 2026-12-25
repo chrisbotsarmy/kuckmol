@@ -1,0 +1,37 @@
+titre: Au café, à la boulangerie, au supermarché : les phrases du quotidien en luxembourgeois
+description: Commander un café, acheter du pain, payer par carte : les phrases simples du quotidien en luxembourgeois pour le café, la boulangerie et le supermarché.
+chapo: Commander un café en luxembourgeois, c'est le premier vrai pas. Et souvent le plus facile.
+slug: phrases-quotidien-luxembourgeois-cafe-boulangerie
+---
+<p>Les achats du quotidien sont la meilleure occasion de parler luxembourgeois. Les échanges sont courts, toujours un peu les mêmes, et personne n'attend une conversation parfaite. Avec une seule formule et quelques mots, on peut déjà se débrouiller. Et la plupart du temps, on vous répond volontiers en luxembourgeois.</p>
+
+<h2>Comment commander au café ?</h2>
+<p>La formule magique est <em>Ech hätt gär…</em>, « je voudrais… ». Elle marche partout. Ajoutez ce que vous voulez : <strong>e Kaffi</strong> (un café), <strong>en Téi</strong> (un thé), <strong>eng Fläsch Waasser</strong> (une bouteille d'eau). Pour partir, demandez <em>d'Rechnung, wann ech gelift</em>, l'addition s'il vous plaît.</p>
+
+<h2>Que dire à la boulangerie ?</h2>
+<p>On y achète <strong>e Brout</strong> (un pain), <strong>e Bréitchen</strong> (un petit pain) ou <strong>eng Schmier</strong> (un sandwich). La vendeuse demande souvent <em>Soss nach eppes?</em>, « autre chose ? ». Réponse simple : <em>Dat ass alles, merci</em>, « c'est tout, merci ».</p>
+
+<h2>Et au supermarché ?</h2>
+<p>À la caisse, on vous propose parfois <strong>eng Tut</strong>, un sac. Pour payer, une question suffit, voir les phrases ci-dessous. Et pour partir : <em>Äddi, schéinen Dag!</em></p>
+
+<div class="encadre"><b>À retenir</b><p>« Ech hätt gär », puis ce que vous voulez, puis « wann ech gelift » : cette formule suffit pour presque tous les achats.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Kaffi</strong> : le café</li>
+<li><strong>d'Brout</strong> : le pain</li>
+<li><strong>d'Bréitchen</strong> : le petit pain</li>
+<li><strong>d'Rechnung</strong> : l'addition</li>
+<li><strong>d'Kaart</strong> : la carte</li>
+<li><strong>bezuelen</strong> : payer</li>
+<li><strong>kaschten</strong> : coûter</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech hätt gär e Kaffi, wann ech gelift.</em> Je voudrais un café, s'il vous plaît.</li>
+<li><em>Wat kascht dat?</em> Combien ça coûte ?</li>
+<li><em>Kann ech mat der Kaart bezuelen?</em> Puis-je payer par carte ?</li>
+</ul>
+
+<p>Pour habituer l'oreille avant d'aller au café : la télé et les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement.</p>

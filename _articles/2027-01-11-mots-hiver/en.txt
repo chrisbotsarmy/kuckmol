@@ -1,0 +1,34 @@
+titre: Schnéi, Äis, Glatäis: winter and weather words in Luxembourgish
+description: Snow, ice, black ice, fog: the winter words in Luxembourgish you need to understand the weather forecast and traffic news on radio and TV.
+chapo: In January, the weather is all over the news. With a few words, the morning radio becomes much easier to follow.
+slug: winter-weather-words-luxembourgish
+---
+<p>In winter, the weather and the roads are in every news bulletin. On the morning radio, you often hear the same words: snow, black ice, traffic jams. If you know them, you understand the main point in a few seconds. And you know whether to leave for work earlier. For commuters, every minute counts in winter.</p>
+
+<h2>Which words come up in the weather forecast?</h2>
+<p>The forecast is called <strong>de Wiederbericht</strong>. It is short and comes several times a day, so it is great listening practice. Watch out for two similar words: <strong>d'Äis</strong>, ice, and <strong>d'Glatäis</strong>, black ice. <em>Glat</em> means slippery. When snow melts into grey sludge at the roadside, that is <strong>Schnéimatsch</strong>, slush.</p>
+
+<h2>Why do these words matter on the road?</h2>
+<p>In Luxembourg, winter or all-weather tyres are compulsory in winter conditions: black ice, packed snow, slush, ice patches or frost. There is no fixed date; it all depends on the weather. So when the radio announces <em>Glatäis</em>, make sure you have the right tyres and leave early.</p>
+
+<div class="encadre"><b>Remember</b><p>Äis is ice. Glatäis is black ice, the ice that makes the road slippery. When you hear that word on the morning radio, listen closely.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>de Wanter</strong>: winter</li>
+<li><strong>de Schnéi</strong>: snow</li>
+<li><strong>d'Äis</strong>: ice</li>
+<li><strong>d'Glatäis</strong>: black ice</li>
+<li><strong>de Frascht</strong>: frost</li>
+<li><strong>den Niwwel</strong>: fog</li>
+<li><strong>kal</strong>: cold</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Et schneit.</em> It's snowing.</li>
+<li><em>Haut ass et ganz kal.</em> It's very cold today.</li>
+<li><em>Opgepasst, d'Strooss ass glat!</em> Careful, the road is slippery!</li>
+</ul>
+
+<p>To hear these words tomorrow morning: Luxembourgish radio stations are <a href="{{home}}">live here</a>, for free.</p>

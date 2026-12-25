@@ -1,0 +1,40 @@
+titre: Radio auf Luxemburgisch hören: 5 Tipps, um schneller zu verstehen
+description: Fünf einfache Tipps, um Radio auf Luxemburgisch zu verstehen: die richtige Uhrzeit, zuerst die Nachrichten, bekannte Wörter, nochmal hören. Mit allen Sendern live.
+chapo: Im Radio gibt es keine Bilder, die helfen. Mit der richtigen Methode macht das Ohr trotzdem schnell Fortschritte.
+slug: radio-luxemburgisch-hoeren-5-tipps
+---
+<p>Radio ist das beste Training für das Ohr. Es läuft den ganzen Tag, kostet nichts, und man kann nebenbei etwas anderes tun. Das Problem: Ohne Bilder verliert man schnell den Faden. Hier sind fünf Tipps, um länger dranzubleiben.</p>
+
+<h2>Wie versteht man das Radio besser?</h2>
+<ul>
+<li><strong>1. Fangen Sie mit den Nachrichten an.</strong> Sie sind kurz und behandeln Themen, die Sie schon kennen. So lässt sich der Sinn leichter erraten.</li>
+<li><strong>2. Hören Sie Wetter und Verkehr.</strong> Es sind immer dieselben Wörter. Nach einer Woche erkennen Sie sie wieder.</li>
+<li><strong>3. Immer zur gleichen Uhrzeit.</strong> Zum Beispiel morgens beim Kaffee oder im Auto. Die Gewohnheit zählt mehr als die Dauer.</li>
+<li><strong>4. Suchen Sie bekannte Wörter, keine ganzen Sätze.</strong> Ein Ortsname, eine Zahl, ein Wort, das nach Deutsch oder Französisch klingt: Das reicht, um dem Thema zu folgen.</li>
+<li><strong>5. Hören Sie noch einmal.</strong> Die RTL-Fernsehnachrichten gibt es als Podcast, „Journal (TV)“. Man hört sie wie Radio und kann eine Stelle so oft wiederholen wie nötig.</li>
+</ul>
+
+<h2>Welcher Sender eignet sich zum Einstieg?</h2>
+<p>RTL Radio Lëtzebuerg und Radio 100,7, der öffentlich-rechtliche Sender, sprechen den ganzen Tag Luxemburgisch. Eldoradio ebenfalls, mit mehr Musik. Für den Anfang lieber einen Sender mit viel Wortanteil wählen: Jede Minute zählt.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Sie müssen nicht alles verstehen. Wer weiß, worum es geht, hat schon gewonnen. Der Rest kommt mit der Gewohnheit.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Noriichten</strong>: die Nachrichten</li>
+<li><strong>d'Sendung</strong>: die Sendung</li>
+<li><strong>de Verkéier</strong>: der Verkehr</li>
+<li><strong>de Stau</strong>: der Stau</li>
+<li><strong>verstoen</strong>: verstehen</li>
+<li><strong>nach eng Kéier</strong>: noch einmal</li>
+<li><strong>lues</strong>: langsam</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech lauschteren all Moie Radio.</em> Ich höre jeden Morgen Radio.</li>
+<li><em>Op der Autobunn ass Stau.</em> Auf der Autobahn ist Stau.</li>
+<li><em>Méi lues, wann ech gelift!</em> Langsamer, bitte!</li>
+</ul>
+
+<p>Alle Radios auf Luxemburgisch laufen <a href="{{home}}">hier live</a>. Wählen Sie einen Sender und bleiben Sie eine Woche dabei.</p>

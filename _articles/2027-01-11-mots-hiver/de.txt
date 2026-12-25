@@ -1,0 +1,34 @@
+titre: Schnéi, Äis, Glatäis: Winter- und Wetterwörter auf Luxemburgisch
+description: Schnee, Eis, Glatteis, Nebel: die Winterwörter auf Luxemburgisch, um Wetterbericht und Verkehrsmeldungen in Radio und Fernsehen zu verstehen.
+chapo: Im Januar ist das Wetter überall in den Nachrichten. Mit ein paar Wörtern wird das Morgenradio viel verständlicher.
+slug: winterwoerter-wetter-luxemburgisch
+---
+<p>Im Winter sind Wetter und Straßenlage in allen Nachrichten. Morgens im Radio hört man oft dieselben Wörter: Schnee, Glatteis, Stau. Wer sie kennt, versteht das Wichtigste in wenigen Sekunden. Und weiß, ob man besser früher zur Arbeit fährt. Gerade für Pendler zählt im Winter jede Minute.</p>
+
+<h2>Welche Wörter hört man im Wetterbericht?</h2>
+<p>Der Wetterbericht heißt <strong>de Wiederbericht</strong>. Er ist kurz und kommt mehrmals am Tag: eine sehr gute Hörübung. Hören Sie ihn ein paar Tage lang, die Wörter wiederholen sich ständig. Vorsicht bei zwei ähnlichen Wörtern: <strong>d'Äis</strong>, das Eis, und <strong>d'Glatäis</strong>, das Glatteis. <em>Glat</em> heißt rutschig. Wenn der Schnee schmilzt und am Straßenrand zu grauem Matsch wird, ist das der <strong>Schnéimatsch</strong>.</p>
+
+<h2>Warum sind diese Wörter auf der Straße wichtig?</h2>
+<p>In Luxemburg sind Winter- oder Ganzjahresreifen bei winterlichen Verhältnissen Pflicht: Glatteis, festgefahrener Schnee, Schneematsch, Eisplatten oder Raureif. Ein festes Datum gibt es nicht, es hängt allein vom Wetter ab. Meldet das Radio <em>Glatäis</em>, sollten Sie also die richtigen Reifen haben und früher losfahren.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Äis ist das Eis. Glatäis ist das Glatteis, also Eis, das die Straße rutschig macht. Fällt dieses Wort morgens im Radio, gut hinhören!</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Wanter</strong>: der Winter</li>
+<li><strong>de Schnéi</strong>: der Schnee</li>
+<li><strong>d'Äis</strong>: das Eis</li>
+<li><strong>d'Glatäis</strong>: das Glatteis</li>
+<li><strong>de Frascht</strong>: der Frost</li>
+<li><strong>den Niwwel</strong>: der Nebel</li>
+<li><strong>kal</strong>: kalt</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Et schneit.</em> Es schneit.</li>
+<li><em>Haut ass et ganz kal.</em> Heute ist es sehr kalt.</li>
+<li><em>Opgepasst, d'Strooss ass glat!</em> Vorsicht, die Straße ist glatt!</li>
+</ul>
+
+<p>Um diese Wörter schon morgen früh zu hören: Die Radios auf Luxemburgisch laufen <a href="{{home}}">hier live</a>, kostenlos.</p>

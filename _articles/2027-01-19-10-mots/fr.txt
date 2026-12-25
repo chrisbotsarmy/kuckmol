@@ -1,0 +1,47 @@
+titre: Moien, Äddi, Merci villmools : les 10 mots indispensables pour commencer le luxembourgeois
+description: Les 10 premiers mots à connaître en luxembourgeois : bonjour, au revoir, merci, s'il vous plaît, pardon, oui, non. Avec des phrases simples pour s'entraîner.
+chapo: Dix mots suffisent pour faire bonne impression. Et les Luxembourgeois apprécient vraiment l'effort.
+slug: 10-mots-indispensables-luxembourgeois
+---
+<p>Au Luxembourg, beaucoup de gens parlent français, allemand ou anglais. Mais un simple « Moien » change souvent l'ambiance. Voici les dix mots à connaître en premier. Ils servent tous les jours, au travail comme dans les magasins.</p>
+
+<h2>Comment saluer en luxembourgeois ?</h2>
+<ul>
+<li><strong>Moien</strong> : bonjour. Il s'emploie à toute heure, du matin au soir.</li>
+<li><strong>Äddi</strong> : au revoir.</li>
+<li><strong>Wéi geet et?</strong> : comment ça va ?</li>
+<li><strong>Gutt</strong> : bien. La réponse la plus courante : « Gutt, merci. »</li>
+<li><strong>Bis geschwënn</strong> : à bientôt.</li>
+</ul>
+
+<h2>Comment être poli ?</h2>
+<ul>
+<li><strong>Merci</strong> et <strong>Merci villmools</strong> : merci, merci beaucoup.</li>
+<li><strong>Wann ech gelift</strong> : s'il vous plaît. À l'écrit, on voit souvent l'abréviation « w.e.g. ».</li>
+<li><strong>Entschëllegt</strong> : excusez-moi, pardon.</li>
+<li><strong>Jo</strong> : oui.</li>
+<li><strong>Neen</strong> : non. On entend aussi « Nee ».</li>
+</ul>
+<p>Une précision utile : entre collègues et amis, on se tutoie vite. Pour retourner la question « Wéi geet et? », on dit « An dir? », et toi ? Pour vouvoyer, on dit « An Iech? ».</p>
+
+<div class="encadre"><b>À retenir</b><p>Un mot en luxembourgeois ouvre la porte. Même si la conversation continue en français ou en allemand, commencer par « Moien » fait toujours plaisir.</p></div>
+
+<h2>Sept mots pour aller plus loin</h2>
+<ul>
+<li><strong>Gudde Moien</strong> : bonjour, le matin</li>
+<li><strong>Gudden Owend</strong> : bonsoir</li>
+<li><strong>Schéinen Dag</strong> : bonne journée</li>
+<li><strong>Bis muer</strong> : à demain</li>
+<li><strong>Gär geschitt</strong> : de rien</li>
+<li><strong>Pardon</strong> : pardon</li>
+<li><strong>Ech verstinn net</strong> : je ne comprends pas</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Moien, wéi geet et?</em> Bonjour, comment ça va ?</li>
+<li><em>Gutt, merci. An dir?</em> Bien, merci. Et toi ?</li>
+<li><em>Entschëllegt, ech verstinn net.</em> Excusez-moi, je ne comprends pas.</li>
+</ul>
+
+<p>Pour entendre ces mots dans la vraie vie : la télé et les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement.</p>

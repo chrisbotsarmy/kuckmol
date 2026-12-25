@@ -1,0 +1,34 @@
+titre: Schnéi, Äis, Glatäis : les mots de l'hiver et de la météo en luxembourgeois
+description: Neige, glace, verglas, brouillard : les mots de l'hiver en luxembourgeois pour comprendre la météo et les infos routières à la radio et à la télé.
+chapo: En janvier, la météo fait la une. Avec quelques mots, la radio du matin devient beaucoup plus claire.
+slug: mots-hiver-meteo-luxembourgeois
+---
+<p>En hiver, la météo et les routes sont dans toutes les informations. À la radio, le matin, on entend souvent les mêmes mots : neige, verglas, bouchons. Les connaître permet de comprendre l'essentiel en quelques secondes. Et de savoir s'il vaut mieux partir plus tôt au travail.</p>
+
+<h2>Quels mots entend-on dans la météo ?</h2>
+<p>Le bulletin météo s'appelle <strong>de Wiederbericht</strong>. Il est court et il revient plusieurs fois par jour : c'est un très bon exercice d'écoute. Attention à deux mots proches : <strong>d'Äis</strong>, la glace, et <strong>d'Glatäis</strong>, le verglas. <em>Glat</em> veut dire glissant. Quand la neige fond et devient une boue grise au bord des routes, c'est le <strong>Schnéimatsch</strong>.</p>
+
+<h2>Pourquoi ces mots comptent sur la route ?</h2>
+<p>Au Luxembourg, les pneus hiver ou « all weather » sont obligatoires en cas de conditions hivernales : verglas, neige tassée ou fondante, plaques de glace ou givre. Il n'y a pas de date fixe, tout dépend de la météo. Quand la radio annonce du <em>Glatäis</em>, mieux vaut donc avoir les bons pneus et partir avec de l'avance.</p>
+
+<div class="encadre"><b>À retenir</b><p>Äis, c'est la glace. Glatäis, c'est le verglas, la glace qui rend la route glissante. Ce mot-là, à la radio du matin, mérite toute votre attention.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>de Wanter</strong> : l'hiver</li>
+<li><strong>de Schnéi</strong> : la neige</li>
+<li><strong>d'Äis</strong> : la glace</li>
+<li><strong>d'Glatäis</strong> : le verglas</li>
+<li><strong>de Frascht</strong> : le gel</li>
+<li><strong>den Niwwel</strong> : le brouillard</li>
+<li><strong>kal</strong> : froid</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Et schneit.</em> Il neige.</li>
+<li><em>Haut ass et ganz kal.</em> Aujourd'hui, il fait très froid.</li>
+<li><em>Opgepasst, d'Strooss ass glat!</em> Attention, la route est glissante !</li>
+</ul>
+
+<p>Pour entendre ces mots dès demain matin : les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement.</p>

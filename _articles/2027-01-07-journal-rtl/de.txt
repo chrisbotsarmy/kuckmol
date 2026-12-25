@@ -1,0 +1,42 @@
+titre: Luxemburgisch lernen mit den RTL-Nachrichten: so schauen Sie „De Journal“ und die wichtigsten Wörter
+description: „De Journal“ von RTL Télé Lëtzebuerg schauen und Luxemburgisch lernen: live, als Podcast, die richtige Methode und 7 Wörter aus den Nachrichten.
+chapo: Jeden Abend spricht die Nachrichtensendung von RTL Luxemburgisch. Einer der besten kostenlosen Sprachkurse des Landes.
+slug: luxemburgisch-lernen-rtl-nachrichten
+---
+<p>Die Nachrichtensendung von RTL Télé Lëtzebuerg heißt „De Journal“. Sie läuft jeden Abend und berichtet über das Geschehen in Luxemburg: Politik, Gemeinden, Sport, Kultur. Für Lernende ist das eine hervorragende Übung. Die Themen sind bekannt, die Bilder helfen beim Verstehen, und dieselben Wörter kommen jeden Tag wieder.</p>
+
+<h2>Wo kann man die RTL-Nachrichten schauen?</h2>
+<ul>
+<li><strong>Live</strong>: RTL Télé Lëtzebuerg läuft auf der <a href="{{home}}">Startseite von Kuck mol!</a>, kostenlos und ohne Anmeldung.</li>
+<li><strong>Später</strong>: Die Sendung gibt es auch als Podcast, unter dem Namen „Journal (TV)“, in den Podcast-Apps. Praktisch, um eine Stelle noch einmal zu hören.</li>
+<li><strong>Im Radio</strong>: RTL Radio Lëtzebuerg hat ebenfalls Nachrichten. Ohne Bilder ist es schwieriger: Heben Sie sich das für später auf.</li>
+</ul>
+
+<h2>Wie schaut man die Nachrichten, um Fortschritte zu machen?</h2>
+<ul>
+<li><strong>Lesen Sie zuerst die Schlagzeilen des Tages</strong> auf rtl.lu. Dann wissen Sie, worüber die Sendung berichtet.</li>
+<li><strong>Schauen Sie nur einen Beitrag</strong>, nicht die ganze Sendung. Zwei bis drei Minuten reichen.</li>
+<li><strong>Notieren Sie die Wörter, die immer wiederkommen.</strong> Am nächsten Tag erkennen Sie sie mühelos.</li>
+</ul>
+
+<div class="encadre"><b>Zum Merken</b><p>Die RTL-Nachrichten sind jeden Abend ein kostenloser Kurs. Ein Beitrag pro Tag, dank der Bilder gut verstanden, bringt mehr als eine ganze Sendung, bei der man nicht mitkommt.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Aktualitéit</strong>: das aktuelle Geschehen</li>
+<li><strong>d'Regierung</strong>: die Regierung</li>
+<li><strong>de Minister</strong>: der Minister</li>
+<li><strong>d'Gemeng</strong>: die Gemeinde</li>
+<li><strong>d'Police</strong>: die Polizei</li>
+<li><strong>den Accident</strong>: der Unfall</li>
+<li><strong>haut</strong>: heute</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech kucken all Owend de Journal.</em> Ich schaue jeden Abend die Nachrichten.</li>
+<li><em>Wat ass haut geschitt?</em> Was ist heute passiert?</li>
+<li><em>Ech hunn dat net verstanen.</em> Ich habe das nicht verstanden.</li>
+</ul>
+
+<p>Probieren Sie es heute Abend mit einem einzigen Beitrag: RTL Télé Lëtzebuerg läuft <a href="{{home}}">hier live</a>, zusammen mit allen Radios auf Luxemburgisch.</p>

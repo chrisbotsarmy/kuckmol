@@ -1,0 +1,37 @@
+titre: Im Café, beim Bäcker, im Supermarkt: Alltagssätze auf Luxemburgisch
+description: Kaffee bestellen, Brot kaufen, mit Karte zahlen: die einfachen Alltagssätze auf Luxemburgisch für Café, Bäckerei und Supermarkt.
+chapo: Einen Kaffee auf Luxemburgisch bestellen: Das ist der erste echte Schritt. Und oft der einfachste.
+slug: alltagssaetze-luxemburgisch-cafe-baeckerei
+---
+<p>Die täglichen Einkäufe sind die beste Gelegenheit, Luxemburgisch zu sprechen. Die Gespräche sind kurz, fast immer gleich, und niemand erwartet perfekte Sätze. Mit einer einzigen Formel und ein paar Wörtern kommt man schon gut zurecht. Und meistens antwortet man Ihnen gern auf Luxemburgisch.</p>
+
+<h2>Wie bestellt man im Café?</h2>
+<p>Die Zauberformel lautet <em>Ech hätt gär…</em>, „Ich hätte gern…“. Sie passt überall. Dann sagen Sie, was Sie möchten: <strong>e Kaffi</strong> (einen Kaffee), <strong>en Téi</strong> (einen Tee), <strong>eng Fläsch Waasser</strong> (eine Flasche Wasser). Zum Bezahlen: <em>D'Rechnung, wann ech gelift</em>, die Rechnung, bitte.</p>
+
+<h2>Was sagt man beim Bäcker?</h2>
+<p>Dort kauft man <strong>e Brout</strong> (ein Brot), <strong>e Bréitchen</strong> (ein Brötchen) oder <strong>eng Schmier</strong> (ein belegtes Brot). Die Verkäuferin fragt oft <em>Soss nach eppes?</em>, „Sonst noch etwas?“. Einfache Antwort: <em>Dat ass alles, merci</em>, „Das ist alles, danke“.</p>
+
+<h2>Und im Supermarkt?</h2>
+<p>An der Kasse bekommt man manchmal <strong>eng Tut</strong> angeboten, eine Tüte. Zum Bezahlen reicht eine Frage, siehe die Sätze unten. Und zum Abschied: <em>Äddi, schéinen Dag!</em></p>
+
+<div class="encadre"><b>Zum Merken</b><p>„Ech hätt gär“, dann das Gewünschte, dann „wann ech gelift“: Mit dieser Formel klappt fast jeder Einkauf.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>de Kaffi</strong>: der Kaffee</li>
+<li><strong>d'Brout</strong>: das Brot</li>
+<li><strong>d'Bréitchen</strong>: das Brötchen</li>
+<li><strong>d'Rechnung</strong>: die Rechnung</li>
+<li><strong>d'Kaart</strong>: die Karte</li>
+<li><strong>bezuelen</strong>: bezahlen</li>
+<li><strong>kaschten</strong>: kosten</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech hätt gär e Kaffi, wann ech gelift.</em> Ich hätte gern einen Kaffee, bitte.</li>
+<li><em>Wat kascht dat?</em> Was kostet das?</li>
+<li><em>Kann ech mat der Kaart bezuelen?</em> Kann ich mit Karte zahlen?</li>
+</ul>
+
+<p>Um das Ohr vor dem Cafébesuch zu trainieren: Fernsehen und Radios auf Luxemburgisch laufen <a href="{{home}}">hier live</a>, kostenlos.</p>
