@@ -42,6 +42,9 @@ function lire(texte){
 }
 const GROUPES = { 'Tele op Lëtzebuergesch': ['g-tv-lb', false], 'Aner Chaînen zu Lëtzebuerg': ['g-tv-other', false],
   'Radio op Lëtzebuergesch': ['g-radio-lb', true], 'Aner Radioen zu Lëtzebuerg': ['g-radio-other', true] };
+/* Date de dernière modification des pages fixes (accueil, ressources, page légale) : sert au plan du site
+   et aux données structurées (dateModified). À avancer à la main quand on modifie ces pages ou les modèles. */
+const MAJ_SITE = '2026-12-25';
 const chaines = lire(R('tele-letzebuerg.m3u'));
 const data = JSON.parse(R('ressources.json'));
 const hote = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
@@ -107,11 +110,11 @@ function donnees(l, page){
   const ici = SITE + url(l, page), g = [];
   const site = { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!', description: t('tagline', l), inLanguage: LANGS };
   if (page === 'index.html') {
-    g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('meta_title_home', l), description: t('meta_desc_home', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' } },
+    g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('meta_title_home', l), description: t('meta_desc_home', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' }, dateModified: MAJ_SITE },
       { '@type': 'FAQPage', inLanguage: l, mainEntity: [1, 2, 3, 4, 5, 6, 7].map(n => ({ '@type': 'Question', name: t('faq_q' + n, l), acceptedAnswer: { '@type': 'Answer', text: t('faq_a' + n, l) + (n === 6 ? ' ' + t('vlc_dl_pc', l) + ' (https://www.videolan.org/vlc/) ; ' + t('vlc_dl_ios', l) + ' (https://apps.apple.com/app/vlc-media-player/id650377962) ; ' + t('vlc_dl_android', l) + ' (https://play.google.com/store/apps/details?id=org.videolan.vlc)' : '') } })) },
       { '@type': 'ItemList', name: t('guide_title', l), itemListElement: chaines.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.nom })) });
   } else if (page === 'legal.html') {
-    g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('legal_title', l), description: t('meta_desc_legal', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' } });
+    g.push(site, { '@type': 'WebPage', '@id': ici, url: ici, name: t('legal_title', l), description: t('meta_desc_legal', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' }, dateModified: MAJ_SITE });
   } else {
     g.push(site, { '@type': 'CollectionPage', '@id': ici, url: ici, name: t('res_title_doc', l), description: t('meta_desc_res', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' },
       hasPart: data.rubriques.map(r => ({ '@type': 'ItemList', name: pick(r.titre, l), url: ici + '#' + r.id, numberOfItems: r.liens.length })) });
@@ -219,6 +222,7 @@ const carte = (a, l) => '<li class="b-carte"><a href="' + artUrl(a, l) + '"><spa
   '</span></span></a></li>';
 
 /* Photo d'un article : affichage avec crédit visible, et description pour les moteurs (auteur, licence) */
+const MOT_MAJ = { lb: 'Aktualiséiert den', fr: 'Mis à jour le', de: 'Aktualisiert am', en: 'Updated' };
 const MOT_PHOTO = { lb: 'Foto:', fr: 'Photo :', de: 'Foto:', en: 'Photo:' };
 const figure = (im, v, l) => '<figure class="b-photo"><img src="/' + att(im.fichier) + '" width="' + im.largeur + '" height="' + im.hauteur + '" alt="' + att(v.image_alt) +
   '" fetchpriority="high" decoding="async"><figcaption>' + esc(v.legende) + ' ' + MOT_PHOTO[l] + ' <a href="' + att(im.source) + '" rel="noopener">' + esc(im.auteur) +
@@ -252,7 +256,8 @@ function pagesBlog(l){
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
           { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
     p = habiller(p, l, alt).replace('<!--CORPS-->', (a.image ? figure(a.image, v, l) + '\n' : '') + v.corps.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)));
-    p = remplir(p, 'b-meta', '<span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><time datetime="' + a.date + '">' + esc(dateTexte(a.date, l)) + '</time><span>' +
+    p = remplir(p, 'b-meta', '<span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><time datetime="' + a.quand + '">' + esc(dateTexte(a.date, l)) + '</time>' +
+      (a.maj > a.date ? '<span>' + MOT_MAJ[l] + ' <time datetime="' + a.maj + '">' + esc(dateTexte(a.maj, l)) + '</time></span>' : '') + '<span>' +
       v.minutes + ' ' + esc(t('blog_read', l)) + '</span>');
     p = remplir(remplir(p, 'b-titre', esc(v.titre)), 'b-chapo', esc(v.chapo));
     const suite = articles.filter(x => x !== a).slice(0, 3);
@@ -284,7 +289,6 @@ PAGES.forEach(p => {
 /* Date de mise à jour des pages fixes dans le plan du site : stable d'une construction à l'autre
    (sinon la publication programmée modifierait le site chaque jour pour rien).
    MAJ_SITE est à avancer à la main quand on modifie les pages ou les modèles. */
-const MAJ_SITE = '2026-12-25';
 const jour = [MAJ_SITE].concat(articles.map(a => a.maj)).sort().pop();
 const entrees = PAGES.map(p => { const e = { maj: jour, u: {} }; LANGS.forEach(l => { e.u[l] = url(l, p); }); return e; })
   .concat([{ maj: articles.length ? articles.map(a => a.maj).sort().pop() : jour, u: LANGS.reduce((o, l) => (o[l] = blogUrl(l), o), {}) }])
