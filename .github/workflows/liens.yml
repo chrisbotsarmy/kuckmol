@@ -1,0 +1,35 @@
+# Contrôle hebdomadaire des liens et des flux de Kuck mol! (le vendredi en fin de nuit),
+# pour que le « Point Search Console du samedi » trouve un rapport frais dans rapport-liens.json.
+name: Contrôle des liens
+
+on:
+  schedule:
+    - cron: '23 3 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrôler les liens et les flux
+        run: node verif-liens.js
+      - name: Enregistrer le rapport
+        run: |
+          git add rapport-liens.json
+          if git diff --cached --quiet; then echo "Rapport inchangé."; else
+            git config user.name "kuckmol-publication"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Rapport hebdomadaire des liens"
+            git pull --rebase -q && git push
+          fi
