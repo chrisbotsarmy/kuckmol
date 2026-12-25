@@ -2,6 +2,8 @@ titre: Learn Luxembourgish with the RTL news: how to watch "De Journal" and the 
 description: Watch "De Journal" on RTL Télé Lëtzebuerg to learn Luxembourgish: live, as a podcast, the right method and 7 news words to know.
 chapo: Every evening, the RTL TV news speaks Luxembourgish. It is one of the best free courses in the country.
 slug: learn-luxembourgish-with-rtl-news
+image_alt: The red and white mast of the Dudelange transmitter rising above the trees under a blue sky
+legende: The Dudelange transmitter, 2016.
 ---
 <p>The TV news on RTL Télé Lëtzebuerg is called "De Journal". It airs every evening and covers what is happening in Luxembourg: politics, local councils, sport, culture. For learners, it is an excellent exercise. You already know the topics, the pictures help you follow, and the same words come back every day.</p>
 

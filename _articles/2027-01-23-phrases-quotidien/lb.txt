@@ -2,6 +2,8 @@ titre: Am Café, an der Bäckerei, am Supermarché: d'Sätz vum Alldag op Lëtze
 description: E Kaffi bestellen, Brout kafen, mat der Kaart bezuelen: déi einfach Sätz vum Alldag op Lëtzebuergesch, fir de Café, d'Bäckerei an de Supermarché.
 chapo: E Kaffi op Lëtzebuergesch bestellen: dat ass deen éischte richtege Schrëtt. An dacks deen einfachsten.
 slug: saetz-alldag-letzebuergesch-cafe-baeckerei
+image_alt: Ovaalt orange Schëld vun enger Bäckerei mat Salon de thé
+legende: Schëld vun enger Bäckerei am Gronn, an der Stad, 2018.
 ---
 <p>D'Akeef vum Alldag sinn déi bescht Geleeënheet, fir Lëtzebuergesch ze schwätzen. D'Gespréicher si kuerz, ëmmer e bëssen d'selwecht, a keen erwaart e perfekt Gespréich. Mat enger Formel an e puer Wierder kommt Dir scho gutt duer. A meeschtens äntwert een Iech gär op Lëtzebuergesch.</p>
 

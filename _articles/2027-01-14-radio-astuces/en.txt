@@ -2,6 +2,8 @@ titre: Listening to Luxembourgish radio: 5 tips to understand faster
 description: Five simple tips to understand Luxembourgish radio: the right time of day, news first, familiar words, listening again. With every station live.
 chapo: On the radio, there are no pictures to help. With the right method, your ear still improves very quickly.
 slug: luxembourgish-radio-5-tips
+image_alt: Three tall red and white masts against a blue sky, above the trees
+legende: The transmitter masts at Junglinster, 2015.
 ---
 <p>Radio is the best training for your ear. It runs all day, it costs nothing, and you can listen while doing something else. The catch: without pictures, it is easy to lose track. Here are five tips to keep up for longer.</p>
 

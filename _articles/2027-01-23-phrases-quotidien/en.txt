@@ -2,6 +2,8 @@ titre: At the café, the bakery, the supermarket: everyday phrases in Luxembourg
 description: Order a coffee, buy bread, pay by card: simple everyday phrases in Luxembourgish for the café, the bakery and the supermarket.
 chapo: Ordering a coffee in Luxembourgish is the first real step. And often the easiest.
 slug: everyday-luxembourgish-phrases-cafe-bakery
+image_alt: Oval orange sign of a bakery and tea room
+legende: Bakery sign in the Grund, Luxembourg City, 2018.
 ---
 <p>Everyday shopping is the best chance to speak Luxembourgish. The exchanges are short, nearly always the same, and nobody expects a perfect conversation. With one phrase and a few words, you can already get by. And most of the time, people are happy to answer in Luxembourgish.</p>
 

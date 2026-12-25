@@ -2,6 +2,8 @@ titre: De Journal vun RTL fir Lëtzebuergesch ze léieren: wéi kucken an d'Wier
 description: „De Journal“ vun RTL Télé Lëtzebuerg kucken, fir Lëtzebuergesch ze léieren: live, als Podcast, déi gutt Method a 7 Wierder aus der Aktualitéit.
 chapo: All Owend schwätzt den Tele-Journal vun RTL Lëtzebuergesch. Dat ass ee vun de beschte gratis Coursen am Land.
 slug: journal-rtl-letzebuergesch-leieren
+image_alt: De rout-wäisse Mast vum Sender vun Diddeleng iwwer de Beem, ënner engem bloen Himmel
+legende: De Sender vun Diddeleng, 2016.
 ---
 <p>Den Tele-Journal vun RTL Télé Lëtzebuerg heescht „De Journal“. E leeft all Owend a weist d'Aktualitéit vu Lëtzebuerg: Politik, Gemengen, Sport a Kultur. Fir een, deen d'Sprooch léiert, ass dat eng super Übung. D'Theme si bekannt, d'Biller hëllefen, an déi selwecht Wierder kommen all Dag erëm.</p>
 

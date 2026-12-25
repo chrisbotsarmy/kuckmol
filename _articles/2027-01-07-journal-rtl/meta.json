@@ -2,5 +2,15 @@
   "date": "2027-01-07",
   "heure": "08:47",
   "maj": "2027-01-07",
-  "categorie": "apprendre"
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/emetteur-dudelange.webp",
+    "partage": "img/blog/emetteur-dudelange.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "-wuppertaler",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:LUX_Dudelange_026_2016_-_Sender.jpg"
+  }
 }

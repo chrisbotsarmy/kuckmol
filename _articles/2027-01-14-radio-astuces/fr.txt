@@ -2,6 +2,8 @@ titre: Écouter la radio en luxembourgeois : 5 astuces pour comprendre plus vite
 description: Cinq astuces simples pour comprendre la radio en luxembourgeois : le bon moment, les infos d'abord, les mots connus, la réécoute. Avec les radios en direct.
 chapo: À la radio, il n'y a pas d'images pour aider. Avec la bonne méthode, l'oreille progresse quand même très vite.
 slug: ecouter-la-radio-en-luxembourgeois-5-astuces
+image_alt: Trois grands pylônes rouges et blancs dans un ciel bleu, au-dessus des arbres
+legende: Les pylônes de l'émetteur de Junglinster, 2015.
 ---
 <p>La radio est le meilleur entraînement pour l'oreille. Elle parle toute la journée, elle est gratuite et on peut l'écouter en faisant autre chose. La difficulté : sans images, on décroche vite. Voici cinq astuces pour suivre plus longtemps.</p>
 

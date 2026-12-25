@@ -2,6 +2,8 @@ titre: Moien, Äddi, Merci villmools: die 10 wichtigsten Wörter für den Einsti
 description: Die ersten 10 Wörter auf Luxemburgisch: Hallo, Tschüss, danke, bitte, Entschuldigung, ja, nein. Mit einfachen Sätzen zum Üben.
 chapo: Zehn Wörter reichen für einen guten Eindruck. Und die Luxemburger schätzen die Mühe wirklich.
 slug: 10-wichtigste-woerter-luxemburgisch
+image_alt: Das Wort Moien in großen weißen Buchstaben auf dem Boden einer Halle
+legende: „Moien“ in Riesenbuchstaben, Installation der luxemburgischen EU-Ratspräsidentschaft in Brüssel, 2005.
 ---
 <p>In Luxemburg sprechen viele Menschen Französisch, Deutsch oder Englisch. Aber ein einfaches „Moien“ verändert oft die Stimmung. Hier sind die zehn Wörter, die Sie zuerst lernen sollten. Sie brauchen sie jeden Tag, bei der Arbeit wie im Geschäft, beim Bäcker wie beim Arzt. Und sie sind leicht zu behalten.</p>
 

@@ -2,6 +2,8 @@ titre: Radio auf Luxemburgisch hören: 5 Tipps, um schneller zu verstehen
 description: Fünf einfache Tipps, um Radio auf Luxemburgisch zu verstehen: die richtige Uhrzeit, zuerst die Nachrichten, bekannte Wörter, nochmal hören. Mit allen Sendern live.
 chapo: Im Radio gibt es keine Bilder, die helfen. Mit der richtigen Methode macht das Ohr trotzdem schnell Fortschritte.
 slug: radio-luxemburgisch-hoeren-5-tipps
+image_alt: Drei hohe rot-weiße Masten vor blauem Himmel, über den Bäumen
+legende: Die Sendemasten in Junglinster, 2015.
 ---
 <p>Radio ist das beste Training für das Ohr. Es läuft den ganzen Tag, kostet nichts, und man kann nebenbei etwas anderes tun. Das Problem: Ohne Bilder verliert man schnell den Faden. Hier sind fünf Tipps, um länger dranzubleiben.</p>
 

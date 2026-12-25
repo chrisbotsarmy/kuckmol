@@ -2,5 +2,15 @@
   "date": "2027-01-14",
   "heure": "07:58",
   "maj": "2027-01-14",
-  "categorie": "apprendre"
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/emetteurs-junglinster.webp",
+    "partage": "img/blog/emetteurs-junglinster.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "Marc Ryckaert",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Junglinster_Transmitter_R02.jpg"
+  }
 }

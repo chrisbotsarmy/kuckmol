@@ -2,6 +2,8 @@ titre: Moien, Äddi, Merci villmools: déi 10 wichtegst Wierder fir unzefänken
 description: Déi éischt 10 Wierder op Lëtzebuergesch: Moien, Äddi, Merci, wann ech gelift, Entschëllegt, jo, neen. Mat einfache Sätz fir ze üben.
 chapo: Zéng Wierder ginn duer, fir e gudden Androck ze maachen. An d'Lëtzebuerger schätzen den Effort wierklech.
 slug: 10-wichtegst-wierder-letzebuergesch
+image_alt: D'Wuert Moien a grousse wäisse Buschtawen um Buedem vun engem Sall
+legende: „Moien“ a risege Buschtawen, eng Installatioun vun der Lëtzebuerger EU-Presidence zu Bréissel, 2005.
 ---
 <p>Zu Lëtzebuerg schwätze vill Leit Franséisch, Däitsch oder Englesch. Mee en einfache „Moien“ mécht dacks eng aner Stëmmung. Hei sinn déi zéng Wierder, déi Dir fir d'éischt léiere sollt. Dir braucht se all Dag, op der Aarbecht an an de Geschäfter.</p>
 

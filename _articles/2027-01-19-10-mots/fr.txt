@@ -2,6 +2,8 @@ titre: Moien, Äddi, Merci villmools : les 10 mots indispensables pour commencer
 description: Les 10 premiers mots à connaître en luxembourgeois : bonjour, au revoir, merci, s'il vous plaît, pardon, oui, non. Avec des phrases simples pour s'entraîner.
 chapo: Dix mots suffisent pour faire bonne impression. Et les Luxembourgeois apprécient vraiment l'effort.
 slug: 10-mots-indispensables-luxembourgeois
+image_alt: Le mot Moien écrit en grandes lettres blanches posées au sol dans un hall
+legende: « Moien » en lettres géantes, installation de la présidence luxembourgeoise de l'Union européenne à Bruxelles, 2005.
 ---
 <p>Au Luxembourg, beaucoup de gens parlent français, allemand ou anglais. Mais un simple « Moien » change souvent l'ambiance. Voici les dix mots à connaître en premier. Ils servent tous les jours, au travail comme dans les magasins.</p>
 

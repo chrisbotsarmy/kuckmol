@@ -2,6 +2,8 @@ titre: Schnéi, Äis, Glatäis : les mots de l'hiver et de la météo en luxembo
 description: Neige, glace, verglas, brouillard : les mots de l'hiver en luxembourgeois pour comprendre la météo et les infos routières à la radio et à la télé.
 chapo: En janvier, la météo fait la une. Avec quelques mots, la radio du matin devient beaucoup plus claire.
 slug: mots-hiver-meteo-luxembourgeois
+image_alt: Champs couverts de neige avec des traces de tracteur, des arbres et un ciel gris
+legende: Paysage enneigé près de Holler, dans le nord du Luxembourg, janvier 2026.
 ---
 <p>En hiver, la météo et les routes sont dans toutes les informations. À la radio, le matin, on entend souvent les mêmes mots : neige, verglas, bouchons. Les connaître permet de comprendre l'essentiel en quelques secondes. Et de savoir s'il vaut mieux partir plus tôt au travail.</p>
 

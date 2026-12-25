@@ -2,5 +2,15 @@
   "date": "2027-01-11",
   "heure": "17:23",
   "maj": "2027-01-11",
-  "categorie": "apprendre"
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/neige-holler.webp",
+    "partage": "img/blog/neige-holler.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "Hejnjahns",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_to_Holler_in_Snow.jpg"
+  }
 }

@@ -1,0 +1,42 @@
+titre: Learn Luxembourgish with a cartoon: "Fox a Fonsi", the fox and the hare from the forest
+description: "Fox a Fonsi", the children's series dubbed in Luxembourgish: the story, the characters, why it helps you learn, and 7 forest words.
+chapo: Cartoons are not just for children. For your ear, they are one of the best exercises there is.
+slug: fox-a-fonsi-luxembourgish-cartoon
+image_alt: A red fox standing in tall grass among yellow flowers
+legende: A red fox in the grass, Slovakia, 2024.
+---
+<p>A cartoon speaks slowly, in short sentences, with pictures that explain everything. That is exactly what a learner needs. "Fox a Fonsi" is a very good example: a children's series fully dubbed into Luxembourgish by Luxembourgish actors.</p>
+
+<h2>What is "Fox a Fonsi" about?</h2>
+<p>Fox and Fonsi, a fox and a hare, live together in a cosy cave in the middle of the most beautiful forest in the land. Every day brings a new adventure with their friends: their neighbour Eileen, Kail the wild boar, grumpy but lovable, Melusina in her bathtub, Belle, Sven and Bingo. And then there is Zang, the villain, always up to no good. Fox loves baking biscuits.</p>
+<p>It is the Luxembourgish version of the series "Fox &amp; Hare", based on the books by Silvia Vanden Heede, illustrated by Thé Tjong-Khing. There is also a feature film in Luxembourgish: "De Fox an d'Fonsi retten de Bësch".</p>
+
+<h2>Why does a cartoon help you learn?</h2>
+<ul>
+<li><strong>The episodes are short</strong>, so you stay focused to the end.</li>
+<li><strong>The words are simple</strong> and come back in every episode.</li>
+<li><strong>The pictures tell the story</strong>: you can follow even without understanding everything.</li>
+<li><strong>The pronunciation is natural</strong>, from real Luxembourgish actors.</li>
+</ul>
+
+<div class="encadre"><b>Remember</b><p>Watch the same episode twice: once for the story, once for the words. The second time, you will understand much more.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>den Zeechentrickfilm</strong>: the cartoon</li>
+<li><strong>de Fuuss</strong>: the fox</li>
+<li><strong>d'Huesin</strong>: the female hare</li>
+<li><strong>de Bësch</strong>: the forest</li>
+<li><strong>d'Eil</strong>: the owl</li>
+<li><strong>d'Wëllschwäin</strong>: the wild boar</li>
+<li><strong>d'Frënn</strong>: friends</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>De Fox wunnt am Bësch.</em> Fox lives in the forest.</li>
+<li><em>Ech kucke gär Zeechentrickfilmer.</em> I like watching cartoons.</li>
+<li><em>Wou ass d'Eil?</em> Where is the owl?</li>
+</ul>
+
+<p>The RTL channels and all Luxembourgish TV are <a href="{{home}}">live here</a>, for free. Afternoons are often cartoon time.</p>
