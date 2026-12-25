@@ -2,6 +2,8 @@ titre: Au café, à la boulangerie, au supermarché : les phrases du quotidien e
 description: Commander un café, acheter du pain, payer par carte : les phrases simples du quotidien en luxembourgeois pour le café, la boulangerie et le supermarché.
 chapo: Commander un café en luxembourgeois, c'est le premier vrai pas. Et souvent le plus facile.
 slug: phrases-quotidien-luxembourgeois-cafe-boulangerie
+image_alt: Enseigne ovale orange d'une boulangerie-pâtisserie avec salon de thé
+legende: Enseigne d'une boulangerie dans le Grund, à Luxembourg-ville, 2018.
 ---
 <p>Les achats du quotidien sont la meilleure occasion de parler luxembourgeois. Les échanges sont courts, toujours un peu les mêmes, et personne n'attend une conversation parfaite. Avec une seule formule et quelques mots, on peut déjà se débrouiller. Et la plupart du temps, on vous répond volontiers en luxembourgeois.</p>
 

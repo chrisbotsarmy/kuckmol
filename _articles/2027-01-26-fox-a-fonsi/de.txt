@@ -1,0 +1,42 @@
+titre: Luxemburgisch lernen mit einem Zeichentrickfilm: „Fox a Fonsi“, Fuchs und Häsin aus dem Wald
+description: „Fox a Fonsi“, die Kinderserie auf Luxemburgisch: die Geschichte, die Figuren, warum sie beim Lernen hilft, und 7 Wörter aus dem Wald.
+chapo: Zeichentrickfilme sind nicht nur etwas für Kinder. Für das Ohr gehören sie sogar zu den besten Übungen.
+slug: fox-a-fonsi-zeichentrick-luxemburgisch
+image_alt: Ein Rotfuchs steht im hohen Gras zwischen gelben Blumen
+legende: Ein Rotfuchs im Gras, Slowakei, 2024.
+---
+<p>Ein Zeichentrickfilm spricht langsam, in kurzen Sätzen und mit Bildern, die alles erklären. Genau das brauchen Lernende. „Fox a Fonsi“ ist ein sehr gutes Beispiel: eine Kinderserie, komplett auf Luxemburgisch synchronisiert, von luxemburgischen Schauspielerinnen und Schauspielern.</p>
+
+<h2>Worum geht es in „Fox a Fonsi“?</h2>
+<p>Fox, der Fuchs, und Fonsi, die Häsin, wohnen zusammen in einer kleinen Höhle, mitten im schönsten Wald des Landes. Jeden Tag erleben sie ein neues Abenteuer mit ihren Freunden: ihrer Nachbarin Eileen, dem Wildschwein Kail, grummelig, aber liebenswert, Melusina in ihrer Badewanne, Belle, Sven und Bingo. Und dann ist da noch Zang, der Bösewicht, der immer etwas im Schilde führt. Fox backt am liebsten Kekse.</p>
+<p>Es ist die luxemburgische Fassung der Serie „Fox &amp; Hare“, nach den Büchern von Silvia Vanden Heede mit Bildern von Thé Tjong-Khing. Es gibt auch einen Kinofilm auf Luxemburgisch: „De Fox an d'Fonsi retten de Bësch“.</p>
+
+<h2>Warum hilft ein Zeichentrickfilm beim Lernen?</h2>
+<ul>
+<li><strong>Die Folgen sind kurz</strong>: Man bleibt bis zum Ende konzentriert.</li>
+<li><strong>Die Wörter sind einfach</strong> und kommen in jeder Folge wieder.</li>
+<li><strong>Die Bilder erzählen die Geschichte</strong>: Auch ohne alles zu verstehen, kommt man mit.</li>
+<li><strong>Die Aussprache ist natürlich</strong>, von echten luxemburgischen Sprechern.</li>
+</ul>
+
+<div class="encadre"><b>Zum Merken</b><p>Schauen Sie dieselbe Folge zweimal: einmal für die Geschichte, einmal für die Wörter. Beim zweiten Mal verstehen Sie viel mehr.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>den Zeechentrickfilm</strong>: der Zeichentrickfilm</li>
+<li><strong>de Fuuss</strong>: der Fuchs</li>
+<li><strong>d'Huesin</strong>: die Häsin</li>
+<li><strong>de Bësch</strong>: der Wald</li>
+<li><strong>d'Eil</strong>: die Eule</li>
+<li><strong>d'Wëllschwäin</strong>: das Wildschwein</li>
+<li><strong>d'Frënn</strong>: die Freunde</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>De Fox wunnt am Bësch.</em> Fox wohnt im Wald.</li>
+<li><em>Ech kucke gär Zeechentrickfilmer.</em> Ich schaue gern Zeichentrickfilme.</li>
+<li><em>Wou ass d'Eil?</em> Wo ist die Eule?</li>
+</ul>
+
+<p>Die RTL-Sender und das ganze Fernsehen auf Luxemburgisch laufen <a href="{{home}}">hier live</a>, kostenlos. Nachmittags ist oft Zeichentrickzeit.</p>

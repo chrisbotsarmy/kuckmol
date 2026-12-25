@@ -1,0 +1,42 @@
+titre: Lëtzebuergesch léiere mat engem Zeechentrickfilm: „Fox a Fonsi“, de Fuuss an d'Huesin aus dem Bësch
+description: „Fox a Fonsi“, d'Kannerserie op Lëtzebuergesch: d'Geschicht, d'Figuren, firwat se beim Léieren hëlleft, a 7 Wierder aus dem Bësch.
+chapo: Zeechentrickfilmer sinn net nëmme fir Kanner. Fir d'Ouer sinn se souguer eng vun de beschten Übungen.
+slug: fox-a-fonsi-zeechentrickfilm-letzebuergesch
+image_alt: E Fuuss mat rouder Fell steet am héije Gras mat gielen Blummen
+legende: E Fuuss am Gras, an der Slowakei, 2024.
+---
+<p>En Zeechentrickfilm schwätzt lues, mat kuerze Sätz a mat Biller, déi alles erklären. Dat ass genee dat, wat ee brauch, wann een eng Sprooch léiert. „Fox a Fonsi“ ass e ganz gutt Beispill: eng Kannerserie, ganz op Lëtzebuergesch synchroniséiert, vu Lëtzebuerger Schauspiller.</p>
+
+<h2>Wouriwwer geet et bei „Fox a Fonsi“?</h2>
+<p>De Fox, e Fuuss, an d'Fonsi, eng Huesin, wunnen zesummen an enger klenger Grott, mëttsen am schéinste Bësch vum Land. All Dag erliewen si en neit Abenteuer mat hire Frënn: hirer Noperin Eileen, dem Wëllschwäin Kail, dee knaschteg, mee léif ass, der Melusina an hirer Badbidden, der Belle, dem Sven an dem Bingo. An da gëtt et nach den Zang, de Béisen, deen ëmmer eppes Béises plangt. De Fox bäckt gär Kichelcher.</p>
+<p>Et ass d'lëtzebuergesch Versioun vun der Serie „Fox &amp; Hare“, no de Bicher vum Silvia Vanden Heede, mat Biller vum Thé Tjong-Khing. Et gëtt och e laange Film op Lëtzebuergesch: „De Fox an d'Fonsi retten de Bësch“.</p>
+
+<h2>Firwat hëlleft en Zeechentrickfilm beim Léieren?</h2>
+<ul>
+<li><strong>D'Episode si kuerz</strong>: Dir bleift bis zum Schluss konzentréiert.</li>
+<li><strong>D'Wierder sinn einfach</strong> a kommen an all Episod erëm.</li>
+<li><strong>D'Biller erzielen d'Geschicht</strong>: och wann Dir net alles versteet, kommt Dir mat.</li>
+<li><strong>D'Aussprooch ass natierlech</strong>, vu richtege Lëtzebuerger Schauspiller.</li>
+</ul>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Kuckt déi selwecht Episod zweemol: eng Kéier fir d'Geschicht, eng Kéier fir d'Wierder. Déi zweete Kéier versteet Dir vill méi.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>den Zeechentrickfilm</strong>: e Film mat gezeechente Figuren</li>
+<li><strong>de Fuuss</strong>: e rout Déier aus dem Bësch mat engem laange Schwanz</li>
+<li><strong>d'Huesin</strong>: e weiblechen Hues</li>
+<li><strong>de Bësch</strong>: vill Beem op enger Plaz</li>
+<li><strong>d'Eil</strong>: e Vull, dee nuets waakreg ass</li>
+<li><strong>d'Wëllschwäin</strong>: e wëllt Schwäin aus dem Bësch</li>
+<li><strong>d'Frënn</strong>: Leit, déi een gär huet a mat deenen een eppes mécht</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>De Fox wunnt am Bësch.</em></li>
+<li><em>Ech kucke gär Zeechentrickfilmer.</em></li>
+<li><em>Wou ass d'Eil?</em></li>
+</ul>
+
+<p>D'Sender vun RTL an d'Tele op Lëtzebuergesch lafe <a href="{{home}}">live hei</a>, gratis. Nomëttes ass dacks d'Zäit vun den Zeechentrickfilmer.</p>

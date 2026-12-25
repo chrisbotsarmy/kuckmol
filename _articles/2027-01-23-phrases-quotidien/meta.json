@@ -2,5 +2,15 @@
   "date": "2027-01-23",
   "heure": "10:06",
   "maj": "2027-01-23",
-  "categorie": "apprendre"
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/boulangerie-viaduc.webp",
+    "partage": "img/blog/boulangerie-viaduc.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "Jwh",
+    "licence": "CC BY-SA 3.0 LU",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/lu/",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulangerie_Viaduc-101.jpg"
+  }
 }

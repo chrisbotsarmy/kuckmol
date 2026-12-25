@@ -2,6 +2,8 @@ titre: Moien, Äddi, Merci villmools: the 10 essential words to start learning L
 description: The first 10 words to know in Luxembourgish: hello, goodbye, thank you, please, sorry, yes, no. With simple sentences to practise.
 chapo: Ten words are enough to make a good impression. And Luxembourgers really appreciate the effort.
 slug: 10-essential-luxembourgish-words
+image_alt: The word Moien in large white letters standing on the floor of a hall
+legende: “Moien” in giant letters, an installation for Luxembourg's EU Council presidency in Brussels, 2005.
 ---
 <p>In Luxembourg, many people speak French, German or English. But a simple "Moien" often changes the mood. Here are the ten words to learn first. You will use them every day, at work and in shops.</p>
 

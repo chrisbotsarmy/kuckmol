@@ -2,6 +2,8 @@ titre: Schnéi, Äis, Glatäis: d'Wierder vum Wanter a vum Wieder op Lëtzebuerg
 description: Schnéi, Äis, Glatäis, Niwwel: d'Wierder vum Wanter op Lëtzebuergesch, fir de Wiederbericht an d'Verkéiersinfoen am Radio an op der Tele ze verstoen.
 chapo: Am Januar ass d'Wieder iwwerall an den Noriichten. Mat e puer Wierder gëtt de Radio moies vill méi kloer.
 slug: wierder-wanter-wieder-letzebuergesch
+image_alt: Felder ënner dem Schnéi mat Tracteursspueren, Beem an engem groen Himmel
+legende: Verschneit Landschaft bei Holler, am Norde vu Lëtzebuerg, Januar 2026.
 ---
 <p>Am Wanter sinn d'Wieder an d'Stroossen an allen Noriichten. Am Radio héiert een moies dacks déi selwecht Wierder: Schnéi, Glatäis, Stau. Wann een se kennt, versteet een dat Wichtegst an e puer Sekonnen. An et weess een, ob et besser ass, méi fréi op d'Aarbecht ze fueren.</p>
 

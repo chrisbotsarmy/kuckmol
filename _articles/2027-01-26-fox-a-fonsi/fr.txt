@@ -1,0 +1,42 @@
+titre: Apprendre le luxembourgeois avec un dessin animé : « Fox a Fonsi », le renard et la hase de la forêt
+description: « Fox a Fonsi », la série pour enfants doublée en luxembourgeois : l'histoire, les personnages, pourquoi elle aide à apprendre, et 7 mots de la forêt.
+chapo: Les dessins animés ne sont pas que pour les enfants. Pour l'oreille, c'est même l'un des meilleurs exercices.
+slug: fox-a-fonsi-dessin-anime-luxembourgeois
+image_alt: Un renard roux debout dans les hautes herbes, parmi des fleurs jaunes
+legende: Un renard roux dans les herbes, en Slovaquie, 2024.
+---
+<p>Un dessin animé parle lentement, avec des phrases courtes et des images qui expliquent tout. C'est exactement ce dont un apprenant a besoin. « Fox a Fonsi » en est un très bon exemple : une série pour enfants, entièrement doublée en luxembourgeois par des comédiens luxembourgeois.</p>
+
+<h2>De quoi parle « Fox a Fonsi » ?</h2>
+<p>Fox, le renard, et Fonsi, la hase, vivent ensemble dans une petite grotte, au milieu de la plus belle forêt du pays. Chaque jour, ils vivent une nouvelle aventure avec leurs amis : leur voisine Eileen, le sanglier Kail, grognon mais attachant, Melusina dans sa baignoire, Belle, Sven et Bingo. Et il y a Zang, le méchant, qui prépare toujours un mauvais coup. Fox, lui, adore faire des biscuits.</p>
+<p>C'est la version luxembourgeoise de la série « Fox &amp; Hare », adaptée des livres de Silvia Vanden Heede, illustrés par Thé Tjong-Khing. Un long métrage existe aussi en luxembourgeois : « De Fox an d'Fonsi retten de Bësch ».</p>
+
+<h2>Pourquoi un dessin animé aide-t-il à apprendre ?</h2>
+<ul>
+<li><strong>Les épisodes sont courts</strong> : on reste concentré jusqu'au bout.</li>
+<li><strong>Les mots sont simples</strong> et reviennent d'un épisode à l'autre.</li>
+<li><strong>Les images racontent l'histoire</strong> : même sans tout comprendre, on suit.</li>
+<li><strong>La prononciation est naturelle</strong>, celle de vrais comédiens luxembourgeois.</li>
+</ul>
+
+<div class="encadre"><b>À retenir</b><p>Regardez le même épisode deux fois : une fois pour l'histoire, une fois pour les mots. La deuxième fois, vous comprendrez beaucoup plus.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>den Zeechentrickfilm</strong> : le dessin animé</li>
+<li><strong>de Fuuss</strong> : le renard</li>
+<li><strong>d'Huesin</strong> : la hase</li>
+<li><strong>de Bësch</strong> : la forêt</li>
+<li><strong>d'Eil</strong> : la chouette</li>
+<li><strong>d'Wëllschwäin</strong> : le sanglier</li>
+<li><strong>d'Frënn</strong> : les amis</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>De Fox wunnt am Bësch.</em> Fox habite dans la forêt.</li>
+<li><em>Ech kucke gär Zeechentrickfilmer.</em> J'aime regarder les dessins animés.</li>
+<li><em>Wou ass d'Eil?</em> Où est la chouette ?</li>
+</ul>
+
+<p>Les chaînes de RTL et toute la télé en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement. L'après-midi, c'est souvent l'heure des dessins animés.</p>

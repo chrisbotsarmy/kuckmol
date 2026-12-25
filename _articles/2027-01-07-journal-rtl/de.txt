@@ -2,6 +2,8 @@ titre: Luxemburgisch lernen mit den RTL-Nachrichten: so schauen Sie „De Journa
 description: „De Journal“ von RTL Télé Lëtzebuerg schauen und Luxemburgisch lernen: live, als Podcast, die richtige Methode und 7 Wörter aus den Nachrichten.
 chapo: Jeden Abend spricht die Nachrichtensendung von RTL Luxemburgisch. Einer der besten kostenlosen Sprachkurse des Landes.
 slug: luxemburgisch-lernen-rtl-nachrichten
+image_alt: Der rot-weiße Mast des Senders Düdelingen ragt über die Bäume, unter blauem Himmel
+legende: Der Sender Düdelingen, 2016.
 ---
 <p>Die Nachrichtensendung von RTL Télé Lëtzebuerg heißt „De Journal“. Sie läuft jeden Abend und berichtet über das Geschehen in Luxemburg: Politik, Gemeinden, Sport, Kultur. Für Lernende ist das eine hervorragende Übung. Die Themen sind bekannt, die Bilder helfen beim Verstehen, und dieselben Wörter kommen jeden Tag wieder.</p>
 

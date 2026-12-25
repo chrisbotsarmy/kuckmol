@@ -2,6 +2,8 @@ titre: Le journal de RTL pour apprendre le luxembourgeois : comment le regarder 
 description: Regarder « De Journal » de RTL Télé Lëtzebuerg pour apprendre le luxembourgeois : en direct, en podcast, la bonne méthode et 7 mots de l'actualité.
 chapo: Chaque soir, le journal télévisé de RTL parle luxembourgeois. C'est l'un des meilleurs cours gratuits du pays.
 slug: journal-rtl-apprendre-le-luxembourgeois
+image_alt: Le pylône rouge et blanc de l'émetteur de Dudelange dépasse des arbres, sous un ciel bleu
+legende: L'émetteur de Dudelange, 2016.
 ---
 <p>Le journal télévisé de RTL Télé Lëtzebuerg s'appelle « De Journal ». Il passe chaque soir et raconte l'actualité du Luxembourg : politique, communes, sport, culture. Pour un apprenant, c'est un excellent exercice. Les sujets sont connus, les images aident à comprendre, et les mêmes mots reviennent tous les jours.</p>
 

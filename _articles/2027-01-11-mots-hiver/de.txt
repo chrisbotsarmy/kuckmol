@@ -2,6 +2,8 @@ titre: Schnéi, Äis, Glatäis: Winter- und Wetterwörter auf Luxemburgisch
 description: Schnee, Eis, Glatteis, Nebel: die Winterwörter auf Luxemburgisch, um Wetterbericht und Verkehrsmeldungen in Radio und Fernsehen zu verstehen.
 chapo: Im Januar ist das Wetter überall in den Nachrichten. Mit ein paar Wörtern wird das Morgenradio viel verständlicher.
 slug: winterwoerter-wetter-luxemburgisch
+image_alt: Schneebedeckte Felder mit Traktorspuren, Bäume und grauer Himmel
+legende: Verschneite Landschaft bei Holler im Norden Luxemburgs, Januar 2026.
 ---
 <p>Im Winter sind Wetter und Straßenlage in allen Nachrichten. Morgens im Radio hört man oft dieselben Wörter: Schnee, Glatteis, Stau. Wer sie kennt, versteht das Wichtigste in wenigen Sekunden. Und weiß, ob man besser früher zur Arbeit fährt. Gerade für Pendler zählt im Winter jede Minute.</p>
 

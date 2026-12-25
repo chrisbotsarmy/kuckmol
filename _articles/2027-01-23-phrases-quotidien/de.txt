@@ -2,6 +2,8 @@ titre: Im Café, beim Bäcker, im Supermarkt: Alltagssätze auf Luxemburgisch
 description: Kaffee bestellen, Brot kaufen, mit Karte zahlen: die einfachen Alltagssätze auf Luxemburgisch für Café, Bäckerei und Supermarkt.
 chapo: Einen Kaffee auf Luxemburgisch bestellen: Das ist der erste echte Schritt. Und oft der einfachste.
 slug: alltagssaetze-luxemburgisch-cafe-baeckerei
+image_alt: Ovales orangefarbenes Schild einer Bäckerei mit Teesalon
+legende: Schild einer Bäckerei im Grund, Luxemburg-Stadt, 2018.
 ---
 <p>Die täglichen Einkäufe sind die beste Gelegenheit, Luxemburgisch zu sprechen. Die Gespräche sind kurz, fast immer gleich, und niemand erwartet perfekte Sätze. Mit einer einzigen Formel und ein paar Wörtern kommt man schon gut zurecht. Und meistens antwortet man Ihnen gern auf Luxemburgisch.</p>
 

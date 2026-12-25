@@ -2,6 +2,8 @@ titre: Schnéi, Äis, Glatäis: winter and weather words in Luxembourgish
 description: Snow, ice, black ice, fog: the winter words in Luxembourgish you need to understand the weather forecast and traffic news on radio and TV.
 chapo: In January, the weather is all over the news. With a few words, the morning radio becomes much easier to follow.
 slug: winter-weather-words-luxembourgish
+image_alt: Snow-covered fields with tractor tracks, trees and a grey sky
+legende: Snowy landscape near Holler, northern Luxembourg, January 2026.
 ---
 <p>In winter, the weather and the roads are in every news bulletin. On the morning radio, you often hear the same words: snow, black ice, traffic jams. If you know them, you understand the main point in a few seconds. And you know whether to leave for work earlier. For commuters, every minute counts in winter.</p>
 

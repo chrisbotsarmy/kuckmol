@@ -2,5 +2,15 @@
   "date": "2027-01-19",
   "heure": "12:41",
   "maj": "2027-01-19",
-  "categorie": "apprendre"
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/moien-installation.webp",
+    "partage": "img/blog/moien-installation.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "Zinneke",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Moien.jpg"
+  }
 }

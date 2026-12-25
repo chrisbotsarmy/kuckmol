@@ -2,6 +2,8 @@ titre: Radio op Lëtzebuergesch lauschteren: 5 Tipps, fir méi séier ze verstoe
 description: Fënnef einfach Tipps, fir de Radio op Lëtzebuergesch ze verstoen: déi richteg Zäit, fir d'éischt d'Noriichten, bekannt Wierder, nach eng Kéier lauschteren.
 chapo: Am Radio gëtt et keng Biller, déi hëllefen. Mat der richteger Method gëtt d'Ouer awer ganz séier besser.
 slug: radio-letzebuergesch-5-tipps
+image_alt: Dräi grouss rout-wäiss Mäster an engem bloen Himmel, iwwer de Beem
+legende: D'Mäster vum Sender zu Jonglënster, 2015.
 ---
 <p>De Radio ass dat bescht Training fir d'Ouer. Hie leeft de ganzen Dag, e kascht näischt, an Dir kënnt en lauschteren, wärend Dir eppes anescht maacht. De Problem: ouni Biller verléiert een sech séier. Hei si fënnef Tipps, fir méi laang matzekommen.</p>
 
