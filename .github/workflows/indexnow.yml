@@ -1,0 +1,23 @@
+# Signale à IndexNow (Bing et autres moteurs) les pages modifiées à chaque mise en ligne sur main.
+# Les publications programmées signalent elles-mêmes leurs pages (voir publier.yml).
+name: Signalement IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signaler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Signaler les pages modifiées
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then node indexnow.js --tout; exit 0; fi
+          node indexnow.js $(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null || git diff --name-only HEAD~1 HEAD)
