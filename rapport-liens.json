@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-25",
+  "resume": {
+    "liens_internes": 79,
+    "internes_casses": 0,
+    "liens_externes": 85,
+    "externes_en_erreur": 21,
+    "flux": 24,
+    "flux_en_erreur": 8
+  },
+  "internes_casses": [],
+  "externes_en_erreur": [
+    {
+      "url": "https://www.inll.lu/en/languages/luxembourgish/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 404,
+      "ok": false
+    },
+    {
+      "url": "https://guichet.public.lu/en/citoyens/famille-education/formation-adultes/non-diplomante/cours-langues.html",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 404,
+      "ok": false
+    },
+    {
+      "url": "https://www.luxdico.com/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 0,
+      "ok": false,
+      "erreur": "ECONNREFUSED"
+    },
+    {
+      "url": "https://forvo.com/languages/lb/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://en.wikibooks.org/wiki/Luxembourgish",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 404,
+      "ok": false
+    },
+    {
+      "url": "https://www.vdl.lu/en/whats-on/cafe-des-langues",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 404,
+      "ok": false
+    },
+    {
+      "url": "https://infolux.uni.lu/schnessen/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 500,
+      "ok": false
+    },
+    {
+      "url": "https://www.netflix.com/title/81277858",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://www.tiktok.com/@rtl.letzebuerg",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://www.tiktok.com/@science.lu",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://www.tiktok.com/@gellefro",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://www.instagram.com/learn_luxembourgish/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://www.instagram.com/letzebuergeschleieren/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://www.instagram.com/fluentluxembourgish/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://www.instagram.com/meischmeme/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://apps.apple.com/lu/app/llo/id1628802290",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://apps.apple.com/lu/app/lod-lu/id6443731615",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://apps.apple.com/app/id1472781707",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://apps.apple.com/us/app/id1390823591",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 429,
+      "ok": false
+    },
+    {
+      "url": "https://www.reddit.com/r/learnluxembourgish/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    },
+    {
+      "url": "https://www.reddit.com/r/Luxembourg/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 403,
+      "ok": false
+    }
+  ],
+  "flux_en_erreur": [
+    {
+      "nom": "[LB RADIO] Radio 100komma7",
+      "url": "https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[LB RADIO] Radio Gutt Laun",
+      "url": "https://streams.radio.co/sa631ff66a/listen",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[LB RADIO] Radio Diddeleng",
+      "url": "https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[LB RADIO] Free Radio Luxembourg (FRL)",
+      "url": "https://listen.radioking.com/radio/66160/stream/137599",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[FR RADIO] L'essentiel Radio",
+      "url": "https://n08-eu1.rcs.revma.com/rfwscbz9tepwv",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[EN RADIO] Luxembourg Global Radio",
+      "url": "https://radio.globalradio.lu:8000/radio.mp3",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[Musique RADIO] Radio C Luxembourg",
+      "url": "https://edge01.streamonkey.net/radioc-live",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    },
+    {
+      "nom": "[Musique RADIO] Generation Dance Radio",
+      "url": "http://generationdance.lu/radio/8030/hd",
+      "statut": 0,
+      "erreur": "TimeoutError"
+    }
+  ]
+}
