@@ -1,0 +1,48 @@
+titre: Télé et radio au Luxembourg : toutes les chaînes à regarder et écouter en direct
+description: Toutes les chaînes de télé et les radios du Luxembourg gratuites en direct : RTL Tele Lëtzebuerg, RTL Zwee, eldo.TV, RTL Radio, Radio 100,7, Eldoradio. Langue, liens et mode d'emploi.
+chapo: RTL, Eldoradio, Radio 100,7, télés locales : la liste des chaînes luxembourgeoises gratuites en direct, leur langue, et comment les suivre sur téléphone, ordinateur ou télé.
+slug: tele-et-radio-au-luxembourg-toutes-les-chaines-en-direct
+image_alt: Lion sculpté entre deux ailes sur la façade en pierre de la Villa Louvigny, avec la devise « Alas leoni dedit »
+legende: Lion sculpté sur la façade de la Villa Louvigny, ancien siège de Radio Luxembourg.
+---
+<p>Le Luxembourg est un petit pays, mais il a beaucoup de chaînes. La plupart parlent luxembourgeois, et la plupart diffusent gratuitement en direct sur Internet. Voici la liste complète, chaîne par chaîne.</p>
+
+<h2>Quelles chaînes de télé en luxembourgeois ?</h2>
+<ul>
+<li><strong>RTL Tele Lëtzebuerg</strong> : la chaîne principale du pays, avec le journal du soir, les magazines et le sport.</li>
+<li><strong>RTL Zwee</strong>, <strong>RTL Gold</strong> et <strong>RTL Web Radio TV</strong> : les autres chaînes de RTL.</li>
+<li><strong>eldo.TV</strong> : la télé d'Eldoradio.</li>
+<li><strong>Dudelange TV</strong>, <strong>MierschTV</strong> et <strong>apart TV</strong> : des télés locales.</li>
+</ul>
+
+<h2>Quelles radios en luxembourgeois ?</h2>
+<ul>
+<li><strong>RTL Radio Lëtzebuerg</strong> : la radio de RTL, infos et musique.</li>
+<li><strong>Radio 100,7</strong> : la radio de service public.</li>
+<li><strong>Eldoradio</strong> : une radio musicale.</li>
+<li><strong>RTL Gold Radio</strong>, <strong>Radio Gutt Laun</strong>, <strong>Radio Diddeleng</strong> et <strong>Free Radio Luxembourg (FRL)</strong>.</li>
+</ul>
+
+<h2>Et en anglais ou en français ?</h2>
+<ul>
+<li>À la télé, en anglais : <strong>Luxembourg Global Radio TV</strong> et <strong>Today Radio</strong>.</li>
+<li>À la radio : <strong>RTL Today Radio</strong> et <strong>Luxembourg Global Radio</strong> en anglais, <strong>L'essentiel Radio</strong> en français.</li>
+<li>Radios musicales : Eldoradio Chill, Eldoradio Alternative, Radio C Luxembourg et Generation Dance Radio.</li>
+</ul>
+
+<h2>Comment les regarder gratuitement en direct ?</h2>
+<ol>
+<li><strong>Sur <a href="{{home}}">Kuck mol!</a></strong> : toutes les chaînes sont sur une seule page. Touchez une chaîne, elle démarre. Il n'y a pas d'inscription.</li>
+<li><strong>Avec l'application gratuite VLC</strong> : collez une seule fois le lien de notre playlist, sur téléphone, ordinateur ou télé connectée.</li>
+<li><strong>Sur les sites des chaînes</strong> : <a href="https://www.rtl.lu/">rtl.lu</a> pour RTL, <a href="https://www.100komma7.lu/">100komma7.lu</a> pour Radio 100,7, <a href="https://www.eldo.lu/">eldo.lu</a> pour Eldoradio.</li>
+</ol>
+
+<h2>Est-ce gratuit et légal ?</h2>
+<p>Oui. Ces chaînes diffusent elles-mêmes leurs programmes gratuitement sur Internet. Kuck mol! ne fait que les rassembler : aucune chaîne payante, aucune inscription, aucune publicité.</p>
+
+<div class="encadre"><b>À retenir</b><p>Les principales chaînes en luxembourgeois sont RTL Tele Lëtzebuerg à la télé, et RTL Radio, Radio 100,7 et Eldoradio à la radio. Toutes sont gratuites en direct sur Internet.</p></div>
+
+<h2>Pourquoi c'est utile pour apprendre le luxembourgeois ?</h2>
+<p>Écouter chaque jour habitue l'oreille. La radio le matin, le journal de RTL le soir : les images aident à comprendre.</p>
+
+<p>Toutes ces chaînes sont en direct sur <a href="{{home}}">Kuck mol!</a>, avec en plus notre <a href="{{res}}">liste de ressources pour apprendre la langue</a>.</p>

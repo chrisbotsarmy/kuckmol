@@ -1,0 +1,48 @@
+titre: Fernsehen und Radio in Luxemburg: alle Sender live und kostenlos
+description: Alle Fernseh- und Radiosender aus Luxemburg kostenlos live: RTL Tele Lëtzebuerg, RTL Zwee, eldo.TV, RTL Radio, Radio 100,7, Eldoradio. Sprache, Links und Anleitung.
+chapo: RTL, Eldoradio, Radio 100,7, Lokalfernsehen: die Liste der luxemburgischen Sender, die kostenlos live senden, ihre Sprache und wie man sie auf Handy, Computer oder Fernseher verfolgt.
+slug: fernsehen-und-radio-in-luxemburg-alle-sender-live
+image_alt: Steinerner Löwe zwischen zwei Flügeln an der Fassade der Villa Louvigny, mit dem Wahlspruch „Alas leoni dedit“
+legende: Steinerner Löwe an der Fassade der Villa Louvigny, des früheren Sitzes von Radio Luxemburg.
+---
+<p>Luxemburg ist ein kleines Land, hat aber viele Sender. Die meisten sprechen Luxemburgisch, und die meisten senden kostenlos live im Internet. Hier ist die vollständige Liste, Sender für Sender.</p>
+
+<h2>Welche Fernsehsender gibt es auf Luxemburgisch?</h2>
+<ul>
+<li><strong>RTL Tele Lëtzebuerg</strong>: der wichtigste Sender des Landes, mit den Abendnachrichten, Magazinen und Sport.</li>
+<li><strong>RTL Zwee</strong>, <strong>RTL Gold</strong> und <strong>RTL Web Radio TV</strong>: die weiteren Sender von RTL.</li>
+<li><strong>eldo.TV</strong>: das Fernsehen von Eldoradio.</li>
+<li><strong>Dudelange TV</strong>, <strong>MierschTV</strong> und <strong>apart TV</strong>: Lokalsender.</li>
+</ul>
+
+<h2>Welche Radiosender gibt es auf Luxemburgisch?</h2>
+<ul>
+<li><strong>RTL Radio Lëtzebuerg</strong>: das Radio von RTL, mit Nachrichten und Musik.</li>
+<li><strong>Radio 100,7</strong>: der öffentlich-rechtliche Radiosender.</li>
+<li><strong>Eldoradio</strong>: ein Musiksender.</li>
+<li><strong>RTL Gold Radio</strong>, <strong>Radio Gutt Laun</strong>, <strong>Radio Diddeleng</strong> und <strong>Free Radio Luxembourg (FRL)</strong>.</li>
+</ul>
+
+<h2>Und auf Englisch oder Französisch?</h2>
+<ul>
+<li>Fernsehen auf Englisch: <strong>Luxembourg Global Radio TV</strong> und <strong>Today Radio</strong>.</li>
+<li>Radio: <strong>RTL Today Radio</strong> und <strong>Luxembourg Global Radio</strong> auf Englisch, <strong>L'essentiel Radio</strong> auf Französisch.</li>
+<li>Musiksender: Eldoradio Chill, Eldoradio Alternative, Radio C Luxembourg und Generation Dance Radio.</li>
+</ul>
+
+<h2>Wie schaut man sie kostenlos live?</h2>
+<ol>
+<li><strong>Auf <a href="{{home}}">Kuck mol!</a></strong>: Alle Sender sind auf einer einzigen Seite. Sender antippen, und er startet. Ohne Anmeldung.</li>
+<li><strong>Mit der kostenlosen App VLC</strong>: Den Link unserer Playlist einmal einfügen, auf Handy, Computer oder Smart-TV.</li>
+<li><strong>Auf den Websites der Sender</strong>: <a href="https://www.rtl.lu/">rtl.lu</a> für RTL, <a href="https://www.100komma7.lu/">100komma7.lu</a> für Radio 100,7, <a href="https://www.eldo.lu/">eldo.lu</a> für Eldoradio.</li>
+</ol>
+
+<h2>Ist das kostenlos und legal?</h2>
+<p>Ja. Die Sender stellen ihre Programme selbst kostenlos ins Internet. Kuck mol! bündelt sie nur: keine Bezahlsender, keine Anmeldung, keine Werbung.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Die wichtigsten Sender auf Luxemburgisch sind RTL Tele Lëtzebuerg im Fernsehen sowie RTL Radio, Radio 100,7 und Eldoradio im Radio. Alle senden kostenlos live im Internet.</p></div>
+
+<h2>Warum hilft das beim Luxemburgischlernen?</h2>
+<p>Wer jeden Tag zuhört, gewöhnt sein Ohr an die Sprache. Morgens das Radio, abends die Nachrichten von RTL: Die Bilder helfen beim Verstehen.</p>
+
+<p>Alle diese Sender laufen live auf <a href="{{home}}">Kuck mol!</a>, dazu gibt es unsere <a href="{{res}}">Liste mit Ressourcen zum Sprachenlernen</a>.</p>
