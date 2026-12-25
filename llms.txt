@@ -16,6 +16,15 @@ Who it is for: people learning Luxembourgish (for work, daily life or the Sprooc
 
 Channels in Luxembourgish include RTL Tele Lëtzebuerg, RTL Zwee, RTL Gold, eldo.TV and local channels; radio stations in Luxembourgish include RTL Radio Lëtzebuerg, Radio 100,7, Eldoradio and Radio Gutt Laun. A few other free channels and stations from Luxembourg (English, French, music) are listed separately. Only streams that the broadcasters themselves make freely and publicly available are listed: pay channels and subscriber-only channels are not included.
 
+## Guide: every Luxembourg TV channel and radio station
+
+- [Tele a Radio zu Lëtzebuerg: all d'Sender live (Lëtzebuergesch)](https://kuckmol.lu/blog/tele-a-radio-zu-letzebuerg-all-sender-live/)
+- [Télé et radio au Luxembourg : toutes les chaînes en direct (français)](https://kuckmol.lu/fr/blog/tele-et-radio-au-luxembourg-toutes-les-chaines-en-direct/)
+- [Fernsehen und Radio in Luxemburg: alle Sender live (Deutsch)](https://kuckmol.lu/de/blog/fernsehen-und-radio-in-luxemburg-alle-sender-live/)
+- [TV and radio in Luxembourg: every channel live (English)](https://kuckmol.lu/en/blog/tv-and-radio-in-luxembourg-every-channel-live/)
+
+The guide lists each free live channel with its language (Luxembourgish, English, French), explains how to watch for free (in the browser on Kuck mol!, in VLC with the M3U playlist, or on the broadcasters' own websites rtl.lu, 100komma7.lu, eldo.lu) and confirms that only streams the broadcasters themselves offer for free are listed.
+
 ## Resources for learning Luxembourgish
 
 - [Lëtzebuergesch léieren (Lëtzebuergesch)](https://kuckmol.lu/ressources.html): offiziell Couren, Hëllefen, Dictionnairen, Podcasten, Videoen, Appen

@@ -1,0 +1,48 @@
+titre: Tele a Radio zu Lëtzebuerg: all d'Sender live, op enger Säit
+description: All d'Tele- a Radiosender vu Lëtzebuerg gratis a live: RTL Tele Lëtzebuerg, RTL Zwee, eldo.TV, RTL Radio, Radio 100,7, Eldoradio. Sprooch, Linken a wéi een se kuckt.
+chapo: RTL, Eldoradio, Radio 100,7, lokal Tele-Sender: d'Lëscht vun de Lëtzebuerger Sender, déi gratis live sinn, hir Sprooch, a wéi een se um Handy, Computer oder Tele kuckt.
+slug: tele-a-radio-zu-letzebuerg-all-sender-live
+image_alt: E Léiw tëscht zwee Flilleken, aus Steen op der Fassad vun der Villa Louvigny, mat der Devise « Alas leoni dedit »
+legende: E Léiw aus Steen op der Fassad vun der Villa Louvigny, dem fréiere Sëtz vu Radio Lëtzebuerg.
+---
+<p>Lëtzebuerg ass e klengt Land, mee et huet vill Sender. Déi meescht schwätze Lëtzebuergesch, an déi meescht si gratis live um Internet. Hei ass déi ganz Lëscht, Sender fir Sender.</p>
+
+<h2>Wéi eng Tele-Sender ginn et op Lëtzebuergesch?</h2>
+<ul>
+<li><strong>RTL Tele Lëtzebuerg</strong>: den Haaptsender vum Land, mam Journal owes, mat Magazinner a mat Sport.</li>
+<li><strong>RTL Zwee</strong>, <strong>RTL Gold</strong> an <strong>RTL Web Radio TV</strong>: déi aner Sender vun RTL.</li>
+<li><strong>eldo.TV</strong>: d'Tele vun Eldoradio.</li>
+<li><strong>Dudelange TV</strong>, <strong>MierschTV</strong> an <strong>apart TV</strong>: lokal Tele-Sender.</li>
+</ul>
+
+<h2>Wéi eng Radioe ginn et op Lëtzebuergesch?</h2>
+<ul>
+<li><strong>RTL Radio Lëtzebuerg</strong>: de Radio vun RTL, mat Informatiounen a Musek.</li>
+<li><strong>Radio 100,7</strong>: den ëffentleche Radio.</li>
+<li><strong>Eldoradio</strong>: e Musekradio.</li>
+<li><strong>RTL Gold Radio</strong>, <strong>Radio Gutt Laun</strong>, <strong>Radio Diddeleng</strong> a <strong>Free Radio Luxembourg (FRL)</strong>.</li>
+</ul>
+
+<h2>An op Englesch oder Franséisch?</h2>
+<ul>
+<li>Tele op Englesch: <strong>Luxembourg Global Radio TV</strong> an <strong>Today Radio</strong>.</li>
+<li>Radio: <strong>RTL Today Radio</strong> a <strong>Luxembourg Global Radio</strong> op Englesch, <strong>L'essentiel Radio</strong> op Franséisch.</li>
+<li>Musekradioen: Eldoradio Chill, Eldoradio Alternative, Radio C Luxembourg a Generation Dance Radio.</li>
+</ul>
+
+<h2>Wéi kuckt een se gratis live?</h2>
+<ol>
+<li><strong>Op <a href="{{home}}">Kuck mol!</a></strong>: all d'Sender sinn op enger eenzeger Säit. Klickt op e Sender, an e leeft direkt. Dir braucht keng Umeldung.</li>
+<li><strong>Mat der gratis App VLC</strong>: Dir setzt de Link vun eiser Playlist eemol an, um Handy, um Computer oder op enger Smart-Tele.</li>
+<li><strong>Op de Säite vun de Sender</strong>: <a href="https://www.rtl.lu/">rtl.lu</a> fir RTL, <a href="https://www.100komma7.lu/">100komma7.lu</a> fir de Radio 100,7, <a href="https://www.eldo.lu/">eldo.lu</a> fir Eldoradio.</li>
+</ol>
+
+<h2>Ass dat gratis a legal?</h2>
+<p>Jo. D'Sender stellen hir Programmer selwer gratis op den Internet. Kuck mol! bréngt se just zesummen: kee Bezuelsender, keng Umeldung, keng Reklamm.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Déi wichtegst Sender op Lëtzebuergesch sinn RTL Tele Lëtzebuerg op der Tele, an RTL Radio, Radio 100,7 an Eldoradio am Radio. Si sinn all gratis live um Internet.</p></div>
+
+<h2>Firwat hëlleft dat beim Lëtzebuergesch Léieren?</h2>
+<p>Wann een all Dag lauschtert, gewinnt d'Ouer sech drun. Moies de Radio, owes de Journal vun RTL: D'Biller hëllefe beim Verstoen.</p>
+
+<p>All dës Sender sinn live op <a href="{{home}}">Kuck mol!</a>, an et gëtt och eis <a href="{{res}}">Lëscht mat Ressource fir d'Sprooch ze léieren</a>.</p>

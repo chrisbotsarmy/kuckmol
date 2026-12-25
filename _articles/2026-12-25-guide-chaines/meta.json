@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-25",
+  "heure": "13:51",
+  "maj": "2026-12-25",
+  "categorie": "apprendre",
+  "image": {
+    "fichier": "img/blog/villa-louvigny-lion.webp",
+    "partage": "img/blog/villa-louvigny-lion.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "GilPe",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxembourg,_Villa_Louvigny_(102).jpg"
+  }
+}
