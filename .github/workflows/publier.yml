@@ -33,4 +33,5 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Publication programmée du blog"
             git push
+            node indexnow.js $(git diff --name-only HEAD~1 HEAD)
           fi
