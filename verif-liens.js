@@ -43,9 +43,13 @@ async function tester(url, estFlux){
     try {
       const r = await fetch(url, { method: methode, redirect: 'follow', signal: AbortSignal.timeout(20000),
         headers: { 'User-Agent': 'Mozilla/5.0 (compatible; KuckmolLinkCheck/1.0; +https://kuckmol.lu)' } });
-      if (estFlux && r.ok) { const debut = (await r.text()).slice(0, 200); return { statut: r.status, ok: debut.includes('#EXTM3U') || /^ICY|audio|mpeg/i.test(r.headers.get('content-type') || '') || debut.length > 0 }; }
+      if (estFlux && r.ok) {   /* un flux radio ne finit jamais : on lit seulement le premier morceau */
+        const lecteur = r.body.getReader(); const { value } = await lecteur.read(); lecteur.cancel().catch(() => {});
+        return { statut: r.status, ok: !!(value && value.length) };
+      }
       if (r.status === 405 && methode === 'HEAD') continue;
-      return { statut: r.status, ok: r.status < 400 };
+      /* 401, 403 et 429 : le site refuse les robots (réseaux sociaux, boutiques d'applis) ; la page existe sans doute */
+      return { statut: r.status, ok: r.status < 400, bloque: [401, 403, 429].includes(r.status) };
     } catch (e) { if (methode === 'GET' || estFlux) return { statut: 0, ok: false, erreur: String(e.cause && e.cause.code || e.name) }; }
   }
 }
@@ -57,9 +61,10 @@ async function parPaquets(liste, f, n = 6){ const res = []; for (let i = 0; i < 
   const rapport = {
     date: new Date().toISOString().slice(0, 10),
     resume: { liens_internes: internes.size, internes_casses: internesCasses.length, liens_externes: ext.length,
-      externes_en_erreur: ext.filter(x => !x.ok).length, flux: fl.length, flux_en_erreur: fl.filter(x => !x.ok).length },
+      externes_en_erreur: ext.filter(x => !x.ok && !x.bloque).length, externes_bloques_aux_robots: ext.filter(x => x.bloque).length, flux: fl.length, flux_en_erreur: fl.filter(x => !x.ok).length },
     internes_casses: internesCasses,
-    externes_en_erreur: ext.filter(x => !x.ok),
+    externes_en_erreur: ext.filter(x => !x.ok && !x.bloque),
+    externes_bloques_aux_robots: ext.filter(x => x.bloque).map(x => x.url),
     flux_en_erreur: fl.filter(x => !x.ok).map(({ nom, url, statut, erreur }) => ({ nom, url, statut, erreur }))
   };
   fs.writeFileSync(path.join(RACINE, 'rapport-liens.json'), JSON.stringify(rapport, null, 2) + '\n');
