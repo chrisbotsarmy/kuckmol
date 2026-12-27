@@ -1,0 +1,50 @@
+{
+  "meteo_fr": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 27592
+  },
+  "meteo_lb": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 27565
+  },
+  "alertes": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 2
+  },
+  "feries_cat": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 13676
+  },
+  "vacances_cat": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 5554
+  },
+  "vacances_ics": {
+    "status": 200,
+    "type": "text/calendar",
+    "cors": "*, *",
+    "taille": 29736
+  },
+  "lod_jour": {
+    "status": 200,
+    "type": "application/json",
+    "cors": null,
+    "taille": 76
+  },
+  "cameras_kml": {
+    "status": 200,
+    "type": "application/vnd.google-earth.kml+xml",
+    "cors": "*",
+    "taille": 66932
+  }
+}

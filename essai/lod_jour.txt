@@ -1,0 +1,1 @@
+{"lod_id":"VALIDEIEREN1","lemma":"valid\u00e9ieren","start_at":"2026-12-27"}
