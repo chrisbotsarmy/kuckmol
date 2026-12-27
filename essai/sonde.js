@@ -1,30 +1,17 @@
-// Sonde : teste les sources de l'étape 1 depuis GitHub Actions et garde un extrait de chaque réponse.
+// Sonde 3 : webcams CITA (image et page officielle) et adresse des articles du LOD.
 const fs = require('fs');
-const U = {
-  meteo_fr: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=fr&lat=49.6116&long=6.1319',
-  meteo_lb: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=lb&lat=49.6116&long=6.1319',
-  alertes: 'https://metapi.ana.lu/api/v1/metweb/warnings?lang=fr&lat=49.6116&long=6.1319',
-  feries_cat: 'https://data.public.lu/api/1/datasets/jours-feries-legaux-au-luxembourg/',
-  vacances_cat: 'https://data.public.lu/api/1/datasets/vacances-et-conges-scolaires/',
-  vacances_ics: 'https://www.educdesign.lu/resources/calendar/1/calendar.ics',
-  lod_jour: 'https://lod.lu/api/lb/word-of-the-day',
-  cameras_kml: 'https://www.cita.lu/kml/cameras.kml',
-  meteo_de: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=de&lat=49.6116&long=6.1319',
-  meteo_en: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=en&lat=49.6116&long=6.1319',
-  lod_entree: 'https://lod.lu/api/lb/entry/VALIDEIEREN1',
-  lod_entree_fr: 'https://lod.lu/api/fr/entry/VALIDEIEREN1',
-  feries_json: 'https://download.data.public.lu/resources/jours-feries-legaux-au-luxembourg/20261201-050008/holidays.json',
-};
+const ids = { A1: 46, A3: 48, A4: 36, A6: 11, A7: 466, A13: 147 };
+const U = { lod_artikel: 'https://lod.lu/artikel/VALIDEIEREN1', lod_fr: 'https://lod.lu/fr/artikel/VALIDEIEREN1' };
+for (const [r, i] of Object.entries(ids)) { U['jpg_' + r] = `https://www.cita.lu/info_trafic/cameras/images/cccam_${i}.jpg`; U['map_' + r] = `https://www.cita.lu/webcam/map/${i}`; }
 (async () => {
   const out = {};
   for (const [k, u] of Object.entries(U)) {
     try {
-      const r = await fetch(u, { headers: { 'User-Agent': 'kuckmol.lu (moien@kuckmol.lu)', 'Origin': 'https://kuckmol.lu' } });
-      const t = await r.text();
-      fs.writeFileSync(`essai/${k}.txt`, k==='vacances_ics' ? t.slice(-12000) : t.slice(0, 60000));
-      out[k] = { status: r.status, type: r.headers.get('content-type'), cors: r.headers.get('access-control-allow-origin'), taille: t.length };
+      const r = await fetch(u, { headers: { 'User-Agent': 'kuckmol.lu (moien@kuckmol.lu)' }, redirect: 'follow' });
+      const b = Buffer.from(await r.arrayBuffer());
+      out[k] = { status: r.status, url: r.url, type: r.headers.get('content-type'), taille: b.length, xfo: r.headers.get('x-frame-options'), csp: (r.headers.get('content-security-policy') || '').slice(0, 300), modif: r.headers.get('last-modified'), cors: r.headers.get('access-control-allow-origin') };
+      if (k.startsWith('map_')) fs.writeFileSync(`essai/${k}.html`, b.toString('utf8').slice(0, 8000));
     } catch (e) { out[k] = { erreur: String(e) }; }
   }
-  fs.writeFileSync('essai/resume.json', JSON.stringify(out, null, 2));
-  console.log(out);
+  fs.writeFileSync('essai/resume3.json', JSON.stringify(out, null, 2));
 })();
