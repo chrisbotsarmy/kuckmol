@@ -1,0 +1,18 @@
+name: Sonde Live (essai)
+on:
+  push:
+    branches: [live-essai]
+    paths: ['essai/sonde.js', '.github/workflows/sonde-live.yml']
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node essai/sonde.js
+      - run: |
+          git config user.name "kuckmol-bot"; git config user.email "moien@kuckmol.lu"
+          git add essai && git commit -m "Sonde live : résultats" && git push || true
