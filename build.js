@@ -2,7 +2,7 @@
    (pour Google et pour les assistants IA, qui ne lisent pas le JavaScript).
 
    Lancer :  node build.js
-   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json, _articles/ (le blog)
+   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json, _articles/ (le blog), _live/donnees.json (page Haut zu Lëtzebuerg)
    Produit : index.html, ressources.html, blog/ (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main)
 
    Blog : un dossier par article dans _articles/, avec meta.json (date, categorie) et un fichier par langue (lb.txt, fr.txt, de.txt, en.txt).
@@ -277,6 +277,9 @@ const PAGES = ['index.html', 'ressources.html', 'legal.html'];
 LANGS.forEach(l => PAGES.forEach(p => page(l, p)));
 LANGS.forEach(pagesBlog);
 
+/* Page « Haut zu Lëtzebuerg » (météo, jours fériés, mot du jour, webcams), si les données de _live/ existent */
+const live = require('./live/page.js')({ LANGS, SITE, esc, att, habiller, ecrire, R, jsonld, url, t });
+
 /* L'adresse /lb/ renvoie vers la racine, où se trouve la version luxembourgeoise */
 PAGES.forEach(p => {
   const cible = SITE + url(DEFAUT, p);
@@ -292,7 +295,8 @@ PAGES.forEach(p => {
 const jour = [MAJ_SITE].concat(articles.map(a => a.maj)).sort().pop();
 const entrees = PAGES.map(p => { const e = { maj: jour, u: {} }; LANGS.forEach(l => { e.u[l] = url(l, p); }); return e; })
   .concat([{ maj: articles.length ? articles.map(a => a.maj).sort().pop() : jour, u: LANGS.reduce((o, l) => (o[l] = blogUrl(l), o), {}) }])
-  .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })));
+  .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })))
+  .concat(live ? [live] : []);
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   entrees.map(e => LANGS.map(l => '  <url>\n    <loc>' + SITE + e.u[l] + '</loc>\n    <lastmod>' + e.maj + '</lastmod>\n' +
     LANGS.map(x => '    <xhtml:link rel="alternate" hreflang="' + x + '" href="' + SITE + e.u[x] + '"/>\n').join('') +

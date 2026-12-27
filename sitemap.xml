@@ -396,4 +396,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/blog/learn-luxembourgish-with-tv-and-radio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/blog/letzebuergesch-leiere-mat-tele-a-radio/"/>
   </url>
+  <url>
+    <loc>https://kuckmol.lu/haut-zu-letzebuerg/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/aujourd-hui-au-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/heute-in-luxemburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/today-in-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/fr/aujourd-hui-au-luxembourg/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/aujourd-hui-au-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/heute-in-luxemburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/today-in-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/de/heute-in-luxemburg/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/aujourd-hui-au-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/heute-in-luxemburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/today-in-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+  </url>
+  <url>
+    <loc>https://kuckmol.lu/en/today-in-luxembourg/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="lb" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kuckmol.lu/fr/aujourd-hui-au-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kuckmol.lu/de/heute-in-luxemburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kuckmol.lu/en/today-in-luxembourg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kuckmol.lu/haut-zu-letzebuerg/"/>
+  </url>
 </urlset>

@@ -430,3 +430,73 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 .article .b-photo img{display:block;width:100%;height:auto;border-radius:14px;background:var(--ink-line)}
 .article .b-photo figcaption{font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:8px}
 .article .b-photo figcaption a{color:inherit}
+
+/* ---------- Page « Haut zu Lëtzebuerg » ---------- */
+.page-live main{background:var(--paper);color:var(--ink)}
+.lv-hero .b-meta{margin:22px 0 0}
+.lv-ancien[hidden]{display:none}
+.lv-ancien{display:inline-block;margin:12px 0 0;background:#ffefd1;color:#7a4a00;border-radius:8px;padding:6px 12px;font-size:15px}
+.lv-page{padding:44px 28px 72px}
+.lv-jour{max-width:760px;margin:0 0 28px}
+.lv-grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.lv-grille>*{min-width:0}
+.lv-carte{background:var(--card);border:1px solid var(--ink-line);border-radius:var(--r-card);padding:24px 26px}
+.lv-carte h2{font-size:clamp(24px,2.4vw,30px);font-weight:850;margin:0 0 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.lv-carte h2 small{font-size:15px;font-weight:600;color:var(--ink-2);letter-spacing:0}
+.lv-phrase{border-left:4px solid var(--amber);background:#fffaf0;border-radius:0 12px 12px 0;padding:10px 16px;margin:14px 0}
+.lv-phrase p{margin:0;font-size:17px;line-height:1.5}
+.lv-phrase p[lang=lb]{font-weight:700}
+.lv-phrase .lv-trad{color:var(--ink-2);font-size:15.5px;margin-top:2px}
+.lv-etiq{display:block;font-size:12.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:#8a5300;margin-bottom:2px}
+.lv-meteo{display:flex;flex-direction:column;gap:4px}
+.lv-temp{display:flex;align-items:center;gap:16px}
+.lv-deg{font-size:52px;font-weight:850;font-stretch:112%;line-height:1}
+.lv-ciel{display:flex;flex-direction:column;font-weight:700;font-size:19px}
+.lv-ciel small,.lv-tableau small,.lv-liste small,.lv-sets small{display:block;font-weight:500;font-size:14px;color:var(--ink-2)}
+.lv-quand{margin:0;color:var(--ink-2);font-size:15px}
+.lv-alerte{background:#fde8ea;border-radius:10px;padding:8px 12px;font-weight:700}
+.lv-alerte a{color:#a3121f}
+.lv-tableau{overflow-x:auto;margin:16px 0;max-width:100%}
+.lv-tableau table{width:100%;border-collapse:collapse;font-size:15px}
+.lv-tableau th{text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-2);padding:6px 8px;border-bottom:1px solid var(--ink-line)}
+.lv-tableau td{padding:8px;border-bottom:1px solid var(--ink-line);vertical-align:top}
+.lv-tableau td:nth-child(n+3){white-space:nowrap}
+.lv-mots{margin:16px 0 0}
+.lv-mots b,.lv-liste b{display:block;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-2);margin-bottom:6px}
+.lv-mots ul,.lv-liste ul,.lv-trads,.lv-sets{list-style:none;margin:0;padding:0}
+.lv-mots li{padding:5px 0;border-bottom:1px dashed var(--ink-line);font-size:15.5px}
+.lv-liste li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:7px 0;border-bottom:1px solid var(--ink-line);font-weight:700}
+.lv-liste li small{grid-column:1}
+.lv-liste time{grid-column:2;grid-row:1/span 2;align-self:center;font-weight:500;color:var(--ink-2);font-size:14.5px;text-align:right}
+.lv-mot{font-size:38px;font-weight:850;font-stretch:112%;margin:0 0 10px}
+.lv-mot small{font-size:15px;font-weight:600;color:var(--ink-2)}
+.lv-trads li{padding:4px 0;font-size:16px}
+.lv-trads b{display:inline-block;min-width:32px;font-size:12.5px;color:var(--ink-2)}
+.lv-intro{margin:0 0 14px;color:var(--ink-2)}
+.lv-cams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lv-cam{margin:0;background:#0f1d2e;border-radius:12px;overflow:hidden;min-height:120px;display:flex;flex-direction:column}
+.lv-cam img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.lv-cam-btn{flex:1;min-height:96px;border:0;background:#16294a;color:#fff;font-weight:700}
+.lv-cam-btn:hover{background:#203a63}
+.lv-cam figcaption{color:#c9d5e3;font-size:13.5px;padding:6px 10px}
+.lv-cam-ko{opacity:.5}
+.lv-obs{margin:18px 0 6px}
+.lv-sets li{padding:6px 0;border-bottom:1px solid var(--ink-line);font-weight:700}
+.lv-plus{margin:14px 0 0;font-size:15.5px}
+.lv-plus a,.lv-source a,.lv-sources a{color:#05628c;font-weight:600}
+.lv-source{margin:14px 0 0;font-size:13.5px;color:var(--ink-2)}
+.lv-indispo{color:var(--ink-2);font-style:italic}
+.lv-sources{max-width:760px;margin:40px 0 0;font-size:15px;color:var(--ink-2)}
+.lv-sources h2{font-size:22px;font-weight:850;color:var(--ink);margin:0 0 10px}
+.lv-sources ul{padding-left:20px}
+@media (max-width:900px){
+  .lv-grille{grid-template-columns:minmax(0,1fr)}
+  .lv-page{padding:30px 18px 56px}
+  .lv-carte{padding:20px 18px}
+  .lv-tableau table{font-size:14px}
+  .lv-tableau th,.lv-tableau td{padding:6px 5px}
+  .lv-cams{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .lv-tableau th:nth-child(5),.lv-tableau td:nth-child(5){display:none}
+}
