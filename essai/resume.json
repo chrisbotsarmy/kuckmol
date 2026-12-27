@@ -46,5 +46,35 @@
     "type": "application/vnd.google-earth.kml+xml",
     "cors": "*",
     "taille": 66932
+  },
+  "meteo_de": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 27607
+  },
+  "meteo_en": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "https://kuckmol.lu",
+    "taille": 27566
+  },
+  "lod_entree": {
+    "status": 200,
+    "type": "application/json",
+    "cors": null,
+    "taille": 6051
+  },
+  "lod_entree_fr": {
+    "status": 200,
+    "type": "application/json",
+    "cors": null,
+    "taille": 6051
+  },
+  "feries_json": {
+    "status": 200,
+    "type": "application/json",
+    "cors": "*",
+    "taille": 34936
   }
 }
