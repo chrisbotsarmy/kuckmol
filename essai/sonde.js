@@ -9,6 +9,11 @@ const U = {
   vacances_ics: 'https://www.educdesign.lu/resources/calendar/1/calendar.ics',
   lod_jour: 'https://lod.lu/api/lb/word-of-the-day',
   cameras_kml: 'https://www.cita.lu/kml/cameras.kml',
+  meteo_de: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=de&lat=49.6116&long=6.1319',
+  meteo_en: 'https://metapi.ana.lu/api/v1/metapp/weather?langcode=en&lat=49.6116&long=6.1319',
+  lod_entree: 'https://lod.lu/api/lb/entry/VALIDEIEREN1',
+  lod_entree_fr: 'https://lod.lu/api/fr/entry/VALIDEIEREN1',
+  feries_json: 'https://download.data.public.lu/resources/jours-feries-legaux-au-luxembourg/20261201-050008/holidays.json',
 };
 (async () => {
   const out = {};
@@ -16,7 +21,7 @@ const U = {
     try {
       const r = await fetch(u, { headers: { 'User-Agent': 'kuckmol.lu (moien@kuckmol.lu)', 'Origin': 'https://kuckmol.lu' } });
       const t = await r.text();
-      fs.writeFileSync(`essai/${k}.txt`, t.slice(0, 60000));
+      fs.writeFileSync(`essai/${k}.txt`, k==='vacances_ics' ? t.slice(-12000) : t.slice(0, 60000));
       out[k] = { status: r.status, type: r.headers.get('content-type'), cors: r.headers.get('access-control-allow-origin'), taille: t.length };
     } catch (e) { out[k] = { erreur: String(e) }; }
   }
