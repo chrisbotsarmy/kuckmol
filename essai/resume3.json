@@ -1,0 +1,142 @@
+{
+  "lod_artikel": {
+    "status": 200,
+    "url": "https://lod.lu/artikel/VALIDEIEREN1",
+    "type": "text/html; charset=UTF-8",
+    "taille": 7622,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": null
+  },
+  "lod_fr": {
+    "status": 404,
+    "url": "https://lod.lu/fr/artikel/VALIDEIEREN1",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1329,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": null
+  },
+  "jpg_A1": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_46.jpg",
+    "type": "image/jpeg",
+    "taille": 70316,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:09 GMT",
+    "cors": "*"
+  },
+  "map_A1": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/46",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1279,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  },
+  "jpg_A3": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_48.jpg",
+    "type": "image/jpeg",
+    "taille": 41509,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:09 GMT",
+    "cors": "*"
+  },
+  "map_A3": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/48",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1279,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  },
+  "jpg_A4": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_36.jpg",
+    "type": "image/jpeg",
+    "taille": 35659,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:09 GMT",
+    "cors": "*"
+  },
+  "map_A4": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/36",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1278,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  },
+  "jpg_A6": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_11.jpg",
+    "type": "image/jpeg",
+    "taille": 27774,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:08 GMT",
+    "cors": "*"
+  },
+  "map_A6": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/11",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1278,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  },
+  "jpg_A7": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_466.jpg",
+    "type": "image/jpeg",
+    "taille": 27394,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:09 GMT",
+    "cors": "*"
+  },
+  "map_A7": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/466",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1279,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  },
+  "jpg_A13": {
+    "status": 200,
+    "url": "https://www.cita.lu/info_trafic/cameras/images/cccam_147.jpg",
+    "type": "image/jpeg",
+    "taille": 29205,
+    "xfo": null,
+    "csp": "",
+    "modif": "Sun, 27 Dec 2026 18:16:09 GMT",
+    "cors": "*"
+  },
+  "map_A13": {
+    "status": 200,
+    "url": "https://www.cita.lu/webcam/map/147",
+    "type": "text/html; charset=UTF-8",
+    "taille": 1280,
+    "xfo": null,
+    "csp": "",
+    "modif": null,
+    "cors": "*"
+  }
+}
