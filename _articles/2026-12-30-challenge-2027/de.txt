@@ -17,7 +17,7 @@ slug: challenge-2027-1000-woerter-luxemburgisch
 
 <h2>Warum Wörter wie für Kinder?</h2>
 <p>Der Tipp stammt von einer Lehrkraft des INL, des Institut national des langues, bei einem Orientierungstag: Wörter lernen wie ein Kind, Thema für Thema. Das Team von Kuck mol! hat es ausprobiert, und es funktioniert. Es sind die Wörter, die man am häufigsten hört: in der Bäckerei, im Radio oder in {{article:2027-01-26-fox-a-fonsi|Zeichentrickfilmen}}.</p>
-<p>Ein Buch leistet hier gute Dienste: „Meng éischt dausend Wierder op Lëtzebuergesch", übertragen von Jacqui Zimmer nach dem Bildwörterbuch von Heather Amery und Stephen Cartwright (Editions Schortgen). Es ist in Luxemburger Buchhandlungen erhältlich. Die Challenge übernimmt seine Liste nicht, sondern bietet eigene Wörter und eigene Sätze. Beides ergänzt sich gut.</p>
+<p>Ein Buch leistet hier gute Dienste: „Meng éischt dausend Wierder op Lëtzebuergesch", übertragen von Jacqui Zimmer nach dem Bildwörterbuch von Heather Amery und Stephen Cartwright (<a href="https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/" target="_blank" rel="noopener">Editions Schortgen</a>). Es ist in Luxemburger Buchhandlungen erhältlich. Die Challenge übernimmt seine Liste nicht, sondern bietet eigene Wörter und eigene Sätze. Beides ergänzt sich gut.</p>
 
 <div class="encadre"><b>Zum Merken</b><p>Drei Wörter pro Tag reichen, um in einem Jahr über 1.000 Wörter zu kennen. Das Geheimnis heißt Regelmäßigkeit.</p></div>
 
