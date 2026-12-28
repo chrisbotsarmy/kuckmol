@@ -133,8 +133,18 @@ const WVJ = {
     fr: 'Le Zenter fir d\'Lëtzebuerger Sprooch (ZLS, le centre de la langue luxembourgeoise) a choisi le mot de l\'année 2026 : Hëtztwell, la vague de chaleur. Le mot vient de Hëtzt (chaleur) et Well (vague). L\'été 2026 a approché les 40 degrés : l\'été le plus chaud depuis 1947.',
     de: 'Das Zenter fir d\'Lëtzebuerger Sprooch (ZLS, das Zentrum für die luxemburgische Sprache) hat das Wort des Jahres 2026 gewählt: Hëtztwell, die Hitzewelle. Das Wort besteht aus Hëtzt (Hitze) und Well (Welle). Im Sommer 2026 waren es fast 40 Grad: der heißeste Sommer seit 1947.',
     en: 'The Zenter fir d\'Lëtzebuerger Sprooch (ZLS, the centre for the Luxembourgish language) has chosen the word of the year 2026: Hëtztwell, heatwave. It combines Hëtzt (heat) and Well (wave). Summer 2026 came close to 40 degrees: the hottest summer since 1947.' },
-  top: [['Hëtztwell', { fr: 'la vague de chaleur', de: 'die Hitzewelle', en: 'heatwave' }], ['Logementskris', { fr: 'la crise du logement', de: 'die Wohnungskrise', en: 'housing crisis' }],
-    ['Cyberattack', { fr: 'la cyberattaque', de: 'der Cyberangriff', en: 'cyberattack' }], ['hybrid', { fr: 'hybride', de: 'hybrid', en: 'hybrid' }], ['Afenhëtzt', { fr: 'la chaleur étouffante', de: 'die Bullenhitze', en: 'sweltering heat' }]],
+  /* Genre et pluriel vérifiés dans le LOD (lod.lu) */
+  top: [
+    { lb: 'Hëtztwell', type: 'f', pl: 'Hëtztwellen', fr: 'la vague de chaleur', de: 'die Hitzewelle', en: 'heatwave',
+      ex: { lb: 'Am Juli hat Lëtzebuerg eng laang Hëtztwell.', fr: 'En juillet, le Luxembourg a connu une longue vague de chaleur.', de: 'Im Juli hatte Luxemburg eine lange Hitzewelle.', en: 'In July, Luxembourg had a long heatwave.' } },
+    { lb: 'Logementskris', type: 'f', pl: 'Logementskrisen', fr: 'la crise du logement', de: 'die Wohnungskrise', en: 'housing crisis',
+      ex: { lb: 'Wéinst der Logementskris sinn d\'Loyeren ze héich.', fr: 'À cause de la crise du logement, les loyers sont trop élevés.', de: 'Wegen der Wohnungskrise sind die Mieten zu hoch.', en: 'Because of the housing crisis, rents are too high.' } },
+    { lb: 'Cyberattack', type: 'f', pl: 'Cyberattacken', fr: 'la cyberattaque', de: 'der Cyberangriff', en: 'cyberattack',
+      ex: { lb: 'No der Cyberattack war de Site net méi erreechbar.', fr: 'Après la cyberattaque, le site n\'était plus accessible.', de: 'Nach dem Cyberangriff war die Website nicht mehr erreichbar.', en: 'After the cyberattack, the website was down.' } },
+    { lb: 'hybrid', type: 'adj', pl: '', fr: 'hybride', de: 'hybrid', en: 'hybrid',
+      ex: { lb: 'Ech schaffe hybrid: zwee Deeg doheem, dräi Deeg am Büro.', fr: 'Je travaille en hybride : deux jours à la maison, trois jours au bureau.', de: 'Ich arbeite hybrid: zwei Tage zu Hause, drei Tage im Büro.', en: 'I work hybrid: two days at home, three days at the office.' } },
+    { lb: 'Affenhëtzt', type: 'f', pl: '', fr: 'la chaleur étouffante', de: 'die Affenhitze', en: 'sweltering heat',
+      ex: { lb: 'Haut ass eng Affenhëtzt, mir bleiwen dobannen.', fr: 'Aujourd\'hui, il fait une chaleur étouffante : nous restons à l\'intérieur.', de: 'Heute ist eine Affenhitze, wir bleiben drinnen.', en: 'It\'s boiling hot today, so we\'re staying inside.' } }],
   top5: { lb: 'Déi fënnef Wierder vum Palmarès', fr: 'Les cinq mots du palmarès', de: 'Die fünf Wörter der Rangliste', en: 'The top five words' },
   wei: { lb: 'Wéi gëtt d\'Wuert gewielt? Jiddereen dierf e Wuert virschloen, bis Enn November: um Walfer Bicherdeeg oder online. 2026 waren et 750 Virschléi. Eng Jury mat Journalisten (100,7, RTL, Tageblatt, Wort) an dem Sproochekommissär wielt dono d\'Wuert.',
     fr: 'Comment le mot est-il choisi ? Tout le monde peut proposer un mot jusqu\'à fin novembre, aux Walfer Bicherdeeg (le salon du livre de Walferdange) ou en ligne. En 2026, il y a eu 750 propositions. Un jury de journalistes (100,7, RTL, Tageblatt, Wort), avec le commissaire à la langue luxembourgeoise, choisit ensuite le mot.',
@@ -237,7 +247,8 @@ module.exports = function fabriquer(ctx){
     }
     /* Le mot de l'année */
     h += '<section class="ch-bloc ch-wvj"><h2><span class="lv-ico-titre" aria-hidden="true">🏆</span>' + esc(WVJ.titre[l]) + '</h2><p>' + esc(WVJ.intro[l]) + '</p>' +
-      '<p class="ch-sous">' + esc(WVJ.top5[l]) + '</p><ol class="ch-top5">' + WVJ.top.map(x => '<li><b lang="lb">' + esc(x[0]) + '</b><span>' + esc(l === 'lb' ? x[1].fr + ' · ' + x[1].de + ' · ' + x[1].en : x[1][l]) + '</span></li>').join('') + '</ol>' +
+      '<p class="ch-sous">' + esc(WVJ.top5[l]) + '</p><ol class="ch-top5">' + WVJ.top.map(x => '<li><div class="ch-top5-tete">' + etiquette(x, l) + '<b lang="lb">' + motLb(x) + '</b><span class="ch-top5-tr">' + esc(l === 'lb' ? x.fr + ' · ' + x.de + ' · ' + x.en : x[l]) + '</span>' +
+        (x.pl ? '<span class="ch-forme">' + esc(tr('pl', l)) + dp(l) + '<b lang="lb">d\'' + esc(x.pl) + '</b></span>' : '') + '</div><div class="ch-ex"><p lang="lb">' + esc(x.ex.lb) + '</p>' + (l === 'lb' ? iwwersetzung(x.ex) : '<p class="ch-ex-tr">' + esc(x.ex[l]) + '</p>') + '</div></li>').join('') + '</ol>' +
       '<p>' + esc(WVJ.wei[l]) + '</p><p class="ch-astuce">' + esc(WVJ.avant[l]) + '</p><p><b>' + esc(WVJ.suite[l]) + '</b></p>' +
       '<ul class="ch-liens">' + WVJ.liens[l].map((t, i) => '<li><a href="' + att(WVJ_LIENS[i]) + '" target="_blank" rel="noopener">' + esc(t) + '</a></li>').join('') + '</ul></section>';
     /* Mode d'emploi */
