@@ -3,6 +3,7 @@
    pour que la publication programmée du blog ne modifie pas cette page sans nouvelles données. */
 const fs = require('fs'), path = require('path');
 
+const CH = require('../challenge/page.js');
 const SLUG = { lb: 'haut-zu-letzebuerg/', fr: 'aujourd-hui-au-luxembourg/', de: 'heute-in-luxemburg/', en: 'today-in-luxembourg/' };
 
 const JOURS = { lb: ['Sonndeg', 'Méindeg', 'Dënschdeg', 'Mëttwoch', 'Donneschdeg', 'Freideg', 'Samschdeg'],
@@ -43,6 +44,15 @@ const VAC = [
   [/toussaint/i, { lb: 'Allerhellegevakanz', fr: 'congé de la Toussaint', de: 'Allerheiligenferien', en: 'All Saints\' holidays' }]];
 const nomVac = titre => { const v = VAC.find(x => x[0].test(titre)); return v ? v[1] : { lb: titre, fr: titre, de: titre, en: titre }; };
 
+
+/* Petite icône du temps, déduite du nom donné par MeteoLux */
+function icone(n){
+  const t = [n.en, n.fr, n.de].filter(Boolean).join(' ').toLowerCase();
+  const R = [[/thunder|orage|gewitter/, '⛈️'], [/(snow|neige|schnee).*(rain|pluie|regen)|(rain|pluie|regen).*(snow|neige|schnee)|schneeregen/, '🌨️'], [/snow|neige|schnee|hail|grêle|hagel/, '❄️'],
+    [/shower|averse|schauer/, '🌦️'], [/rain|pluie|regen|drizzle|bruine|sprüh/, '🌧️'], [/fog|mist|brouillard|brume|nebel/, '🌫️'], [/overcast|couvert|bedeckt/, '☁️'],
+    [/partly|few|peu nuageux|éclaircie|heiter|leicht bewölkt/, '🌤️'], [/cloud|nuage|nuageux|voilé|wolk|bewölkt/, '⛅'], [/clear|sun|soleil|dégagé|ensoleillé|klar|sonnig/, '☀️']];
+  const r = R.find(x => x[0].test(t)); return r ? r[1] : '🌡️';
+}
 
 /* Textes de la page */
 const T = {
@@ -98,7 +108,7 @@ module.exports = function fabriquer(ctx){
 
   /* Bloc « phrase en luxembourgeois + traduction » */
   const phrase = (lb, trads, l) => '<div class="lv-phrase"><span class="lv-etiq">' + esc(tr('sou', l)) + '</span><p lang="lb">' + esc(lb) + '</p>' +
-    (l === 'lb' ? '' : '<p class="lv-trad">' + esc(trads[l]) + '</p>') + '</div>';
+    (l === 'lb' ? CH.iwwersetzung(trads) : '<p class="lv-trad">' + esc(trads[l]) + '</p>') + '</div>';
   /* Liste de vocabulaire : terme luxembourgeois + traduction(s) */
   const vocab = (items, l) => '<div class="lv-mots"><b>' + esc(tr('mots', l)) + '</b><ul>' + items.map(it => '<li><strong lang="lb">' + esc(it.lb) + '</strong> : ' +
     esc(l === 'lb' ? ['fr', 'de', 'en'].map(x => it[x]).filter(Boolean).join(' · ') : (it[l] || '')) + '</li>').join('') + '</ul></div>';
@@ -107,12 +117,13 @@ module.exports = function fabriquer(ctx){
 
   function carteMeteo(l){
     const m = D.meteo; if (!m) return indispo(l);
-    const nom = (id, x) => (m.noms[id] || {})[x] || (m.noms[id] || {}).fr || '';
+    const nom = (id, x) => { const n = m.noms[id] || {}; return n[x] || n.fr || n.de || n.en || n.lb || ''; };
+    const ico = id => '<span class="lv-ico" aria-hidden="true">' + icone(m.noms[id] || {}) + '</span>';
     const a = m.actuel, t = a.temp, n = t === null ? '?' : (t < 0 ? 'minus ' + Math.abs(t) : String(t));
     const lbEtat = Math.abs(t) === 1 ? 'Zu Lëtzebuerg ass et elo ' + n + ' Grad.' : 'Zu Lëtzebuerg sinn et elo ' + n + ' Grad.';
     const tN = t === null ? '?' : String(t);
     const muer = m.jours.find(j => j.date > auj) || m.jours[0];
-    let h = '<div class="lv-meteo"><div class="lv-temp"><span class="lv-deg">' + esc(tN) + '°C</span><span class="lv-ciel"><span lang="lb">' + esc(nom(a.icone, 'lb')) + '</span>' +
+    let h = '<div class="lv-meteo"><div class="lv-temp"><span class="lv-ico lv-ico-grand" aria-hidden="true">' + icone(m.noms[a.icone] || {}) + '</span><span class="lv-deg">' + esc(tN) + '°C</span><span class="lv-ciel"><span lang="lb">' + esc(nom(a.icone, 'lb')) + '</span>' +
       (l === 'lb' ? '' : '<small>' + esc(nom(a.icone, l)) + '</small>') + '</span></div><p class="lv-quand">' + esc(tr('elo', l)) + ' · ' + esc(a.date.slice(11, 16)) +
       (a.vent && a.vent.speed ? ' · ' + esc(tr('vent', l)) + ' ' + esc(a.vent.speed) + ' km/h' : '') + '</p></div>';
     if (m.vigilances > 0) h += '<p class="lv-alerte"><a href="https://meteolux.public.lu/" rel="noopener">' + esc(tr('alerte', l)) + '</a></p>';
@@ -122,7 +133,7 @@ module.exports = function fabriquer(ctx){
     if (m.soleil && m.soleil.lever && m.soleil.coucher)
       h += phrase('D\'Sonn geet um ' + m.soleil.lever + ' op an um ' + m.soleil.coucher + ' ënner.', { fr: 'Le soleil se lève à ' + m.soleil.lever + ' et se couche à ' + m.soleil.coucher + '.', de: 'Die Sonne geht um ' + m.soleil.lever + ' auf und um ' + m.soleil.coucher + ' unter.', en: 'The sun rises at ' + m.soleil.lever + ' and sets at ' + m.soleil.coucher + '.' }, l);
     h += '<div class="lv-tableau"><table><thead><tr><th>' + esc(tr('jour', l)) + '</th><th>' + esc(tr('temps', l)) + '</th><th>min</th><th>max</th><th>' + esc(tr('pluie', l)) + '</th></tr></thead><tbody>' +
-      m.jours.map(j => '<tr><td>' + esc(JOURS[l][parts(j.date).js]) + '</td><td><span lang="lb">' + esc(nom(j.icone, 'lb')) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(nom(j.icone, l)) + '</small>') + '</td><td>' +
+      m.jours.map(j => '<tr><td>' + esc(JOURS[l][parts(j.date).js]) + '</td><td>' + ico(j.icone) + '<span lang="lb">' + esc(nom(j.icone, 'lb')) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(nom(j.icone, l)) + '</small>') + '</td><td>' +
         (j.min === null ? '' : j.min + '°') + '</td><td>' + (j.max === null ? '' : j.max + '°') + '</td><td>' + esc(j.pluie || '0') + ' mm</td></tr>').join('') + '</tbody></table></div>';
     /* Vocabulaire : les noms officiels du temps, alignés dans les 4 langues par MeteoLux */
     const ids = [...new Set([a.icone].concat(m.jours.map(j => j.icone)).filter(x => x !== undefined && x !== null))];
@@ -192,7 +203,9 @@ module.exports = function fabriquer(ctx){
         isBasedOn: SOURCES.map(s => s[2]) }]);
     const jourTxt = { lb: 'Haut ass ' + date(auj, 'lb', { avecJour: true, annee: true }) + '.', fr: 'Nous sommes le ' + date(auj, 'fr', { avecJour: true, annee: true }) + '.', de: 'Heute ist ' + date(auj, 'de', { avecJour: true, annee: true }) + '.', en: 'Today is ' + date(auj, 'en', { avecJour: true, annee: true }) + '.' };
     const majTxt = tr('maj', l) + ' ' + date(auj, l === 'lb' ? 'lb' : l, { art: false, annee: true }) + ' ' + tr('a', l) + ' ' + heureLux(D.collecte);
-    const corps = '<div class="lv-jour">' + phrase(jourTxt.lb, jourTxt, l) + '</div>' +
+    const regle = '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Widderhuelung: wéi seet een den Datum?' : l === 'fr' ? 'Révision : comment dire la date ?' : l === 'de' ? 'Wiederholung: Wie sagt man das Datum?' : 'Review: how do you say the date?') + '</summary><ul>' + CH.REGEL_DATUM[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>';
+    const lettres = '<p class="lv-lettres"><span class="lv-etiq">' + esc({ lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' }[l]) + '</span><span lang="lb">Haut ass ' + esc(CH.dateLettres(auj, true)) + '.</span></p>';
+    const corps = '<div class="lv-jour">' + phrase(jourTxt.lb, jourTxt, l) + lettres + regle + '</div>' +
       '<div class="lv-grille">' + carte('wieder', 'wieder', carteMeteo(l), l) + carte('feierdeeg', 'fester', carteFetes(l), l) + carte('autobunnen', 'autob', carteRoutes(l), l) + '</div>' +
       '<p class="lv-renvoi"><a href="{{challenge}}">' + esc(tr('renvoi', l)) + '</a></p>' +
       '<section class="lv-sources"><h2>' + esc(tr('sources', l)) + '</h2><p>' + esc(tr('avert', l)) + '</p><ul>' + SOURCES.map(s => '<li><a href="' + s[2] + '" rel="noopener">' + esc(s[0]) + '</a> (' + esc(s[1]) + ')</li>').join('') + '</ul></section>';

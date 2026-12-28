@@ -75,6 +75,9 @@ const ETIQ = {
   adv: { lb: 'Adverb', fr: 'adverbe', de: 'Adverb', en: 'adverb' }, ausdr: { lb: 'Ausdrock', fr: 'expression', de: 'Ausdruck', en: 'expression' },
   prep: { lb: 'Präpositioun', fr: 'préposition', de: 'Präposition', en: 'preposition' }, pron: { lb: 'Pronomen', fr: 'pronom', de: 'Pronomen', en: 'pronoun' },
   konj: { lb: 'Konjunktioun', fr: 'conjonction', de: 'Konjunktion', en: 'conjunction' }, num: { lb: 'Zuel', fr: 'nombre', de: 'Zahl', en: 'number' } };
+/* Sur les pages en luxembourgeois : la traduction FR, DE, EN reste repliée, pour lire d'abord en luxembourgeois */
+const escS = x => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const iwwersetzung = t => '<details class="iw"><summary>Iwwersetzung</summary><p><b>FR</b> ' + escS(t.fr) + '</p><p><b>DE</b> ' + escS(t.de) + '</p><p><b>EN</b> ' + escS(t.en) + '</p></details>';
 const dp = l => l === 'fr' ? ' : ' : ': ';   /* deux-points : espace avant en français seulement */
 const COURT = { m: 'm', f: 'f', n: 'n', pl: 'pl' };
 
@@ -104,6 +107,7 @@ const T = {
     fr: 'Le livre « Meng éischt dausend Wierder op Lëtzebuergesch » (Editions Schortgen, adaptation de Jacqui Zimmer) est un bon compagnon, avec une image pour chaque mot. On le trouve en librairie au Luxembourg. Le challenge utilise sa propre liste et ses propres phrases.',
     de: 'Das Buch „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, übersetzt von Jacqui Zimmer) ist ein schöner Begleiter, mit einem Bild zu jedem Wort. Es ist in Luxemburger Buchhandlungen erhältlich. Die Challenge nutzt eine eigene Liste und eigene Sätze.',
     en: 'The book "Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, translated by Jacqui Zimmer) is a great companion, with a picture for every word. It is available in bookshops in Luxembourg. The challenge uses its own list and its own sentences.' },
+  livreLien: { lb: 'D\'Buch op der Säit vun den Editions Schortgen', fr: 'Le livre sur le site des Editions Schortgen', de: 'Das Buch auf der Website der Editions Schortgen', en: 'The book on the Editions Schortgen website' },
   lancement: { lb: 'Firwat dëse Challenge? Liest den Artikel', fr: 'Pourquoi ce challenge ? Lire l\'article', de: 'Warum diese Challenge? Zum Artikel', en: 'Why this challenge? Read the article' },
   bientot: { lb: 'De Challenge fänkt e Freideg, den 1. Januar 2027 un. Déi éischt dräi Wierder kommen dee Moien.', fr: 'Le challenge commence le vendredi 1er janvier 2027. Les trois premiers mots arrivent ce matin-là.', de: 'Die Challenge beginnt am Freitag, 1. Januar 2027. Die ersten drei Wörter kommen an diesem Morgen.', en: 'The challenge starts on Friday 1 January 2027. The first three words arrive that morning.' },
   programme: { lb: 'D\'Themen vum Joer', fr: 'Les thèmes de l\'année', de: 'Die Themen des Jahres', en: 'The themes of the year' },
@@ -173,7 +177,7 @@ module.exports = function fabriquer(ctx){
   /* Une carte de mot, en grand (mots du jour) */
   const carteMot = (m, l) => '<li class="ch-mot ch-t-' + m.type + '"><div class="ch-mot-tete">' + etiquette(m, l) + '<p class="ch-lb" lang="lb">' + motLb(m) + '</p></div>' +
     '<p class="ch-tr">' + traduction(m, l) + '</p>' + forme(m, l) +
-    '<div class="ch-ex"><p lang="lb">' + esc(m.ex.lb) + '</p>' + (l === 'lb' ? '' : '<p class="ch-ex-tr">' + esc(m.ex[l]) + '</p>') + '</div></li>';
+    '<div class="ch-ex"><p lang="lb">' + esc(m.ex.lb) + '</p>' + (l === 'lb' ? iwwersetzung(m.ex) : '<p class="ch-ex-tr">' + esc(m.ex[l]) + '</p>') + '</div></li>';
   /* Une ligne de mot, en petit (révision, archives) */
   const ligneMot = (m, l) => '<li>' + etiquette(m, l) + '<span class="ch-l-lb" lang="lb">' + motLb(m) + '</span><span class="ch-l-tr">' + esc(l === 'lb' ? m.fr + ' · ' + m.de + ' · ' + m.en : m[l]) + '</span></li>';
   const ancre = j => 'd-' + j.date;
@@ -181,7 +185,7 @@ module.exports = function fabriquer(ctx){
   /* La date du jour en toutes lettres, avec la règle */
   const tradDate = { fr: iso => 'Nous sommes le ' + dateTxt(iso, 'fr', true) + '.', de: iso => 'Heute ist ' + dateTxt(iso, 'de', true) + '.', en: iso => 'Today is ' + dateTxt(iso, 'en', true) + '.' };
   const blocDate = (j, l) => '<div class="ch-datum"><span class="ch-etiq">' + esc(tr('datum', l)) + '</span><p class="ch-datum-lb" lang="lb">Haut ass ' + esc(dateLettres(j.date, true)) + '.</p>' +
-    '<p class="ch-datum-ch" lang="lb">' + esc(dateTxt(j.date, 'lb', true)) + '</p>' + (l === 'lb' ? '' : '<p class="ch-datum-tr">' + esc(tradDate[l](j.date)) + '</p>') +
+    '<p class="ch-datum-ch" lang="lb">' + esc(dateTxt(j.date, 'lb', true)) + '</p>' + (l === 'lb' ? iwwersetzung({ fr: tradDate.fr(j.date), de: tradDate.de(j.date), en: tradDate.en(j.date) }) : '<p class="ch-datum-tr">' + esc(tradDate[l](j.date)) + '</p>') +
     '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Wéi seet een den Datum?' : l === 'fr' ? 'La règle de la date' : l === 'de' ? 'Die Regel für das Datum' : 'The date rule') + '</summary><ul>' + T.regelDatum[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details></div>';
   function corps(l){
     let h = '';
@@ -223,8 +227,8 @@ module.exports = function fabriquer(ctx){
     h += '<section class="ch-bloc ch-themes"><h2>' + esc(tr('programme', l)) + '</h2><ol>' + THEMES.map((th, i) => '<li' + (auj && parts(auj.date).m === i + 1 ? ' class="ch-actuel"' : '') + '><b>' + esc(MOIS[l][i]) + '</b><span lang="lb">' + esc(th.lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(th[l]) + '</small>') + '</li>').join('') + '</ol></section>';
     /* Le livre, et l'article de lancement */
     const art = articleUrl(ARTICLE, l);
-    h += '<section class="ch-bloc ch-livre"><h2>' + esc(tr('livre', l)) + '</h2><p>' + esc(tr('livreTxt', l)) + '</p>' + (art ? '<p><a href="' + att(art) + '">' + esc(tr('lancement', l)) + '</a></p>' : '') + '</section>';
-    h += '<section class="lv-sources"><p>' + esc(tr('sourcesTxt', l)) + '</p></section>';
+    h += '<section class="ch-bloc ch-livre"><h2>' + esc(tr('livre', l)) + '</h2><p>' + esc(tr('livreTxt', l)) + '</p><p><a href="'+'https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/'+'" target="_blank" rel="noopener">' + esc(tr('livreLien', l)) + '</a></p>' + (art ? '<p><a href="' + att(art) + '">' + esc(tr('lancement', l)) + '</a></p>' : '') + '</section>';
+    h += '<section class="lv-sources"><p>' + esc(tr('sourcesTxt', l)).replace('lod.lu', '<a href="https://lod.lu/" target="_blank" rel="noopener">lod.lu</a>') + '</p></section>';
     return h;
   }
 
@@ -259,4 +263,6 @@ module.exports = function fabriquer(ctx){
 };
 module.exports.SLUG = SLUG;
 module.exports.lire = lire;
-module.exports.dateLettres = dateLettres;   /* pour vérifier les fichiers sans construire le site */
+module.exports.dateLettres = dateLettres;
+module.exports.REGEL_DATUM = T.regelDatum;
+module.exports.iwwersetzung = iwwersetzung;   /* pour vérifier les fichiers sans construire le site */

@@ -17,7 +17,7 @@ slug: challenge-2027-1000-wierder-letzebuergesch
 
 <h2>Firwat Wierder wéi fir Kanner?</h2>
 <p>Den Tipp kënnt vun engem Enseignant vum INL, dem Institut national des langues, op engem Orientéierungsdag: d'Wierder léiere wéi e Kand, Thema fir Thema. D'Team vu Kuck mol! huet et probéiert, an et funktionéiert. Dat sinn d'Wierder, déi een am meeschten héiert: an der Bäckerei, um Radio oder an {{article:2027-01-26-fox-a-fonsi|den Zeechentrickfilmer}}.</p>
-<p>E Buch mécht dat ganz gutt: „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, Iwwersetzung: Jacqui Zimmer, no engem Bildwierderbuch vun Heather Amery a Stephen Cartwright). Et gëtt et an de Librairien zu Lëtzebuerg. De Challenge iwwerhëlt seng Lëscht net: e mécht seng eege Wierder a seng eege Sätz. Dat Buch an de Challenge passe gutt zesummen.</p>
+<p>E Buch mécht dat ganz gutt: „Meng éischt dausend Wierder op Lëtzebuergesch" (<a href="https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/" target="_blank" rel="noopener">Editions Schortgen</a>, Iwwersetzung: Jacqui Zimmer, no engem Bildwierderbuch vun Heather Amery a Stephen Cartwright). Et gëtt et an de Librairien zu Lëtzebuerg. De Challenge iwwerhëlt seng Lëscht net: e mécht seng eege Wierder a seng eege Sätz. Dat Buch an de Challenge passe gutt zesummen.</p>
 
 <div class="encadre"><b>Fir ze verhalen</b><p>Dräi Wierder pro Dag sinn duer, fir an engem Joer méi wéi 1.000 Wierder ze kennen. D'Geheimnis ass: all Dag e bëssen.</p></div>
 
