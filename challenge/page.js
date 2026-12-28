@@ -43,6 +43,18 @@ function dateTxt(iso, l, avecJour){
   if (l === 'de') return (jour ? jour + ', ' : '') + p.j + '. ' + mois;
   return (jour ? jour + ' ' : '') + p.j + ' ' + mois;
 }
+/* Date en toutes lettres en luxembourgeois : « Freideg, den éischte Januar ».
+   Ordinal : jusqu'à 19, -t (zweet, nonzéngt) ; à partir de 20, -st (zwanzegst, drëssegst).
+   Article : « den » devant voyelle ou n, d, t, z, h, sinon « de » (règle du n).
+   Fin -en de l'ordinal : gardée devant voyelle ou n, d, t, z, h (den éischten Abrëll), sinon -e (den éischte Januar). */
+const ORD = ['', 'éischt', 'zweet', 'drëtt', 'véiert', 'fënneft', 'sechst', 'siwent', 'aacht', 'néngt', 'zéngt', 'eeleft', 'zwieleft', 'dräizéngt', 'véierzéngt',
+  'fofzéngt', 'siechzéngt', 'siwwenzéngt', 'uechtzéngt', 'nonzéngt', 'zwanzegst', 'eenanzwanzegst', 'zweeanzwanzegst', 'dräianzwanzegst', 'véieranzwanzegst',
+  'fënnefanzwanzegst', 'sechsanzwanzegst', 'siwenanzwanzegst', 'aachtanzwanzegst', 'nénganzwanzegst', 'drëssegst', 'eenandrëssegst'];
+const garderN = mot => /^[aeiouäéëöüàâèêîôûndtzh]/i.test(mot);
+function dateLettres(iso, avecJour){
+  const p = parts(iso), o = ORD[p.j], mois = MOIS.lb[p.m - 1];
+  return (avecJour ? JOURS.lb[p.js] + ', ' : '') + (garderN(o) ? 'den ' : 'de ') + o + (garderN(mois) ? 'en ' : 'e ') + mois;
+}
 const plusJours = (iso, n) => new Date(Date.parse(iso.slice(0, 10) + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const joursDuMois = (a, m) => new Date(Date.UTC(a, m, 0)).getUTCDate();
 function decalage(jourIso){
@@ -88,7 +100,7 @@ const T = {
     en: ['Every morning, around 6:30, three new words arrive.', 'Every noun comes with its article and gender: m (masculine), f (feminine), n (neuter). For verbs, the past tense is given.', 'Every month has a theme, from family in January to celebrations in December.', 'On Sundays, the week is reviewed: 21 words.'] },
   astuce: { lb: 'Tipp: liest d\'Sätz haart. Schreift d\'Wierder an e Carnet. Lauschtert dono Radio op Lëtzebuergesch: Dir héiert se ganz séier erëm.', fr: 'Astuce : lisez les phrases à voix haute. Notez les mots dans un carnet. Puis écoutez la radio en luxembourgeois : vous les entendrez très vite.', de: 'Tipp: Lesen Sie die Sätze laut. Schreiben Sie die Wörter in ein Heft. Hören Sie dann luxemburgisches Radio: Sie hören sie sehr schnell wieder.', en: 'Tip: read the sentences out loud. Write the words in a notebook. Then listen to Luxembourgish radio: you will hear them again very soon.' },
   livre: { lb: 'Fir weider ze goen', fr: 'Pour aller plus loin', de: 'Zum Weiterlernen', en: 'To go further' },
-  livreTxt: { lb: 'D\'Buch „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, iwwersat vum Jacqui Zimmer) ass e schéine Begleeder, mat Biller fir all Wuert. Et gëtt et an de Librairien zu Lëtzebuerg. De Challenge benotzt seng eege Lëscht a seng eege Sätz.',
+  livreTxt: { lb: 'D\'Buch „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, Iwwersetzung: Jacqui Zimmer) ass e schéine Begleeder, mat Biller fir all Wuert. Et gëtt et an de Librairien zu Lëtzebuerg. De Challenge benotzt seng eege Lëscht a seng eege Sätz.',
     fr: 'Le livre « Meng éischt dausend Wierder op Lëtzebuergesch » (Editions Schortgen, adaptation de Jacqui Zimmer) est un bon compagnon, avec une image pour chaque mot. On le trouve en librairie au Luxembourg. Le challenge utilise sa propre liste et ses propres phrases.',
     de: 'Das Buch „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, übersetzt von Jacqui Zimmer) ist ein schöner Begleiter, mit einem Bild zu jedem Wort. Es ist in Luxemburger Buchhandlungen erhältlich. Die Challenge nutzt eine eigene Liste und eigene Sätze.',
     en: 'The book "Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, translated by Jacqui Zimmer) is a great companion, with a picture for every word. It is available in bookshops in Luxembourg. The challenge uses its own list and its own sentences.' },
@@ -97,6 +109,12 @@ const T = {
   programme: { lb: 'D\'Themen vum Joer', fr: 'Les thèmes de l\'année', de: 'Die Themen des Jahres', en: 'The themes of the year' },
   fini: { lb: 'Bravo! De Challenge 2027 ass eriwwer: 1.095 Wierder.', fr: 'Bravo ! Le Challenge 2027 est terminé : 1 095 mots.', de: 'Bravo! Die Challenge 2027 ist vorbei: 1.095 Wörter.', en: 'Well done! Challenge 2027 is over: 1,095 words.' },
   sourcesTxt: { lb: 'D\'Wierder, d\'Sätz an d\'Iwwersetzunge sinn vu Kuck mol!. Fir d\'Schreifweis an d\'Aussprooch: de Lëtzebuerger Online Dictionnaire (lod.lu).', fr: 'Les mots, les phrases et les traductions sont de Kuck mol!. Pour l\'orthographe et la prononciation : le dictionnaire officiel en ligne (lod.lu).', de: 'Wörter, Sätze und Übersetzungen stammen von Kuck mol!. Für Schreibweise und Aussprache: das offizielle Online-Wörterbuch (lod.lu).', en: 'Words, sentences and translations are by Kuck mol!. For spelling and pronunciation: the official online dictionary (lod.lu).' },
+  datum: { lb: 'D\'Datum op Lëtzebuergesch', fr: 'La date en luxembourgeois', de: 'Das Datum auf Luxemburgisch', en: 'The date in Luxembourgish' },
+  ausgeschriwwen: { lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' },
+  regelDatum: { lb: ['Bis 19 kritt d\'Zuel -t: den zweeten, den nonzéngten.', 'Vun 20 un kritt se -st: den zwanzegsten, den drëssegsten.', 'De Schluss -en bleift virun engem Vokal oder virun n, d, t, z, h: den éischten Abrëll, den zweeten Dezember. Soss fält den -n ewech: den éischte Januar.', 'Den Artikel: „den" virun engem Vokal oder virun n, d, t, z, h (den aachten), soss „de" (de véierten).', '2027 = zweedausendsiwenanzwanzeg.'],
+    fr: ['Jusqu\'à 19, le nombre prend -t : den zweeten (le 2), den nonzéngten (le 19).', 'À partir de 20, il prend -st : den zwanzegsten (le 20), den drëssegsten (le 30).', 'La fin -en reste devant une voyelle ou devant n, d, t, z, h : den éischten Abrëll (le 1er avril), den zweeten Dezember. Sinon, le -n tombe : den éischte Januar (le 1er janvier).', 'L\'article : « den » devant une voyelle ou devant n, d, t, z, h (den aachten, le 8), sinon « de » (de véierten, le 4).', '2027 se dit zweedausendsiwenanzwanzeg.'],
+    de: ['Bis 19 bekommt die Zahl -t: den zweeten (der 2.), den nonzéngten (der 19.).', 'Ab 20 bekommt sie -st: den zwanzegsten (der 20.), den drëssegsten (der 30.).', 'Die Endung -en bleibt vor einem Vokal oder vor n, d, t, z, h: den éischten Abrëll (der 1. April), den zweeten Dezember. Sonst fällt das -n weg: den éischte Januar (der 1. Januar).', 'Der Artikel: „den" vor einem Vokal oder vor n, d, t, z, h (den aachten, der 8.), sonst „de" (de véierten, der 4.).', '2027 heißt zweedausendsiwenanzwanzeg.'],
+    en: ['Up to 19, the number takes -t: den zweeten (the 2nd), den nonzéngten (the 19th).', 'From 20, it takes -st: den zwanzegsten (the 20th), den drëssegsten (the 30th).', 'The ending -en stays before a vowel or before n, d, t, z, h: den éischten Abrëll (1 April), den zweeten Dezember. Otherwise the -n drops: den éischte Januar (1 January).', 'The article: "den" before a vowel or before n, d, t, z, h (den aachten, the 8th), otherwise "de" (de véierten, the 4th).', '2027 is said zweedausendsiwenanzwanzeg.'] },
   accVoir: { lb: 'All d\'Wierder', fr: 'Voir tous les mots', de: 'Alle Wörter', en: 'See all the words' },
   accTitre: { lb: 'Challenge 2027: d\'Wierder vun haut', fr: 'Challenge 2027 : les mots du jour', de: 'Challenge 2027: die Wörter von heute', en: 'Challenge 2027: today\'s words' },
   accAvant: { lb: '1.000 Wierder an engem Joer, dräi pro Dag. Start e Freideg, den 1. Januar.', fr: '1 000 mots en un an, trois par jour. Départ le vendredi 1er janvier.', de: '1.000 Wörter in einem Jahr, drei pro Tag. Start am Freitag, 1. Januar.', en: '1,000 words in one year, three a day. Starts on Friday 1 January.' },
@@ -160,6 +178,11 @@ module.exports = function fabriquer(ctx){
   const ligneMot = (m, l) => '<li>' + etiquette(m, l) + '<span class="ch-l-lb" lang="lb">' + motLb(m) + '</span><span class="ch-l-tr">' + esc(l === 'lb' ? m.fr + ' · ' + m.de + ' · ' + m.en : m[l]) + '</span></li>';
   const ancre = j => 'd-' + j.date;
 
+  /* La date du jour en toutes lettres, avec la règle */
+  const tradDate = { fr: iso => 'Nous sommes le ' + dateTxt(iso, 'fr', true) + '.', de: iso => 'Heute ist ' + dateTxt(iso, 'de', true) + '.', en: iso => 'Today is ' + dateTxt(iso, 'en', true) + '.' };
+  const blocDate = (j, l) => '<div class="ch-datum"><span class="ch-etiq">' + esc(tr('datum', l)) + '</span><p class="ch-datum-lb" lang="lb">Haut ass ' + esc(dateLettres(j.date, true)) + '.</p>' +
+    '<p class="ch-datum-ch" lang="lb">' + esc(dateTxt(j.date, 'lb', true)) + '</p>' + (l === 'lb' ? '' : '<p class="ch-datum-tr">' + esc(tradDate[l](j.date)) + '</p>') +
+    '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Wéi seet een den Datum?' : l === 'fr' ? 'La règle de la date' : l === 'de' ? 'Die Regel für das Datum' : 'The date rule') + '</summary><ul>' + T.regelDatum[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details></div>';
   function corps(l){
     let h = '';
     if (avant || !auj) {
@@ -172,7 +195,7 @@ module.exports = function fabriquer(ctx){
         (auj.date === FIN ? '<p class="ch-grand">' + esc(tr('fini', l)) + '</p>' : '') + '</section>';
       h += '<section class="ch-bloc ch-auj" id="haut"><h2><span lang="lb">' + esc(T.haut.lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(tr('haut', l)) + '</small>') + '</h2>' +
         '<p class="ch-quand"><time datetime="' + auj.date + '">' + esc(dateTxt(auj.date, l, true)) + '</time> · ' + esc(tr('theme', l)) + dp(l) + '<span lang="lb">' + esc(m.theme.lb) + '</span>' + (l === 'lb' ? '' : ' (' + esc(m.theme[l]) + ')') + '</p>' +
-        '<ul class="ch-cartes">' + auj.mots.map(x => carteMot(x, l)).join('') + '</ul></section>';
+        '<ul class="ch-cartes">' + auj.mots.map(x => carteMot(x, l)).join('') + '</ul>' + blocDate(auj, l) + '</section>';
       /* Le dimanche : révision des 7 derniers jours (21 mots) */
       if (p.js === 0) {
         const semaine = visibles.slice(-7);
@@ -192,7 +215,7 @@ module.exports = function fabriquer(ctx){
         if (!js.length) return;
         const ouvert = auj && m.n === parts(auj.date).m;
         h += '<details class="ch-mois"' + (ouvert ? ' open' : '') + '><summary><span>' + esc(MOIS[l][m.n - 1]) + ' 2027</span><span lang="lb">' + esc(m.theme.lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(m.theme[l]) + '</small>') + '<em>' + js.length * 3 + ' ' + esc(tr('wierder', l)) + '</em></summary>' +
-          js.slice().reverse().map(j => '<div class="ch-jour" id="' + ancre(j) + '"><h3><time datetime="' + j.date + '">' + esc(dateTxt(j.date, l, true)) + '</time></h3><ul class="ch-liste">' + j.mots.map(x => ligneMot(x, l)).join('') + '</ul></div>').join('') + '</details>';
+          js.slice().reverse().map(j => '<div class="ch-jour" id="' + ancre(j) + '"><h3><time datetime="' + j.date + '">' + esc(dateTxt(j.date, l, true)) + '</time> <small lang="lb" title="' + att(tr('ausgeschriwwen', l)) + '">' + esc(dateLettres(j.date, false)) + '</small></h3><ul class="ch-liste">' + j.mots.map(x => ligneMot(x, l)).join('') + '</ul></div>').join('') + '</details>';
       });
       h += '</section>';
     }
@@ -235,4 +258,5 @@ module.exports = function fabriquer(ctx){
   return { maj: auj ? auj.date : '2026-12-30', u, accueil, nbJours: tous.length };
 };
 module.exports.SLUG = SLUG;
-module.exports.lire = lire;   /* pour vérifier les fichiers sans construire le site */
+module.exports.lire = lire;
+module.exports.dateLettres = dateLettres;   /* pour vérifier les fichiers sans construire le site */
