@@ -202,11 +202,15 @@ module.exports = function fabriquer(ctx){
     const ld = jsonld([{ '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Kuck mol!' },
       { '@type': 'WebPage', '@id': ici, url: ici, name: tr('titre', l), description: tr('desc', l), inLanguage: l, isPartOf: { '@id': SITE + '/#site' }, dateModified: D.collecte,
         isBasedOn: SOURCES.map(s => s[2]) }]);
-    const jourTxt = { lb: 'Haut ass ' + date(auj, 'lb', { avecJour: true, annee: true }) + '.', fr: 'Nous sommes le ' + date(auj, 'fr', { avecJour: true, annee: true }) + '.', de: 'Heute ist ' + date(auj, 'de', { avecJour: true, annee: true }) + '.', en: 'Today is ' + date(auj, 'en', { avecJour: true, annee: true }) + '.' };
+    /* Bloc de la date : celui du jour de la collecte et des 2 jours suivants. live.js affiche celui du jour
+       (heure de Luxembourg), pour que la date change à minuit même si la page n'a pas encore été reconstruite. */
+    const jourTxt = j => ({ lb: 'Haut ass ' + date(j, 'lb', { avecJour: true, annee: true }) + '.', fr: 'Nous sommes le ' + date(j, 'fr', { avecJour: true, annee: true }) + '.', de: 'Heute ist ' + date(j, 'de', { avecJour: true, annee: true }) + '.', en: 'Today is ' + date(j, 'en', { avecJour: true, annee: true }) + '.' });
+    const plus = (j, n) => new Date(utc(j) + n * 864e5).toISOString().slice(0, 10);
     const majTxt = tr('maj', l) + ' ' + date(auj, l === 'lb' ? 'lb' : l, { art: false, annee: true }) + ' ' + tr('a', l) + ' ' + heureLux(D.collecte);
     const regle = '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Widderhuelung: wéi seet een den Datum?' : l === 'fr' ? 'Révision : comment dire la date ?' : l === 'de' ? 'Wiederholung: Wie sagt man das Datum?' : 'Review: how do you say the date?') + '</summary><ul>' + CH.REGEL_DATUM[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>';
-    const lettres = '<p class="lv-lettres"><span class="lv-etiq">' + esc({ lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' }[l]) + '</span><span lang="lb">Haut ass ' + esc(CH.dateLettres(auj, true)) + '.</span></p>';
-    const corps = '<div class="lv-jour">' + phrase(jourTxt.lb, jourTxt, l) + lettres + regle + '</div>' +
+    const lettres = j => '<p class="lv-lettres"><span class="lv-etiq">' + esc({ lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' }[l]) + '</span><span lang="lb">Haut ass ' + esc(CH.dateLettres(j, true)) + '.</span></p>';
+    const blocJour = [0, 1, 2].map(n => { const j = plus(auj, n), t = jourTxt(j); return '<div class="lv-jour-date" data-jour="' + j + '"' + (n ? ' hidden' : '') + '>' + phrase(t.lb, t, l) + lettres(j) + '</div>'; }).join('');
+    const corps = '<div class="lv-jour">' + blocJour + regle + '</div>' +
       '<div class="lv-grille">' + carte('wieder', 'wieder', carteMeteo(l), l) + carte('feierdeeg', 'fester', carteFetes(l), l) + carte('autobunnen', 'autob', carteRoutes(l), l) + '</div>' +
       '<p class="lv-renvoi"><a href="{{challenge}}">' + esc(tr('renvoi', l)) + '</a></p>' +
       '<section class="lv-sources"><h2>' + esc(tr('sources', l)) + '</h2><p>' + esc(tr('avert', l)) + '</p><ul>' + SOURCES.map(s => '<li><a href="' + s[2] + '" rel="noopener">' + esc(s[0]) + '</a> (' + esc(s[1]) + ')</li>').join('') + '</ul></section>';

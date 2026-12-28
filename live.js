@@ -2,6 +2,15 @@
 (function(){
   var p = document.querySelector('.lv-ancien');
   if (p) { var t = Date.parse(p.getAttribute('data-collecte')); if (t && Date.now() - t > 3 * 3600e3) p.hidden = false; }
+  /* Date du jour : afficher le bloc du jour à Luxembourg, et basculer à minuit si la page reste ouverte */
+  var blocs = document.querySelectorAll('.lv-jour-date');
+  function jourLux(){ try { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Luxembourg' }); } catch (e) { return ''; } }
+  function majJour(){
+    var j = jourLux(), trouve = false, i;
+    for (i = 0; i < blocs.length; i++) if (blocs[i].getAttribute('data-jour') === j) trouve = true;
+    if (trouve) for (i = 0; i < blocs.length; i++) blocs[i].hidden = blocs[i].getAttribute('data-jour') !== j;
+  }
+  if (blocs.length > 1) { majJour(); setInterval(majJour, 60000); }
   document.addEventListener('click', function(e){
     var b = e.target.closest && e.target.closest('.lv-cam-btn'); if (!b) return;
     var f = b.parentNode, id = f.getAttribute('data-cam'), img = new Image();
