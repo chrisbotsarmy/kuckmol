@@ -603,3 +603,9 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 .ch-top5 span{color:var(--ink-2)}
 .ch-liens{margin:8px 0 0;padding-left:20px}
 .ch-liens a{color:#05628c;font-weight:700}
+.ch-top5 li{padding:10px 0}
+.ch-top5-tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:6px}
+.ch-top5-tete .ch-g{align-self:center}
+.ch-top5-tr{color:var(--ink-2)}
+.ch-top5 .ch-ex{margin-top:4px}
+.ch-top5 .ch-g{color:#fff}
