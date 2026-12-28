@@ -12,8 +12,8 @@
 <meta name="theme-color" content="#0a1626">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/archivo-latin.woff2" crossorigin>
 <link rel="preload" as="image" href="/img/hero-nuit.webp">
-<link rel="stylesheet" href="/style.css?v=18">
-<script src="/i18n.js?v=17"></script>
+<link rel="stylesheet" href="/style.css?v=20">
+<script src="/i18n.js?v=18"></script>
 <!--JSONLD-->
 </head>
 <body>
@@ -27,6 +27,8 @@
     </a>
     <nav class="menu" id="menu" aria-label="Menu">
       <a href="./" aria-current="page" data-i18n="nav_tv" data-keep-lang>Télé et radio</a>
+      <a href="{{haut}}" data-i18n="nav_haut">Haut</a>
+      <a href="{{challenge}}" data-i18n="nav_challenge">Challenge 2027</a>
       <a href="ressources.html" data-i18n="nav_learn" data-keep-lang>Apprendre</a>
       <a href="blog/" data-i18n="nav_blog" data-keep-lang>Blog</a>
     </nav>
@@ -96,6 +98,10 @@
     <ul class="grille radio" id="g-radio-other"></ul>
     <p class="maj" id="maj"></p>
   </div>
+</section>
+
+<section class="acc-duo">
+  <div class="wrap acc-grille" id="acc-duo"></div>
 </section>
 
 <section class="bande">
@@ -194,7 +200,7 @@
   <div class="wrap">
     <div class="pied-marque"><a class="logo" href="./" data-keep-lang><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 86 L24 108 L52 88 Z" fill="#fff"/><rect x="6" y="10" width="108" height="82" rx="24" fill="#fff"/><clipPath id="lgp"><rect x="12" y="16" width="96" height="70" rx="19"/></clipPath><g clip-path="url(#lgp)"><rect x="12" y="16" width="96" height="24" fill="#ef3340"/><rect x="12" y="40" width="96" height="23" fill="#fff"/><rect x="12" y="63" width="96" height="23" fill="#00a1de"/></g><circle cx="60" cy="51" r="21" fill="#0a1626"/><path d="M53 40 L72 51 L53 62 Z" fill="#fff"/></svg><span>Kuck mol!</span></a><p data-i18n="tagline"></p></div>
     <div>
-      <p class="pied-liens"><a href="./" data-i18n="nav_tv"></a><a href="ressources.html" data-i18n="nav_learn"></a><a href="blog/" data-i18n="nav_blog"></a></p>
+      <p class="pied-liens"><a href="./" data-i18n="nav_tv"></a><a href="{{haut}}" data-i18n="nav_haut"></a><a href="{{challenge}}" data-i18n="nav_challenge"></a><a href="ressources.html" data-i18n="nav_learn"></a><a href="blog/" data-i18n="nav_blog"></a></p>
       <p data-i18n="foot_about"></p>
       <p class="pied-gratuit" data-i18n="foot_free"></p>
       <p class="auteur contact"><span data-i18n="foot_contact"></span> <a href="mailto:moien@kuckmol.lu">moien@kuckmol.lu</a></p>

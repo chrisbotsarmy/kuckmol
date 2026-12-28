@@ -1,0 +1,42 @@
+titre: Challenge 2027: learn 1,000 Luxembourgish words in one year
+description: Three words a day, with gender and a simple sentence: the Kuck mol! Challenge 2027 to learn 1,000 Luxembourgish words. Free, starting on 1 January.
+chapo: Three words a day. By the end of the year, over 1,000 words. The challenge starts on 1 January, and it's free.
+slug: challenge-2027-1000-luxembourgish-words
+---
+<p>Learning a language starts with learning words. In 2027, Kuck mol! is launching a simple challenge: 1,000 Luxembourgish words in one year. The maths is reassuring: that's fewer than three words a day.</p>
+
+<h2>How does Challenge 2027 work?</h2>
+<ul>
+<li>Every morning, before 6:30, three new words appear on <a href="{{challenge}}">the challenge page</a>.</li>
+<li>Each word comes with its article, gender, plural and a short example sentence.</li>
+<li>Each month has a theme: family and home in January, food and drink in February, all the way to celebrations in December.</li>
+<li>On Sundays, the page reviews the week's 21 words, so you can catch up on a missed day.</li>
+<li>Every day, the date is also written out in words, with the rule behind it.</li>
+</ul>
+<p>At three words a day, the year ends with 1,095 words. There's room to spare.</p>
+
+<h2>Why children's words?</h2>
+<p>The tip comes from a teacher at the INL, the Institut national des langues, during an orientation day: learn words the way a child does, one theme at a time. The Kuck mol! team tried it, and it works. These are the words you hear most often: at the bakery, on the radio or in {{article:2027-01-26-fox-a-fonsi|cartoons}}.</p>
+<p>One book does this job very well: "Meng éischt dausend Wierder op Lëtzebuergesch", adapted by Jacqui Zimmer from the picture dictionary by Heather Amery and Stephen Cartwright (Editions Schortgen). It's available in bookshops in Luxembourg. The challenge doesn't copy its list: it offers its own words and its own sentences. The two go well together.</p>
+
+<div class="encadre"><b>Remember</b><p>Three words a day are enough to know over 1,000 words in a year. The secret is doing a little every day.</p></div>
+
+<h2>Seven words to get started</h2>
+<ul>
+<li><strong>d'Wuert</strong>: the word (plural: d'Wierder)</li>
+<li><strong>d'Joer</strong>: the year</li>
+<li><strong>all Dag</strong>: every day</li>
+<li><strong>léieren</strong>: to learn</li>
+<li><strong>widderhuelen</strong>: to repeat, to revise</li>
+<li><strong>d'Buch</strong>: the book</li>
+<li><strong>d'Erausfuerderung</strong>: the challenge</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Ech léieren all Dag dräi Wierder.</em> I learn three words every day.</li>
+<li><em>Wéi vill Wierder kenns du schonn?</em> How many words do you already know?</li>
+<li><em>Muer widderhuelen ech d'Wierder vun haut.</em> Tomorrow I'll revise today's words.</li>
+</ul>
+
+<p>For a {{article:2027-01-19-10-mots|good start}}, learn the basic words first. And to hear all these words in real life, Luxembourgish TV and radio are <a href="{{home}}">live here</a>, for free.</p>

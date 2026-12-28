@@ -1,0 +1,42 @@
+titre: Challenge 2027: 1.000 luxemburgische Wörter in einem Jahr
+description: Drei Wörter pro Tag, mit Geschlecht und einem einfachen Satz: die Challenge 2027 von Kuck mol!, um 1.000 Wörter Luxemburgisch zu lernen. Kostenlos, ab dem 1. Januar.
+chapo: Drei Wörter pro Tag. Am Ende des Jahres sind es über 1.000 Wörter. Die Challenge beginnt am 1. Januar, kostenlos.
+slug: challenge-2027-1000-woerter-luxemburgisch
+---
+<p>Eine Sprache lernen heißt zuerst: Wörter lernen. 2027 startet Kuck mol! eine einfache Challenge: 1.000 Wörter Luxemburgisch in einem Jahr. Die Rechnung beruhigt: Das sind weniger als drei Wörter pro Tag.</p>
+
+<h2>Wie funktioniert die Challenge 2027?</h2>
+<ul>
+<li>Jeden Morgen vor 6.30 Uhr erscheinen drei neue Wörter auf <a href="{{challenge}}">der Seite der Challenge</a>.</li>
+<li>Jedes Wort steht mit Artikel, Geschlecht, Plural und einem kurzen Beispielsatz.</li>
+<li>Jeder Monat hat ein Thema: Familie und Zuhause im Januar, Essen und Trinken im Februar, bis zu den Festen im Dezember.</li>
+<li>Sonntags wiederholt die Seite die 21 Wörter der Woche. So lässt sich ein verpasster Tag nachholen.</li>
+<li>Jeden Tag steht auch das Datum ausgeschrieben da, mit der passenden Regel.</li>
+</ul>
+<p>Mit drei Wörtern pro Tag kommen am Jahresende 1.095 Wörter zusammen. Es bleibt also Spielraum.</p>
+
+<h2>Warum Wörter wie für Kinder?</h2>
+<p>Der Tipp stammt von einer Lehrkraft des INL, des Institut national des langues, bei einem Orientierungstag: Wörter lernen wie ein Kind, Thema für Thema. Das Team von Kuck mol! hat es ausprobiert, und es funktioniert. Es sind die Wörter, die man am häufigsten hört: in der Bäckerei, im Radio oder in {{article:2027-01-26-fox-a-fonsi|Zeichentrickfilmen}}.</p>
+<p>Ein Buch leistet hier gute Dienste: „Meng éischt dausend Wierder op Lëtzebuergesch", übertragen von Jacqui Zimmer nach dem Bildwörterbuch von Heather Amery und Stephen Cartwright (Editions Schortgen). Es ist in Luxemburger Buchhandlungen erhältlich. Die Challenge übernimmt seine Liste nicht, sondern bietet eigene Wörter und eigene Sätze. Beides ergänzt sich gut.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Drei Wörter pro Tag reichen, um in einem Jahr über 1.000 Wörter zu kennen. Das Geheimnis heißt Regelmäßigkeit.</p></div>
+
+<h2>Sieben Wörter für den Start</h2>
+<ul>
+<li><strong>d'Wuert</strong>: das Wort (Plural: d'Wierder)</li>
+<li><strong>d'Joer</strong>: das Jahr</li>
+<li><strong>all Dag</strong>: jeden Tag</li>
+<li><strong>léieren</strong>: lernen</li>
+<li><strong>widderhuelen</strong>: wiederholen</li>
+<li><strong>d'Buch</strong>: das Buch</li>
+<li><strong>d'Erausfuerderung</strong>: die Herausforderung</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Ech léieren all Dag dräi Wierder.</em> Ich lerne jeden Tag drei Wörter.</li>
+<li><em>Wéi vill Wierder kenns du schonn?</em> Wie viele Wörter kennst du schon?</li>
+<li><em>Muer widderhuelen ech d'Wierder vun haut.</em> Morgen wiederhole ich die Wörter von heute.</li>
+</ul>
+
+<p>Für einen {{article:2027-01-19-10-mots|guten Einstieg}} lernen Sie zuerst die wichtigsten Grundwörter. Und um all diese Wörter im echten Leben zu hören: Fernsehen und Radio auf Luxemburgisch gibt es <a href="{{home}}">hier live</a>, kostenlos.</p>

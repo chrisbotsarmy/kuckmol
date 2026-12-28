@@ -1,0 +1,42 @@
+titre: Challenge 2027 : apprendre 1 000 mots de luxembourgeois en un an
+description: Trois mots par jour, avec le genre et une phrase simple : le défi 2027 de Kuck mol! pour apprendre 1 000 mots de luxembourgeois. Gratuit, dès le 1er janvier.
+chapo: Trois mots par jour. À la fin de l'année, plus de 1 000 mots. Le défi commence le 1er janvier, gratuitement.
+slug: challenge-2027-1000-mots-luxembourgeois
+---
+<p>Apprendre une langue, c'est d'abord apprendre des mots. En 2027, Kuck mol! lance un défi simple : 1 000 mots de luxembourgeois en un an. Le calcul est rassurant : cela fait moins de 3 mots par jour.</p>
+
+<h2>Comment fonctionne le Challenge 2027 ?</h2>
+<ul>
+<li>Chaque matin, avant 6 h 30, trois nouveaux mots arrivent sur <a href="{{challenge}}">la page du challenge</a>.</li>
+<li>Chaque mot a son article, son genre, son pluriel et une petite phrase.</li>
+<li>Chaque mois a son thème : la famille et la maison en janvier, manger et boire en février, jusqu'aux fêtes en décembre.</li>
+<li>Le dimanche, la page récapitule les 21 mots de la semaine, pour rattraper un jour manqué.</li>
+<li>Chaque jour, la date est aussi écrite en toutes lettres en luxembourgeois, avec la règle.</li>
+</ul>
+<p>À 3 mots par jour, l'année se termine avec 1 095 mots. Il y a de la marge.</p>
+
+<h2>Pourquoi des mots « d'enfant » ?</h2>
+<p>Le conseil vient d'un professeur de l'INL, l'Institut national des langues, lors d'une journée d'orientation : apprendre les mots comme un enfant, thème par thème. L'équipe de Kuck mol! l'a suivi, et ça marche. Ce sont les mots qu'on entend le plus, à la boulangerie, à la radio ou dans {{article:2027-01-26-fox-a-fonsi|les dessins animés}}.</p>
+<p>Un livre fait très bien ce travail : « Meng éischt dausend Wierder op Lëtzebuergesch », adapté par Jacqui Zimmer d'après l'imagier de Heather Amery et Stephen Cartwright (Editions Schortgen). On le trouve en librairie au Luxembourg. Le challenge ne reprend pas sa liste : il propose ses propres mots et ses propres phrases. Les deux se complètent.</p>
+
+<div class="encadre"><b>À retenir</b><p>Trois mots par jour suffisent pour dépasser 1 000 mots en un an. Le secret, c'est la régularité.</p></div>
+
+<h2>Sept mots pour démarrer</h2>
+<ul>
+<li><strong>d'Wuert</strong> : le mot (pluriel : d'Wierder)</li>
+<li><strong>d'Joer</strong> : l'année</li>
+<li><strong>all Dag</strong> : chaque jour</li>
+<li><strong>léieren</strong> : apprendre</li>
+<li><strong>widderhuelen</strong> : répéter, réviser</li>
+<li><strong>d'Buch</strong> : le livre</li>
+<li><strong>d'Erausfuerderung</strong> : le défi</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Ech léieren all Dag dräi Wierder.</em> J'apprends trois mots chaque jour.</li>
+<li><em>Wéi vill Wierder kenns du schonn?</em> Combien de mots connais-tu déjà ?</li>
+<li><em>Muer widderhuelen ech d'Wierder vun haut.</em> Demain, je révise les mots d'aujourd'hui.</li>
+</ul>
+
+<p>Pour {{article:2027-01-19-10-mots|bien démarrer}}, commencez par les mots de base. Et pour entendre tous ces mots dans la vraie vie, la télé et les radios en luxembourgeois sont <a href="{{home}}">en direct ici</a>, gratuitement.</p>

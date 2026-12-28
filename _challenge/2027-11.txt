@@ -1,0 +1,91 @@
+# Zuelen, Auer a Formalitéiten | Les chiffres, l'heure et les démarches | Zahlen, Uhrzeit und Behördengänge | Numbers, time and paperwork
+num | eent | - | un | eins | one | Ech hätt gär ee Kaffi an eng Taass Téi. | Je voudrais un café et une tasse de thé. | Ich hätte gern einen Kaffee und eine Tasse Tee. | I'd like a coffee and a cup of tea.
+num | zwee | - | deux | zwei | two | Ech hunn zwee Bridder an zwou Schwësteren. | J'ai deux frères et deux sœurs. | Ich habe zwei Brüder und zwei Schwestern. | I have two brothers and two sisters.
+num | dräi | - | trois | drei | three | All Dag dräi nei Wierder. | Chaque jour, trois nouveaux mots. | Jeden Tag drei neue Wörter. | Three new words every day.
+num | véier | - | quatre | vier | four | Lëtzebuerg huet véier Nopeschlänner? Neen, dräi! | Le Luxembourg a quatre pays voisins ? Non, trois ! | Hat Luxemburg vier Nachbarländer? Nein, drei! | Does Luxembourg have four neighbouring countries? No, three!
+num | fënnef | - | cinq | fünf | five | De Bus kënnt a fënnef Minutten. | Le bus arrive dans cinq minutes. | Der Bus kommt in fünf Minuten. | The bus is coming in five minutes.
+num | sechs | - | six | sechs | six | Mir sinn zu sechs um Dësch. | Nous sommes six à table. | Wir sind zu sechst am Tisch. | There are six of us at the table.
+num | siwen | - | sept | sieben | seven | Eng Woch huet siwen Deeg. | Une semaine a sept jours. | Eine Woche hat sieben Tage. | A week has seven days.
+num | aacht | - | huit | acht | eight | D'Schoul fänkt um aacht Auer un. | L'école commence à huit heures. | Die Schule beginnt um acht Uhr. | School starts at eight o'clock.
+num | néng | - | neuf | neun | nine | Mäi Jong ass néng Joer al. | Mon fils a neuf ans. | Mein Sohn ist neun Jahre alt. | My son is nine years old.
+num | zéng | - | dix | zehn | ten | Ech kann op Lëtzebuergesch bis zéng zielen. | Je sais compter jusqu'à dix en luxembourgeois. | Ich kann auf Luxemburgisch bis zehn zählen. | I can count to ten in Luxembourgish.
+num | zwanzeg | - | vingt | zwanzig | twenty | Dat kascht zwanzeg Euro. | Ça coûte vingt euros. | Das kostet zwanzig Euro. | That costs twenty euros.
+num | honnert | - | cent | hundert | hundred | Op der Autobunn fiert een honnert an drësseg. | Sur l'autoroute, on roule à cent trente. | Auf der Autobahn fährt man hundertdreißig. | On the motorway you drive at a hundred and thirty.
+num | dausend | - | mille | tausend | thousand | Dëst Joer léiere mir dausend Wierder. | Cette année, nous apprenons mille mots. | Dieses Jahr lernen wir tausend Wörter. | This year we're learning a thousand words.
+adj | éischt | - | premier | erste | first | Dat ass meng éischt Kéier zu Veianen. | C'est la première fois que je viens à Vianden. | Das ist mein erstes Mal in Vianden. | This is my first time in Vianden.
+v | zielen | huet gezielt | compter | zählen | to count | D'Kand huet bis honnert gezielt. | L'enfant a compté jusqu'à cent. | Das Kind hat bis hundert gezählt. | The child counted to a hundred.
+v | rechnen | huet gerechent | calculer | rechnen | to calculate | Ech hunn d'Rechnung nach eng Kéier gerechent. | J'ai recalculé la facture. | Ich habe die Rechnung noch einmal nachgerechnet. | I checked the bill again.
+f | Zuel | Zuelen | le nombre, le chiffre | die Zahl | number | Siwen ass meng Gléckszuel. | Sept est mon chiffre porte-bonheur. | Sieben ist meine Glückszahl. | Seven is my lucky number.
+f | Hallschent | - | la moitié | die Hälfte | half | D'Hallschent vum Kuch ass fir dech. | La moitié du gâteau est pour toi. | Die Hälfte vom Kuchen ist für dich. | Half of the cake is for you.
+f | Stonn | Stonnen | l'heure (durée) | die Stunde | hour | De Cours dauert zwou Stonnen. | Le cours dure deux heures. | Der Kurs dauert zwei Stunden. | The class lasts two hours.
+f | Minutt | Minutten | la minute | die Minute | minute | Waart w.e.g. eng Minutt. | Attendez une minute, s'il vous plaît. | Warten Sie bitte eine Minute. | Please wait a minute.
+f | Sekonn | Sekonnen | la seconde | die Sekunde | second | Ech sinn an zéng Sekonnen do! | J'arrive dans dix secondes ! | Ich bin in zehn Sekunden da! | I'll be there in ten seconds!
+m | Dag | Deeg | le jour | der Tag | day | Schéinen Dag nach! | Bonne journée ! | Schönen Tag noch! | Have a nice day!
+f | Woch | Wochen | la semaine | die Woche | week | Nächst Woch hunn ech Congé. | La semaine prochaine, je suis en congé. | Nächste Woche habe ich Urlaub. | I'm on leave next week.
+m | Mount | Méint | le mois | der Monat | month | De Loyer bezuele mir all Mount. | Nous payons le loyer chaque mois. | Die Miete zahlen wir jeden Monat. | We pay the rent every month.
+n | Joer | Joren | l'année | das Jahr | year | Ech wunne fënnef Joer zu Lëtzebuerg. | J'habite au Luxembourg depuis cinq ans. | Ich wohne seit fünf Jahren in Luxemburg. | I've lived in Luxembourg for five years.
+m | Kalenner | - | le calendrier | der Kalender | calendar | Ech schreiwen de Rendez-vous an de Kalenner. | J'écris le rendez-vous dans le calendrier. | Ich schreibe den Termin in den Kalender. | I'm writing the appointment in the calendar.
+m | Datum | - | la date | das Datum | date | Wat fir een Datum hu mir haut? | Quelle date sommes-nous aujourd'hui ? | Welches Datum haben wir heute? | What's the date today?
+m | Moien | - | le matin | der Morgen | morning | De Moien drénken ech ëmmer e Kaffi. | Le matin, je bois toujours un café. | Morgens trinke ich immer einen Kaffee. | I always drink a coffee in the morning.
+m | Mëtteg | - | le midi | der Mittag | midday | Um Mëtteg iesse mir an der Kantin. | À midi, nous mangeons à la cantine. | Mittags essen wir in der Kantine. | At midday we eat in the canteen.
+m | Nomëtteg | - | l'après-midi | der Nachmittag | afternoon | De Nomëtteg gi mir spadséieren. | Cet après-midi, nous allons nous promener. | Heute Nachmittag gehen wir spazieren. | This afternoon we're going for a walk.
+m | Owend | - | le soir | der Abend | evening | Gudden Owend! | Bonsoir ! | Guten Abend! | Good evening!
+f | Nuecht | Nuechten | la nuit | die Nacht | night | Gutt Nuecht, schlof gutt! | Bonne nuit, dors bien ! | Gute Nacht, schlaf gut! | Good night, sleep well!
+f | Mëtternuecht | - | minuit | die Mitternacht | midnight | Um Mëtternuecht fänkt dat neit Joer un. | À minuit, la nouvelle année commence. | Um Mitternacht beginnt das neue Jahr. | The new year begins at midnight.
+adv | gëschter | - | hier | gestern | yesterday | Gëschter hunn ech de Bus verpasst. | Hier, j'ai raté le bus. | Gestern habe ich den Bus verpasst. | I missed the bus yesterday.
+adv | haut | - | aujourd'hui | heute | today | Haut ass Méindeg. | Aujourd'hui, c'est lundi. | Heute ist Montag. | Today is Monday.
+adv | muer | - | demain | morgen | tomorrow | Bis muer! | À demain ! | Bis morgen! | See you tomorrow!
+m | Méindeg | - | lundi | der Montag | Monday | E Méindeg fänkt d'Woch un. | Le lundi, la semaine commence. | Am Montag beginnt die Woche. | The week starts on Monday.
+m | Dënschdeg | - | mardi | der Dienstag | Tuesday | Den Dënschdeg hunn ech Cours. | Mardi, j'ai cours. | Am Dienstag habe ich Unterricht. | I have class on Tuesday.
+m | Mëttwoch | - | mercredi | der Mittwoch | Wednesday | E Mëttwoch Nomëtteg ass keng Schoul. | Le mercredi après-midi, il n'y a pas école. | Mittwochnachmittags ist keine Schule. | There's no school on Wednesday afternoons.
+m | Donneschdeg | - | jeudi | der Donnerstag | Thursday | Den Donneschdeg gi mir an de Kino. | Jeudi, nous allons au cinéma. | Am Donnerstag gehen wir ins Kino. | We're going to the cinema on Thursday.
+m | Freideg | - | vendredi | der Freitag | Friday | Endlech Freideg! | Enfin vendredi ! | Endlich Freitag! | Finally Friday!
+m | Samschdeg | - | samedi | der Samstag | Saturday | E Samschdeg maachen ech den Akaf. | Le samedi, je fais les courses. | Am Samstag kaufe ich ein. | I do the shopping on Saturday.
+m | Sonndeg | - | dimanche | der Sonntag | Sunday | Sonndes sinn d'Geschäfter zou. | Le dimanche, les magasins sont fermés. | Sonntags sind die Geschäfte geschlossen. | The shops are closed on Sundays.
+m | Feierdag | Feierdeeg | le jour férié | der Feiertag | public holiday | Den éischte November ass e Feierdag. | Le premier novembre est un jour férié. | Der erste November ist ein Feiertag. | The first of November is a public holiday.
+ausdr | Véierel op | - | et quart | Viertel nach | quarter past | Et ass Véierel op dräi. | Il est trois heures et quart. | Es ist Viertel nach drei. | It's quarter past three.
+ausdr | hallwer | - | et demie (avant l'heure suivante) | halb | half past | Et ass hallwer véier. | Il est trois heures et demie. | Es ist halb vier. | It's half past three.
+ausdr | Wéi vill Auer ass et? | - | Quelle heure est-il ? | Wie spät ist es? | What time is it? | Entschëllegt, wéi vill Auer ass et? | Excusez-moi, quelle heure est-il ? | Entschuldigung, wie spät ist es? | Excuse me, what time is it?
+v | daueren | huet gedauert | durer | dauern | to last | De Film huet zwou Stonne gedauert. | Le film a duré deux heures. | Der Film hat zwei Stunden gedauert. | The film lasted two hours.
+adv | ëmmer | - | toujours | immer | always | De Bus ass ëmmer pünktlech. | Le bus est toujours à l'heure. | Der Bus ist immer pünktlich. | The bus is always on time.
+adv | ni | - | jamais | nie | never | Ech drénken ni Kaffi owes. | Je ne bois jamais de café le soir. | Ich trinke nie abends Kaffee. | I never drink coffee in the evening.
+adv | dacks | - | souvent | oft | often | Mir ginn dacks an de Bësch. | Nous allons souvent en forêt. | Wir gehen oft in den Wald. | We often go to the forest.
+adv | heiansdo | - | parfois | manchmal | sometimes | Heiansdo schwätzen ech Lëtzebuergesch op der Aarbecht. | Parfois, je parle luxembourgeois au travail. | Manchmal spreche ich Luxemburgisch bei der Arbeit. | Sometimes I speak Luxembourgish at work.
+adv | elo | - | maintenant | jetzt | now | Ech hunn elo keng Zäit. | Je n'ai pas le temps maintenant. | Ich habe jetzt keine Zeit. | I don't have time now.
+adv | spéider | - | plus tard | später | later | Ech ruffen dech spéider un. | Je t'appelle plus tard. | Ich rufe dich später an. | I'll call you later.
+adv | geschwënn | - | bientôt | bald | soon | Bis geschwënn! | À bientôt ! | Bis bald! | See you soon!
+adv | schonn | - | déjà | schon | already | Ass et schonn zéng Auer? | Il est déjà dix heures ? | Ist es schon zehn Uhr? | Is it ten o'clock already?
+adv | nach | - | encore | noch | still, yet | Ech sinn nach net fäerdeg. | Je n'ai pas encore fini. | Ich bin noch nicht fertig. | I'm not finished yet.
+m | Formulaire | - | le formulaire | das Formular | form | Fëllt w.e.g. dëse Formulaire aus. | Remplissez ce formulaire, s'il vous plaît. | Füllen Sie bitte dieses Formular aus. | Please fill in this form.
+f | Identitéitskaart | Identitéitskaarten | la carte d'identité | der Personalausweis | identity card | Hutt Dir Är Identitéitskaart dobäi? | Vous avez votre carte d'identité sur vous ? | Haben Sie Ihren Ausweis dabei? | Do you have your ID card with you?
+f | Ënnerschrëft | Ënnerschrëften | la signature | die Unterschrift | signature | Hei feelt nach Är Ënnerschrëft. | Il manque encore votre signature ici. | Hier fehlt noch Ihre Unterschrift. | Your signature is still missing here.
+f | Administratioun | Administratiounen | l'administration | die Verwaltung | administration | D'Administratioun ass moies op. | L'administration est ouverte le matin. | Die Verwaltung ist vormittags geöffnet. | The office is open in the morning.
+m | Guichet | - | le guichet | der Schalter | counter | Gitt w.e.g. un de Guichet zwee. | Allez au guichet deux, s'il vous plaît. | Gehen Sie bitte zu Schalter zwei. | Please go to counter two.
+f | Schlaang | Schlaangen | la file d'attente | die Warteschlange | queue | Virum Guichet ass eng laang Schlaang. | Devant le guichet, il y a une longue file. | Vor dem Schalter ist eine lange Schlange. | There's a long queue at the counter.
+m | Ticket | - | le ticket (numéro d'attente) | die Wartenummer | ticket, number | Huelt en Ticket a waart w.e.g. | Prenez un ticket et attendez, s'il vous plaît. | Ziehen Sie eine Nummer und warten Sie bitte. | Take a ticket and wait, please.
+f | Umeldung | - | l'inscription, la déclaration d'arrivée | die Anmeldung | registration | D'Umeldung op der Gemeng ass gratis. | L'inscription à la commune est gratuite. | Die Anmeldung bei der Gemeinde ist kostenlos. | Registering at the town hall is free.
+v | sech umellen | huet sech ugemellt | s'inscrire | sich anmelden | to register | Ech hu mech fir de Cours ugemellt. | Je me suis inscrit au cours. | Ich habe mich für den Kurs angemeldet. | I've signed up for the course.
+pl | Steieren | - | les impôts | die Steuern | taxes | D'Steiere gi vun der Pai ofgezunn. | Les impôts sont retenus sur le salaire. | Die Steuern werden vom Gehalt abgezogen. | Tax is deducted from your salary.
+f | Steiererklärung | - | la déclaration d'impôts | die Steuererklärung | tax return | Ech maache meng Steiererklärung online. | Je fais ma déclaration d'impôts en ligne. | Ich mache meine Steuererklärung online. | I do my tax return online.
+f | Attestatioun | Attestatiounen | l'attestation | die Bescheinigung | certificate | Ech brauch eng Attestatioun vun der Gemeng. | J'ai besoin d'une attestation de la commune. | Ich brauche eine Bescheinigung von der Gemeinde. | I need a certificate from the town hall.
+m | Matricule | - | le numéro de sécurité sociale | die Sozialversicherungsnummer | social security number | Schreift Äre Matricule op de Formulaire. | Écrivez votre matricule sur le formulaire. | Schreiben Sie Ihre Sozialversicherungsnummer auf das Formular. | Write your social security number on the form.
+f | Frist | Fristen | le délai | die Frist | deadline | D'Frist ass den 31. Dezember. | Le délai est le 31 décembre. | Die Frist ist der 31. Dezember. | The deadline is 31 December.
+f | Kopie | Kopien | la copie | die Kopie | copy | Bréngt eng Kopie vun Ärem Pass mat. | Apportez une copie de votre passeport. | Bringen Sie eine Kopie Ihres Reisepasses mit. | Bring a copy of your passport.
+f | Telefonsnummer | - | le numéro de téléphone | die Telefonnummer | phone number | Wat ass Är Telefonsnummer? | Quel est votre numéro de téléphone ? | Wie ist Ihre Telefonnummer? | What's your phone number?
+m | Gebuertsdatum | - | la date de naissance | das Geburtsdatum | date of birth | Äre Gebuertsdatum, wann ech gelift? | Votre date de naissance, s'il vous plaît ? | Ihr Geburtsdatum, bitte? | Your date of birth, please?
+m | Stempel | - | le tampon | der Stempel | stamp | Op der Attestatioun feelt de Stempel. | Il manque le tampon sur l'attestation. | Auf der Bescheinigung fehlt der Stempel. | The stamp is missing from the certificate.
+f | Wunneng | Wunnengen | le logement | die Wohnung | flat, home | Mir sichen eng méi grouss Wunneng. | Nous cherchons un logement plus grand. | Wir suchen eine größere Wohnung. | We're looking for a bigger flat.
+m | Bail | - | le bail | der Mietvertrag | lease | De Bail ass fir dräi Joer. | Le bail est de trois ans. | Der Mietvertrag gilt für drei Jahre. | The lease is for three years.
+f | Garantie | Garantien | la caution, la garantie | die Kaution, die Garantie | deposit, guarantee | D'Garantie sinn zwee Méint Loyer. | La caution, c'est deux mois de loyer. | Die Kaution beträgt zwei Monatsmieten. | The deposit is two months' rent.
+f | Iwwerweisung | Iwwerweisungen | le virement | die Überweisung | bank transfer | Ech bezuelen d'Rechnung mat enger Iwwerweisung. | Je paie la facture par virement. | Ich bezahle die Rechnung per Überweisung. | I pay the bill by bank transfer.
+f | Bankkaart | Bankkaarten | la carte bancaire | die Bankkarte | bank card | Meng Bankkaart geet net. | Ma carte bancaire ne marche pas. | Meine Bankkarte funktioniert nicht. | My bank card isn't working.
+m | Code | - | le code | der Code, die PIN | code, PIN | Gitt w.e.g. Äre Code an. | Tapez votre code, s'il vous plaît. | Geben Sie bitte Ihre PIN ein. | Please enter your PIN.
+f | Allocatioun | Allocatiounen | l'allocation | die Zulage | allowance | D'Famill kritt eng Allocatioun fir d'Kanner. | La famille reçoit une allocation pour les enfants. | Die Familie bekommt eine Zulage für die Kinder. | The family receives an allowance for the children.
+m | Chômage | - | le chômage | die Arbeitslosigkeit | unemployment | Nom Kontrakt war hien e puer Méint um Chômage. | Après son contrat, il a été au chômage quelques mois. | Nach dem Vertrag war er ein paar Monate arbeitslos. | After his contract he was unemployed for a few months.
+m | Ministère | - | le ministère | das Ministerium | ministry | De Ministère ass an der Stad. | Le ministère est en ville. | Das Ministerium ist in der Stadt. | The ministry is in town.
+n | Gesetz | Gesetzer | la loi | das Gesetz | law | Dat Gesetz ass nei. | Cette loi est nouvelle. | Das Gesetz ist neu. | That law is new.
+f | Reegel | Reegelen | la règle | die Regel | rule | Dat ass d'Reegel. | C'est la règle. | Das ist die Regel. | That's the rule.
+adj | erlaabt | - | autorisé | erlaubt | allowed | Hei ass Parken erlaabt. | Ici, le stationnement est autorisé. | Hier ist Parken erlaubt. | Parking is allowed here.
+adj | verbueden | - | interdit | verboten | forbidden | Fëmmen ass hei verbueden. | Il est interdit de fumer ici. | Rauchen ist hier verboten. | Smoking is forbidden here.
+adj | obligatoresch | - | obligatoire | obligatorisch, Pflicht | compulsory | Bei Schnéi an Äis sinn d'Wanterreifen obligatoresch. | Par temps de neige et de verglas, les pneus d'hiver sont obligatoires. | Bei Schnee und Eis sind Winterreifen Pflicht. | Winter tyres are compulsory in snow and ice.
+adj | fräiwëlleg | - | volontaire, bénévole | freiwillig | voluntary | Hatt schafft fräiwëlleg am Veräin. | Elle travaille bénévolement dans l'association. | Sie arbeitet ehrenamtlich im Verein. | She volunteers in the association.

@@ -1,0 +1,94 @@
+# D'Kleeder an de Kierper | Les vêtements et le corps | Kleidung und Körper | Clothes and the body
+n | Kleed | Kleeder | la robe | das Kleid | dress | D'Kleed ass ze laang. | La robe est trop longue. | Das Kleid ist zu lang. | The dress is too long.
+f | Box | Boxen | le pantalon | die Hose | trousers | Meng Box ass ze kuerz. | Mon pantalon est trop court. | Meine Hose ist zu kurz. | My trousers are too short.
+n | Hiem | Hiemer | la chemise | das Hemd | shirt | Fir d'Aarbecht droen ech en Hiem. | Pour le travail, je porte une chemise. | Für die Arbeit trage ich ein Hemd. | I wear a shirt for work.
+m | Pullover | - | le pull | der Pullover | jumper | Huel e Pullover mat, et ass kal. | Prends un pull, il fait froid. | Nimm einen Pullover mit, es ist kalt. | Take a jumper, it's cold.
+m | Mantel | Mäntel | le manteau | der Mantel | coat | Mäi Mantel hänkt un der Dier. | Mon manteau est accroché à la porte. | Mein Mantel hängt an der Tür. | My coat is hanging on the door.
+m | Schal | - | l'écharpe | der Schal | scarf | Am Wanter droen ech e Schal. | En hiver, je porte une écharpe. | Im Winter trage ich einen Schal. | I wear a scarf in winter.
+m | Schong | Schong | la chaussure | der Schuh | shoe | Dës Schong sinn nei. | Ces chaussures sont neuves. | Diese Schuhe sind neu. | These shoes are new.
+m | Stiwwel | Stiwwelen | la botte | der Stiefel | boot | Bei Reen droen ech Stiwwelen. | Quand il pleut, je porte des bottes. | Bei Regen trage ich Stiefel. | I wear boots when it rains.
+m | Strëmp | - | la chaussette | die Socke | sock | Wou ass mäin anere Strëmp? | Où est mon autre chaussette ? | Wo ist meine andere Socke? | Where is my other sock?
+m | Hutt | Hitt | le chapeau | der Hut | hat | De Bopa dréit en Hutt. | Le grand-père porte un chapeau. | Der Großvater trägt einen Hut. | Grandad is wearing a hat.
+f | Kap | Kappen | la casquette, le bonnet | die Mütze | cap, woolly hat | Maach deng Kap op, et ass kal! | Mets ton bonnet, il fait froid ! | Setz deine Mütze auf, es ist kalt! | Put your hat on, it's cold!
+m | Händschen | - | le gant | der Handschuh | glove | Ech hu meng Händsche vergiess. | J'ai oublié mes gants. | Ich habe meine Handschuhe vergessen. | I forgot my gloves.
+f | Tasch | Täschen | le sac, la poche | die Tasche | bag, pocket | Den Handy ass a menger Tasch. | Le portable est dans mon sac. | Das Handy ist in meiner Tasche. | The phone is in my bag.
+m | Portmonni | - | le porte-monnaie | der Geldbeutel | wallet, purse | Mäi Portmonni ass doheem. | Mon porte-monnaie est à la maison. | Mein Geldbeutel ist zu Hause. | My wallet is at home.
+m | Prabbeli | Prabbelien | le parapluie | der Regenschirm | umbrella | Vergiess de Prabbeli net! | N'oublie pas le parapluie ! | Vergiss den Regenschirm nicht! | Don't forget the umbrella!
+m | Rimm | - | la ceinture | der Gürtel | belt | De Rimm ass ze kuerz. | La ceinture est trop courte. | Der Gürtel ist zu kurz. | The belt is too short.
+f | Auer | Aueren | la montre, l'heure | die Uhr | watch, clock | Meng Auer geet net méi. | Ma montre ne marche plus. | Meine Uhr geht nicht mehr. | My watch has stopped working.
+m | Rank | Réng | la bague | der Ring | ring | Si dréit e schéine Rank. | Elle porte une belle bague. | Sie trägt einen schönen Ring. | She is wearing a beautiful ring.
+m | Pyjama | - | le pyjama | der Schlafanzug | pyjamas | D'Kanner sinn am Pyjama. | Les enfants sont en pyjama. | Die Kinder sind im Schlafanzug. | The children are in their pyjamas.
+f | Ënnerwäsch | - | les sous-vêtements | die Unterwäsche | underwear | D'Ënnerwäsch ass an der Wäschmaschinn. | Les sous-vêtements sont dans la machine à laver. | Die Unterwäsche ist in der Waschmaschine. | The underwear is in the washing machine.
+f | Moud | - | la mode | die Mode | fashion | Si interesséiert sech fir Moud. | Elle s'intéresse à la mode. | Sie interessiert sich für Mode. | She is interested in fashion.
+v | undoen | huet ugedoen | mettre (un vêtement) | anziehen | to put on | Ech hunn e waarme Pullover ugedoen. | J'ai mis un pull chaud. | Ich habe einen warmen Pullover angezogen. | I put on a warm jumper.
+v | ausdoen | huet ausgedoen | enlever (un vêtement) | ausziehen | to take off | Do deng Schong aus, wann ech gelift. | Enlève tes chaussures, s'il te plaît. | Zieh bitte deine Schuhe aus. | Take your shoes off, please.
+v | droen | huet gedroen | porter | tragen | to wear, to carry | Haut droen ech mäi Mantel. | Aujourd'hui, je porte mon manteau. | Heute trage ich meinen Mantel. | Today I'm wearing my coat.
+v | unprobéieren | huet unprobéiert | essayer (un vêtement) | anprobieren | to try on | Kann ech d'Box unprobéieren? | Je peux essayer le pantalon ? | Kann ich die Hose anprobieren? | Can I try the trousers on?
+v | passen | huet gepasst | aller (bien), convenir | passen | to fit | D'Schong passen net. | Les chaussures ne vont pas. | Die Schuhe passen nicht. | The shoes don't fit.
+f | Gréisst | Gréissten | la taille | die Größe | size | Wéi eng Gréisst hutt Dir? | Quelle taille faites-vous ? | Welche Größe haben Sie? | What size are you?
+f | Kabinn | Kabinnen | la cabine d'essayage | die Umkleidekabine | fitting room | D'Kabinne sinn hannen am Geschäft. | Les cabines sont au fond du magasin. | Die Kabinen sind hinten im Geschäft. | The fitting rooms are at the back of the shop.
+pl | Solden | - | les soldes | der Schlussverkauf | sales | Am Januar sinn d'Solden. | En janvier, ce sont les soldes. | Im Januar ist Schlussverkauf. | The sales are in January.
+m | Stoff | - | le tissu | der Stoff | fabric | De Stoff ass ganz mëll. | Le tissu est très doux. | Der Stoff ist sehr weich. | The fabric is very soft.
+adj | deier | - | cher | teuer | expensive | De Mantel ass ze deier. | Le manteau est trop cher. | Der Mantel ist zu teuer. | The coat is too expensive.
+adj | bëlleg | - | bon marché | billig | cheap | An de Solden ass alles méi bëlleg. | Pendant les soldes, tout est moins cher. | Im Schlussverkauf ist alles billiger. | Everything is cheaper in the sales.
+adj | nei | - | neuf, nouveau | neu | new | Ass dat eng nei Tasch? | C'est un nouveau sac ? | Ist das eine neue Tasche? | Is that a new bag?
+adj | kuerz | - | court | kurz | short | D'Ärmel si ze kuerz. | Les manches sont trop courtes. | Die Ärmel sind zu kurz. | The sleeves are too short.
+adj | laang | - | long | lang | long | Si huet laang Hoer. | Elle a les cheveux longs. | Sie hat lange Haare. | She has long hair.
+adj | eng | - | étroit, serré | eng | tight | D'Box ass ze eng. | Le pantalon est trop serré. | Die Hose ist zu eng. | The trousers are too tight.
+adj | breet | - | large | breit | wide | D'Schong si ze breet. | Les chaussures sont trop larges. | Die Schuhe sind zu breit. | The shoes are too wide.
+adj | bequeem | - | confortable | bequem | comfortable | Dës Schong si ganz bequeem. | Ces chaussures sont très confortables. | Diese Schuhe sind sehr bequem. | These shoes are very comfortable.
+adj | elegant | - | élégant | elegant | elegant | Du gesäis haut ganz elegant aus. | Tu es très élégant aujourd'hui. | Du siehst heute sehr elegant aus. | You look very elegant today.
+adj | rout | - | rouge | rot | red | Hire Mantel ass rout. | Son manteau est rouge. | Ihr Mantel ist rot. | Her coat is red.
+adj | blo | - | bleu | blau | blue | Den Himmel ass haut blo. | Le ciel est bleu aujourd'hui. | Der Himmel ist heute blau. | The sky is blue today.
+adj | gréng | - | vert | grün | green | Seng Ae si gréng. | Ses yeux sont verts. | Seine Augen sind grün. | His eyes are green.
+adj | giel | - | jaune | gelb | yellow | D'Banann ass giel. | La banane est jaune. | Die Banane ist gelb. | The banana is yellow.
+adj | schwaarz | - | noir | schwarz | black | Ech hätt gär d'Schong a schwaarz. | Je voudrais les chaussures en noir. | Ich hätte die Schuhe gern in Schwarz. | I'd like the shoes in black.
+adj | wäiss | - | blanc | weiß | white | D'Hiem ass wäiss. | La chemise est blanche. | Das Hemd ist weiß. | The shirt is white.
+adj | gro | - | gris | grau | grey | De Bopa huet gro Hoer. | Le grand-père a les cheveux gris. | Der Großvater hat graue Haare. | Grandad has grey hair.
+adj | brong | - | marron, brun | braun | brown | Den Hond ass brong. | Le chien est marron. | Der Hund ist braun. | The dog is brown.
+adj | rosa | - | rose | rosa | pink | D'Meedchen huet e rosa Kleed. | La fille a une robe rose. | Das Mädchen hat ein rosa Kleid. | The girl has a pink dress.
+f | Faarf | Faarwen | la couleur | die Farbe | colour | Wéi eng Faarf gefält dir? | Quelle couleur te plaît ? | Welche Farbe gefällt dir? | Which colour do you like?
+adj | hell | - | clair | hell | light, bright | D'Zëmmer ass ganz hell. | La pièce est très claire. | Das Zimmer ist sehr hell. | The room is very bright.
+adj | donkel | - | foncé, sombre | dunkel | dark | Am Wanter ass et fréi donkel. | En hiver, il fait nuit tôt. | Im Winter wird es früh dunkel. | In winter it gets dark early.
+m | Kierper | - | le corps | der Körper | body | Sport ass gutt fir de Kierper. | Le sport est bon pour le corps. | Sport ist gut für den Körper. | Sport is good for the body.
+m | Kapp | Käpp | la tête | der Kopf | head | Ech hu Kappwéi. | J'ai mal à la tête. | Ich habe Kopfschmerzen. | I have a headache.
+pl | Hoer | - | les cheveux | die Haare | hair | Si huet kuerz Hoer. | Elle a les cheveux courts. | Sie hat kurze Haare. | She has short hair.
+n | Gesiicht | Gesiichter | le visage | das Gesicht | face | Wäsch der d'Gesiicht! | Lave-toi le visage ! | Wasch dir das Gesicht! | Wash your face!
+n | A | Aen | l'œil | das Auge | eye | Maach d'Aen zou. | Ferme les yeux. | Mach die Augen zu. | Close your eyes.
+n | Ouer | Oueren | l'oreille | das Ohr | ear | Ech hu Wéi am Ouer. | J'ai mal à l'oreille. | Ich habe Ohrenschmerzen. | I have earache.
+f | Nues | Nuesen | le nez | die Nase | nose | Meng Nues leeft. | J'ai le nez qui coule. | Meine Nase läuft. | My nose is running.
+m | Mond | - | la bouche | der Mund | mouth | Maach de Mond op, wann ech gelift. | Ouvre la bouche, s'il te plaît. | Mach bitte den Mund auf. | Open your mouth, please.
+m | Zant | Zänn | la dent | der Zahn | tooth | Botz der d'Zänn! | Brosse-toi les dents ! | Putz dir die Zähne! | Brush your teeth!
+m | Hals | - | le cou, la gorge | der Hals | neck, throat | Ech hu Wéi am Hals. | J'ai mal à la gorge. | Ich habe Halsschmerzen. | I have a sore throat.
+f | Schëller | - | l'épaule | die Schulter | shoulder | Meng Schëller deet wéi. | J'ai mal à l'épaule. | Meine Schulter tut weh. | My shoulder hurts.
+m | Aarm | Äerm | le bras | der Arm | arm | Hien huet sech den Aarm gebrach. | Il s'est cassé le bras. | Er hat sich den Arm gebrochen. | He broke his arm.
+f | Hand | Hänn | la main | die Hand | hand | Gëff mer d'Hand! | Donne-moi la main ! | Gib mir die Hand! | Give me your hand!
+m | Fanger | - | le doigt | der Finger | finger | Ech hu mech an de Fanger geschnidden. | Je me suis coupé le doigt. | Ich habe mir in den Finger geschnitten. | I cut my finger.
+m | Daum | - | le pouce | der Daumen | thumb | Ech drécken der d'Daumen! | Je croise les doigts pour toi ! | Ich drücke dir die Daumen! | Fingers crossed for you!
+m | Bauch | - | le ventre | der Bauch | belly | De Bauch ass voll. | Le ventre est plein. | Der Bauch ist voll. | My tummy is full.
+m | Réck | - | le dos | der Rücken | back | Ech hu Wéi am Réck. | J'ai mal au dos. | Ich habe Rückenschmerzen. | I have backache.
+n | Been | Been | la jambe | das Bein | leg | No dem Sport deet mer d'Been wéi. | Après le sport, j'ai mal à la jambe. | Nach dem Sport tut mir das Bein weh. | My leg hurts after sport.
+m | Fouss | Féiss | le pied | der Fuß | foot | Mir ginn zu Fouss an d'Stad. | Nous allons en ville à pied. | Wir gehen zu Fuß in die Stadt. | We're walking into town.
+m | Knéi | Knéien | le genou | das Knie | knee | Hatt ass op de Knéi gefall. | Elle est tombée sur le genou. | Sie ist aufs Knie gefallen. | She fell on her knee.
+n | Häerz | Häerzer | le cœur | das Herz | heart | Hatt huet e grousst Häerz. | Elle a un grand cœur. | Sie hat ein großes Herz. | She has a big heart.
+f | Haut | - | la peau | die Haut | skin | Si huet eng ganz hell Haut. | Elle a la peau très claire. | Sie hat sehr helle Haut. | She has very fair skin.
+n | Blutt | - | le sang | das Blut | blood | Ech gi Blutt spenden. | Je vais donner mon sang. | Ich gehe Blut spenden. | I'm going to give blood.
+m | Spigel | Spigelen | le miroir | der Spiegel | mirror | De Spigel ass am Buedzëmmer. | Le miroir est dans la salle de bains. | Der Spiegel ist im Badezimmer. | The mirror is in the bathroom.
+m | Kamm | Kämm | le peigne | der Kamm | comb | Hues du e Kamm fir mech? | Tu as un peigne pour moi ? | Hast du einen Kamm für mich? | Do you have a comb for me?
+v | sech kämmen | huet sech gekämmt | se peigner | sich kämmen | to comb your hair | Kämm dech, mir ginn eraus! | Peigne-toi, on sort ! | Kämm dich, wir gehen raus! | Comb your hair, we're going out!
+f | Zännbiischt | Zännbiischten | la brosse à dents | die Zahnbürste | toothbrush | Ech brauch eng nei Zännbiischt. | J'ai besoin d'une nouvelle brosse à dents. | Ich brauche eine neue Zahnbürste. | I need a new toothbrush.
+f | Seef | - | le savon | die Seife | soap | Wäsch d'Hänn mat Seef. | Lave-toi les mains avec du savon. | Wasch die Hände mit Seife. | Wash your hands with soap.
+n | Handtuch | Handdicher | la serviette | das Handtuch | towel | D'Handdicher sinn am Schaf. | Les serviettes sont dans l'armoire. | Die Handtücher sind im Schrank. | The towels are in the cupboard.
+f | Dusch | Duschen | la douche | die Dusche | shower | Ech ginn ënner d'Dusch. | Je vais sous la douche. | Ich gehe unter die Dusche. | I'm going to have a shower.
+f | Badewan | - | la baignoire | die Badewanne | bath tub | D'Kand spillt an der Badewan. | L'enfant joue dans la baignoire. | Das Kind spielt in der Badewanne. | The child is playing in the bath.
+m | Shampoing | - | le shampooing | das Shampoo | shampoo | De Shampoing ass eidel. | Le shampooing est vide. | Das Shampoo ist leer. | The shampoo is empty.
+adj | déck | - | gros, épais | dick | fat, thick | Dee Buch ass ganz déck. | Ce livre est très épais. | Das Buch ist sehr dick. | That book is very thick.
+adj | dënn | - | mince, fin | dünn | thin | De Pullover ass ze dënn fir de Wanter. | Le pull est trop fin pour l'hiver. | Der Pullover ist zu dünn für den Winter. | The jumper is too thin for winter.
+adj | staark | - | fort | stark | strong | Mäi Brudder ass ganz staark. | Mon frère est très fort. | Mein Bruder ist sehr stark. | My brother is very strong.
+adj | midd | - | fatigué | müde | tired | Ech si ganz midd. | Je suis très fatigué. | Ich bin sehr müde. | I'm very tired.
+adj | schwaach | - | faible | schwach | weak | Nom Fiewer sinn ech nach schwaach. | Après la fièvre, je suis encore faible. | Nach dem Fieber bin ich noch schwach. | I'm still weak after the fever.
+adj | fit | - | en forme | fit | fit | Moies sinn ech ëmmer fit. | Le matin, je suis toujours en forme. | Morgens bin ich immer fit. | I'm always fit in the morning.
+n | Fréijoer | - | le printemps | der Frühling | spring | Haut fänkt d'Fréijoer un. | Aujourd'hui, c'est le début du printemps. | Heute beginnt der Frühling. | Spring starts today.
+f | Sandal | Sandalen | la sandale | die Sandale | sandal | Am Summer droen ech Sandalen. | En été, je porte des sandales. | Im Sommer trage ich Sandalen. | I wear sandals in summer.
+m | Kostüm | - | le costume | der Anzug | suit | Fir d'Hochzäit dréit hien e Kostüm. | Pour le mariage, il porte un costume. | Zur Hochzeit trägt er einen Anzug. | He's wearing a suit for the wedding.
+adj | mëll | - | doux, mou | weich | soft | De Pullover ass ganz mëll. | Le pull est très doux. | Der Pullover ist sehr weich. | The jumper is very soft.

@@ -1,0 +1,1975 @@
+{
+ "collecte": "2026-12-27T18:22:01.555Z",
+ "sources": {
+  "meteo": {
+   "etat": "frais",
+   "lu": "2026-12-27T18:22:01.555Z"
+  },
+  "feries": {
+   "etat": "frais",
+   "lu": "2026-12-27T18:22:01.555Z"
+  },
+  "vacances": {
+   "etat": "frais",
+   "lu": "2026-12-27T18:22:01.555Z"
+  },
+  "motDuJour": {
+   "etat": "frais",
+   "lu": "2026-12-27T18:22:01.555Z"
+  }
+ },
+ "meteo": {
+  "ville": "Lëtzebuerg",
+  "actuel": {
+   "date": "2026-12-27T19:00:00",
+   "icone": 8,
+   "temp": 3,
+   "vent": {
+    "direction": "SO",
+    "speed": "05-10",
+    "gusts": null
+   },
+   "pluie": "0",
+   "neige": "0"
+  },
+  "jours": [
+   {
+    "date": "2026-12-28",
+    "icone": 30,
+    "min": 5,
+    "max": 10,
+    "pluie": "1-3",
+    "neige": "0"
+   },
+   {
+    "date": "2026-12-29",
+    "icone": 21,
+    "min": 4,
+    "max": 8,
+    "pluie": "0-1",
+    "neige": "0"
+   },
+   {
+    "date": "2026-12-30",
+    "icone": 22,
+    "min": 5,
+    "max": 8,
+    "pluie": "10-15",
+    "neige": "0"
+   },
+   {
+    "date": "2026-12-31",
+    "icone": 30,
+    "min": 2,
+    "max": 6,
+    "pluie": "1-3",
+    "neige": "0"
+   },
+   {
+    "date": "2027-01-01",
+    "icone": 44,
+    "min": 0,
+    "max": 4,
+    "pluie": "1-2",
+    "neige": "0"
+   }
+  ],
+  "soleil": {
+   "lever": "08:31",
+   "coucher": "16:41",
+   "date": "2026-12-27"
+  },
+  "vigilances": 0,
+  "noms": {
+   "5": {
+    "lb": "Bedeckt",
+    "fr": "Couvert",
+    "de": "Bedeckt",
+    "en": "Overcast"
+   },
+   "8": {
+    "lb": "Schleierwolleken",
+    "fr": "Ciel voilé",
+    "de": "Schleierwolken",
+    "en": "High clouds"
+   },
+   "10": {
+    "lb": "Wollekeg",
+    "fr": "Nuageux",
+    "de": "Wolkig",
+    "en": "Cloudy"
+   },
+   "17": {
+    "lb": "Liichte Reen mat Gefisems",
+    "fr": "Pluie et bruine faible",
+    "de": "Leichter Sprühregen mit Regen",
+    "en": "Light rain and drizzle"
+   },
+   "21": {
+    "lb": "Liichte Reen",
+    "fr": "Pluie faible",
+    "de": "Leichter Regen",
+    "en": "Light rain"
+   },
+   "22": {
+    "lb": "Méissege Reen",
+    "fr": "Pluie modérée",
+    "de": "Mäßiger Regen",
+    "en": "Moderate rain"
+   },
+   "30": {
+    "lb": "Liicht Reeschauer",
+    "fr": "Faible averse de pluie",
+    "de": "Leichter Regenschauer",
+    "en": "Light rain shower"
+   },
+   "43": {
+    "lb": "Liichte Schnéireen",
+    "fr": "Pluie et neige faible",
+    "de": "Leichter Schneeregen",
+    "en": "Light mixed rain and snow"
+   },
+   "44": {
+    "lb": "Liicht Schnéireeschauer",
+    "fr": "Averse de pluie et neige faible",
+    "de": "Leichter Schneeregenschauer",
+    "en": "Light mixed rain and snow shower"
+   }
+  }
+ },
+ "feries": [
+  {
+   "date": "2020-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2020-04-13",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2020-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2020-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2020-05-21",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2020-06-01",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2020-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2020-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2020-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2020-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2020-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2021-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2021-04-05",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2021-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2021-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2021-05-13",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2021-05-24",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2021-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2021-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2021-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2021-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2021-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2022-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2022-04-18",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2022-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2022-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2022-05-26",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2022-06-06",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2022-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2022-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2022-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2022-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2022-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2023-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2023-04-10",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2023-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2023-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2023-05-18",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2023-05-29",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2023-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2023-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2023-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2023-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2023-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2024-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2024-04-01",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2024-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2024-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2024-05-09",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2024-05-20",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2024-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2024-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2024-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2024-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2024-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2025-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2025-04-21",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2025-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2025-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2025-05-29",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2025-06-09",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2025-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2025-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2025-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2025-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2025-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2026-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2026-04-06",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2026-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2026-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2026-05-14",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2026-05-25",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2026-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2026-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2026-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2026-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2026-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2027-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2027-03-29",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2027-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2027-05-06",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2027-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2027-05-17",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2027-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2027-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2027-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2027-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2027-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2028-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2028-04-17",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2028-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2028-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2028-05-25",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2028-06-05",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2028-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2028-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2028-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2028-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2028-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2029-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2029-04-02",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2029-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2029-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2029-05-10",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2029-05-21",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2029-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2029-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2029-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2029-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2029-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2030-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2030-04-22",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2030-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2030-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2030-05-30",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2030-06-10",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2030-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2030-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2030-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2030-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2030-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2031-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2031-04-14",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2031-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2031-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2031-05-22",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2031-06-02",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2031-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2031-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2031-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2031-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2031-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2032-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2032-03-29",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2032-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2032-05-06",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2032-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2032-05-17",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2032-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2032-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2032-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2032-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2032-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2033-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2033-04-18",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2033-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2033-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2033-05-26",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2033-06-06",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2033-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2033-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2033-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2033-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2033-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2034-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2034-04-10",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2034-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2034-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2034-05-18",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2034-05-29",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2034-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2034-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2034-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2034-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2034-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2035-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2035-03-26",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2035-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2035-05-03",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2035-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2035-05-14",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2035-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2035-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2035-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2035-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2035-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  },
+  {
+   "date": "2036-01-01",
+   "lb": "Neijoerschdag",
+   "fr": "Nouvel An",
+   "de": "Neujahr",
+   "en": "New Year's Day"
+  },
+  {
+   "date": "2036-04-14",
+   "lb": "Ouschterméindeg",
+   "fr": "Lundi de Pâques",
+   "de": "Ostermontag",
+   "en": "Easter Monday"
+  },
+  {
+   "date": "2036-05-01",
+   "lb": "Éischte Mee",
+   "fr": "1er mai",
+   "de": "Tag der Arbeit",
+   "en": "Labour Day"
+  },
+  {
+   "date": "2036-05-09",
+   "lb": "Europadag",
+   "fr": "Journée de l'Europe",
+   "de": "Europatag",
+   "en": "Europe Day"
+  },
+  {
+   "date": "2036-05-22",
+   "lb": "Christi Himmelfaart",
+   "fr": "Ascension",
+   "de": "Christi Himmelfahrt",
+   "en": "Ascension Day"
+  },
+  {
+   "date": "2036-06-02",
+   "lb": "Péngschtméindeg",
+   "fr": "Lundi de Pentecôte",
+   "de": "Pfingstmontag",
+   "en": "Whit Monday"
+  },
+  {
+   "date": "2036-06-23",
+   "lb": "Nationalfeierdag",
+   "fr": "Fête nationale",
+   "de": "Nationalfeiertag",
+   "en": "National Holiday"
+  },
+  {
+   "date": "2036-08-15",
+   "lb": "Léiffrawëschdag",
+   "fr": "Assomption",
+   "de": "Mariä Himmelfahrt",
+   "en": "Assumption"
+  },
+  {
+   "date": "2036-11-01",
+   "lb": "Allerhellegen",
+   "fr": "Toussaint",
+   "de": "Allerheiligen",
+   "en": "All Saints' Day"
+  },
+  {
+   "date": "2036-12-25",
+   "lb": "Chrëschtdag",
+   "fr": "Noël",
+   "de": "Weihnachten",
+   "en": "Christmas Day"
+  },
+  {
+   "date": "2036-12-26",
+   "lb": "Stiefesdag",
+   "fr": "Lendemain de Noël",
+   "de": "2. Weihnachtstag",
+   "en": "Boxing Day"
+  }
+ ],
+ "vacances": [
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2010-12-18",
+   "fin": "2011-01-02"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2011-02-19",
+   "fin": "2011-02-27"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2011-04-09",
+   "fin": "2011-04-25"
+  },
+  {
+   "titre": "Congé de Pentecôte",
+   "debut": "2011-05-28",
+   "fin": "2011-06-05"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2011-07-16",
+   "fin": "2011-09-14"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2011-12-17",
+   "fin": "2012-01-01"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2012-02-18",
+   "fin": "2012-02-26"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2012-03-31",
+   "fin": "2012-04-15"
+  },
+  {
+   "titre": "Congé de Pentecôte",
+   "debut": "2012-05-26",
+   "fin": "2012-06-03"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2012-07-16",
+   "fin": "2012-09-14"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2012-12-22",
+   "fin": "2013-01-06"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2013-02-09",
+   "fin": "2013-02-17"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2013-03-23",
+   "fin": "2013-04-07"
+  },
+  {
+   "titre": "Congé de la Pentecôte",
+   "debut": "2013-05-25",
+   "fin": "2013-06-02"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2013-07-16",
+   "fin": "2013-09-15"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2013-12-21",
+   "fin": "2014-01-05"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2014-02-15",
+   "fin": "2014-02-23"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2014-04-05",
+   "fin": "2014-04-21"
+  },
+  {
+   "titre": "Congé de la Pentecôte",
+   "debut": "2014-06-07",
+   "fin": "2014-06-15"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2014-07-16",
+   "fin": "2014-09-14"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2014-12-20",
+   "fin": "2015-01-04"
+  },
+  {
+   "titre": "Le congé de Carnaval",
+   "debut": "2015-02-14",
+   "fin": "2015-02-22"
+  },
+  {
+   "titre": "Les vacances de Pâques",
+   "debut": "2015-04-04",
+   "fin": "2015-04-19"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2015-05-23",
+   "fin": "2015-05-31"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2015-07-16",
+   "fin": "2015-09-14"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2015-12-19",
+   "fin": "2016-01-03"
+  },
+  {
+   "titre": "Le congé de Carnaval",
+   "debut": "2016-02-06",
+   "fin": "2016-02-14"
+  },
+  {
+   "titre": "Les vacances de Pâques",
+   "debut": "2016-03-26",
+   "fin": "2016-04-10"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2016-05-14",
+   "fin": "2016-05-22"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2016-07-16",
+   "fin": "2016-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2016-10-29",
+   "fin": "2016-11-06"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2016-12-24",
+   "fin": "2017-01-08"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2017-02-18",
+   "fin": "2017-02-26"
+  },
+  {
+   "titre": "Vacances de Pâcques",
+   "debut": "2017-04-08",
+   "fin": "2017-04-23"
+  },
+  {
+   "titre": "Congé de la Pentecôte",
+   "debut": "2017-06-03",
+   "fin": "2017-06-11"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2017-07-15",
+   "fin": "2017-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2017-10-28",
+   "fin": "2017-11-05"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2017-12-16",
+   "fin": "2018-01-01"
+  },
+  {
+   "titre": "Le congé de Carnaval",
+   "debut": "2018-02-10",
+   "fin": "2018-02-18"
+  },
+  {
+   "titre": "Les vacances de Pâques",
+   "debut": "2018-03-31",
+   "fin": "2018-04-15"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2018-05-19",
+   "fin": "2018-05-27"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2018-07-14",
+   "fin": "2018-09-16"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2018-10-27",
+   "fin": "2018-11-04"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2018-12-22",
+   "fin": "2019-01-06"
+  },
+  {
+   "titre": "Le congé de Carnaval",
+   "debut": "2019-02-16",
+   "fin": "2019-02-24"
+  },
+  {
+   "titre": "Les vacances de Pâques",
+   "debut": "2019-04-06",
+   "fin": "2019-04-22"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2019-05-25",
+   "fin": "2019-06-02"
+  },
+  {
+   "titre": "Les vacances d’été",
+   "debut": "2019-07-13",
+   "fin": "2019-09-15"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2019-10-26",
+   "fin": "2019-11-03"
+  },
+  {
+   "titre": "Vacances de Noël",
+   "debut": "2019-12-21",
+   "fin": "2020-01-05"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2020-02-15",
+   "fin": "2020-02-23"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2020-04-04",
+   "fin": "2020-04-19"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2020-05-30",
+   "fin": "2020-06-07"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2020-07-16",
+   "fin": "2020-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2020-10-31",
+   "fin": "2020-11-08"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2020-12-19",
+   "fin": "2021-01-03"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2021-02-13",
+   "fin": "2021-02-21"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2021-04-03",
+   "fin": "2021-04-18"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2021-05-22",
+   "fin": "2021-05-30"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2021-07-16",
+   "fin": "2021-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2021-10-30",
+   "fin": "2021-11-07"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2021-12-18",
+   "fin": "2022-01-02"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2022-02-12",
+   "fin": "2022-02-20"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2022-04-02",
+   "fin": "2022-04-18"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2022-05-21",
+   "fin": "2022-05-29"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2022-07-16",
+   "fin": "2022-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2022-10-29",
+   "fin": "2022-11-06"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2022-12-24",
+   "fin": "2023-01-08"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2023-02-11",
+   "fin": "2023-02-19"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2023-04-01",
+   "fin": "2023-04-16"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2023-05-27",
+   "fin": "2023-06-04"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2023-07-15",
+   "fin": "2023-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2023-10-28",
+   "fin": "2023-11-05"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2023-12-23",
+   "fin": "2024-01-07"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2024-02-10",
+   "fin": "2024-02-18"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2024-03-30",
+   "fin": "2024-04-14"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2024-05-25",
+   "fin": "2024-06-02"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2024-07-16",
+   "fin": "2024-09-15"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2024-10-26",
+   "fin": "2024-11-03"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2024-12-21",
+   "fin": "2025-01-05"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2025-02-15",
+   "fin": "2025-02-23"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2025-04-05",
+   "fin": "2025-04-20"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2025-05-24",
+   "fin": "2025-06-01"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2025-07-16",
+   "fin": "2025-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2025-11-01",
+   "fin": "2025-11-09"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2025-12-20",
+   "fin": "2026-01-04"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2026-02-14",
+   "fin": "2026-02-22"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2026-03-28",
+   "fin": "2026-04-12"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2026-05-23",
+   "fin": "2026-05-31"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2026-07-16",
+   "fin": "2026-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2026-10-31",
+   "fin": "2026-11-08"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2026-12-19",
+   "fin": "2027-01-03"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2027-02-06",
+   "fin": "2027-02-14"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2027-03-27",
+   "fin": "2027-04-11"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2027-05-29",
+   "fin": "2027-06-06"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2027-07-16",
+   "fin": "2027-09-14"
+  },
+  {
+   "titre": "Congé de la Toussaint",
+   "debut": "2027-10-30",
+   "fin": "2027-11-07"
+  },
+  {
+   "titre": "Les vacances de Noël",
+   "debut": "2027-12-18",
+   "fin": "2028-01-02"
+  },
+  {
+   "titre": "Congé de Carnaval",
+   "debut": "2028-02-12",
+   "fin": "2028-02-20"
+  },
+  {
+   "titre": "Vacances de Pâques",
+   "debut": "2028-04-01",
+   "fin": "2028-04-16"
+  },
+  {
+   "titre": "Le congé de la Pentecôte",
+   "debut": "2028-05-27",
+   "fin": "2028-06-04"
+  },
+  {
+   "titre": "Les vacances d'été",
+   "debut": "2028-07-15",
+   "fin": "2028-09-14"
+  }
+ ],
+ "motDuJour": {
+  "id": "VALIDEIEREN1",
+  "mot": "validéieren",
+  "date": "2026-12-27",
+  "nature": "VRB",
+  "trad": {
+   "fr": "valider, composter (un billet)",
+   "de": "entwerten (ein Ticket)",
+   "en": "to validate, to punch (a ticket)"
+  },
+  "exemple": "Hutt Dir Ären Ticket scho validéiert?"
+ }
+}

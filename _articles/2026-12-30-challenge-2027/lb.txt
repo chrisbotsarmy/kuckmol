@@ -1,0 +1,42 @@
+titre: Challenge 2027: 1.000 Wierder Lëtzebuergesch an engem Joer
+description: Dräi Wierder pro Dag, mam Geschlecht an engem einfache Saz: de Challenge 2027 vu Kuck mol!, fir 1.000 Wierder Lëtzebuergesch ze léieren. Gratis, vum 1. Januar un.
+chapo: Dräi Wierder pro Dag. Um Enn vum Joer sinn et méi wéi 1.000 Wierder. De Challenge fänkt den 1. Januar un, a gratis.
+slug: challenge-2027-1000-wierder-letzebuergesch
+---
+<p>Wien eng Sprooch léiert, léiert fir d'éischt Wierder. 2027 start Kuck mol! en einfache Challenge: 1.000 Wierder Lëtzebuergesch an engem Joer. D'Rechnung ass einfach: dat si manner wéi dräi Wierder pro Dag.</p>
+
+<h2>Wéi funktionéiert de Challenge 2027?</h2>
+<ul>
+<li>All Moien, virun 6.30 Auer, komme dräi nei Wierder op <a href="{{challenge}}">d'Säit vum Challenge</a>.</li>
+<li>All Wuert huet säin Artikel, säi Geschlecht, säi Pluriel an e klenge Saz.</li>
+<li>All Mount huet en Thema: d'Famill an d'Doheem am Januar, Iessen an Drénken am Februar, bis bei d'Fester am Dezember.</li>
+<li>Sonndes widderhëlt d'Säit déi 21 Wierder vun der Woch. Esou kann een en Dag nohuelen.</li>
+<li>All Dag steet och den Datum ausgeschriwwen do, mat der Regel.</li>
+</ul>
+<p>Mat dräi Wierder pro Dag sinn et um Enn vum Joer 1.095 Wierder. Et bleift also Plaz.</p>
+
+<h2>Firwat Wierder wéi fir Kanner?</h2>
+<p>Den Tipp kënnt vun engem Enseignant vum INL, dem Institut national des langues, op engem Orientéierungsdag: d'Wierder léiere wéi e Kand, Thema fir Thema. D'Team vu Kuck mol! huet et probéiert, an et funktionéiert. Dat sinn d'Wierder, déi een am meeschten héiert: an der Bäckerei, um Radio oder an {{article:2027-01-26-fox-a-fonsi|den Zeechentrickfilmer}}.</p>
+<p>E Buch mécht dat ganz gutt: „Meng éischt dausend Wierder op Lëtzebuergesch" (Editions Schortgen, Iwwersetzung: Jacqui Zimmer, no engem Bildwierderbuch vun Heather Amery a Stephen Cartwright). Et gëtt et an de Librairien zu Lëtzebuerg. De Challenge iwwerhëlt seng Lëscht net: e mécht seng eege Wierder a seng eege Sätz. Dat Buch an de Challenge passe gutt zesummen.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Dräi Wierder pro Dag sinn duer, fir an engem Joer méi wéi 1.000 Wierder ze kennen. D'Geheimnis ass: all Dag e bëssen.</p></div>
+
+<h2>Siwe Wierder fir unzefänken</h2>
+<ul>
+<li><strong>d'Wuert</strong>: Pluriel d'Wierder</li>
+<li><strong>d'Joer</strong>: zwielef Méint</li>
+<li><strong>all Dag</strong>: vu Méindeg bis Sonndeg</li>
+<li><strong>léieren</strong>: eppes Neies an de Kapp kréien</li>
+<li><strong>widderhuelen</strong>: nach eng Kéier maachen</li>
+<li><strong>d'Buch</strong>: Pluriel d'Bicher</li>
+<li><strong>d'Erausfuerderung</strong>: de Challenge</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Ech léieren all Dag dräi Wierder.</em></li>
+<li><em>Wéi vill Wierder kenns du schonn?</em></li>
+<li><em>Muer widderhuelen ech d'Wierder vun haut.</em></li>
+</ul>
+
+<p>Fir {{article:2027-01-19-10-mots|gutt unzefänken}}, léiert fir d'éischt déi wichtegst Wierder. A fir all dës Wierder am richtege Liewen ze héieren: Tele a Radio op Lëtzebuergesch sinn <a href="{{home}}">hei live</a>, gratis.</p>

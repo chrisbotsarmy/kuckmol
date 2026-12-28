@@ -1,0 +1,91 @@
+# Schoul an Aarbecht | L'école et le travail | Schule und Arbeit | School and work
+f | Schoul | Schoulen | l'école | die Schule | school | D'Kanner ginn um aacht Auer an d'Schoul. | Les enfants vont à l'école à huit heures. | Die Kinder gehen um acht Uhr in die Schule. | The children go to school at eight o'clock.
+f | Klass | Klassen | la classe | die Klasse | class | An eiser Klass si fofzéng Schüler. | Il y a quinze élèves dans notre classe. | In unserer Klasse sind fünfzehn Schüler. | There are fifteen pupils in our class.
+m | Schüler | - | l'élève | der Schüler | pupil | De Schüler mécht seng Hausaufgaben. | L'élève fait ses devoirs. | Der Schüler macht seine Hausaufgaben. | The pupil is doing his homework.
+f | Schülerin | Schülerinnen | l'élève (fille) | die Schülerin | pupil (female) | D'Schülerin liest de Saz vir. | L'élève lit la phrase à haute voix. | Die Schülerin liest den Satz vor. | The pupil reads the sentence aloud.
+m | Enseignant | Enseignanten | l'enseignant | der Lehrer | teacher | Den Enseignant erkläert d'Grammaire. | L'enseignant explique la grammaire. | Der Lehrer erklärt die Grammatik. | The teacher explains the grammar.
+m | Cours | - | le cours | der Kurs, der Unterricht | course, lesson | De Cours fänkt um sechs Auer owes un. | Le cours commence à six heures du soir. | Der Kurs beginnt um sechs Uhr abends. | The class starts at six in the evening.
+f | Hausaufgab | Hausaufgaben | le devoir | die Hausaufgabe | homework | Hues du deng Hausaufgabe gemaach? | Tu as fait tes devoirs ? | Hast du deine Hausaufgaben gemacht? | Have you done your homework?
+m | Examen | - | l'examen | die Prüfung | exam | Muer hunn ech en Examen. | Demain, j'ai un examen. | Morgen habe ich eine Prüfung. | I have an exam tomorrow.
+f | Note | Noten | la note | die Note | mark, grade | Hatt huet eng gutt Note kritt. | Elle a eu une bonne note. | Sie hat eine gute Note bekommen. | She got a good mark.
+f | Schoultasch | Schoultäschen | le cartable | die Schultasche | school bag | D'Schoultasch ass ze schwéier. | Le cartable est trop lourd. | Die Schultasche ist zu schwer. | The school bag is too heavy.
+m | Bläistëft | Bläistëfter | le crayon | der Bleistift | pencil | Kann ech däi Bläistëft léinen? | Je peux emprunter ton crayon ? | Kann ich deinen Bleistift leihen? | Can I borrow your pencil?
+n | Heft | Hefter | le cahier | das Heft | exercise book | Schreift d'Wierder an Äert Heft. | Écrivez les mots dans votre cahier. | Schreiben Sie die Wörter in Ihr Heft. | Write the words in your exercise book.
+m | Gummi | - | la gomme | der Radiergummi | rubber, eraser | Hues du e Gummi fir mech? | Tu as une gomme pour moi ? | Hast du einen Radiergummi für mich? | Do you have a rubber for me?
+f | Tafel | Tafelen | le tableau | die Tafel | board | D'Enseignante schreift op d'Tafel. | L'enseignante écrit au tableau. | Die Lehrerin schreibt an die Tafel. | The teacher writes on the board.
+f | Sprooch | Sproochen | la langue | die Sprache | language | Zu Lëtzebuerg schwätzt ee vill Sproochen. | Au Luxembourg, on parle beaucoup de langues. | In Luxemburg spricht man viele Sprachen. | Many languages are spoken in Luxembourg.
+n | Wuert | Wierder | le mot | das Wort | word | Dëst Wuert kennen ech net. | Je ne connais pas ce mot. | Dieses Wort kenne ich nicht. | I don't know this word.
+m | Saz | Sätz | la phrase | der Satz | sentence | Schreift dräi Sätz op Lëtzebuergesch. | Écrivez trois phrases en luxembourgeois. | Schreiben Sie drei Sätze auf Luxemburgisch. | Write three sentences in Luxembourgish.
+f | Fro | Froen | la question | die Frage | question | Ech hunn eng Fro. | J'ai une question. | Ich habe eine Frage. | I have a question.
+f | Äntwert | Äntwerten | la réponse | die Antwort | answer | Déi Äntwert ass richteg. | Cette réponse est juste. | Diese Antwort ist richtig. | That answer is right.
+v | léieren | huet geléiert | apprendre | lernen | to learn | Ech hunn haut zéng Wierder geléiert. | Aujourd'hui, j'ai appris dix mots. | Heute habe ich zehn Wörter gelernt. | I learnt ten words today.
+v | verstoen | huet verstanen | comprendre | verstehen | to understand | Hutt Dir alles verstanen? | Vous avez tout compris ? | Haben Sie alles verstanden? | Did you understand everything?
+v | erklären | huet erkläert | expliquer | erklären | to explain | Kënnt Dir dat nach eng Kéier erklären? | Vous pouvez l'expliquer encore une fois ? | Können Sie das noch einmal erklären? | Can you explain that once more?
+v | froen | huet gefrot | demander | fragen | to ask | Ech hunn d'Enseignante gefrot. | J'ai demandé à l'enseignante. | Ich habe die Lehrerin gefragt. | I asked the teacher.
+v | äntweren | huet geäntwert | répondre | antworten | to answer | Si huet nach net geäntwert. | Elle n'a pas encore répondu. | Sie hat noch nicht geantwortet. | She hasn't answered yet.
+v | widderhuelen | huet widderholl | répéter, réviser | wiederholen | to repeat, to revise | Ech hunn d'Wierder vun der Woch widderholl. | J'ai révisé les mots de la semaine. | Ich habe die Wörter der Woche wiederholt. | I revised the week's words.
+v | wëssen | huet gewosst | savoir | wissen | to know | Ech weess et net. | Je ne sais pas. | Ich weiß es nicht. | I don't know.
+v | vergiessen | huet vergiess | oublier | vergessen | to forget | Ech hunn d'Wuert vergiess. | J'ai oublié le mot. | Ich habe das Wort vergessen. | I've forgotten the word.
+f | Universitéit | Universitéiten | l'université | die Universität | university | D'Universitéit ass zu Belval. | L'université est à Belval. | Die Universität ist in Belval. | The university is in Belval.
+m | Student | Studenten | l'étudiant | der Student | student | Mäi Jong ass Student zu Bréissel. | Mon fils est étudiant à Bruxelles. | Mein Sohn ist Student in Brüssel. | My son is a student in Brussels.
+m | Diplom | - | le diplôme | das Diplom | diploma, degree | Si huet hiren Diplom kritt. | Elle a obtenu son diplôme. | Sie hat ihr Diplom bekommen. | She got her degree.
+f | Aarbecht | Aarbechten | le travail | die Arbeit | work | Ech fuere mam Bus op d'Aarbecht. | Je vais au travail en bus. | Ich fahre mit dem Bus zur Arbeit. | I take the bus to work.
+m | Job | - | le job, l'emploi | der Job | job | Hien huet en neie Job. | Il a un nouveau travail. | Er hat einen neuen Job. | He has a new job.
+m | Beruff | Beruffer | le métier, la profession | der Beruf | profession | Wat ass Äre Beruff? | Quel est votre métier ? | Was ist Ihr Beruf? | What do you do for a living?
+f | Firma | Firmen | l'entreprise | die Firma | company | D'Firma huet 50 Mataarbechter. | L'entreprise a 50 salariés. | Die Firma hat 50 Mitarbeiter. | The company has 50 employees.
+m | Chef | Chefen | le chef, le patron | der Chef | boss | De Chef ass haut net do. | Le chef n'est pas là aujourd'hui. | Der Chef ist heute nicht da. | The boss isn't in today.
+m | Kolleeg | Kolleegen | le collègue | der Kollege | colleague | Mäi Kolleeg kënnt aus Frankräich. | Mon collègue vient de France. | Mein Kollege kommt aus Frankreich. | My colleague is from France.
+f | Kolleegin | Kolleeginnen | la collègue | die Kollegin | colleague (female) | Meng Kolleegin schwätzt Lëtzebuergesch mat mir. | Ma collègue parle luxembourgeois avec moi. | Meine Kollegin spricht Luxemburgisch mit mir. | My colleague speaks Luxembourgish with me.
+f | Reunioun | Reuniounen | la réunion | die Besprechung | meeting | D'Reunioun dauert eng Stonn. | La réunion dure une heure. | Die Besprechung dauert eine Stunde. | The meeting lasts an hour.
+m | Projet | Projeten | le projet | das Projekt | project | Mir schaffen un engem neie Projet. | Nous travaillons sur un nouveau projet. | Wir arbeiten an einem neuen Projekt. | We're working on a new project.
+v | schaffen | huet geschafft | travailler | arbeiten | to work | Ech hunn haut vill geschafft. | Aujourd'hui, j'ai beaucoup travaillé. | Heute habe ich viel gearbeitet. | I worked a lot today.
+v | ufänken | huet ugefaangen | commencer | anfangen | to start | Ech hunn am September ugefaangen. | J'ai commencé en septembre. | Ich habe im September angefangen. | I started in September.
+v | ophalen | huet opgehalen | arrêter | aufhören | to stop | Hien huet mam Fëmmen opgehalen. | Il a arrêté de fumer. | Er hat mit dem Rauchen aufgehört. | He has stopped smoking.
+f | Pai | - | le salaire | das Gehalt | salary | D'Pai kënnt Enn vum Mount. | Le salaire arrive à la fin du mois. | Das Gehalt kommt am Monatsende. | Wages are paid at the end of the month.
+m | Kontrakt | - | le contrat | der Vertrag | contract | Ech hunn de Kontrakt ënnerschriwwen. | J'ai signé le contrat. | Ich habe den Vertrag unterschrieben. | I signed the contract.
+f | Stell | Stellen | le poste | die Stelle | job, position | Ech sichen eng Stell als Verkeeferin. | Je cherche un poste de vendeuse. | Ich suche eine Stelle als Verkäuferin. | I'm looking for a job as a shop assistant.
+f | Kandidatur | Kandidaturen | la candidature | die Bewerbung | application | Ech hu meng Kandidatur geschéckt. | J'ai envoyé ma candidature. | Ich habe meine Bewerbung geschickt. | I sent my application.
+m | CV | - | le CV | der Lebenslauf | CV | Schéckt eis Äre CV. | Envoyez-nous votre CV. | Schicken Sie uns Ihren Lebenslauf. | Send us your CV.
+m | Entretien | - | l'entretien | das Vorstellungsgespräch | interview | Muer hunn ech en Entretien. | Demain, j'ai un entretien. | Morgen habe ich ein Vorstellungsgespräch. | I have an interview tomorrow.
+f | Formatioun | Formatiounen | la formation | die Ausbildung | training | Hie mécht eng Formatioun als Kach. | Il suit une formation de cuisinier. | Er macht eine Ausbildung als Koch. | He's training to be a cook.
+m | Stage | - | le stage | das Praktikum | internship | Am Summer mécht hatt e Stage. | Cet été, elle fait un stage. | Im Sommer macht sie ein Praktikum. | She's doing an internship this summer.
+f | Erfarung | Erfarungen | l'expérience | die Erfahrung | experience | Hatt huet vill Erfarung. | Elle a beaucoup d'expérience. | Sie hat viel Erfahrung. | She has a lot of experience.
+n | Dokument | Dokumenter | le document | das Dokument | document | Schéckt mer d'Dokument per Mail. | Envoyez-moi le document par mail. | Schicken Sie mir das Dokument per Mail. | Send me the document by email.
+m | Bildschierm | - | l'écran | der Bildschirm | screen | De Bildschierm ass ze kleng. | L'écran est trop petit. | Der Bildschirm ist zu klein. | The screen is too small.
+m | Drécker | - | l'imprimante | der Drucker | printer | De Drécker huet kee Pabeier méi. | L'imprimante n'a plus de papier. | Der Drucker hat kein Papier mehr. | The printer is out of paper.
+m | Telefon | - | le téléphone | das Telefon | phone | Den Telefon schellt. | Le téléphone sonne. | Das Telefon klingelt. | The phone is ringing.
+m | Rendez-vous | - | le rendez-vous | der Termin | appointment | Ech hunn e Rendez-vous um zéng Auer. | J'ai un rendez-vous à dix heures. | Ich habe einen Termin um zehn Uhr. | I have an appointment at ten o'clock.
+f | Mail | - | l'e-mail | die E-Mail | email | Ech hunn Iech eng Mail geschéckt. | Je vous ai envoyé un e-mail. | Ich habe Ihnen eine E-Mail geschickt. | I sent you an email.
+f | Kantin | Kantinen | la cantine | die Kantine | canteen | Mëttes iesse mir an der Kantin. | À midi, nous mangeons à la cantine. | Mittags essen wir in der Kantine. | We eat in the canteen at lunchtime.
+m | Feierowend | - | la fin de la journée de travail | der Feierabend | end of the working day | Um fënnef Auer ass Feierowend. | À cinq heures, la journée de travail est finie. | Um fünf Uhr ist Feierabend. | We finish work at five o'clock.
+pl | Iwwerstonnen | - | les heures supplémentaires | die Überstunden | overtime | Dës Woch hunn ech vill Iwwerstonne gemaach. | Cette semaine, j'ai fait beaucoup d'heures supplémentaires. | Diese Woche habe ich viele Überstunden gemacht. | I did a lot of overtime this week.
+m | Handwierker | - | l'artisan | der Handwerker | tradesman | Muer kënnt den Handwierker fir d'Hëtzung. | Demain, l'artisan vient pour le chauffage. | Morgen kommt der Handwerker für die Heizung. | The tradesman is coming tomorrow for the heating.
+m | Bauer | - | l'agriculteur | der Bauer | farmer | De Bauer verkeeft seng Eeër um Maart. | L'agriculteur vend ses œufs au marché. | Der Bauer verkauft seine Eier auf dem Markt. | The farmer sells his eggs at the market.
+m | Ingenieur | - | l'ingénieur | der Ingenieur | engineer | Mäi Monni ass Ingenieur. | Mon oncle est ingénieur. | Mein Onkel ist Ingenieur. | My uncle is an engineer.
+m | Polizist | Polizisten | le policier | der Polizist | police officer | De Polizist hëlleft eis. | Le policier nous aide. | Der Polizist hilft uns. | The police officer is helping us.
+m | Pompjee | Pompjeeën | le pompier | der Feuerwehrmann | firefighter | D'Pompjeeë sinn direkt komm. | Les pompiers sont venus tout de suite. | Die Feuerwehr ist sofort gekommen. | The firefighters came straight away.
+m | Affekot | Affekoten | l'avocat | der Anwalt | lawyer | Si schafft als Affekot. | Elle travaille comme avocate. | Sie arbeitet als Anwältin. | She works as a lawyer.
+m | Kach | Käch | le cuisinier | der Koch | cook | De Kach mécht eng gutt Zopp. | Le cuisinier fait une bonne soupe. | Der Koch macht eine gute Suppe. | The cook makes a good soup.
+m | Gäertner | - | le jardinier | der Gärtner | gardener | De Gäertner schneit d'Beem. | Le jardinier taille les arbres. | Der Gärtner schneidet die Bäume. | The gardener is pruning the trees.
+m | Mecanicien | - | le mécanicien | der Mechaniker | mechanic | De Mecanicien fléckt den Auto. | Le mécanicien répare la voiture. | Der Mechaniker repariert das Auto. | The mechanic is repairing the car.
+m | Sproochecours | - | le cours de langue | der Sprachkurs | language course | Ech maachen e Sproochecours um INL. | Je suis un cours de langue à l'INL. | Ich mache einen Sprachkurs am INL. | I'm taking a language course at the INL.
+m | Niveau | - | le niveau | das Niveau | level | Wéi en Niveau hutt Dir? | Quel niveau avez-vous ? | Welches Niveau haben Sie? | What level are you?
+n | Zertifikat | Zertifikater | le certificat | das Zertifikat | certificate | Ech hunn d'Zertifikat B1 kritt. | J'ai obtenu le certificat B1. | Ich habe das Zertifikat B1 bekommen. | I got the B1 certificate.
+m | Sproochentest | - | le test de langue luxembourgeoise | der Sprachtest | Luxembourgish language test | Fir d'Nationalitéit brauch een de Sproochentest. | Pour la nationalité, il faut le Sproochentest. | Für die Staatsangehörigkeit braucht man den Sproochentest. | You need the Sproochentest for citizenship.
+f | Nationalitéit | Nationalitéiten | la nationalité | die Staatsangehörigkeit | nationality | Wéi eng Nationalitéit hutt Dir? | Quelle est votre nationalité ? | Welche Staatsangehörigkeit haben Sie? | What is your nationality?
+m | Dictionnaire | - | le dictionnaire | das Wörterbuch | dictionary | Ech sichen d'Wuert am Dictionnaire. | Je cherche le mot dans le dictionnaire. | Ich suche das Wort im Wörterbuch. | I'm looking the word up in the dictionary.
+adj | fläisseg | - | travailleur, appliqué | fleißig | hard-working | Meng Schülerin ass ganz fläisseg. | Mon élève est très travailleuse. | Meine Schülerin ist sehr fleißig. | My pupil is very hard-working.
+adj | liddereg | - | paresseux | faul | lazy | Haut sinn ech e bësse liddereg. | Aujourd'hui, je suis un peu paresseux. | Heute bin ich etwas faul. | I'm a bit lazy today.
+adj | einfach | - | facile, simple | einfach | easy, simple | Dës Übung ass einfach. | Cet exercice est facile. | Diese Übung ist einfach. | This exercise is easy.
+adj | schwéier | - | difficile, lourd | schwer | difficult, heavy | Lëtzebuergesch ass net sou schwéier. | Le luxembourgeois n'est pas si difficile. | Luxemburgisch ist nicht so schwer. | Luxembourgish isn't that difficult.
+adj | richteg | - | juste, correct | richtig | right, correct | Ass dat richteg geschriwwen? | C'est écrit correctement ? | Ist das richtig geschrieben? | Is that spelt correctly?
+adj | falsch | - | faux | falsch | wrong | D'Äntwert ass falsch. | La réponse est fausse. | Die Antwort ist falsch. | The answer is wrong.
+m | Pabeier | - | le papier | das Papier | paper | Hues du e Stéck Pabeier? | Tu as un bout de papier ? | Hast du ein Stück Papier? | Do you have a piece of paper?
+v | ënnerschreiwen | huet ënnerschriwwen | signer | unterschreiben | to sign | Ënnerschreift w.e.g. hei. | Signez ici, s'il vous plaît. | Bitte unterschreiben Sie hier. | Please sign here.
+v | ausfëllen | huet ausgefëllt | remplir | ausfüllen | to fill in | Ech hunn de Formulaire ausgefëllt. | J'ai rempli le formulaire. | Ich habe das Formular ausgefüllt. | I filled in the form.
+f | Crèche | Crèchen | la crèche | die Kinderkrippe | nursery | De Bëbee geet an d'Crèche. | Le bébé va à la crèche. | Das Baby geht in die Krippe. | The baby goes to nursery.
+f | Spillschoul | Spillschoulen | l'école maternelle | der Kindergarten | nursery school | Hatt ass véier a geet an d'Spillschoul. | Elle a quatre ans et va à l'école maternelle. | Sie ist vier und geht in den Kindergarten. | She's four and goes to nursery school.
+m | Lycée | - | le lycée | das Gymnasium | secondary school | Mäi Jong geet an de Lycée. | Mon fils va au lycée. | Mein Sohn geht aufs Gymnasium. | My son goes to secondary school.
+f | Grondschoul | Grondschoulen | l'école primaire | die Grundschule | primary school | D'Grondschoul ass hannert der Kierch. | L'école primaire est derrière l'église. | Die Grundschule ist hinter der Kirche. | The primary school is behind the church.
+m | Schoulufank | - | la rentrée scolaire | der Schulbeginn | first day of school | De Schoulufank ass Mëtt September. | La rentrée scolaire est à la mi-septembre. | Der Schulbeginn ist Mitte September. | School starts in mid-September.
+f | Mëttespaus | - | la pause de midi | die Mittagspause | lunch break | An der Mëttespaus ginn ech spadséieren. | Pendant la pause de midi, je vais me promener. | In der Mittagspause gehe ich spazieren. | I go for a walk in my lunch break.

@@ -1,0 +1,94 @@
+# Transport a Reesen | Les transports et les voyages | Verkehr und Reisen | Transport and travel
+m | Auto | Autoen | la voiture | das Auto | car | Mäin Auto ass an der Garage. | Ma voiture est au garage. | Mein Auto ist in der Werkstatt. | My car is at the garage.
+m | Bus | Bussen | le bus | der Bus | bus | De Bus kënnt all zéng Minutten. | Le bus passe toutes les dix minutes. | Der Bus kommt alle zehn Minuten. | The bus comes every ten minutes.
+m | Zuch | Zich | le train | der Zug | train | Den Zuch op Tréier ass voll. | Le train pour Trèves est plein. | Der Zug nach Trier ist voll. | The train to Trier is full.
+m | Tram | - | le tram | die Straßenbahn | tram | Mam Tram sinn ech séier um Kierchbierg. | En tram, je suis vite au Kirchberg. | Mit der Straßenbahn bin ich schnell auf dem Kirchberg. | By tram I get to Kirchberg quickly.
+m | Vëlo | Vëloen | le vélo | das Fahrrad | bike | Ech fuere mam Vëlo op d'Aarbecht. | Je vais au travail à vélo. | Ich fahre mit dem Fahrrad zur Arbeit. | I cycle to work.
+m | Fliger | - | l'avion | das Flugzeug | plane | De Fliger fiert um aacht Auer. | L'avion part à huit heures. | Das Flugzeug startet um acht Uhr. | The plane leaves at eight o'clock.
+n | Schëff | Schëffer | le bateau | das Schiff | ship, boat | Op der Musel fiere Schëffer. | Des bateaux naviguent sur la Moselle. | Auf der Mosel fahren Schiffe. | Boats sail on the Moselle.
+m | Taxi | - | le taxi | das Taxi | taxi | Mir huelen en Taxi op de Fluchhafen. | Nous prenons un taxi pour l'aéroport. | Wir nehmen ein Taxi zum Flughafen. | We're taking a taxi to the airport.
+m | Camion | Camionen | le camion | der Lastwagen | lorry | Op der Autobunn si vill Camionen. | Il y a beaucoup de camions sur l'autoroute. | Auf der Autobahn sind viele Lastwagen. | There are lots of lorries on the motorway.
+f | Gare | - | la gare | der Bahnhof | station | Wéi kommen ech op d'Gare? | Comment est-ce que je vais à la gare ? | Wie komme ich zum Bahnhof? | How do I get to the station?
+m | Arrêt | - | l'arrêt | die Haltestelle | stop | Um nächsten Arrêt musse mir eraus. | Au prochain arrêt, nous devons descendre. | An der nächsten Haltestelle müssen wir aussteigen. | We have to get off at the next stop.
+m | Quai | - | le quai | der Bahnsteig | platform | Den Zuch fiert vum Quai dräi. | Le train part du quai trois. | Der Zug fährt von Gleis drei. | The train leaves from platform three.
+m | Fluchhafen | - | l'aéroport | der Flughafen | airport | De Fluchhafen ass um Findel. | L'aéroport est au Findel. | Der Flughafen ist auf dem Findel. | The airport is at Findel.
+m | Billjee | - | le billet | die Fahrkarte | ticket | Fir de Fliger brauch een e Billjee. | Pour l'avion, il faut un billet. | Für das Flugzeug braucht man ein Ticket. | You need a ticket for the plane.
+m | Sëtz | - | le siège | der Sitz | seat | Ass dëse Sëtz fräi? | Ce siège est libre ? | Ist dieser Sitz frei? | Is this seat free?
+v | fueren | ass gefuer | aller (en véhicule), conduire | fahren | to go, to drive | Mir si mam Zuch op Paräis gefuer. | Nous sommes allés à Paris en train. | Wir sind mit dem Zug nach Paris gefahren. | We went to Paris by train.
+v | fléien | ass geflunn | voler, prendre l'avion | fliegen | to fly | Mir sinn op Lissabon geflunn. | Nous avons pris l'avion pour Lisbonne. | Wir sind nach Lissabon geflogen. | We flew to Lisbon.
+v | goen | ass gaang | aller (à pied) | gehen | to go, to walk | Ech sinn zu Fouss an d'Stad gaang. | Je suis allé en ville à pied. | Ich bin zu Fuß in die Stadt gegangen. | I walked into town.
+v | ukommen | ass ukomm | arriver | ankommen | to arrive | Den Zuch ass mat Verspéidung ukomm. | Le train est arrivé en retard. | Der Zug ist mit Verspätung angekommen. | The train arrived late.
+v | fortfueren | ass fortgefuer | partir | wegfahren | to leave | De Bus ass scho fortgefuer. | Le bus est déjà parti. | Der Bus ist schon weggefahren. | The bus has already left.
+v | ëmklammen | ass ëmgeklommen | changer (de train, de bus) | umsteigen | to change (trains) | Zu Ettelbréck musst Dir ëmklammen. | À Ettelbruck, vous devez changer. | In Ettelbrück müssen Sie umsteigen. | You have to change at Ettelbruck.
+v | waarden | huet gewaart | attendre | warten | to wait | Mir hunn eng hallef Stonn gewaart. | Nous avons attendu une demi-heure. | Wir haben eine halbe Stunde gewartet. | We waited half an hour.
+v | parken | huet geparkt | se garer | parken | to park | Wou hues du den Auto geparkt? | Où as-tu garé la voiture ? | Wo hast du das Auto geparkt? | Where did you park the car?
+v | verpassen | huet verpasst | rater | verpassen | to miss | Ech hunn de Bus verpasst. | J'ai raté le bus. | Ich habe den Bus verpasst. | I missed the bus.
+m | Führerschäin | - | le permis de conduire | der Führerschein | driving licence | Ech hu mäi Führerschäin zu Lëtzebuerg gemaach. | J'ai passé mon permis au Luxembourg. | Ich habe meinen Führerschein in Luxemburg gemacht. | I got my driving licence in Luxembourg.
+m | Parking | - | le parking | der Parkplatz | car park | De Parking ass voll. | Le parking est complet. | Der Parkplatz ist voll. | The car park is full.
+f | Tankstell | Tankstellen | la station-service | die Tankstelle | petrol station | Zu Lëtzebuerg ass d'Tankstell méi bëlleg. | Au Luxembourg, la station-service est moins chère. | In Luxemburg ist die Tankstelle billiger. | Petrol is cheaper in Luxembourg.
+m | Stau | - | l'embouteillage | der Stau | traffic jam | Moies ass ëmmer Stau op der A3. | Le matin, il y a toujours des bouchons sur l'A3. | Morgens ist immer Stau auf der A3. | There's always a traffic jam on the A3 in the morning.
+m | Verkéier | - | la circulation | der Verkehr | traffic | Haut ass vill Verkéier. | Il y a beaucoup de circulation aujourd'hui. | Heute ist viel Verkehr. | There's a lot of traffic today.
+m | Rondpoint | - | le rond-point | der Kreisverkehr | roundabout | Beim Rondpoint huelt Dir déi zweet Sortie. | Au rond-point, prenez la deuxième sortie. | Am Kreisverkehr nehmen Sie die zweite Ausfahrt. | Take the second exit at the roundabout.
+m | Tunnel | - | le tunnel | der Tunnel | tunnel | Am Tunnel ass et donkel. | Il fait sombre dans le tunnel. | Im Tunnel ist es dunkel. | It's dark in the tunnel.
+f | Grenz | Grenzen | la frontière | die Grenze | border | D'Grenz ass nëmme fënnef Kilometer ewech. | La frontière n'est qu'à cinq kilomètres. | Die Grenze ist nur fünf Kilometer entfernt. | The border is only five kilometres away.
+m | Frontalier | Frontalieren | le frontalier | der Grenzgänger | cross-border commuter | Vill Frontaliere schaffen zu Lëtzebuerg. | Beaucoup de frontaliers travaillent au Luxembourg. | Viele Grenzgänger arbeiten in Luxemburg. | Many cross-border commuters work in Luxembourg.
+f | Rees | Reesen | le voyage | die Reise | trip, journey | Wéi war d'Rees? | Comment s'est passé le voyage ? | Wie war die Reise? | How was the trip?
+f | Valise | Valisen | la valise | der Koffer | suitcase | Meng Valise ass ze schwéier. | Ma valise est trop lourde. | Mein Koffer ist zu schwer. | My suitcase is too heavy.
+m | Pass | Päss | le passeport | der Reisepass | passport | Vergiess däi Pass net! | N'oublie pas ton passeport ! | Vergiss deinen Pass nicht! | Don't forget your passport!
+m | Hotel | - | l'hôtel | das Hotel | hotel | Den Hotel ass niewent der Gare. | L'hôtel est à côté de la gare. | Das Hotel ist neben dem Bahnhof. | The hotel is next to the station.
+v | reservéieren | huet reservéiert | réserver | reservieren | to book | Ech hunn en Zëmmer reservéiert. | J'ai réservé une chambre. | Ich habe ein Zimmer reserviert. | I booked a room.
+v | paken | huet gepaakt | faire (ses bagages) | packen | to pack | Hues du deng Valise scho gepaakt? | Tu as déjà fait ta valise ? | Hast du deinen Koffer schon gepackt? | Have you packed your suitcase yet?
+f | Verspéidung | Verspéidungen | le retard | die Verspätung | delay | Den Zuch huet zwanzeg Minutte Verspéidung. | Le train a vingt minutes de retard. | Der Zug hat zwanzig Minuten Verspätung. | The train is twenty minutes late.
+adj | pünktlech | - | ponctuel, à l'heure | pünktlich | on time | De Bus ass haut pünktlech. | Le bus est à l'heure aujourd'hui. | Der Bus ist heute pünktlich. | The bus is on time today.
+adj | spéit | - | tard, en retard | spät | late | Et ass scho spéit. | Il est déjà tard. | Es ist schon spät. | It's already late.
+adj | séier | - | rapide, vite | schnell | fast | Den Zuch ass méi séier wéi den Auto. | Le train est plus rapide que la voiture. | Der Zug ist schneller als das Auto. | The train is faster than the car.
+adj | lues | - | lent, lentement | langsam | slow | Fuert lues, hei spille Kanner. | Roulez lentement, des enfants jouent ici. | Fahren Sie langsam, hier spielen Kinder. | Drive slowly, children play here.
+adj | fréi | - | tôt | früh | early | De Fliger geet ganz fréi. | L'avion part très tôt. | Das Flugzeug geht sehr früh. | The plane leaves very early.
+adj | voll | - | plein | voll | full | Moies ass den Tram ëmmer voll. | Le matin, le tram est toujours plein. | Morgens ist die Straßenbahn immer voll. | The tram is always full in the morning.
+n | Ausland | - | l'étranger | das Ausland | abroad | Mäi Brudder schafft am Ausland. | Mon frère travaille à l'étranger. | Mein Bruder arbeitet im Ausland. | My brother works abroad.
+v | reesen | ass gereest | voyager | reisen | to travel | Mir reese gär. | Nous aimons voyager. | Wir reisen gern. | We like travelling.
+m | Norden | - | le nord | der Norden | north | Clierf ass am Norde vum Land. | Clervaux est dans le nord du pays. | Clerf liegt im Norden des Landes. | Clervaux is in the north of the country.
+m | Süden | - | le sud | der Süden | south | Esch ass am Süde vum Land. | Esch est dans le sud du pays. | Esch liegt im Süden des Landes. | Esch is in the south of the country.
+m | Osten | - | l'est | der Osten | east | D'Musel ass am Osten. | La Moselle est à l'est. | Die Mosel ist im Osten. | The Moselle is in the east.
+m | Westen | - | l'ouest | der Westen | west | D'Sonn geet am Westen ënner. | Le soleil se couche à l'ouest. | Die Sonne geht im Westen unter. | The sun sets in the west.
+ausdr | a Frankräich | - | en France | in Frankreich | in France | Meng Kolleegin wunnt a Frankräich. | Ma collègue habite en France. | Meine Kollegin wohnt in Frankreich. | My colleague lives in France.
+ausdr | an Däitschland | - | en Allemagne | in Deutschland | in Germany | Mir maachen Akaf an Däitschland. | Nous faisons des courses en Allemagne. | Wir kaufen in Deutschland ein. | We go shopping in Germany.
+ausdr | an der Belsch | - | en Belgique | in Belgien | in Belgium | Arel ass an der Belsch. | Arlon est en Belgique. | Arlon liegt in Belgien. | Arlon is in Belgium.
+n | Land | Länner | le pays | das Land | country | Lëtzebuerg ass e klengt Land. | Le Luxembourg est un petit pays. | Luxemburg ist ein kleines Land. | Luxembourg is a small country.
+m | Helm | - | le casque | der Helm | helmet | Um Vëlo droen ech ëmmer en Helm. | À vélo, je porte toujours un casque. | Auf dem Fahrrad trage ich immer einen Helm. | I always wear a helmet on my bike.
+n | Rad | - | la roue | das Rad | wheel | D'Rad vum Vëlo ass futti. | La roue du vélo est cassée. | Das Rad vom Fahrrad ist kaputt. | The bike wheel is broken.
+m | Gurt | - | la ceinture de sécurité | der Sicherheitsgurt | seat belt | Maach de Gurt un! | Attache ta ceinture ! | Schnall dich an! | Fasten your seat belt!
+m | Motor | Motoren | le moteur | der Motor | engine | De Motor mécht e komesche Kaméidi. | Le moteur fait un drôle de bruit. | Der Motor macht ein komisches Geräusch. | The engine is making a strange noise.
+f | Pann | Pannen | la panne | die Panne | breakdown | Mir haten eng Pann op der Autobunn. | Nous sommes tombés en panne sur l'autoroute. | Wir hatten eine Panne auf der Autobahn. | We broke down on the motorway.
+adj | futti | - | cassé | kaputt | broken | Meng Vëlosluucht ass futti. | La lampe de mon vélo est cassée. | Meine Fahrradlampe ist kaputt. | My bike light is broken.
+m | Accident | - | l'accident | der Unfall | accident | Op der A1 war en Accident. | Il y a eu un accident sur l'A1. | Auf der A1 gab es einen Unfall. | There was an accident on the A1.
+adj | geféierlech | - | dangereux | gefährlich | dangerous | Dës Kräizung ass geféierlech. | Ce carrefour est dangereux. | Diese Kreuzung ist gefährlich. | This crossroads is dangerous.
+adj | virsiichteg | - | prudent | vorsichtig | careful | Sief virsiichteg op der Strooss! | Sois prudent sur la route ! | Sei vorsichtig auf der Straße! | Be careful on the road!
+m | Plang | - | le plan | der Plan, der Stadtplan | map, plan | Hutt Dir e Plang vun der Stad? | Vous avez un plan de la ville ? | Haben Sie einen Stadtplan? | Do you have a map of the town?
+f | Richtung | Richtungen | la direction | die Richtung | direction | Dëse Bus fiert an d'Richtung Gare. | Ce bus va en direction de la gare. | Dieser Bus fährt Richtung Bahnhof. | This bus goes towards the station.
+m | Kilometer | - | le kilomètre | der Kilometer | kilometre | Bis op Tréier sinn et 50 Kilometer. | Jusqu'à Trèves, il y a 50 kilomètres. | Bis Trier sind es 50 Kilometer. | It's 50 kilometres to Trier.
+f | Paus | Pausen | la pause | die Pause | break | No zwou Stonne maache mir eng Paus. | Après deux heures, nous faisons une pause. | Nach zwei Stunden machen wir eine Pause. | We take a break after two hours.
+f | Raschtplaz | - | l'aire de repos | der Rastplatz | rest area | Op der Raschtplaz drénke mir e Kaffi. | Sur l'aire de repos, nous buvons un café. | Auf dem Rastplatz trinken wir einen Kaffee. | We have a coffee at the rest area.
+m | Péage | - | le péage | die Maut | toll | A Frankräich muss ee Péage bezuelen. | En France, il faut payer le péage. | In Frankreich muss man Maut bezahlen. | You have to pay tolls in France.
+f | Kontroll | Kontrollen | le contrôle | die Kontrolle | check | Am Zuch ass eng Kontroll. | Il y a un contrôle dans le train. | Im Zug gibt es eine Kontrolle. | There's a ticket check on the train.
+f | Douane | - | la douane | der Zoll | customs | Um Fluchhafe gi mir duerch d'Douane. | À l'aéroport, nous passons la douane. | Am Flughafen gehen wir durch den Zoll. | At the airport we go through customs.
+pl | Pabeieren | - | les papiers | die Papiere | papers, documents | Är Pabeieren, wann ech gelift. | Vos papiers, s'il vous plaît. | Ihre Papiere, bitte. | Your papers, please.
+m | Fussgänger | - | le piéton | der Fußgänger | pedestrian | D'Fussgänger hunn hei Virfaart. | Les piétons sont prioritaires ici. | Fußgänger haben hier Vorrang. | Pedestrians have right of way here.
+m | Zebrasträif | - | le passage piéton | der Zebrastreifen | zebra crossing | Gitt iwwer de Zebrasträif. | Traversez sur le passage piéton. | Gehen Sie über den Zebrastreifen. | Cross at the zebra crossing.
+f | Trottinette | Trottinetten | la trottinette | der Roller | scooter | D'Kanner fueren op der Trottinette an d'Schoul. | Les enfants vont à l'école en trottinette. | Die Kinder fahren mit dem Roller zur Schule. | The children ride scooters to school.
+m | Chauffeur | - | le chauffeur | der Fahrer | driver | De Chauffeur vum Bus ass frëndlech. | Le chauffeur du bus est sympathique. | Der Busfahrer ist freundlich. | The bus driver is friendly.
+m | Passagéier | Passagéieren | le passager | der Fahrgast, der Passagier | passenger | All Passagéiere mussen eraus. | Tous les passagers doivent descendre. | Alle Fahrgäste müssen aussteigen. | All passengers must get off.
+f | Linn | Linnen | la ligne | die Linie | line | Huelt d'Linn 16 bis op de Kierchbierg. | Prenez la ligne 16 jusqu'au Kirchberg. | Nehmen Sie die Linie 16 bis zum Kirchberg. | Take line 16 to Kirchberg.
+f | Statioun | Statiounen | la station | die Station | station, stop | Bei der nächster Statioun klammen ech eraus. | Je descends à la prochaine station. | An der nächsten Station steige ich aus. | I'm getting off at the next stop.
+m | Terminus | - | le terminus | die Endstation | terminus | Den Tram fiert bis zum Terminus. | Le tram va jusqu'au terminus. | Die Straßenbahn fährt bis zur Endstation. | The tram goes to the terminus.
+v | verléieren | huet verluer | perdre | verlieren | to lose | Ech hunn de Billjee verluer. | J'ai perdu le billet. | Ich habe die Fahrkarte verloren. | I lost the ticket.
+v | sech verlafen | huet sech verlaf | se perdre (à pied) | sich verlaufen | to get lost | Mir hunn eis an der Stad verlaf. | Nous nous sommes perdus en ville. | Wir haben uns in der Stadt verlaufen. | We got lost in town.
+v | uruffen | huet ugeruff | appeler, téléphoner | anrufen | to call | Ech hunn en Taxi ugeruff. | J'ai appelé un taxi. | Ich habe ein Taxi gerufen. | I called a taxi.
+ausdr | Gutt Rees! | - | Bon voyage ! | Gute Reise! | Have a good trip! | Gutt Rees a bis geschwënn! | Bon voyage et à bientôt ! | Gute Reise und bis bald! | Have a good trip and see you soon!
+ausdr | Wëllkomm! | - | Bienvenue ! | Willkommen! | Welcome! | Wëllkomm zu Lëtzebuerg! | Bienvenue au Luxembourg ! | Willkommen in Luxemburg! | Welcome to Luxembourg!
+ausdr | hin an zréck | - | aller-retour | hin und zurück | return (ticket) | Ee Billjee hin an zréck, wann ech gelift. | Un aller-retour, s'il vous plaît. | Eine Fahrkarte hin und zurück, bitte. | A return ticket, please.
+f | Vëlospist | Vëlospisten | la piste cyclable | der Radweg | cycle path | D'Vëlospist geet laanscht d'Uelzecht. | La piste cyclable longe l'Alzette. | Der Radweg führt an der Alzette entlang. | The cycle path runs along the Alzette.
+m | Elektroauto | Elektroautoen | la voiture électrique | das Elektroauto | electric car | Mäin Noper huet en Elektroauto. | Mon voisin a une voiture électrique. | Mein Nachbar hat ein Elektroauto. | My neighbour has an electric car.
+v | lueden | huet gelueden | charger | laden | to charge, to load | Ech hunn den Auto iwwer Nuecht gelueden. | J'ai chargé la voiture pendant la nuit. | Ich habe das Auto über Nacht geladen. | I charged the car overnight.
+v | eraklammen | ass erageklommen | monter (dans un véhicule) | einsteigen | to get on | Mir sinn an den Zuch erageklommen. | Nous sommes montés dans le train. | Wir sind in den Zug eingestiegen. | We got on the train.
+v | erausklammen | ass erausgeklommen | descendre (d'un véhicule) | aussteigen | to get off | Ech sinn um Arrêt Glacis erausgeklommen. | Je suis descendu à l'arrêt Glacis. | Ich bin an der Haltestelle Glacis ausgestiegen. | I got off at the Glacis stop.

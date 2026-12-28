@@ -1,0 +1,94 @@
+# Gesondheet an Dokter | La santé et le médecin | Gesundheit und Arzt | Health and the doctor
+f | Gesondheet | - | la santé | die Gesundheit | health | D'Gesondheet ass dat Wichtegst. | La santé, c'est le plus important. | Die Gesundheit ist das Wichtigste. | Health is the most important thing.
+m | Dokter | Dokteren | le médecin | der Arzt | doctor | Ech muss bei den Dokter goen. | Je dois aller chez le médecin. | Ich muss zum Arzt gehen. | I have to go to the doctor.
+f | Doktesch | - | la femme médecin | die Ärztin | doctor (female) | D'Doktesch ass ganz frëndlech. | La médecin est très aimable. | Die Ärztin ist sehr freundlich. | The doctor is very friendly.
+m | Zänndokter | - | le dentiste | der Zahnarzt | dentist | Ech hunn e Rendez-vous beim Zänndokter. | J'ai rendez-vous chez le dentiste. | Ich habe einen Termin beim Zahnarzt. | I have a dentist's appointment.
+f | Infirmière | Infirmièren | l'infirmière | die Krankenschwester | nurse | D'Infirmière hëlt d'Temperatur. | L'infirmière prend la température. | Die Krankenschwester misst die Temperatur. | The nurse takes your temperature.
+m | Infirmier | - | l'infirmier | der Krankenpfleger | nurse (male) | Mäi Koseng schafft als Infirmier. | Mon cousin travaille comme infirmier. | Mein Cousin arbeitet als Krankenpfleger. | My cousin works as a nurse.
+m | Patient | Patienten | le patient | der Patient | patient | De Patient waart am Wartsall. | Le patient attend dans la salle d'attente. | Der Patient wartet im Wartezimmer. | The patient is waiting in the waiting room.
+m | Wartsall | - | la salle d'attente | das Wartezimmer | waiting room | Am Wartsall sinn nach dräi Leit. | Il y a encore trois personnes dans la salle d'attente. | Im Wartezimmer sind noch drei Leute. | There are three more people in the waiting room.
+f | Ordonnance | - | l'ordonnance | das Rezept | prescription | Den Dokter schreift eng Ordonnance. | Le médecin rédige une ordonnance. | Der Arzt schreibt ein Rezept. | The doctor writes a prescription.
+n | Medikament | Medikamenter | le médicament | das Medikament | medicine | D'Medikamenter kritt Dir an der Apdikt. | Vous obtenez les médicaments à la pharmacie. | Die Medikamente bekommen Sie in der Apotheke. | You get the medicine at the pharmacy.
+f | Pëll | Pëllen | le comprimé | die Tablette | pill, tablet | Hëlt de Patient seng Pëllen? | Le patient prend-il ses comprimés ? | Nimmt der Patient seine Tabletten? | Is the patient taking his pills?
+m | Sirop | - | le sirop | der Sirup | syrup | De Sirop géint den Houscht schmaacht séiss. | Le sirop contre la toux a un goût sucré. | Der Hustensaft schmeckt süß. | The cough syrup tastes sweet.
+m | Thermometer | - | le thermomètre | das Thermometer | thermometer | Wou ass den Thermometer? | Où est le thermomètre ? | Wo ist das Thermometer? | Where's the thermometer?
+m | Fiewer | - | la fièvre | das Fieber | fever | D'Kand huet Fiewer. | L'enfant a de la fièvre. | Das Kind hat Fieber. | The child has a temperature.
+m | Houscht | - | la toux | der Husten | cough | Ech hunn e staarken Houscht. | J'ai une forte toux. | Ich habe starken Husten. | I have a bad cough.
+m | Schnapp | - | le rhume | der Schnupfen | cold | Am Hierscht hunn ech ëmmer e Schnapp. | En automne, j'ai toujours un rhume. | Im Herbst habe ich immer Schnupfen. | I always have a cold in autumn.
+f | Gripp | - | la grippe | die Grippe | flu | Hien huet d'Gripp a bleift doheem. | Il a la grippe et reste à la maison. | Er hat die Grippe und bleibt zu Hause. | He has flu and is staying at home.
+f | Péng | Péngen | la douleur | der Schmerz | pain | Wou hutt Dir Péng? | Où avez-vous mal ? | Wo haben Sie Schmerzen? | Where does it hurt?
+m | Kappwéi | - | le mal de tête | die Kopfschmerzen | headache | Vum Bildschierm kréien ech Kappwéi. | L'écran me donne mal à la tête. | Vom Bildschirm bekomme ich Kopfschmerzen. | The screen gives me a headache.
+m | Bauchwéi | - | le mal de ventre | die Bauchschmerzen | stomach ache | D'Kand huet Bauchwéi. | L'enfant a mal au ventre. | Das Kind hat Bauchschmerzen. | The child has a stomach ache.
+m | Halswéi | - | le mal de gorge | die Halsschmerzen | sore throat | Bei Halswéi hëlleft waarmen Téi. | Contre le mal de gorge, le thé chaud aide. | Bei Halsschmerzen hilft warmer Tee. | Hot tea helps with a sore throat.
+adj | krank | - | malade | krank | ill | Ech sinn haut krank. | Je suis malade aujourd'hui. | Ich bin heute krank. | I'm ill today.
+adj | schlecht | - | mauvais, mal | schlecht | bad, unwell | Mir ass schlecht. | J'ai mal au cœur. | Mir ist schlecht. | I feel sick.
+adj | besser | - | mieux | besser | better | Haut geet et mer besser. | Aujourd'hui, je vais mieux. | Heute geht es mir besser. | I feel better today.
+v | sech fillen | huet sech gefillt | se sentir | sich fühlen | to feel | Wéi fillt Dir Iech haut? | Comment vous sentez-vous aujourd'hui ? | Wie fühlen Sie sich heute? | How are you feeling today?
+v | wéidoen | huet wéigedoen | faire mal | wehtun | to hurt | Mäi Fouss deet wéi. | Mon pied me fait mal. | Mein Fuß tut weh. | My foot hurts.
+v | hoschten | huet gehoscht | tousser | husten | to cough | Hien huet déi ganz Nuecht gehoscht. | Il a toussé toute la nuit. | Er hat die ganze Nacht gehustet. | He coughed all night.
+f | Allergie | Allergien | l'allergie | die Allergie | allergy | Hutt Dir eng Allergie? | Avez-vous une allergie ? | Haben Sie eine Allergie? | Do you have any allergies?
+f | Blessur | Blessuren | la blessure | die Verletzung | injury | D'Blessur ass net schlëmm. | La blessure n'est pas grave. | Die Verletzung ist nicht schlimm. | The injury isn't serious.
+m | Plooschter | - | le pansement | das Pflaster | plaster | Ech brauch e Plooschter fir de Fanger. | J'ai besoin d'un pansement pour le doigt. | Ich brauche ein Pflaster für den Finger. | I need a plaster for my finger.
+f | Ambulanz | Ambulanzen | l'ambulance | der Krankenwagen | ambulance | D'Ambulanz ass séier komm. | L'ambulance est arrivée vite. | Der Krankenwagen ist schnell gekommen. | The ambulance came quickly.
+m | Noutfall | - | l'urgence | der Notfall | emergency | Bei engem Noutfall rufft Dir den 112. | En cas d'urgence, appelez le 112. | Im Notfall rufen Sie die 112 an. | In an emergency, call 112.
+f | Operatioun | Operatiounen | l'opération | die Operation | operation | D'Operatioun ass gutt gaang. | L'opération s'est bien passée. | Die Operation ist gut verlaufen. | The operation went well.
+m | Bluttdrock | - | la tension artérielle | der Blutdruck | blood pressure | D'Doktesch moosst de Bluttdrock. | La médecin mesure la tension. | Die Ärztin misst den Blutdruck. | The doctor is measuring your blood pressure.
+f | Spréitz | Spréitzen | la piqûre | die Spritze | injection | D'Spréitz deet net wéi. | La piqûre ne fait pas mal. | Die Spritze tut nicht weh. | The injection doesn't hurt.
+m | Chirurg | Chirurgen | le chirurgien | der Chirurg | surgeon | De Chirurg erkläert d'Operatioun. | Le chirurgien explique l'opération. | Der Chirurg erklärt die Operation. | The surgeon explains the operation.
+f | Krankekeess | - | la caisse de maladie | die Krankenkasse | health insurance fund | D'Krankekeess rembourséiert den Dokter. | La caisse de maladie rembourse le médecin. | Die Krankenkasse erstattet den Arztbesuch. | The health insurance fund reimburses the doctor's visit.
+m | Krankeschäin | - | le certificat de maladie | die Krankschreibung | sick note | Ech schécken de Krankeschäin un de Patron. | J'envoie le certificat de maladie au patron. | Ich schicke die Krankschreibung an den Chef. | I send the sick note to my employer.
+m | Kiné | - | le kiné | der Physiotherapeut | physiotherapist | Fir de Réck ginn ech bei de Kiné. | Pour le dos, je vais chez le kiné. | Wegen des Rückens gehe ich zum Physiotherapeuten. | I see the physio for my back.
+f | Massage | Massagen | le massage | die Massage | massage | No der Massage geet et mer besser. | Après le massage, je me sens mieux. | Nach der Massage geht es mir besser. | I feel better after the massage.
+v | sech erhuelen | huet sech erholl | se rétablir | sich erholen | to recover | Hien huet sech gutt erholl. | Il s'est bien rétabli. | Er hat sich gut erholt. | He has recovered well.
+v | ënnersichen | huet ënnersicht | examiner | untersuchen | to examine | Den Dokter huet mech ënnersicht. | Le médecin m'a examiné. | Der Arzt hat mich untersucht. | The doctor examined me.
+v | falen | ass gefall | tomber | fallen | to fall | D'Kand ass vum Vëlo gefall. | L'enfant est tombé du vélo. | Das Kind ist vom Fahrrad gefallen. | The child fell off the bike.
+v | bludden | huet geblutt | saigner | bluten | to bleed | Meng Nues huet geblutt. | Mon nez a saigné. | Meine Nase hat geblutet. | My nose was bleeding.
+v | hëllefen | huet gehollef | aider | helfen | to help | Kënnt Dir mir hëllefen? | Vous pouvez m'aider ? | Können Sie mir helfen? | Can you help me?
+f | Beweegung | - | l'exercice, le mouvement | die Bewegung | exercise | E bësse Beweegung all Dag ass gesond. | Un peu d'exercice chaque jour, c'est bon pour la santé. | Ein bisschen Bewegung jeden Tag ist gesund. | A little exercise every day is healthy.
+m | Schlof | - | le sommeil | der Schlaf | sleep | Gudde Schlof ass wichteg. | Un bon sommeil, c'est important. | Guter Schlaf ist wichtig. | Good sleep is important.
+m | Stress | - | le stress | der Stress | stress | Op der Aarbecht hunn ech vill Stress. | Au travail, j'ai beaucoup de stress. | Bei der Arbeit habe ich viel Stress. | I have a lot of stress at work.
+v | fëmmen | huet gefëmmt | fumer | rauchen | to smoke | Hei dierf een net fëmmen. | Ici, il est interdit de fumer. | Hier darf man nicht rauchen. | Smoking isn't allowed here.
+f | Zigarett | Zigaretten | la cigarette | die Zigarette | cigarette | Hien huet keng Zigarette méi. | Il n'a plus de cigarettes. | Er hat keine Zigaretten mehr. | He has no cigarettes left.
+m | Alkohol | - | l'alcool | der Alkohol | alcohol | Mat dem Medikament keen Alkohol drénken. | Ne pas boire d'alcool avec ce médicament. | Mit dem Medikament keinen Alkohol trinken. | Don't drink alcohol with this medicine.
+ausdr | Gutt Besserung! | - | Bon rétablissement ! | Gute Besserung! | Get well soon! | Du bass krank? Gutt Besserung! | Tu es malade ? Bon rétablissement ! | Du bist krank? Gute Besserung! | You're ill? Get well soon!
+ausdr | Wat feelt Iech? | - | Qu'est-ce qui ne va pas ? | Was fehlt Ihnen? | What's the matter? | Moien, wat feelt Iech? | Bonjour, qu'est-ce qui ne va pas ? | Guten Tag, was fehlt Ihnen? | Hello, what seems to be the problem?
+ausdr | Et deet wéi. | - | Ça fait mal. | Es tut weh. | It hurts. | Hei, et deet wéi. | Ici, ça fait mal. | Hier, es tut weh. | It hurts here.
+ausdr | Gesondheet! | - | À tes souhaits ! | Gesundheit! | Bless you! | Hatschi! Gesondheet! | Atchoum ! À tes souhaits ! | Hatschi! Gesundheit! | Atishoo! Bless you!
+f | Energie | - | l'énergie | die Energie | energy | Nom Urlaub hunn ech vill Energie. | Après les congés, j'ai beaucoup d'énergie. | Nach dem Urlaub habe ich viel Energie. | I have lots of energy after the holidays.
+m | Kraidertéi | - | la tisane | der Kräutertee | herbal tea | Owes drénken ech e Kraidertéi. | Le soir, je bois une tisane. | Abends trinke ich einen Kräutertee. | I drink herbal tea in the evening.
+pl | Besuchszäiten | - | les heures de visite | die Besuchszeiten | visiting hours | D'Besuchszäite si vu 14 bis 20 Auer. | Les heures de visite sont de 14 à 20 heures. | Die Besuchszeiten sind von 14 bis 20 Uhr. | Visiting hours are from 2 to 8 pm.
+m | Rollstull | - | le fauteuil roulant | der Rollstuhl | wheelchair | De Bopa brauch e Rollstull. | Le grand-père a besoin d'un fauteuil roulant. | Der Großvater braucht einen Rollstuhl. | Grandad needs a wheelchair.
+pl | Krécken | - | les béquilles | die Krücken | crutches | Hie geet mat Krécken. | Il marche avec des béquilles. | Er geht an Krücken. | He walks on crutches.
+m | Labo | - | le laboratoire | das Labor | laboratory | Ech ginn an de Labo fir eng Bluttprouf. | Je vais au laboratoire pour une prise de sang. | Ich gehe ins Labor für eine Blutprobe. | I'm going to the lab for a blood test.
+f | Analys | Analysen | l'analyse | die Analyse, der Befund | test, analysis | D'Analyse sinn nach net do. | Les analyses ne sont pas encore là. | Die Befunde sind noch nicht da. | The test results aren't in yet.
+f | Diagnos | - | le diagnostic | die Diagnose | diagnosis | Den Dokter erkläert d'Diagnos. | Le médecin explique le diagnostic. | Der Arzt erklärt die Diagnose. | The doctor explains the diagnosis.
+f | Long | Longen | le poumon | die Lunge | lung | Fëmmen ass schlecht fir d'Longen. | Fumer est mauvais pour les poumons. | Rauchen ist schlecht für die Lunge. | Smoking is bad for the lungs.
+m | Mo | - | l'estomac | der Magen | stomach | Mäi Mo ass eidel. | J'ai l'estomac vide. | Mein Magen ist leer. | My stomach is empty.
+m | Schank | Schanken | l'os | der Knochen | bone | Den Hond kritt e Schank. | Le chien reçoit un os. | Der Hund bekommt einen Knochen. | The dog gets a bone.
+f | Zännpasta | - | le dentifrice | die Zahnpasta | toothpaste | D'Zännpasta ass bal eidel. | Le dentifrice est presque vide. | Die Zahnpasta ist fast leer. | The toothpaste is almost empty.
+n | Zännfleesch | - | la gencive | das Zahnfleisch | gums | Mäin Zännfleesch blutt. | Mes gencives saignent. | Mein Zahnfleisch blutet. | My gums are bleeding.
+pl | Lënsen | - | les lentilles (de contact) | die Kontaktlinsen | contact lenses | Ech droe Lënsen. | Je porte des lentilles. | Ich trage Kontaktlinsen. | I wear contact lenses.
+v | gesinn | huet gesinn | voir | sehen | to see | Ech hunn dech gëschter gesinn. | Je t'ai vu hier. | Ich habe dich gestern gesehen. | I saw you yesterday.
+v | héieren | huet héieren | entendre | hören | to hear | Hues du dat héieren? | Tu as entendu ça ? | Hast du das gehört? | Did you hear that?
+f | Versécherung | Versécherungen | l'assurance | die Versicherung | insurance | D'Versécherung bezilt d'Rechnung. | L'assurance paie la facture. | Die Versicherung bezahlt die Rechnung. | The insurance pays the bill.
+v | rembourséieren | huet rembourséiert | rembourser | erstatten | to reimburse | D'Krankekeess huet alles rembourséiert. | La caisse de maladie a tout remboursé. | Die Krankenkasse hat alles erstattet. | The health insurance fund reimbursed everything.
+m | Pharmacien | - | le pharmacien | der Apotheker | pharmacist | De Pharmacien gëtt mer e gudde Rot. | Le pharmacien me donne un bon conseil. | Der Apotheker gibt mir einen guten Rat. | The pharmacist gives me good advice.
+f | Garde | - | la garde | der Bereitschaftsdienst | on-call service | Wéi eng Apdikt ass haut vu Garde? | Quelle pharmacie est de garde aujourd'hui ? | Welche Apotheke hat heute Bereitschaftsdienst? | Which pharmacy is on duty today?
+f | Hëllef | - | l'aide | die Hilfe | help | Hëllef! Ech brauch en Dokter! | À l'aide ! J'ai besoin d'un médecin ! | Hilfe! Ich brauche einen Arzt! | Help! I need a doctor!
+f | Rou | - | le calme, le repos | die Ruhe | rest, peace | Elo brauch ech e bësse Rou. | Maintenant, j'ai besoin d'un peu de calme. | Jetzt brauche ich ein bisschen Ruhe. | Now I need a bit of peace and quiet.
+f | Kraaft | - | la force | die Kraft | strength | Nom Fiewer hunn ech keng Kraaft. | Après la fièvre, je n'ai plus de force. | Nach dem Fieber habe ich keine Kraft. | I have no strength after the fever.
+adj | blesséiert | - | blessé | verletzt | injured | De Spiller ass blesséiert. | Le joueur est blessé. | Der Spieler ist verletzt. | The player is injured.
+adj | geschwollen | - | enflé | geschwollen | swollen | De Fouss ass geschwollen. | Le pied est enflé. | Der Fuß ist geschwollen. | The foot is swollen.
+v | jucken | huet gejuckt | démanger | jucken | to itch | Et juckt mech um Aarm. | Ça me démange au bras. | Es juckt mich am Arm. | My arm is itching.
+m | Ausschlag | - | l'éruption cutanée | der Ausschlag | rash | D'Kand huet en Ausschlag op der Haut. | L'enfant a une éruption sur la peau. | Das Kind hat einen Ausschlag auf der Haut. | The child has a rash.
+m | Kannerdokter | - | le pédiatre | der Kinderarzt | paediatrician | Mir gi mam Bëbee bei de Kannerdokter. | Nous allons chez le pédiatre avec le bébé. | Wir gehen mit dem Baby zum Kinderarzt. | We're taking the baby to the paediatrician.
+m | Spezialist | Spezialisten | le spécialiste | der Facharzt | specialist | Den Dokter schéckt mech bei e Spezialist. | Le médecin m'envoie chez un spécialiste. | Der Arzt überweist mich zu einem Facharzt. | The doctor is referring me to a specialist.
+f | Consultatioun | Consultatiounen | la consultation | die Sprechstunde | consultation | D'Consultatioun ass vun néng bis zwielef. | La consultation est de neuf heures à midi. | Die Sprechstunde ist von neun bis zwölf. | Consultation hours are from nine to twelve.
+n | Nuesschnappech | Nuesschnappecher | le mouchoir | das Taschentuch | tissue, handkerchief | Hues du en Nuesschnappech fir mech? | Tu as un mouchoir pour moi ? | Hast du ein Taschentuch für mich? | Do you have a tissue for me?
+ausdr | Hatschi! | - | Atchoum ! | Hatschi! | Atishoo! | Hatschi! Ech mengen, ech hunn e Schnapp. | Atchoum ! Je crois que j'ai un rhume. | Hatschi! Ich glaube, ich habe Schnupfen. | Atishoo! I think I've got a cold.
+f | Kur | - | la cure | die Kur | spa treatment | Zu Munneref kann een eng Kur maachen. | À Mondorf, on peut faire une cure. | In Mondorf kann man eine Kur machen. | You can take a spa cure in Mondorf.
+f | Ënnersichung | Ënnersichungen | l'examen médical | die Untersuchung | check-up | Eemol am Joer maachen ech eng Ënnersichung. | Une fois par an, je fais un bilan de santé. | Einmal im Jahr mache ich eine Untersuchung. | I have a check-up once a year.
+m | Gips | - | le plâtre | der Gips | plaster cast | Hien huet d'Been am Gips. | Il a la jambe dans le plâtre. | Er hat das Bein in Gips. | He has his leg in plaster.
+ausdr | Allerhellegen | - | la Toussaint | Allerheiligen | All Saints' Day | Muer ass Allerhellegen, e Feierdag. | Demain, c'est la Toussaint, un jour férié. | Morgen ist Allerheiligen, ein Feiertag. | Tomorrow is All Saints' Day, a public holiday.
+m | Kierfecht | Kierfechter | le cimetière | der Friedhof | cemetery | Mir ginn op de Kierfecht bei d'Bom. | Nous allons au cimetière voir la grand-mère. | Wir gehen auf den Friedhof zur Großmutter. | We're going to the cemetery to visit Grandma.
+f | Käerz | Käerzen | la bougie | die Kerze | candle | Mir maachen eng Käerz un. | Nous allumons une bougie. | Wir zünden eine Kerze an. | We light a candle.

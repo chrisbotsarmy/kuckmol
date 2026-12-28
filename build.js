@@ -2,7 +2,7 @@
    (pour Google et pour les assistants IA, qui ne lisent pas le JavaScript).
 
    Lancer :  node build.js
-   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json, _articles/ (le blog)
+   Sources : modeles/*.html, i18n.js, tele-letzebuerg.m3u, ressources.json, _articles/ (le blog), _live/donnees.json (page Haut zu Lëtzebuerg)
    Produit : index.html, ressources.html, blog/ (luxembourgeois), fr/, de/, en/, lb/ (renvoi vers la racine), sitemap.xml  (ne pas modifier ces fichiers à la main)
 
    Blog : un dossier par article dans _articles/, avec meta.json (date, categorie) et un fichier par langue (lb.txt, fr.txt, de.txt, en.txt).
@@ -22,6 +22,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const att = s => esc(s).replace(/"/g, '&quot;');
 const DEFAUT = LANGS[0];   /* langue servie à la racine du site */
 const url = (l, page) => (l === DEFAUT ? '/' : '/' + l + '/') + (page === 'index.html' ? '' : page);
+const HAUT_SLUG = require('./live/page.js').SLUG, CHALLENGE_SLUG = require('./challenge/page.js').SLUG;
 const LOCALE = { fr: 'fr_LU', en: 'en_GB', de: 'de_LU', lb: 'lb_LU' };
 
 /* Playlist : même lecture que tele.js */
@@ -127,6 +128,7 @@ function habiller(h, l, autres){
   h = h.replace('{{lang}}', l);
   LANGS.forEach(x => { h = h.split('{{url_' + x + '}}').join(autres[x]); });
   h = h.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)).split('{{legal}}').join(url(l, 'legal.html'));
+  h = h.split('{{haut}}').join(url(l, 'index.html') + HAUT_SLUG[l]).split('{{challenge}}').join(url(l, 'index.html') + CHALLENGE_SLUG[l]);
   h = h.replace(/<a data-lang="(\w+)"/g, (m, x) => x === l ? m + ' aria-current="true"' : m);
   /* attributs traduits, puis textes traduits */
   h = h.replace(/data-i18n-attr="([^"]+)"/g, (m, v) => m + v.split(';').map(p => { const kv = p.split(':'); return ' ' + kv[0] + '="' + att(t(kv[1], l)) + '"'; }).join(''));
@@ -143,7 +145,7 @@ function page(l, nom){
   const autres = {}; LANGS.forEach(x => { autres[x] = url(x, nom); });
   let h = R('modeles/' + nom).replace('<!--SEO-->', tete(l, nom)).replace('<!--JSONLD-->', donnees(l, nom));
   h = habiller(h, l, autres);
-  h = nom === 'index.html' ? grilles(h, l) : nom === 'ressources.html' ? ressources(h, l) : h;
+  h = nom === 'index.html' ? remplir(grilles(h, l), 'acc-duo', challenge.accueil(l) + (live ? live.resume(l) : '')) : nom === 'ressources.html' ? ressources(h, l) : h;
   ecrire(l === DEFAUT ? '' : l, nom, h, 'modeles/' + nom + ' ou i18n.js');
 }
 
@@ -195,6 +197,12 @@ function lireArticles(){
 }
 const articles = lireArticles();
 const artUrl = (a, l) => blogUrl(l) + a[l].slug + '/';
+/* Lien vers un autre article : {{article:dossier|texte}}. Tant que l'article visé n'est pas publié, seul le texte s'affiche (pas de lien mort) ;
+   le lien apparaît tout seul à la construction qui suit sa publication. */
+const articleUrl = (id, l) => { const a = articles.find(x => x.id === id); return a ? artUrl(a, l) : null; };
+const liensArticles = (h, l) => h.replace(/\{\{article:([\w-]+)\|([^}]+)\}\}/g, (m, id, txt) => {
+  if (!fs.existsSync(path.join(__dirname, '_articles', id))) throw new Error('Lien vers un article inconnu : ' + id);
+  const u = articleUrl(id, l); return u ? '<a href="' + u + '">' + txt + '</a>' : txt; });
 
 function teteBlog(l, o){
   const ici = SITE + o.autres[l];
@@ -255,7 +263,7 @@ function pagesBlog(l){
           articleSection: t('cat_' + a.categorie, l), isPartOf: { '@id': SITE + blogUrl(l) } },
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Kuck mol!', item: SITE + url(l, 'index.html') },
           { '@type': 'ListItem', position: 2, name: t('nav_blog', l), item: SITE + blogUrl(l) }, { '@type': 'ListItem', position: 3, name: v.titre, item: adr }] }]));
-    p = habiller(p, l, alt).replace('<!--CORPS-->', (a.image ? figure(a.image, v, l) + '\n' : '') + v.corps.split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)));
+    p = habiller(p, l, alt).replace('<!--CORPS-->', (a.image ? figure(a.image, v, l) + '\n' : '') + liensArticles(v.corps, l).split('{{home}}').join(url(l, 'index.html')).split('{{res}}').join(url(l, 'ressources.html')).split('{{blog}}').join(blogUrl(l)).split('{{challenge}}').join(url(l, 'index.html') + CHALLENGE_SLUG[l]));
     p = remplir(p, 'b-meta', '<span class="b-cat">' + esc(t('cat_' + a.categorie, l)) + '</span><time datetime="' + a.quand + '">' + esc(dateTexte(a.date, l)) + '</time>' +
       (a.maj > a.date ? '<span>' + MOT_MAJ[l] + ' <time datetime="' + a.maj + '">' + esc(dateTexte(a.maj, l)) + '</time></span>' : '') + '<span>' +
       v.minutes + ' ' + esc(t('blog_read', l)) + '</span>');
@@ -272,6 +280,11 @@ function pagesBlog(l){
     'feed.xml" rel="self" type="application/rss+xml"/>\n' + articles.map(a => '<item><title>' + esc(a[l].titre) + '</title><link>' + SITE + artUrl(a, l) + '</link><guid>' + SITE + artUrl(a, l) +
     '</guid><pubDate>' + new Date(a.quand).toUTCString() + '</pubDate><description>' + esc(a[l].chapo) + '</description></item>\n').join('') + '</channel></rss>\n');
 }
+
+/* Page « Haut zu Lëtzebuerg » (météo, jours fériés, autoroutes), si les données de _live/ existent,
+   et page « Challenge 2027 » (3 mots par jour). Fabriquées avant l'accueil, qui affiche un résumé des deux. */
+const live = require('./live/page.js')({ LANGS, SITE, esc, att, habiller, ecrire, R, jsonld, url, t });
+const challenge = require('./challenge/page.js')({ LANGS, SITE, esc, att, habiller, ecrire, R, jsonld, articleUrl });
 
 const PAGES = ['index.html', 'ressources.html', 'legal.html'];
 LANGS.forEach(l => PAGES.forEach(p => page(l, p)));
@@ -292,7 +305,8 @@ PAGES.forEach(p => {
 const jour = [MAJ_SITE].concat(articles.map(a => a.maj)).sort().pop();
 const entrees = PAGES.map(p => { const e = { maj: jour, u: {} }; LANGS.forEach(l => { e.u[l] = url(l, p); }); return e; })
   .concat([{ maj: articles.length ? articles.map(a => a.maj).sort().pop() : jour, u: LANGS.reduce((o, l) => (o[l] = blogUrl(l), o), {}) }])
-  .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })));
+  .concat(articles.map(a => ({ maj: a.maj, u: LANGS.reduce((o, l) => (o[l] = artUrl(a, l), o), {}) })))
+  .concat(live ? [live] : []).concat([challenge]);
 fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   entrees.map(e => LANGS.map(l => '  <url>\n    <loc>' + SITE + e.u[l] + '</loc>\n    <lastmod>' + e.maj + '</lastmod>\n' +
     LANGS.map(x => '    <xhtml:link rel="alternate" hreflang="' + x + '" href="' + SITE + e.u[x] + '"/>\n').join('') +

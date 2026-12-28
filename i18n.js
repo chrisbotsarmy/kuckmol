@@ -15,6 +15,8 @@ KM.T = {
   nav_tv:        { fr: 'Télé et radio', en: 'TV and radio', de: 'TV und Radio', lb: 'Tele a Radio' },
   nav_learn:     { fr: 'Apprendre', en: 'Learn', de: 'Lernen', lb: 'Léieren' },
   nav_blog:      { fr: 'Blog', en: 'Blog', de: 'Blog', lb: 'Blog' },
+  nav_haut:      { fr: 'Aujourd\'hui', en: 'Today', de: 'Heute', lb: 'Haut' },
+  nav_challenge: { fr: 'Challenge 2027', en: 'Challenge 2027', de: 'Challenge 2027', lb: 'Challenge 2027' },
   menu_label:    { fr: 'Menu', en: 'Menu', de: 'Menü', lb: 'Menü' },
   blog_h1:       { fr: 'Le blog', en: 'The blog', de: 'Der Blog', lb: 'De Blog' },
   blog_lead:     { fr: 'Des conseils pour apprendre le luxembourgeois, les coulisses du projet et ce qui se passe au Luxembourg.', en: 'Tips for learning Luxembourgish, news from the project and what is going on in Luxembourg.', de: 'Tipps zum Luxemburgischlernen, Neues aus dem Projekt und aus Luxemburg.', lb: 'Tipps fir Lëtzebuergesch ze léieren, Neiegkeeten aus dem Projet an aus Lëtzebuerg.' },

@@ -1,0 +1,41 @@
+# Page « Haut zu Lëtzebuerg » : collecte les données ouvertes (MeteoLux, jours fériés,
+# vacances scolaires) chaque heure, puis reconstruit le site.
+# Si rien n'a changé, rien n'est mis en ligne. Même file d'attente que la publication du blog.
+name: Haut zu Lëtzebuerg
+
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  actualiser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Collecter les données ouvertes
+        run: node live/collecte.js
+      - name: Reconstruire le site
+        run: node build.js
+      - name: Mettre en ligne s'il y a du nouveau
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git config user.name "kuckmol-live"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Haut zu Lëtzebuerg : données de l'heure"
+            git push
+          fi
