@@ -1,0 +1,32 @@
+# Horloge du site Kuck mol! : met à jour la page « Haut zu Lëtzebuerg » et publie
+# les articles et les mots du Challenge à l'heure, à 4, 19, 34 et 49 minutes de chaque heure.
+# Une tâche dure environ 5 h 40 puis lance la suivante (live/horloge.js).
+# Le passage horaire ci-dessous ne sert que de secours, si la chaîne s'est arrêtée.
+name: Horloge du site
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 * * * *'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: horloge
+  cancel-in-progress: false
+
+jobs:
+  horloge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Tours de mise à jour
+        run: node live/horloge.js
+        env:
+          GH_TOKEN: ${{ github.token }}
