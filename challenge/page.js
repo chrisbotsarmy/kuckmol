@@ -245,12 +245,13 @@ module.exports = function fabriquer(ctx){
           '<ul class="ch-liste ch-liste-rev">' + [].concat(...semaine.map(j => j.mots)).map(x => ligneMot(x, l)).join('') + '</ul></section>';
       }
     }
-    /* Le mot de l'année */
-    h += '<section class="ch-bloc ch-wvj"><h2><span class="lv-ico-titre" aria-hidden="true">🏆</span>' + esc(WVJ.titre[l]) + '</h2><p>' + esc(WVJ.intro[l]) + '</p>' +
+    /* Le mot de l'année : en haut avant le départ, puis en bas, juste avant « Fir weider ze goen » */
+    const motAnnee = '<section class="ch-bloc ch-wvj"><h2><span class="lv-ico-titre" aria-hidden="true">🏆</span>' + esc(WVJ.titre[l]) + '</h2><p>' + esc(WVJ.intro[l]) + '</p>' +
       '<p class="ch-sous">' + esc(WVJ.top5[l]) + '</p><ol class="ch-top5">' + WVJ.top.map(x => '<li><div class="ch-top5-tete">' + etiquette(x, l) + '<b lang="lb">' + motLb(x) + '</b><span class="ch-top5-tr">' + esc(l === 'lb' ? x.fr + ' · ' + x.de + ' · ' + x.en : x[l]) + '</span>' +
         (x.pl ? '<span class="ch-forme">' + esc(tr('pl', l)) + dp(l) + '<b lang="lb">d\'' + esc(x.pl) + '</b></span>' : '') + '</div><div class="ch-ex"><p lang="lb">' + esc(x.ex.lb) + '</p>' + (l === 'lb' ? iwwersetzung(x.ex) : '<p class="ch-ex-tr">' + esc(x.ex[l]) + '</p>') + '</div></li>').join('') + '</ol>' +
       '<p>' + esc(WVJ.wei[l]) + '</p><p class="ch-astuce">' + esc(WVJ.avant[l]) + '</p><p><b>' + esc(WVJ.suite[l]) + '</b></p>' +
       '<ul class="ch-liens">' + WVJ.liens[l].map((t, i) => '<li><a href="' + att(WVJ_LIENS[i]) + '" target="_blank" rel="noopener">' + esc(t) + '</a></li>').join('') + '</ul></section>';
+    if (avant || !auj) h += motAnnee;
     /* Mode d'emploi */
     h += '<section class="ch-bloc ch-regles"><h2>' + esc(tr('wei', l)) + '</h2><ul>' + T.regles[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
       '<p class="ch-legende"><span class="ch-g ch-g-m">m</span> ' + esc(ETIQ.m[l]) + ' <span class="ch-g ch-g-f">f</span> ' + esc(ETIQ.f[l]) + ' <span class="ch-g ch-g-n">n</span> ' + esc(ETIQ.n[l]) + '</p>' +
@@ -269,6 +270,7 @@ module.exports = function fabriquer(ctx){
     }
     /* Les thèmes de l'année */
     h += '<section class="ch-bloc ch-themes"><h2>' + esc(tr('programme', l)) + '</h2><ol>' + THEMES.map((th, i) => '<li' + (auj && parts(auj.date).m === i + 1 ? ' class="ch-actuel"' : '') + '><b>' + esc(MOIS[l][i]) + '</b><span lang="lb">' + esc(th.lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(th[l]) + '</small>') + '</li>').join('') + '</ol></section>';
+    if (!(avant || !auj)) h += motAnnee;
     /* Le livre, et l'article de lancement */
     const art = articleUrl(ARTICLE, l);
     h += '<section class="ch-bloc ch-livre"><h2>' + esc(tr('livre', l)) + '</h2><p>' + esc(tr('livreTxt', l)) + '</p><p><a href="'+'https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/'+'" target="_blank" rel="noopener">' + esc(tr('livreLien', l)) + '</a></p>' + (art ? '<p><a href="' + att(art) + '">' + esc(tr('lancement', l)) + '</a></p>' : '') + '</section>';
