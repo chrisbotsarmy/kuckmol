@@ -1,27 +1,27 @@
 {
- "collecte": "2026-12-28T21:47:00.740Z",
+ "collecte": "2026-12-28T23:38:09.778Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-28T21:47:00.740Z"
+   "lu": "2026-12-28T23:38:09.778Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-28T21:47:00.740Z"
+   "lu": "2026-12-28T23:38:09.778Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-28T21:47:00.740Z"
+   "lu": "2026-12-28T23:38:09.778Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-28T22:00:00",
-   "icone": 8,
+   "date": "2026-12-29T00:05:00",
+   "icone": 5,
    "temp": 7,
    "vent": {
-    "direction": "O",
+    "direction": "SO",
     "speed": "10-20",
     "gusts": null
    },
@@ -34,7 +34,7 @@
     "icone": 21,
     "min": 3,
     "max": 8,
-    "pluie": "1-2",
+    "pluie": "1-3",
     "neige": "0"
    },
    {
@@ -50,7 +50,7 @@
     "icone": 21,
     "min": 2,
     "max": 6,
-    "pluie": "3-5",
+    "pluie": "5-7",
     "neige": "0"
    },
    {
@@ -59,14 +59,6 @@
     "min": 1,
     "max": 4,
     "pluie": "1-3",
-    "neige": "0"
-   },
-   {
-    "date": "2027-01-02",
-    "icone": 43,
-    "min": 0,
-    "max": 4,
-    "pluie": "1-2",
     "neige": "0"
    }
   ],
@@ -83,13 +75,10 @@
     "de": "Bedeckt",
     "en": "Overcast"
    },
-   "8": {
-    "lb": "Schleierwolleken",
-    "fr": "Ciel voilé",
-    "en": "High clouds"
-   },
-   "10": {
-    "de": "Wolkig"
+   "17": {
+    "lb": "Liichte Reen mat Gefisems",
+    "fr": "Pluie et bruine faible",
+    "en": "Light rain and drizzle"
    },
    "21": {
     "lb": "Liichte Reen",
@@ -110,10 +99,7 @@
     "en": "Light mixed rain and snow"
    },
    "44": {
-    "lb": "Liicht Schnéireeschauer",
-    "fr": "Averse de pluie et neige faible",
-    "de": "Leichter Schneeregenschauer",
-    "en": "Light mixed rain and snow shower"
+    "de": "Leichter Schneeregenschauer"
    }
   }
  },
