@@ -1,32 +1,28 @@
 {
- "collecte": "2026-12-27T18:22:01.555Z",
+ "collecte": "2026-12-28T16:57:08.141Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-27T18:22:01.555Z"
+   "lu": "2026-12-28T16:57:08.141Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-27T18:22:01.555Z"
+   "lu": "2026-12-28T16:57:08.141Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-27T18:22:01.555Z"
-  },
-  "motDuJour": {
-   "etat": "frais",
-   "lu": "2026-12-27T18:22:01.555Z"
+   "lu": "2026-12-28T16:57:08.141Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-27T19:00:00",
-   "icone": 8,
-   "temp": 3,
+   "date": "2026-12-28T17:30:00",
+   "icone": 21,
+   "temp": 7,
    "vent": {
-    "direction": "SO",
-    "speed": "05-10",
+    "direction": "NO",
+    "speed": "10-20",
     "gusts": null
    },
    "pluie": "0",
@@ -34,40 +30,40 @@
   },
   "jours": [
    {
-    "date": "2026-12-28",
-    "icone": 30,
-    "min": 5,
-    "max": 10,
-    "pluie": "1-3",
-    "neige": "0"
-   },
-   {
     "date": "2026-12-29",
     "icone": 21,
-    "min": 4,
+    "min": 3,
     "max": 8,
-    "pluie": "0-1",
+    "pluie": "1-2",
     "neige": "0"
    },
    {
     "date": "2026-12-30",
     "icone": 22,
-    "min": 5,
+    "min": 4,
     "max": 8,
     "pluie": "10-15",
     "neige": "0"
    },
    {
     "date": "2026-12-31",
-    "icone": 30,
+    "icone": 21,
     "min": 2,
     "max": 6,
-    "pluie": "1-3",
+    "pluie": "3-5",
     "neige": "0"
    },
    {
     "date": "2027-01-01",
-    "icone": 44,
+    "icone": 43,
+    "min": 1,
+    "max": 4,
+    "pluie": "1-3",
+    "neige": "0"
+   },
+   {
+    "date": "2027-01-02",
+    "icone": 43,
     "min": 0,
     "max": 4,
     "pluie": "1-2",
@@ -76,8 +72,8 @@
   ],
   "soleil": {
    "lever": "08:31",
-   "coucher": "16:41",
-   "date": "2026-12-27"
+   "coucher": "16:42",
+   "date": "2026-12-28"
   },
   "vigilances": 0,
   "noms": {
@@ -87,23 +83,8 @@
     "de": "Bedeckt",
     "en": "Overcast"
    },
-   "8": {
-    "lb": "Schleierwolleken",
-    "fr": "Ciel voilé",
-    "de": "Schleierwolken",
-    "en": "High clouds"
-   },
-   "10": {
-    "lb": "Wollekeg",
-    "fr": "Nuageux",
-    "de": "Wolkig",
-    "en": "Cloudy"
-   },
    "17": {
-    "lb": "Liichte Reen mat Gefisems",
-    "fr": "Pluie et bruine faible",
-    "de": "Leichter Sprühregen mit Regen",
-    "en": "Light rain and drizzle"
+    "de": "Leichter Sprühregen mit Regen"
    },
    "21": {
     "lb": "Liichte Reen",
@@ -116,12 +97,6 @@
     "fr": "Pluie modérée",
     "de": "Mäßiger Regen",
     "en": "Moderate rain"
-   },
-   "30": {
-    "lb": "Liicht Reeschauer",
-    "fr": "Faible averse de pluie",
-    "de": "Leichter Regenschauer",
-    "en": "Light rain shower"
    },
    "43": {
     "lb": "Liichte Schnéireen",
@@ -1959,17 +1934,5 @@
    "debut": "2028-07-15",
    "fin": "2028-09-14"
   }
- ],
- "motDuJour": {
-  "id": "VALIDEIEREN1",
-  "mot": "validéieren",
-  "date": "2026-12-27",
-  "nature": "VRB",
-  "trad": {
-   "fr": "valider, composter (un billet)",
-   "de": "entwerten (ein Ticket)",
-   "en": "to validate, to punch (a ticket)"
-  },
-  "exemple": "Hutt Dir Ären Ticket scho validéiert?"
- }
+ ]
 }
