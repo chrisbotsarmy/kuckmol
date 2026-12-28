@@ -6,6 +6,9 @@ name: Haut zu Lëtzebuerg
 on:
   schedule:
     - cron: '41 * * * *'
+    # Juste après minuit à Luxembourg (hiver : 23:01 UTC, été : 22:01 UTC), pour la date du jour
+    - cron: '1 22 * * *'
+    - cron: '1 23 * * *'
   workflow_dispatch:
 
 permissions:
