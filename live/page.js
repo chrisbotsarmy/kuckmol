@@ -187,7 +187,8 @@ module.exports = function fabriquer(ctx){
     return h + src('<a href="https://cita.lu/" rel="noopener">CITA, Administration des ponts et chaussées</a>', l);
   }
 
-  const carte = (id, titre, corps, l) => '<section class="lv-carte" id="' + id + '"><h2><span lang="lb">' + esc(T[titre].lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(T[titre][l]) + '</small>') + '</h2>' + corps + '</section>';
+  const ICONES = { wieder: '🌦️', fester: '📅', autob: '🛣️' };
+  const carte = (id, titre, corps, l) => '<section class="lv-carte" id="' + id + '"><h2><span class="lv-ico-titre" aria-hidden="true">' + (ICONES[titre] || '') + '</span><span lang="lb">' + esc(T[titre].lb) + '</span>' + (l === 'lb' ? '' : '<small>' + esc(T[titre][l]) + '</small>') + '</h2>' + corps + '</section>';
 
   LANGS.forEach(l => {
     const autres = {}; LANGS.forEach(x => { autres[x] = pageUrl(x); });
