@@ -16,7 +16,7 @@ slug: challenge-2027-1000-luxembourgish-words
 <p>At three words a day, the year ends with 1,095 words. There's room to spare.</p>
 
 <h2>Why children's words?</h2>
-<p>The tip comes from a teacher at the INL, the Institut national des langues, during an orientation day: learn words the way a child does, one theme at a time. The Kuck mol! team tried it, and it works. These are the words you hear most often: at the bakery, on the radio or in {{article:2027-01-26-fox-a-fonsi|cartoons}}.</p>
+<p>The tip comes from a teacher at the <a href="https://www.inll.lu/" target="_blank" rel="noopener">INL</a>, the Institut national des langues, during an orientation day: learn words the way a child does, one theme at a time. The Kuck mol! team tried it, and it works. These are the words you hear most often: at the bakery, on the radio or in {{article:2027-01-26-fox-a-fonsi|cartoons}}.</p>
 <p>One book does this job very well: "Meng éischt dausend Wierder op Lëtzebuergesch", adapted by Jacqui Zimmer from the picture dictionary by Heather Amery and Stephen Cartwright (<a href="https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/" target="_blank" rel="noopener">Editions Schortgen</a>). It's available in bookshops in Luxembourg. The challenge doesn't copy its list: it offers its own words and its own sentences. The two go well together.</p>
 
 <div class="encadre"><b>Remember</b><p>Three words a day are enough to know over 1,000 words in a year. The secret is doing a little every day.</p></div>
