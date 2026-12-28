@@ -5,7 +5,6 @@
    - MeteoLux (Administration de la navigation aérienne), CC0
    - Jours fériés légaux (Open Data Lëtzebuerg, via data.public.lu), CC0
    - Vacances et congés scolaires (EducDesign, via data.public.lu), CC0
-   - Mot du jour du Lëtzebuerger Online Dictionnaire (Zenter fir d'Lëtzebuerger Sprooch), CC0
    Les webcams CITA ne sont pas collectées : leurs images sont affichées à la demande par le navigateur. */
 const fs = require('fs'), path = require('path');
 const FICHIER = path.join(__dirname, '..', '_live', 'donnees.json');
@@ -75,36 +74,13 @@ async function vacances(){
 }
 
 /* ---------- Mot du jour du LOD ---------- */
-async function motDuJour(){
-  const j = await lireUrl('https://lod.lu/api/lb/word-of-the-day', 'json');
-  if (!j.lod_id) throw new Error('mot du jour absent');
-  const e = (await lireUrl('https://lod.lu/api/lb/entry/' + encodeURIComponent(j.lod_id), 'json')).entry || {};
-  const sens = (((e.microStructures || [])[0] || {}).grammaticalUnits || [])[0] || {};
-  const m = (sens.meanings || [])[0] || {};
-  const trad = {};
-  for (const l of ['fr', 'de', 'en']) {
-    const parts = ((m.targetLanguages || {})[l] || {}).parts || [];
-    const mots = parts.filter(p => p.type === 'translation').map(p => p.content), precis = parts.filter(p => p.type === 'semanticClarifier').map(p => p.content);
-    if (mots.length) trad[l] = mots.join(', ') + (precis.length ? ' (' + precis.join(', ') + ')' : '');
-  }
-  let exemple = '';
-  const ex = (m.examples || [])[0];
-  if (ex) {
-    const morceaux = [];
-    const parcourir = ps => (ps || []).forEach(p => { if (p.parts) parcourir(p.parts); else if (p.content) morceaux.push((p.joinWithPreviousWord ? '' : ' ') + p.content); });
-    parcourir(ex.parts);
-    exemple = morceaux.join('').trim();
-    if (exemple) exemple = exemple.charAt(0).toUpperCase() + exemple.slice(1);
-  }
-  return { id: j.lod_id, mot: e.lemma || j.lemma, date: j.start_at, nature: e.partOfSpeech || '', trad, exemple };
-}
 
 (async () => {
   let ancien = {};
   try { ancien = JSON.parse(fs.readFileSync(FICHIER, 'utf8')); } catch (e) {}
   const maintenant = new Date().toISOString();
   const out = { collecte: maintenant, sources: {} };
-  const taches = { meteo, feries, vacances, motDuJour };
+  const taches = { meteo, feries, vacances };
   let ok = 0;
   for (const [nom, f] of Object.entries(taches)) {
     try { out[nom] = await f(); out.sources[nom] = { etat: 'frais', lu: maintenant }; ok++; }

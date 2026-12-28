@@ -1,5 +1,5 @@
 # Page « Haut zu Lëtzebuerg » : collecte les données ouvertes (MeteoLux, jours fériés,
-# vacances scolaires, mot du jour du LOD) chaque heure, puis reconstruit le site.
+# vacances scolaires) chaque heure, puis reconstruit le site.
 # Si rien n'a changé, rien n'est mis en ligne. Même file d'attente que la publication du blog.
 name: Haut zu Lëtzebuerg
 

@@ -1,0 +1,86 @@
+# Iessen an Drénken | Manger et boire | Essen und Trinken | Food and drink
+% Pluriel « - » : rien n'est affiché (nom sans pluriel courant, ou pluriel à confirmer)
+n | Brout | - | le pain | das Brot | bread | D'Brout ass nach waarm. | Le pain est encore chaud. | Das Brot ist noch warm. | The bread is still warm.
+m | Botter | - | le beurre | die Butter | butter | Ech iesse Brout mat Botter. | Je mange du pain avec du beurre. | Ich esse Brot mit Butter. | I eat bread and butter.
+m | Kéis | - | le fromage | der Käse | cheese | De Kéis ass aus Frankräich. | Le fromage vient de France. | Der Käse kommt aus Frankreich. | The cheese is from France.
+f | Mëllech | - | le lait | die Milch | milk | D'Kanner drénken all Moie Mëllech. | Les enfants boivent du lait tous les matins. | Die Kinder trinken jeden Morgen Milch. | The children drink milk every morning.
+n | Ee | Eeër | l'œuf | das Ei | egg | Ech hätt gär zwee Eeër. | Je voudrais deux œufs. | Ich hätte gern zwei Eier. | I would like two eggs.
+m | Kaffi | - | le café | der Kaffee | coffee | E Kaffi, wann ech gelift! | Un café, s'il vous plaît ! | Einen Kaffee, bitte! | A coffee, please!
+m | Téi | - | le thé | der Tee | tea | Ech drénke léiwer Téi. | Je préfère boire du thé. | Ich trinke lieber Tee. | I prefer to drink tea.
+m | Jus | - | le jus | der Saft | juice | Wëlls du en Orangejus? | Tu veux un jus d'orange ? | Willst du einen Orangensaft? | Do you want an orange juice?
+m | Zocker | - | le sucre | der Zucker | sugar | Huelt Dir Zocker an de Kaffi? | Vous prenez du sucre dans le café ? | Nehmen Sie Zucker in den Kaffee? | Do you take sugar in your coffee?
+n | Mëttegiessen | - | le déjeuner | das Mittagessen | lunch | D'Mëttegiessen ass um zwielef Auer. | Le déjeuner est à midi. | Das Mittagessen ist um zwölf Uhr. | Lunch is at twelve o'clock.
+n | Owesiessen | - | le dîner | das Abendessen | dinner | Wat gëtt et haut zum Owesiessen? | Qu'est-ce qu'on mange ce soir ? | Was gibt es heute zum Abendessen? | What's for dinner tonight?
+n | Iessen | - | le repas, la nourriture | das Essen | meal, food | D'Iessen ass fäerdeg! | Le repas est prêt ! | Das Essen ist fertig! | Dinner is ready!
+m | Honger | - | la faim | der Hunger | hunger | Ech hu Honger. | J'ai faim. | Ich habe Hunger. | I'm hungry.
+m | Duuscht | - | la soif | der Durst | thirst | Hues du Duuscht? | Tu as soif ? | Hast du Durst? | Are you thirsty?
+m | Appetit | - | l'appétit | der Appetit | appetite | Haut hunn ech kee groussen Appetit. | Aujourd'hui, je n'ai pas beaucoup d'appétit. | Heute habe ich keinen großen Appetit. | I don't have much of an appetite today.
+n | Uebst | - | les fruits | das Obst | fruit | Mir iessen all Dag Uebst. | Nous mangeons des fruits tous les jours. | Wir essen jeden Tag Obst. | We eat fruit every day.
+n | Geméis | - | les légumes | das Gemüse | vegetables | Geméis ass gesond. | Les légumes, c'est bon pour la santé. | Gemüse ist gesund. | Vegetables are healthy.
+m | Apel | Äppel | la pomme | der Apfel | apple | Ee Kilo Äppel, wann ech gelift. | Un kilo de pommes, s'il vous plaît. | Ein Kilo Äpfel, bitte. | A kilo of apples, please.
+f | Banann | Bananen | la banane | die Banane | banana | D'Banann ass nach gréng. | La banane est encore verte. | Die Banane ist noch grün. | The banana is still green.
+f | Bir | Bieren | la poire | die Birne | pear | Dës Bir ass ganz séiss. | Cette poire est très sucrée. | Diese Birne ist sehr süß. | This pear is very sweet.
+f | Zitroun | Zitrounen | le citron | die Zitrone | lemon | E Stéck Zitroun an den Téi? | Un morceau de citron dans le thé ? | Ein Stück Zitrone in den Tee? | A slice of lemon in your tea?
+f | Äerdbier | Äerdbieren | la fraise | die Erdbeere | strawberry | Am Juni ginn et frësch Äerdbieren. | En juin, il y a des fraises fraîches. | Im Juni gibt es frische Erdbeeren. | There are fresh strawberries in June.
+f | Orange | Orangen | l'orange | die Orange | orange | Ech pressen eng Orange. | Je presse une orange. | Ich presse eine Orange aus. | I'm squeezing an orange.
+f | Drauf | Drauwen | le raisin | die Traube | grape | D'Drauwen aus der Musel si super. | Le raisin de la Moselle est excellent. | Die Trauben von der Mosel sind super. | Grapes from the Moselle are great.
+f | Gromper | Gromperen | la pomme de terre | die Kartoffel | potato | Mir iesse Grompere mat Fleesch. | Nous mangeons des pommes de terre avec de la viande. | Wir essen Kartoffeln mit Fleisch. | We are eating potatoes with meat.
+f | Muert | Muerten | la carotte | die Karotte | carrot | D'Muerte sinn aus dem Gaart. | Les carottes viennent du jardin. | Die Karotten sind aus dem Garten. | The carrots are from the garden.
+f | Zalot | Zaloten | la salade | der Salat | salad | Ech hätt gär eng Zalot. | Je voudrais une salade. | Ich hätte gern einen Salat. | I would like a salad.
+f | Tomat | Tomaten | la tomate | die Tomate | tomato | D'Tomate si rout. | Les tomates sont rouges. | Die Tomaten sind rot. | The tomatoes are red.
+f | Ënn | - | l'oignon | die Zwiebel | onion | Ënne schneiden, dat mécht Tréinen. | Couper des oignons, ça fait pleurer. | Zwiebeln schneiden bringt Tränen. | Cutting onions makes you cry.
+m | Knuewelek | - | l'ail | der Knoblauch | garlic | Mat Knuewelek schmaacht et besser. | Avec de l'ail, c'est meilleur. | Mit Knoblauch schmeckt es besser. | It tastes better with garlic.
+n | Fleesch | - | la viande | das Fleisch | meat | Ech iessen net vill Fleesch. | Je ne mange pas beaucoup de viande. | Ich esse nicht viel Fleisch. | I don't eat much meat.
+m | Fësch | Fësch | le poisson | der Fisch | fish | E Freideg iesse mir Fësch. | Le vendredi, nous mangeons du poisson. | Am Freitag essen wir Fisch. | On Fridays we eat fish.
+m | Poulet | - | le poulet | das Hähnchen | chicken | De Poulet ass am Uewen. | Le poulet est au four. | Das Hähnchen ist im Ofen. | The chicken is in the oven.
+f | Wurscht | Wirschten | la saucisse | die Wurst | sausage | Op der Fouer iesse mir eng Wurscht. | À la foire, nous mangeons une saucisse. | Auf der Kirmes essen wir eine Wurst. | At the funfair we eat a sausage.
+f | Ham | - | le jambon | der Schinken | ham | E Bréidche mat Ham, wann ech gelift. | Un petit pain au jambon, s'il vous plaît. | Ein Brötchen mit Schinken, bitte. | A ham roll, please.
+m | Speck | - | le lard | der Speck | bacon | An d'Bouneschlupp kënnt Speck. | On met du lard dans la soupe aux haricots. | In die Bohnensuppe kommt Speck. | Bacon goes into the bean soup.
+m | Räis | - | le riz | der Reis | rice | Mir kache Räis mat Geméis. | Nous cuisinons du riz avec des légumes. | Wir kochen Reis mit Gemüse. | We are cooking rice with vegetables.
+pl | Nuddelen | - | les pâtes | die Nudeln | pasta | D'Kanner iesse gär Nuddelen. | Les enfants aiment manger des pâtes. | Die Kinder essen gern Nudeln. | The children like eating pasta.
+f | Zopp | Zoppen | la soupe | die Suppe | soup | Am Wanter iesse mir vill Zopp. | En hiver, nous mangeons beaucoup de soupe. | Im Winter essen wir viel Suppe. | In winter we eat a lot of soup.
+m | Kuch | Kuchen | le gâteau | der Kuchen | cake | Fir de Gebuertsdag maachen ech e Kuch. | Pour l'anniversaire, je fais un gâteau. | Zum Geburtstag backe ich einen Kuchen. | I'm making a cake for the birthday.
+m | Schockela | - | le chocolat | die Schokolade | chocolate | E Stéck Schockela? | Un morceau de chocolat ? | Ein Stück Schokolade? | A piece of chocolate?
+adj | séiss | - | sucré, doux | süß | sweet | De Kuch ass ze séiss. | Le gâteau est trop sucré. | Der Kuchen ist zu süß. | The cake is too sweet.
+n | Salz | - | le sel | das Salz | salt | D'Zopp brauch nach e bësse Salz. | La soupe a besoin d'un peu de sel. | Die Suppe braucht noch etwas Salz. | The soup needs a little more salt.
+m | Peffer | - | le poivre | der Pfeffer | pepper | Gëff mer w.e.g. de Peffer. | Passe-moi le poivre, s'il te plaît. | Gib mir bitte den Pfeffer. | Pass me the pepper, please.
+adj | scharf | - | épicé, piquant | scharf | spicy | Ass d'Iesse ganz scharf? | Le plat est très épicé ? | Ist das Essen sehr scharf? | Is the food very spicy?
+m | Restaurant | - | le restaurant | das Restaurant | restaurant | Mir ginn e Samschdeg an de Restaurant. | Samedi, nous allons au restaurant. | Am Samstag gehen wir ins Restaurant. | On Saturday we're going to the restaurant.
+m | Serveur | Serveuren | le serveur | der Kellner | waiter | De Serveur bréngt d'Kaart. | Le serveur apporte la carte. | Der Kellner bringt die Speisekarte. | The waiter brings the menu.
+f | Rechnung | Rechnungen | l'addition | die Rechnung | bill | D'Rechnung, wann ech gelift! | L'addition, s'il vous plaît ! | Die Rechnung, bitte! | The bill, please!
+f | Kaart | Kaarten | la carte, le menu | die Karte | menu, card | Kann ech d'Kaart gesinn? | Je peux voir la carte ? | Kann ich die Karte sehen? | Can I see the menu?
+v | bestellen | huet bestallt | commander | bestellen | to order | Mir hunn eng Pizza bestallt. | Nous avons commandé une pizza. | Wir haben eine Pizza bestellt. | We ordered a pizza.
+v | bezuelen | huet bezuelt | payer | bezahlen | to pay | Kann ech mat der Kaart bezuelen? | Je peux payer par carte ? | Kann ich mit Karte bezahlen? | Can I pay by card?
+m | Béier | - | la bière | das Bier | beer | E klenge Béier, wann ech gelift. | Une petite bière, s'il vous plaît. | Ein kleines Bier, bitte. | A small beer, please.
+m | Wäin | - | le vin | der Wein | wine | De Wäi vun der Musel ass bekannt. | Le vin de la Moselle est connu. | Der Wein von der Mosel ist bekannt. | Moselle wine is well known.
+m | Crémant | - | le crémant | der Crémant | crémant (sparkling wine) | Fir d'Fest drénke mir Crémant. | Pour la fête, nous buvons du crémant. | Zum Fest trinken wir Crémant. | We drink crémant for the party.
+ausdr | Gudden Appetit! | - | Bon appétit ! | Guten Appetit! | Enjoy your meal! | Gudden Appetit, iesst gutt! | Bon appétit, mangez bien ! | Guten Appetit, lasst es euch schmecken! | Enjoy your meal!
+ausdr | Prost! | - | Santé ! | Prost! | Cheers! | Prost op dech! | À ta santé ! | Prost auf dich! | Cheers to you!
+adj | lecker | - | délicieux, bon | lecker | tasty | D'Zopp ass ganz lecker. | La soupe est délicieuse. | Die Suppe ist sehr lecker. | The soup is very tasty.
+f | Bäckerei | Bäckereien | la boulangerie | die Bäckerei | bakery | D'Bäckerei mécht um sechs Auer op. | La boulangerie ouvre à six heures. | Die Bäckerei öffnet um sechs Uhr. | The bakery opens at six o'clock.
+m | Bäcker | - | le boulanger | der Bäcker | baker | De Bäcker steet ganz fréi op. | Le boulanger se lève très tôt. | Der Bäcker steht sehr früh auf. | The baker gets up very early.
+m | Croissant | - | le croissant | das Croissant | croissant | Zwee Croissanten, wann ech gelift. | Deux croissants, s'il vous plaît. | Zwei Croissants, bitte. | Two croissants, please.
+f | Metzlerei | Metzlereien | la boucherie | die Metzgerei | butcher's shop | D'Metzlerei ass um Maart. | La boucherie est sur la place du marché. | Die Metzgerei ist am Markt. | The butcher's is on the market square.
+m | Metzler | - | le boucher | der Metzger | butcher | De Metzler schneit d'Fleesch. | Le boucher coupe la viande. | Der Metzger schneidet das Fleisch. | The butcher cuts the meat.
+n | Stéck | Stécker | le morceau, la part | das Stück | piece | Nach e Stéck Kuch? | Encore une part de gâteau ? | Noch ein Stück Kuchen? | Another piece of cake?
+n | Kilo | - | le kilo | das Kilo | kilo | Wat kascht e Kilo Gromperen? | Combien coûte un kilo de pommes de terre ? | Was kostet ein Kilo Kartoffeln? | How much is a kilo of potatoes?
+m | Liter | - | le litre | der Liter | litre | Ech brauch ee Liter Mëllech. | J'ai besoin d'un litre de lait. | Ich brauche einen Liter Milch. | I need a litre of milk.
+f | Fläsch | Fläschen | la bouteille | die Flasche | bottle | Eng Fläsch Waasser, wann ech gelift. | Une bouteille d'eau, s'il vous plaît. | Eine Flasche Wasser, bitte. | A bottle of water, please.
+n | Bréidchen | - | le petit pain | das Brötchen | bread roll | Sonndes kafe mir frësch Bréidercher. | Le dimanche, nous achetons des petits pains frais. | Sonntags kaufen wir frische Brötchen. | On Sundays we buy fresh rolls.
+f | Taart | Taarten | la tarte | die Torte, der Obstkuchen | tart, flan | D'Bom mécht eng Äppeltaart. | La grand-mère fait une tarte aux pommes. | Die Oma macht einen Apfelkuchen. | Grandma is making an apple tart.
+f | Quetschentaart | - | la tarte aux quetsches | der Zwetschgenkuchen | plum tart | Am September iesse mir Quetschentaart. | En septembre, nous mangeons de la tarte aux quetsches. | Im September essen wir Zwetschgenkuchen. | In September we eat plum tart.
+n | Gedrénks | - | la boisson | das Getränk | drink | Wat fir e Gedrénks hätt Dir gär? | Quelle boisson voulez-vous ? | Welches Getränk möchten Sie? | What would you like to drink?
+adj | frësch | - | frais | frisch | fresh | De Fësch ass ganz frësch. | Le poisson est très frais. | Der Fisch ist sehr frisch. | The fish is very fresh.
+adj | gesond | - | sain, en bonne santé | gesund | healthy | Mir wëlle méi gesond iessen. | Nous voulons manger plus sainement. | Wir wollen gesünder essen. | We want to eat more healthily.
+f | Bouneschlupp | - | la soupe aux haricots verts | die Bohnensuppe | green bean soup | D'Bouneschlupp ass eng Lëtzebuerger Spezialitéit. | La Bouneschlupp est une spécialité luxembourgeoise. | Die Bouneschlupp ist eine luxemburgische Spezialität. | Bouneschlupp is a Luxembourgish speciality.
+pl | Kniddelen | - | les quenelles de farine | die Mehlklöße | flour dumplings | Kniddele mat Speck si lecker. | Les Kniddelen au lard sont délicieuses. | Kniddelen mit Speck sind lecker. | Kniddelen with bacon are tasty.
+pl | Gromperekichelcher | - | les galettes de pommes de terre | die Kartoffelpuffer | potato fritters | Op der Schueberfouer gëtt et Gromperekichelcher. | À la Schueberfouer, il y a des galettes de pommes de terre. | Auf der Schueberfouer gibt es Kartoffelpuffer. | There are potato fritters at the Schueberfouer.
+pl | Fritten | - | les frites | die Pommes frites | chips, fries | Fritte mat Ketchup, wann ech gelift. | Des frites avec du ketchup, s'il vous plaît. | Pommes mit Ketchup, bitte. | Fries with ketchup, please.
+f | Pan | Pannen | la poêle | die Pfanne | frying pan | D'Eeër sinn an der Pan. | Les œufs sont dans la poêle. | Die Eier sind in der Pfanne. | The eggs are in the pan.
+m | Dëppen | - | la casserole | der Kochtopf | pot | D'Zopp kacht am Dëppen. | La soupe cuit dans la casserole. | Die Suppe kocht im Topf. | The soup is cooking in the pot.
+m | Uewen | - | le four | der Ofen | oven | De Kuch ass nach am Uewen. | Le gâteau est encore au four. | Der Kuchen ist noch im Ofen. | The cake is still in the oven.
+v | schneiden | huet geschnidden | couper | schneiden | to cut | Hues du d'Brout geschnidden? | Tu as coupé le pain ? | Hast du das Brot geschnitten? | Did you cut the bread?
+v | schielen | huet geschielt | éplucher | schälen | to peel | Ech hunn d'Grompere geschielt. | J'ai épluché les pommes de terre. | Ich habe die Kartoffeln geschält. | I peeled the potatoes.
+v | schmaachen | huet geschmaacht | avoir bon goût, goûter | schmecken | to taste | Schmaacht et dir? | Ça te plaît ? (au goût) | Schmeckt es dir? | Do you like it? (the food)
+v | probéieren | huet probéiert | goûter, essayer | probieren | to try, to taste | Hues du d'Bouneschlupp scho probéiert? | Tu as déjà goûté la Bouneschlupp ? | Hast du die Bouneschlupp schon probiert? | Have you tried Bouneschlupp yet?
+f | Kaffismaschinn | Kaffismaschinnen | la machine à café | die Kaffeemaschine | coffee machine | D'Kaffismaschinn ass eidel. | La machine à café est vide. | Die Kaffeemaschine ist leer. | The coffee machine is empty.

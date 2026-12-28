@@ -500,3 +500,79 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 @media (max-width:520px){
   .lv-tableau th:nth-child(5),.lv-tableau td:nth-child(5){display:none}
 }
+/* ---------- Challenge 2027 ---------- */
+.ch-bloc{background:var(--card);border:1px solid var(--ink-line);border-radius:var(--r-card);padding:24px 26px;margin:0 0 24px}
+.ch-bloc h2{font-size:clamp(22px,2.2vw,28px);font-weight:850;margin:0 0 12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.ch-bloc h2 small{font-size:15px;font-weight:600;color:var(--ink-2)}
+.ch-grand{font-size:20px;font-weight:700;margin:0}
+.ch-chiffres{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:16px;color:var(--ink-2)}
+.ch-chiffres b{font-size:30px;font-weight:850;color:var(--ink);font-stretch:112%}
+.ch-barre{height:12px;background:#eef2f6;border-radius:999px;overflow:hidden;margin:10px 0 0}
+.ch-barre i{display:block;height:100%;background:linear-gradient(90deg,#ef3340,#ffb547,#00a1de);border-radius:999px;min-width:12px}
+.ch-quand{margin:0 0 16px;color:var(--ink-2)}
+.ch-cartes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.ch-mot{border:1px solid var(--ink-line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0;border-top:5px solid #9aa7b5}
+.ch-t-m{border-top-color:#2f7fd1}.ch-t-f{border-top-color:#d6336c}.ch-t-n{border-top-color:#2f9e44}.ch-t-pl{border-top-color:#7b5cc4}.ch-t-v{border-top-color:#e8890c}
+.ch-mot-tete{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ch-lb{margin:0;font-size:30px;font-weight:850;font-stretch:108%;line-height:1.15;overflow-wrap:anywhere}
+.ch-art{font-weight:600;color:var(--ink-2)}
+.ch-g{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;padding:0 8px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff;background:#6b7a8c;white-space:nowrap}
+.ch-g-m{background:#2f7fd1}.ch-g-f{background:#d6336c}.ch-g-n{background:#2f9e44}.ch-g-pl{background:#7b5cc4}.ch-g-v{background:#e8890c}
+.ch-tr{margin:0;font-size:17px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+.ch-tr b{display:inline-block;min-width:30px;font-size:12px;color:var(--ink-2)}
+.ch-forme{font-size:15px;color:var(--ink-2)}
+.ch-forme b{color:var(--ink)}
+.ch-ex{margin-top:auto;border-left:4px solid var(--amber);background:#fffaf0;border-radius:0 12px 12px 0;padding:10px 14px}
+.ch-ex p{margin:0;line-height:1.45}
+.ch-ex p[lang=lb]{font-weight:700}
+.ch-ex-tr{color:var(--ink-2);font-size:15px;margin-top:2px!important}
+.ch-liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px}
+.ch-liste li{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;padding:8px 0;border-bottom:1px dashed var(--ink-line);min-width:0}
+.ch-liste .ch-g{height:20px;min-width:22px;font-size:11.5px;padding:0 6px;align-self:center}
+.ch-l-lb{font-weight:800}
+.ch-l-tr{color:var(--ink-2);font-size:15px}
+.ch-regles ul{margin:0 0 12px;padding-left:20px}
+.ch-regles li{margin:4px 0}
+.ch-legende{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.ch-astuce{margin:8px 0 0;color:var(--ink-2)}
+.ch-mois{border-top:1px solid var(--ink-line);padding:10px 0}
+.ch-mois summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-weight:800;font-size:18px}
+.ch-mois summary small{font-weight:500;color:var(--ink-2);font-size:14.5px}
+.ch-mois summary em{margin-left:auto;font-style:normal;font-weight:600;font-size:14px;color:var(--ink-2)}
+.ch-jour h3{font-size:15px;font-weight:800;color:var(--ink-2);margin:16px 0 4px}
+.ch-jour h3::first-letter,.acc-quand::first-letter{text-transform:uppercase}
+.ch-themes ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px}
+.ch-themes li{display:flex;flex-direction:column;padding:8px 12px;border-radius:12px;background:#f5f7fa;min-width:0}
+.ch-themes li b{font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-2)}
+.ch-themes li span{font-weight:700}
+.ch-themes li small{color:var(--ink-2)}
+.ch-themes .ch-actuel{background:#fff3dc;outline:2px solid var(--amber)}
+.ch-livre a,.lv-renvoi a{color:#05628c;font-weight:700}
+.lv-renvoi{margin:24px 0 0;font-size:17px}
+/* Accueil : challenge et Luxembourg en direct */
+.acc-duo{padding:72px 0 0}
+.acc-grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.acc-carte{background:var(--card);color:var(--ink);border-radius:var(--r-card);padding:26px 28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.acc-carte h2{margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:850}
+.acc-carte p{margin:0}
+.acc-carte .btn{margin-top:auto;align-self:flex-start}
+.acc-carte .btn-line{color:var(--ink);border-color:var(--ink-line)}
+.acc-quand{color:var(--ink-2)}
+.acc-mots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.acc-mots li{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:6px 0;border-bottom:1px dashed var(--ink-line)}
+.acc-mots b{font-size:20px;font-weight:850}
+.acc-mots li>span:last-child{color:var(--ink-2)}
+.acc-carte .lv-phrase{margin:0}
+@media (max-width:900px){
+  .ch-cartes,.ch-liste,.ch-themes ol{grid-template-columns:minmax(0,1fr)}
+  .acc-grille{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:620px){
+  .ch-bloc{padding:20px 18px}
+  .ch-lb{font-size:26px}
+  .acc-carte{padding:22px 20px}
+  .acc-duo{padding:48px 0 0}
+}
+.lv-grille #autobunnen{grid-column:1/-1}
+#autobunnen .lv-cams{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:620px){#autobunnen .lv-cams{grid-template-columns:repeat(2,minmax(0,1fr))}}

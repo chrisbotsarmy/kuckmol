@@ -1,0 +1,96 @@
+# D'Famill an d'Doheem | La famille et la maison | Familie und Zuhause | Family and home
+% type | mot | pluriel ou participe | fr | de | en | phrase lb | phrase fr | phrase de | phrase en
+% 3 lignes par jour, dans l'ordre des jours du mois
+f | Famill | Familljen | la famille | die Familie | family | Meng Famill wunnt zu Lëtzebuerg. | Ma famille habite au Luxembourg. | Meine Familie wohnt in Luxemburg. | My family lives in Luxembourg.
+f | Mamm | Mammen | la mère | die Mutter | mother | Meng Mamm schafft am Spidol. | Ma mère travaille à l'hôpital. | Meine Mutter arbeitet im Krankenhaus. | My mother works at the hospital.
+m | Papp | Pappen | le père | der Vater | father | Mäi Papp kacht all Sonndeg. | Mon père cuisine tous les dimanches. | Mein Vater kocht jeden Sonntag. | My father cooks every Sunday.
+n | Kand | Kanner | l'enfant | das Kind | child | D'Kand spillt am Gaart. | L'enfant joue dans le jardin. | Das Kind spielt im Garten. | The child is playing in the garden.
+m | Jong | Jongen | le garçon, le fils | der Junge, der Sohn | boy, son | Mäi Jong ass aacht Joer al. | Mon fils a huit ans. | Mein Sohn ist acht Jahre alt. | My son is eight years old.
+n | Meedchen | Meedercher | la fille | das Mädchen | girl | D'Meedche liest e Buch. | La fille lit un livre. | Das Mädchen liest ein Buch. | The girl is reading a book.
+m | Brudder | Bridder | le frère | der Bruder | brother | Mäi Brudder wunnt zu Esch. | Mon frère habite à Esch. | Mein Bruder wohnt in Esch. | My brother lives in Esch.
+f | Schwëster | Schwësteren | la sœur | die Schwester | sister | Meng Schwëster ass méi jonk wéi ech. | Ma sœur est plus jeune que moi. | Meine Schwester ist jünger als ich. | My sister is younger than me.
+pl | Elteren | - | les parents | die Eltern | parents | Meng Eltere kommen e Samschdeg. | Mes parents viennent samedi. | Meine Eltern kommen am Samstag. | My parents are coming on Saturday.
+f | Bom | Bomen | la grand-mère | die Großmutter | grandmother | Meng Bom mécht de beschte Kuch. | Ma grand-mère fait le meilleur gâteau. | Meine Großmutter backt den besten Kuchen. | My grandmother makes the best cake.
+m | Bopa | Bopaen | le grand-père | der Großvater | grandfather | Mäi Bopa erzielt gär Geschichten. | Mon grand-père aime raconter des histoires. | Mein Großvater erzählt gern Geschichten. | My grandfather likes telling stories.
+pl | Grousselteren | - | les grands-parents | die Großeltern | grandparents | Meng Grousseltere wunnen um Duerf. | Mes grands-parents habitent à la campagne. | Meine Großeltern wohnen auf dem Dorf. | My grandparents live in a village.
+m | Monni | Monnien | l'oncle | der Onkel | uncle | Mäi Monni huet en Hond. | Mon oncle a un chien. | Mein Onkel hat einen Hund. | My uncle has a dog.
+f | Tatta | Tattaen | la tante | die Tante | aunt | Meng Tatta wunnt a Frankräich. | Ma tante habite en France. | Meine Tante wohnt in Frankreich. | My aunt lives in France.
+m | Koseng | Kosengen | le cousin | der Cousin | cousin | Mäi Koseng spillt Fussball. | Mon cousin joue au football. | Mein Cousin spielt Fußball. | My cousin plays football.
+m | Mann | Männer | l'homme, le mari | der Mann | man, husband | Hire Mann schafft op der Bank. | Son mari travaille à la banque. | Ihr Mann arbeitet bei der Bank. | Her husband works at the bank.
+f | Fra | Fraen | la femme | die Frau | woman, wife | Seng Fra ass Léierin. | Sa femme est enseignante. | Seine Frau ist Lehrerin. | His wife is a teacher.
+adj | bestuet | - | marié | verheiratet | married | Mir si fënnef Joer bestuet. | Nous sommes mariés depuis cinq ans. | Wir sind seit fünf Jahren verheiratet. | We have been married for five years.
+m | Frënd | Frënn | l'ami | der Freund | friend | Mäi beschte Frënd heescht Paul. | Mon meilleur ami s'appelle Paul. | Mein bester Freund heißt Paul. | My best friend is called Paul.
+f | Frëndin | Frëndinnen | l'amie | die Freundin | friend (female) | Meng Frëndin kënnt aus Portugal. | Mon amie vient du Portugal. | Meine Freundin kommt aus Portugal. | My friend comes from Portugal.
+m | Noper | Noperen | le voisin | der Nachbar | neighbour | Eisen Noper ass ganz frëndlech. | Notre voisin est très gentil. | Unser Nachbar ist sehr freundlich. | Our neighbour is very friendly.
+m | Bëbee | Bëbeeën | le bébé | das Baby | baby | De Bëbee schléift. | Le bébé dort. | Das Baby schläft. | The baby is sleeping.
+m | Gebuertsdag | Gebuertsdeeg | l'anniversaire | der Geburtstag | birthday | Wéini ass däi Gebuertsdag? | C'est quand, ton anniversaire ? | Wann hast du Geburtstag? | When is your birthday?
+adj | gebuer | - | né | geboren | born | Ech sinn zu Metz gebuer. | Je suis né à Metz. | Ich bin in Metz geboren. | I was born in Metz.
+m | Numm | Nimm | le nom | der Name | name | Wéi ass däin Numm? | Quel est ton nom ? | Wie ist dein Name? | What is your name?
+v | heeschen | huet geheescht | s'appeler | heißen | to be called | Ech heeschen Anna. | Je m'appelle Anna. | Ich heiße Anna. | My name is Anna.
+adj | al | - | vieux, âgé | alt | old | Wéi al bass du? | Quel âge as-tu ? | Wie alt bist du? | How old are you?
+adj | jonk | - | jeune | jung | young | Meng Kanner sinn nach jonk. | Mes enfants sont encore jeunes. | Meine Kinder sind noch jung. | My children are still young.
+v | wunnen | huet gewunnt | habiter | wohnen | to live | Mir wunnen zu Bartreng. | Nous habitons à Bertrange. | Wir wohnen in Bartringen. | We live in Bertrange.
+adv | zesummen | - | ensemble | zusammen | together | Mir iessen owes zesummen. | Le soir, nous mangeons ensemble. | Abends essen wir zusammen. | We eat together in the evening.
+n | Haus | Haiser | la maison | das Haus | house | D'Haus huet e grousse Gaart. | La maison a un grand jardin. | Das Haus hat einen großen Garten. | The house has a big garden.
+n | Appartement | Appartementer | l'appartement | die Wohnung | flat | Mir wunnen an engem Appartement. | Nous habitons dans un appartement. | Wir wohnen in einer Wohnung. | We live in a flat.
+adv | doheem | - | à la maison | zu Hause | at home | Ech sinn haut de ganzen Dag doheem. | Aujourd'hui, je suis à la maison toute la journée. | Heute bin ich den ganzen Tag zu Hause. | Today I am at home all day.
+n | Zëmmer | Zëmmeren | la pièce, la chambre | das Zimmer | room | D'Appartement huet dräi Zëmmer. | L'appartement a trois pièces. | Die Wohnung hat drei Zimmer. | The flat has three rooms.
+f | Kichen | Kichen | la cuisine | die Küche | kitchen | Mir iessen an der Kichen. | Nous mangeons dans la cuisine. | Wir essen in der Küche. | We eat in the kitchen.
+f | Stuff | Stuffen | le salon | das Wohnzimmer | living room | D'Kanner kucken an der Stuff Tëlee. | Les enfants regardent la télé au salon. | Die Kinder sehen im Wohnzimmer fern. | The children are watching TV in the living room.
+n | Schlofzëmmer | Schlofzëmmeren | la chambre à coucher | das Schlafzimmer | bedroom | D'Schlofzëmmer ass uewen. | La chambre est en haut. | Das Schlafzimmer ist oben. | The bedroom is upstairs.
+n | Buedzëmmer | Buedzëmmeren | la salle de bains | das Badezimmer | bathroom | D'Buedzëmmer ass niewent dem Schlofzëmmer. | La salle de bains est à côté de la chambre. | Das Badezimmer ist neben dem Schlafzimmer. | The bathroom is next to the bedroom.
+f | Toilett | Toiletten | les toilettes | die Toilette | toilet | Wou ass d'Toilett, wann ech gelift? | Où sont les toilettes, s'il vous plaît ? | Wo ist die Toilette, bitte? | Where is the toilet, please?
+f | Dier | Dieren | la porte | die Tür | door | Maach d'Dier zou, wann ech gelift. | Ferme la porte, s'il te plaît. | Mach bitte die Tür zu. | Close the door, please.
+f | Fënster | Fënsteren | la fenêtre | das Fenster | window | D'Fënster ass op. | La fenêtre est ouverte. | Das Fenster ist offen. | The window is open.
+f | Mauer | Maueren | le mur | die Mauer | wall | Op der Mauer hänkt e Bild. | Un tableau est accroché au mur. | An der Wand hängt ein Bild. | There is a picture on the wall.
+f | Trap | Trapen | l'escalier | die Treppe | stairs | D'Kaz sëtzt op der Trap. | Le chat est assis dans l'escalier. | Die Katze sitzt auf der Treppe. | The cat is sitting on the stairs.
+m | Keller | Kelleren | la cave | der Keller | cellar | De Vëlo ass am Keller. | Le vélo est à la cave. | Das Fahrrad ist im Keller. | The bike is in the cellar.
+m | Späicher | Späicheren | le grenier | der Dachboden | attic | Um Späicher si vill al Saachen. | Il y a beaucoup de vieilles choses au grenier. | Auf dem Dachboden sind viele alte Sachen. | There are lots of old things in the attic.
+m | Gaart | Gäert | le jardin | der Garten | garden | Am Summer iesse mir am Gaart. | En été, nous mangeons dans le jardin. | Im Sommer essen wir im Garten. | In summer we eat in the garden.
+m | Balcon | Balconen | le balcon | der Balkon | balcony | Mir drénken e Kaffi um Balcon. | Nous buvons un café sur le balcon. | Wir trinken einen Kaffee auf dem Balkon. | We are having a coffee on the balcony.
+f | Terrass | Terrassen | la terrasse | die Terrasse | terrace | Op der Terrass ass vill Sonn. | Il y a beaucoup de soleil sur la terrasse. | Auf der Terrasse ist viel Sonne. | The terrace gets a lot of sun.
+m | Dësch | Dëscher | la table | der Tisch | table | D'Iessen ass um Dësch. | Le repas est sur la table. | Das Essen steht auf dem Tisch. | The food is on the table.
+m | Stull | Still | la chaise | der Stuhl | chair | Huel der e Stull! | Prends une chaise ! | Nimm dir einen Stuhl! | Take a chair!
+m | Canapé | Canapéen | le canapé | das Sofa | sofa | De Bopa schléift um Canapé. | Le grand-père dort sur le canapé. | Der Großvater schläft auf dem Sofa. | Grandad is sleeping on the sofa.
+n | Bett | Better | le lit | das Bett | bed | D'Kanner ginn um aacht an d'Bett. | Les enfants vont au lit à huit heures. | Die Kinder gehen um acht ins Bett. | The children go to bed at eight.
+m | Schaf | Schief | l'armoire | der Schrank | wardrobe, cupboard | D'Kleeder sinn am Schaf. | Les vêtements sont dans l'armoire. | Die Kleider sind im Schrank. | The clothes are in the wardrobe.
+f | Luucht | Luuchten | la lampe | die Lampe | lamp | Maach d'Luucht un, wann ech gelift. | Allume la lampe, s'il te plaît. | Mach bitte die Lampe an. | Turn on the lamp, please.
+m | Frigo | Frigoen | le frigo | der Kühlschrank | fridge | D'Mëllech ass am Frigo. | Le lait est au frigo. | Die Milch ist im Kühlschrank. | The milk is in the fridge.
+f | Spullmaschinn | Spullmaschinnen | le lave-vaisselle | die Spülmaschine | dishwasher | D'Spullmaschinn ass fäerdeg. | Le lave-vaisselle a terminé. | Die Spülmaschine ist fertig. | The dishwasher has finished.
+f | Wäschmaschinn | Wäschmaschinnen | la machine à laver | die Waschmaschine | washing machine | D'Wäschmaschinn ass am Keller. | La machine à laver est à la cave. | Die Waschmaschine ist im Keller. | The washing machine is in the cellar.
+m | Teller | Telleren | l'assiette | der Teller | plate | Stell d'Telleren op den Dësch, wann ech gelift. | Mets les assiettes sur la table, s'il te plaît. | Stell bitte die Teller auf den Tisch. | Put the plates on the table, please.
+f | Taass | Taassen | la tasse | die Tasse | cup | Ech drénken eng Taass Téi. | Je bois une tasse de thé. | Ich trinke eine Tasse Tee. | I am drinking a cup of tea.
+n | Glas | Glieser | le verre | das Glas | glass | Kann ech e Glas Waasser kréien? | Je peux avoir un verre d'eau ? | Kann ich ein Glas Wasser bekommen? | Can I have a glass of water?
+m | Läffel | Läffelen | la cuillère | der Löffel | spoon | D'Zopp ësst ee mam Läffel. | La soupe se mange avec une cuillère. | Suppe isst man mit dem Löffel. | You eat soup with a spoon.
+f | Gaffel | Gaffelen | la fourchette | die Gabel | fork | Mir brauchen nach eng Gaffel. | Il nous faut encore une fourchette. | Wir brauchen noch eine Gabel. | We need another fork.
+n | Messer | Messeren | le couteau | das Messer | knife | D'Messer ass ganz scharf. | Le couteau est très tranchant. | Das Messer ist sehr scharf. | The knife is very sharp.
+v | kachen | huet gekacht | cuisiner | kochen | to cook | Haut kachen ech Spaghetti. | Aujourd'hui, je fais des spaghettis. | Heute koche ich Spaghetti. | Today I am cooking spaghetti.
+v | iessen | huet giess | manger | essen | to eat | Mir hunn um zwielef Auer giess. | Nous avons mangé à midi. | Wir haben um zwölf Uhr gegessen. | We ate at twelve o'clock.
+v | drénken | huet gedronk | boire | trinken | to drink | Hues du genuch Waasser gedronk? | Tu as bu assez d'eau ? | Hast du genug Wasser getrunken? | Have you drunk enough water?
+v | schlofen | huet geschlof | dormir | schlafen | to sleep | Hues du gutt geschlof? | Tu as bien dormi ? | Hast du gut geschlafen? | Did you sleep well?
+v | opstoen | ass opgestan | se lever | aufstehen | to get up | Ech sinn um sechs Auer opgestan. | Je me suis levé à six heures. | Ich bin um sechs Uhr aufgestanden. | I got up at six o'clock.
+v | sech wäschen | huet sech gewäsch | se laver | sich waschen | to wash | D'Kand wäscht sech d'Hänn. | L'enfant se lave les mains. | Das Kind wäscht sich die Hände. | The child is washing their hands.
+v | botzen | huet gebotzt | nettoyer | putzen | to clean | E Samschdeg botze mir d'Haus. | Le samedi, nous nettoyons la maison. | Am Samstag putzen wir das Haus. | On Saturday we clean the house.
+v | opraumen | huet opgeraumt | ranger | aufräumen | to tidy up | Raum däin Zëmmer op, wann ech gelift! | Range ta chambre, s'il te plaît ! | Räum bitte dein Zimmer auf! | Tidy your room, please!
+adj | propper | - | propre | sauber | clean | D'Kichen ass elo propper. | La cuisine est propre maintenant. | Die Küche ist jetzt sauber. | The kitchen is clean now.
+m | Schlëssel | Schlësselen | la clé | der Schlüssel | key | Wou ass mäi Schlëssel? | Où est ma clé ? | Wo ist mein Schlüssel? | Where is my key?
+f | Klack | Klacken | la sonnette | die Klingel | doorbell | D'Klack schellt, et ass de Bréifdréier. | La sonnette sonne, c'est le facteur. | Es klingelt, es ist der Briefträger. | The doorbell is ringing, it's the postman.
+f | Bréifkëscht | Bréifkëschten | la boîte aux lettres | der Briefkasten | letterbox | An der Bréifkëscht ass e Bréif. | Il y a une lettre dans la boîte aux lettres. | Im Briefkasten ist ein Brief. | There is a letter in the letterbox.
+f | Hëtzung | Hëtzungen | le chauffage | die Heizung | heating | Maach d'Hëtzung un, et ass kal. | Allume le chauffage, il fait froid. | Mach die Heizung an, es ist kalt. | Turn on the heating, it's cold.
+adj | waarm | - | chaud | warm | warm | Am Zëmmer ass et schéi waarm. | Il fait bien chaud dans la pièce. | Im Zimmer ist es schön warm. | It's nice and warm in the room.
+adj | kal | - | froid | kalt | cold | Am Januar ass et dacks kal. | En janvier, il fait souvent froid. | Im Januar ist es oft kalt. | It's often cold in January.
+m | Stroum | - | l'électricité | der Strom | electricity | Ouni Stroum funktionéiert näischt. | Sans électricité, rien ne fonctionne. | Ohne Strom funktioniert nichts. | Nothing works without electricity.
+n | Waasser | - | l'eau | das Wasser | water | D'Waasser ass ze waarm. | L'eau est trop chaude. | Das Wasser ist zu warm. | The water is too warm.
+n | Liicht | Liichter | la lumière | das Licht | light | Maach d'Liicht aus, wann ech gelift. | Éteins la lumière, s'il te plaît. | Mach bitte das Licht aus. | Turn off the light, please.
+m | Loyer | Loyeren | le loyer | die Miete | rent | De Loyer ass ganz deier. | Le loyer est très cher. | Die Miete ist sehr teuer. | The rent is very expensive.
+m | Proprietär | Proprietären | le propriétaire | der Vermieter | landlord, owner | De Proprietär wunnt niewendrun. | Le propriétaire habite à côté. | Der Vermieter wohnt nebenan. | The landlord lives next door.
+v | plënneren | ass geplënnert | déménager | umziehen | to move house | Mir sinn am Mäerz geplënnert. | Nous avons déménagé en mars. | Wir sind im März umgezogen. | We moved in March.
+m | Hond | Hënn | le chien | der Hund | dog | Den Hond schléift virun der Dier. | Le chien dort devant la porte. | Der Hund schläft vor der Tür. | The dog is sleeping in front of the door.
+f | Kaz | Kazen | le chat | die Katze | cat | Eis Kaz heescht Mimi. | Notre chat s'appelle Mimi. | Unsere Katze heißt Mimi. | Our cat is called Mimi.
+n | Déier | Déieren | l'animal | das Tier | animal | Hutt dir en Déier doheem? | Vous avez un animal à la maison ? | Haben Sie ein Haustier? | Do you have a pet?
+adj | grouss | - | grand | groß | big | Eis Kichen ass grouss. | Notre cuisine est grande. | Unsere Küche ist groß. | Our kitchen is big.
+adj | kleng | - | petit | klein | small | D'Buedzëmmer ass ze kleng. | La salle de bains est trop petite. | Das Badezimmer ist zu klein. | The bathroom is too small.
+adj | schéin | - | beau | schön | beautiful | Dir hutt e schéint Haus! | Vous avez une belle maison ! | Sie haben ein schönes Haus! | You have a beautiful house!
+m | Besuch | - | la visite | der Besuch | visit, visitors | Haut kréie mir Besuch. | Aujourd'hui, nous avons de la visite. | Heute bekommen wir Besuch. | We have visitors today.
+v | invitéieren | huet invitéiert | inviter | einladen | to invite | Mir hunn eis Noperen invitéiert. | Nous avons invité nos voisins. | Wir haben unsere Nachbarn eingeladen. | We invited our neighbours.
+m | Weekend | Weekender | le week-end | das Wochenende | weekend | Schéine Weekend! | Bon week-end ! | Schönes Wochenende! | Have a nice weekend!

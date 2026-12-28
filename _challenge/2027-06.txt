@@ -1,0 +1,91 @@
+# D'Natur an d'Wieder | La nature et la météo | Natur und Wetter | Nature and weather
+f | Natur | - | la nature | die Natur | nature | Am Mëllerdall ass d'Natur wonnerschéin. | Au Mullerthal, la nature est magnifique. | Im Müllerthal ist die Natur wunderschön. | Nature is beautiful in the Mullerthal.
+n | Wieder | - | le temps (météo) | das Wetter | weather | Wéi ass d'Wieder haut? | Quel temps fait-il aujourd'hui ? | Wie ist das Wetter heute? | What's the weather like today?
+f | Sonn | - | le soleil | die Sonne | sun | Haut schéngt d'Sonn. | Aujourd'hui, le soleil brille. | Heute scheint die Sonne. | The sun is shining today.
+m | Reen | - | la pluie | der Regen | rain | Muer gëtt et Reen. | Demain, il va pleuvoir. | Morgen gibt es Regen. | It's going to rain tomorrow.
+m | Schnéi | - | la neige | der Schnee | snow | D'Kanner spille gär am Schnéi. | Les enfants aiment jouer dans la neige. | Die Kinder spielen gern im Schnee. | Children love playing in the snow.
+m | Wand | - | le vent | der Wind | wind | Haut bléist e staarke Wand. | Aujourd'hui, il y a un vent fort. | Heute weht ein starker Wind. | There's a strong wind today.
+f | Wollek | Wolleken | le nuage | die Wolke | cloud | Um Himmel si vill Wolleken. | Il y a beaucoup de nuages dans le ciel. | Am Himmel sind viele Wolken. | There are lots of clouds in the sky.
+m | Himmel | - | le ciel | der Himmel | sky | Den Himmel ass ganz blo. | Le ciel est tout bleu. | Der Himmel ist ganz blau. | The sky is completely blue.
+n | Gewidder | - | l'orage | das Gewitter | thunderstorm | Den Owend kënnt e Gewidder. | Ce soir, un orage arrive. | Heute Abend kommt ein Gewitter. | A thunderstorm is coming tonight.
+m | Donner | - | le tonnerre | der Donner | thunder | Den Hond huet Angscht virum Donner. | Le chien a peur du tonnerre. | Der Hund hat Angst vor dem Donner. | The dog is afraid of thunder.
+m | Blëtz | - | l'éclair | der Blitz | lightning | Hues du de Blëtz gesinn? | Tu as vu l'éclair ? | Hast du den Blitz gesehen? | Did you see the lightning?
+m | Niwwel | - | le brouillard | der Nebel | fog | Moies ass vill Niwwel. | Le matin, il y a beaucoup de brouillard. | Morgens ist viel Nebel. | There's a lot of fog in the morning.
+n | Äis | - | la glace | das Eis | ice | Op der Strooss ass Äis, fuert lues! | Il y a du verglas sur la route, roulez lentement ! | Auf der Straße ist Eis, fahren Sie langsam! | There's ice on the road, drive slowly!
+f | Temperatur | Temperaturen | la température | die Temperatur | temperature | D'Temperatur klëmmt op 30 Grad. | La température monte à 30 degrés. | Die Temperatur steigt auf 30 Grad. | The temperature is rising to 30 degrees.
+f | Hëtzt | - | la chaleur | die Hitze | heat | Bei där Hëtzt bleiwe mir dobannen. | Avec cette chaleur, nous restons à l'intérieur. | Bei dieser Hitze bleiben wir drinnen. | We're staying inside in this heat.
+v | reenen | huet gereent | pleuvoir | regnen | to rain | Et huet de ganzen Dag gereent. | Il a plu toute la journée. | Es hat den ganzen Tag geregnet. | It rained all day.
+v | schneien | huet geschneit | neiger | schneien | to snow | Gëschter huet et geschneit. | Hier, il a neigé. | Gestern hat es geschneit. | It snowed yesterday.
+v | schéngen | huet geschéngen | briller | scheinen | to shine | D'Sonn huet de ganzen Dag geschéngen. | Le soleil a brillé toute la journée. | Die Sonne hat den ganzen Tag geschienen. | The sun shone all day.
+v | blosen | huet geblosen | souffler | wehen, blasen | to blow | De Wand huet ganz staark geblosen. | Le vent a soufflé très fort. | Der Wind hat sehr stark geweht. | The wind blew very hard.
+adj | sonneg | - | ensoleillé | sonnig | sunny | Muer gëtt et sonneg. | Demain, il fera beau. | Morgen wird es sonnig. | It will be sunny tomorrow.
+adj | wollekeg | - | nuageux | bewölkt | cloudy | Haut ass et wollekeg. | Aujourd'hui, c'est nuageux. | Heute ist es bewölkt. | It's cloudy today.
+adj | naass | - | mouillé | nass | wet | Meng Schong si ganz naass. | Mes chaussures sont toutes mouillées. | Meine Schuhe sind ganz nass. | My shoes are soaking wet.
+adj | dréchen | - | sec | trocken | dry | D'Wäsch ass dréchen. | Le linge est sec. | Die Wäsche ist trocken. | The washing is dry.
+adj | fiicht | - | humide | feucht | damp, humid | Am Keller ass et fiicht. | À la cave, c'est humide. | Im Keller ist es feucht. | It's damp in the cellar.
+m | Summer | - | l'été | der Sommer | summer | Am Summer gi mir an d'Vakanz. | En été, nous partons en vacances. | Im Sommer fahren wir in den Urlaub. | We go on holiday in summer.
+m | Hierscht | - | l'automne | der Herbst | autumn | Am Hierscht falen d'Blieder. | En automne, les feuilles tombent. | Im Herbst fallen die Blätter. | Leaves fall in autumn.
+m | Wanter | - | l'hiver | der Winter | winter | De Wanter ass laang a kal. | L'hiver est long et froid. | Der Winter ist lang und kalt. | Winter is long and cold.
+m | Bam | Beem | l'arbre | der Baum | tree | Am Gaart steet en ale Bam. | Dans le jardin, il y a un vieil arbre. | Im Garten steht ein alter Baum. | There's an old tree in the garden.
+f | Blumm | Blummen | la fleur | die Blume | flower | Ech kafe Blumme fir meng Mamm. | J'achète des fleurs pour ma mère. | Ich kaufe Blumen für meine Mutter. | I'm buying flowers for my mother.
+m | Bësch | Bëscher | la forêt, le bois | der Wald | forest, wood | Sonndes gi mir am Bësch spadséieren. | Le dimanche, nous nous promenons en forêt. | Sonntags gehen wir im Wald spazieren. | We go for a walk in the forest on Sundays.
+f | Wiss | Wisen | le pré | die Wiese | meadow | D'Kéi stinn op der Wiss. | Les vaches sont dans le pré. | Die Kühe stehen auf der Wiese. | The cows are in the meadow.
+n | Feld | Felder | le champ | das Feld | field | De Bauer schafft um Feld. | L'agriculteur travaille dans le champ. | Der Bauer arbeitet auf dem Feld. | The farmer is working in the field.
+m | Bierg | Bierger | la montagne, la colline | der Berg | mountain, hill | Mir klammen op de Bierg. | Nous montons sur la colline. | Wir steigen auf den Berg. | We're climbing the hill.
+m | Floss | Flëss | la rivière | der Fluss | river | D'Sauer ass e Floss am Norden. | La Sûre est une rivière du nord. | Die Sauer ist ein Fluss im Norden. | The Sûre is a river in the north.
+m | Séi | Séien | le lac | der See | lake | Am Summer schwamme mir am Séi. | En été, nous nageons dans le lac. | Im Sommer schwimmen wir im See. | We swim in the lake in summer.
+n | Mier | - | la mer | das Meer | sea | Lëtzebuerg huet kee Mier. | Le Luxembourg n'a pas de mer. | Luxemburg hat kein Meer. | Luxembourg has no sea.
+m | Steen | Steng | la pierre | der Stein | stone | D'Kanner geheie Steng an d'Waasser. | Les enfants jettent des pierres dans l'eau. | Die Kinder werfen Steine ins Wasser. | The children throw stones into the water.
+n | Gras | - | l'herbe | das Gras | grass | D'Gras ass nach naass. | L'herbe est encore mouillée. | Das Gras ist noch nass. | The grass is still wet.
+n | Blat | Blieder | la feuille | das Blatt | leaf | D'Blieder gi giel a rout. | Les feuilles deviennent jaunes et rouges. | Die Blätter werden gelb und rot. | The leaves are turning yellow and red.
+f | Planz | Planzen | la plante | die Pflanze | plant | Meng Planze brauche vill Liicht. | Mes plantes ont besoin de beaucoup de lumière. | Meine Pflanzen brauchen viel Licht. | My plants need a lot of light.
+v | planzen | huet geplanzt | planter | pflanzen | to plant | Mir hunn en Äppelbam geplanzt. | Nous avons planté un pommier. | Wir haben einen Apfelbaum gepflanzt. | We planted an apple tree.
+v | netzen | huet genetzt | arroser | gießen | to water | Hues du d'Blumme genetzt? | Tu as arrosé les fleurs ? | Hast du die Blumen gegossen? | Have you watered the flowers?
+m | Vugel | Vullen | l'oiseau | der Vogel | bird | Moies sangen d'Vullen. | Le matin, les oiseaux chantent. | Morgens singen die Vögel. | The birds sing in the morning.
+n | Päerd | Päerd | le cheval | das Pferd | horse | Hatt reit all Woch op engem Päerd. | Elle monte à cheval chaque semaine. | Sie reitet jede Woche auf einem Pferd. | She rides a horse every week.
+f | Kou | Kéi | la vache | die Kuh | cow | D'Kou gëtt Mëllech. | La vache donne du lait. | Die Kuh gibt Milch. | The cow gives milk.
+n | Schof | Schof | le mouton | das Schaf | sheep | Op der Wiss stinn zwanzeg Schof. | Il y a vingt moutons dans le pré. | Auf der Wiese stehen zwanzig Schafe. | There are twenty sheep in the meadow.
+n | Schwäin | Schwäin | le cochon | das Schwein | pig | De Bauer huet vill Schwäin. | L'agriculteur a beaucoup de cochons. | Der Bauer hat viele Schweine. | The farmer has a lot of pigs.
+n | Hong | Hénger | la poule | das Huhn | hen, chicken | D'Hénger leeën Eeër. | Les poules pondent des œufs. | Die Hühner legen Eier. | The hens lay eggs.
+m | Fuuss | - | le renard | der Fuchs | fox | De Fuuss wunnt am Bësch. | Le renard vit dans la forêt. | Der Fuchs lebt im Wald. | The fox lives in the forest.
+m | Hues | - | le lièvre | der Hase | hare | Den Hues leeft ganz séier. | Le lièvre court très vite. | Der Hase läuft sehr schnell. | The hare runs very fast.
+m | Wollef | - | le loup | der Wolf | wolf | Hutt Dir Angscht virum Wollef? | Vous avez peur du loup ? | Haben Sie Angst vor dem Wolf? | Are you afraid of the wolf?
+f | Bei | Beien | l'abeille | die Biene | bee | D'Beie maachen Hunneg. | Les abeilles font du miel. | Die Bienen machen Honig. | Bees make honey.
+m | Päiperlek | - | le papillon | der Schmetterling | butterfly | E Päiperlek sëtzt op der Blumm. | Un papillon est posé sur la fleur. | Ein Schmetterling sitzt auf der Blume. | A butterfly is sitting on the flower.
+f | Spann | Spannen | l'araignée | die Spinne | spider | Am Keller ass eng grouss Spann. | Il y a une grosse araignée à la cave. | Im Keller ist eine große Spinne. | There's a big spider in the cellar.
+f | Mouk | - | la mouche | die Fliege | fly | Maach d'Fënster zou, soss komme Mécken eran. | Ferme la fenêtre, sinon les mouches entrent. | Mach das Fenster zu, sonst kommen Fliegen rein. | Close the window or flies will come in.
+m | Fräsch | - | la grenouille | der Frosch | frog | Am Weier si Fräschen. | Il y a des grenouilles dans l'étang. | Im Teich sind Frösche. | There are frogs in the pond.
+f | Schleek | - | l'escargot, la limace | die Schnecke | snail | No dem Reen sinn d'Schleeken iwwerall. | Après la pluie, les escargots sont partout. | Nach dem Regen sind die Schnecken überall. | After the rain there are snails everywhere.
+f | Ëmwelt | - | l'environnement | die Umwelt | environment | Mir wëllen d'Ëmwelt schützen. | Nous voulons protéger l'environnement. | Wir wollen die Umwelt schützen. | We want to protect the environment.
+m | Offall | - | les déchets | der Abfall | rubbish, waste | De Offall kënnt e Méindeg ewech. | Les déchets sont ramassés le lundi. | Der Müll wird am Montag abgeholt. | The rubbish is collected on Monday.
+v | recycléieren | huet recycléiert | recycler | recyceln | to recycle | Mir recycléiere Pabeier a Glas. | Nous recyclons le papier et le verre. | Wir recyceln Papier und Glas. | We recycle paper and glass.
+n | Klima | - | le climat | das Klima | climate | D'Klima ännert sech. | Le climat change. | Das Klima ändert sich. | The climate is changing.
+m | Mound | - | la lune | der Mond | moon | Haut den Owend ass de Mound voll. | Ce soir, c'est la pleine lune. | Heute Abend ist Vollmond. | It's a full moon tonight.
+m | Stär | Stären | l'étoile | der Stern | star | Um Land gesäit ee vill Stären. | À la campagne, on voit beaucoup d'étoiles. | Auf dem Land sieht man viele Sterne. | You can see lots of stars in the countryside.
+f | Äerd | - | la terre | die Erde | earth | D'Äerd ass naass vum Reen. | La terre est mouillée par la pluie. | Die Erde ist nass vom Regen. | The ground is wet from the rain.
+f | Loft | - | l'air | die Luft | air | Um Land ass d'Loft méi frësch. | À la campagne, l'air est plus frais. | Auf dem Land ist die Luft frischer. | The air is fresher in the countryside.
+f | Quell | Quellen | la source | die Quelle | spring, source | D'Waasser vun dëser Quell ass ganz kal. | L'eau de cette source est très froide. | Das Wasser dieser Quelle ist sehr kalt. | The water from this spring is very cold.
+n | Dall | Däller | la vallée | das Tal | valley | De Mëllerdall ass e schéinen Dall. | Le Mullerthal est une belle vallée. | Das Müllerthal ist ein schönes Tal. | The Mullerthal is a beautiful valley.
+m | Fiels | Fielsen | le rocher | der Felsen | rock | Mir klammen iwwer d'Fielsen. | Nous grimpons sur les rochers. | Wir klettern über die Felsen. | We climb over the rocks.
+f | Baach | Baachen | le ruisseau | der Bach | stream | D'Kanner spillen an der Baach. | Les enfants jouent dans le ruisseau. | Die Kinder spielen im Bach. | The children are playing in the stream.
+m | Spadséiergank | - | la promenade | der Spaziergang | walk | No dem Iesse maache mir e Spadséiergank. | Après le repas, nous faisons une promenade. | Nach dem Essen machen wir einen Spaziergang. | We go for a walk after the meal.
+v | spadséieren | ass spadséiert | se promener | spazieren gehen | to go for a walk | Mir sinn ee Stonn spadséiert. | Nous nous sommes promenés une heure. | Wir sind eine Stunde spazieren gegangen. | We walked for an hour.
+m | Wanderwee | Wanderweeër | le sentier de randonnée | der Wanderweg | hiking trail | De Mullerthal Trail ass e bekannte Wanderwee. | Le Mullerthal Trail est un sentier connu. | Der Mullerthal Trail ist ein bekannter Wanderweg. | The Mullerthal Trail is a well-known hiking trail.
+m | Reebou | - | l'arc-en-ciel | der Regenbogen | rainbow | Kuck, e Reebou! | Regarde, un arc-en-ciel ! | Schau, ein Regenbogen! | Look, a rainbow!
+m | Wiederbericht | - | la météo (bulletin) | der Wetterbericht | weather forecast | Am Wiederbericht hu se Sonn gesot. | À la météo, ils ont annoncé du soleil. | Im Wetterbericht haben sie Sonne angesagt. | The forecast said sun.
+f | Warnung | Warnungen | l'avertissement, l'alerte | die Warnung | warning | MeteoLux huet eng giel Warnung erausginn. | MeteoLux a émis une alerte jaune. | MeteoLux hat eine gelbe Warnung herausgegeben. | MeteoLux has issued a yellow warning.
+f | Iwwerschwemmung | Iwwerschwemmungen | l'inondation | die Überschwemmung | flood | No dem Gewidder gouf et eng Iwwerschwemmung. | Après l'orage, il y a eu une inondation. | Nach dem Gewitter gab es eine Überschwemmung. | There was a flood after the storm.
+m | Stuerm | - | la tempête | der Sturm | storm | De Stuerm huet Beem ëmgehäit. | La tempête a fait tomber des arbres. | Der Sturm hat Bäume umgeworfen. | The storm blew trees down.
+f | Sonnecrème | - | la crème solaire | die Sonnencreme | sun cream | Vergiess d'Sonnecrème net! | N'oublie pas la crème solaire ! | Vergiss die Sonnencreme nicht! | Don't forget the sun cream!
+m | Sonnenopgang | - | le lever du soleil | der Sonnenaufgang | sunrise | De Sonnenopgang ass haut um sechs Auer. | Le soleil se lève à six heures aujourd'hui. | Der Sonnenaufgang ist heute um sechs Uhr. | Sunrise is at six o'clock today.
+m | Sonnenënnergang | - | le coucher du soleil | der Sonnenuntergang | sunset | Mir kucken de Sonnenënnergang. | Nous regardons le coucher du soleil. | Wir schauen uns den Sonnenuntergang an. | We're watching the sunset.
+m | Schiet | - | l'ombre | der Schatten | shade, shadow | Mir sëtzen am Schiet. | Nous sommes assis à l'ombre. | Wir sitzen im Schatten. | We're sitting in the shade.
+adv | dobaussen | - | dehors | draußen | outside | D'Kanner spillen dobaussen. | Les enfants jouent dehors. | Die Kinder spielen draußen. | The children are playing outside.
+adv | dobannen | - | à l'intérieur | drinnen | inside | Bei Reen bleiwe mir dobannen. | Quand il pleut, nous restons à l'intérieur. | Bei Regen bleiben wir drinnen. | We stay inside when it rains.
+adj | kill | - | frais (température) | kühl | cool | Owes gëtt et méi kill. | Le soir, il fait plus frais. | Abends wird es kühler. | It gets cooler in the evening.
+m | Picknick | - | le pique-nique | das Picknick | picnic | Mir maachen e Picknick am Park. | Nous faisons un pique-nique au parc. | Wir machen ein Picknick im Park. | We're having a picnic in the park.
+f | Kiischt | Kiischten | la cerise | die Kirsche | cherry | Am Juni ginn d'Kiischten zeideg. | En juin, les cerises sont mûres. | Im Juni werden die Kirschen reif. | Cherries ripen in June.
+f | Nëss | - | la noix | die Nuss | nut | Am Hierscht sammele mir Nëss. | En automne, nous ramassons des noix. | Im Herbst sammeln wir Nüsse. | We gather nuts in autumn.
+ausdr | am Éislek | - | dans l'Oesling (le nord) | im Ösling | in the Éislek (the north) | Am Éislek ass et méi kal. | Dans l'Oesling, il fait plus froid. | Im Ösling ist es kälter. | It's colder in the Éislek.
+ausdr | am Guttland | - | dans le Gutland (le centre et le sud) | im Gutland | in the Guttland | Am Guttland gëtt et vill Felder. | Dans le Gutland, il y a beaucoup de champs. | Im Gutland gibt es viele Felder. | There are lots of fields in the Guttland.
+v | genéissen | huet genoss | profiter, savourer | genießen | to enjoy | Mir hunn d'Sonn genoss. | Nous avons profité du soleil. | Wir haben die Sonne genossen. | We enjoyed the sun.

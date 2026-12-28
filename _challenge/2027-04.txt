@@ -1,0 +1,91 @@
+# D'Stad an d'Geschäfter | La ville et les magasins | Stadt und Geschäfte | Town and shops
+f | Stad | Stied | la ville | die Stadt | town, city | Ech ginn haut an d'Stad. | Je vais en ville aujourd'hui. | Ich gehe heute in die Stadt. | I'm going into town today.
+n | Duerf | Dierfer | le village | das Dorf | village | Mir wunnen an engem klengen Duerf. | Nous habitons dans un petit village. | Wir wohnen in einem kleinen Dorf. | We live in a small village.
+f | Strooss | Stroossen | la rue | die Straße | street | A wéi enger Strooss wunnt Dir? | Dans quelle rue habitez-vous ? | In welcher Straße wohnen Sie? | Which street do you live on?
+f | Plaz | Plazen | la place | der Platz | square, place | Um Knuedler ass eng grouss Plaz. | Au Knuedler, il y a une grande place. | Am Knuedler gibt es einen großen Platz. | There is a big square at the Knuedler.
+n | Gebai | Gebaier | le bâtiment | das Gebäude | building | Dat Gebai ass ganz al. | Ce bâtiment est très ancien. | Dieses Gebäude ist sehr alt. | That building is very old.
+m | Quartier | - | le quartier | das Viertel | neighbourhood | De Gronn ass e schéine Quartier. | Le Grund est un joli quartier. | Der Grund ist ein schönes Viertel. | The Grund is a lovely neighbourhood.
+n | Zentrum | - | le centre | das Zentrum | centre | D'Zentrum ass net wäit. | Le centre n'est pas loin. | Das Zentrum ist nicht weit. | The centre isn't far.
+f | Bréck | Brécken | le pont | die Brücke | bridge | Déi rout Bréck ass um Kierchbierg. | Le pont rouge est au Kirchberg. | Die rote Brücke ist auf dem Kirchberg. | The red bridge is on Kirchberg.
+m | Tuerm | Tierm | la tour | der Turm | tower | Vum Tuerm gesäit een déi ganz Stad. | De la tour, on voit toute la ville. | Vom Turm sieht man die ganze Stadt. | You can see the whole town from the tower.
+n | Geschäft | Geschäfter | le magasin | das Geschäft | shop | D'Geschäfter maachen um néng Auer op. | Les magasins ouvrent à neuf heures. | Die Geschäfte öffnen um neun Uhr. | The shops open at nine o'clock.
+m | Supermaart | - | le supermarché | der Supermarkt | supermarket | Ech ginn an de Supermaart. | Je vais au supermarché. | Ich gehe in den Supermarkt. | I'm going to the supermarket.
+m | Maart | Mäert | le marché | der Markt | market | E Samschdeg ass Maart op der Plëss. | Le samedi, il y a le marché sur la place. | Am Samstag ist Markt auf dem Platz. | There's a market on the square on Saturday.
+f | Apdikt | Apdikten | la pharmacie | die Apotheke | pharmacy | D'Apdikt ass um Eck. | La pharmacie est au coin. | Die Apotheke ist an der Ecke. | The pharmacy is on the corner.
+f | Post | - | la poste | die Post | post office | Ech muss op d'Post goen. | Je dois aller à la poste. | Ich muss zur Post gehen. | I have to go to the post office.
+f | Bank | Banken | la banque | die Bank | bank | D'Bank ass e Samschdeg zou. | La banque est fermée le samedi. | Die Bank ist am Samstag geschlossen. | The bank is closed on Saturdays.
+f | Bibliothéik | Bibliothéiken | la bibliothèque | die Bibliothek | library | An der Bibliothéik ass et roueg. | À la bibliothèque, c'est calme. | In der Bibliothek ist es ruhig. | It's quiet in the library.
+f | Kierch | Kierchen | l'église | die Kirche | church | D'Kierch steet mëtten am Duerf. | L'église est au milieu du village. | Die Kirche steht mitten im Dorf. | The church is in the middle of the village.
+n | Spidol | Spideeler | l'hôpital | das Krankenhaus | hospital | D'Spidol ass géigeniwwer vum Park. | L'hôpital est en face du parc. | Das Krankenhaus ist gegenüber vom Park. | The hospital is opposite the park.
+f | Gemeng | Gemengen | la commune | die Gemeinde | municipality | Ech muss mech op der Gemeng umellen. | Je dois m'inscrire à la commune. | Ich muss mich bei der Gemeinde anmelden. | I have to register at the town hall.
+m | Buergermeeschter | - | le maire, le bourgmestre | der Bürgermeister | mayor | De Buergermeeschter hält eng Ried. | Le bourgmestre fait un discours. | Der Bürgermeister hält eine Rede. | The mayor is giving a speech.
+n | Gemengenhaus | Gemengenhaiser | la mairie | das Rathaus | town hall | D'Gemengenhaus ass vis-à-vis vun der Kierch. | La mairie est en face de l'église. | Das Rathaus ist gegenüber der Kirche. | The town hall is opposite the church.
+m | Park | Parken | le parc | der Park | park | D'Kanner spillen am Park. | Les enfants jouent au parc. | Die Kinder spielen im Park. | The children are playing in the park.
+m | Kino | Kinoen | le cinéma | das Kino | cinema | Mir ginn owes an de Kino. | Ce soir, nous allons au cinéma. | Heute Abend gehen wir ins Kino. | We're going to the cinema tonight.
+m | Musée | - | le musée | das Museum | museum | Sonndes ass de Musée gratis. | Le dimanche, le musée est gratuit. | Sonntags ist das Museum kostenlos. | The museum is free on Sundays.
+m | Café | - | le café (lieu) | das Café | café | Mir treffen eis am Café. | Nous nous retrouvons au café. | Wir treffen uns im Café. | We're meeting at the café.
+m | Coiffeur | - | le coiffeur | der Friseur | hairdresser | Muer ginn ech bei de Coiffeur. | Demain, je vais chez le coiffeur. | Morgen gehe ich zum Friseur. | I'm going to the hairdresser's tomorrow.
+f | Librairie | - | la librairie | die Buchhandlung | bookshop | An der Librairie fannt Dir Bicher op Lëtzebuergesch. | À la librairie, vous trouvez des livres en luxembourgeois. | In der Buchhandlung finden Sie Bücher auf Luxemburgisch. | You can find books in Luxembourgish at the bookshop.
+m | Trottoir | - | le trottoir | der Bürgersteig | pavement | D'Kanner ginn um Trottoir. | Les enfants marchent sur le trottoir. | Die Kinder gehen auf dem Bürgersteig. | The children walk on the pavement.
+f | Kräizung | Kräizungen | le carrefour | die Kreuzung | crossroads | Bei der Kräizung gitt Dir lénks. | Au carrefour, tournez à gauche. | An der Kreuzung gehen Sie links. | Turn left at the crossroads.
+f | Bänk | - | le banc | die Bank (Sitz) | bench | Mir sëtzen eis op eng Bänk am Park. | Nous nous asseyons sur un banc au parc. | Wir setzen uns auf eine Bank im Park. | We sit down on a bench in the park.
+v | kafen | huet kaaft | acheter | kaufen | to buy | Ech hunn nei Schong kaaft. | J'ai acheté de nouvelles chaussures. | Ich habe neue Schuhe gekauft. | I bought new shoes.
+v | verkafen | huet verkaaft | vendre | verkaufen | to sell | Si hunn hiren Auto verkaaft. | Ils ont vendu leur voiture. | Sie haben ihr Auto verkauft. | They sold their car.
+v | kaschten | huet kascht | coûter | kosten | to cost | Wat kascht dat? | Ça coûte combien ? | Was kostet das? | How much does that cost?
+m | Präis | Präisser | le prix | der Preis | price | De Präis ass ze héich. | Le prix est trop élevé. | Der Preis ist zu hoch. | The price is too high.
+pl | Suen | - | l'argent | das Geld | money | Ech hu keng Suen dobäi. | Je n'ai pas d'argent sur moi. | Ich habe kein Geld dabei. | I don't have any money on me.
+f | Keess | - | la caisse | die Kasse | checkout, till | Bezuelt w.e.g. un der Keess. | Payez à la caisse, s'il vous plaît. | Bitte an der Kasse bezahlen. | Please pay at the checkout.
+m | Kuerf | Kierf | le panier | der Korb | basket | Huel e Kuerf fir d'Akaf. | Prends un panier pour les courses. | Nimm einen Korb für den Einkauf. | Take a basket for the shopping.
+m | Akaf | - | les courses, l'achat | der Einkauf | shopping, purchase | Ech maachen den Akaf fir d'Woch. | Je fais les courses pour la semaine. | Ich mache den Einkauf für die Woche. | I'm doing the shopping for the week.
+m | Bong | - | le ticket de caisse | der Kassenbon | receipt | Behaalt de Bong, wann ech gelift. | Gardez le ticket, s'il vous plaît. | Behalten Sie bitte den Kassenbon. | Please keep the receipt.
+f | Promotioun | Promotiounen | la promotion | das Sonderangebot | special offer | D'Äppel sinn haut a Promotioun. | Les pommes sont en promotion aujourd'hui. | Die Äpfel sind heute im Angebot. | Apples are on special offer today.
+adj | op | - | ouvert | offen, geöffnet | open | Ass d'Apdikt sonndes op? | La pharmacie est ouverte le dimanche ? | Ist die Apotheke sonntags geöffnet? | Is the pharmacy open on Sundays?
+adj | zou | - | fermé | zu, geschlossen | closed | Um siwen Auer ass d'Geschäft zou. | À sept heures, le magasin est fermé. | Um sieben Uhr ist das Geschäft zu. | The shop is closed at seven o'clock.
+pl | Ëffnungszäiten | - | les horaires d'ouverture | die Öffnungszeiten | opening hours | Wéi sinn d'Ëffnungszäiten? | Quels sont les horaires d'ouverture ? | Wie sind die Öffnungszeiten? | What are the opening hours?
+m | Client | Clienten | le client | der Kunde | customer | De Client waart un der Keess. | Le client attend à la caisse. | Der Kunde wartet an der Kasse. | The customer is waiting at the checkout.
+m | Verkeefer | - | le vendeur | der Verkäufer | shop assistant | De Verkeefer ass ganz frëndlech. | Le vendeur est très aimable. | Der Verkäufer ist sehr freundlich. | The shop assistant is very friendly.
+f | Verkeeferin | Verkeeferinnen | la vendeuse | die Verkäuferin | shop assistant (female) | D'Verkeeferin schwätzt véier Sproochen. | La vendeuse parle quatre langues. | Die Verkäuferin spricht vier Sprachen. | The shop assistant speaks four languages.
+f | Tut | Tuten | le sac (en plastique, en papier) | die Tüte | bag | Braucht Dir eng Tut? | Vous avez besoin d'un sac ? | Brauchen Sie eine Tüte? | Do you need a bag?
+n | Boergeld | - | l'argent liquide | das Bargeld | cash | Hei kann een nëmme mat Boergeld bezuelen. | Ici, on ne peut payer qu'en liquide. | Hier kann man nur bar bezahlen. | You can only pay in cash here.
+v | sichen | huet gesicht | chercher | suchen | to look for | Ech sichen eng Apdikt. | Je cherche une pharmacie. | Ich suche eine Apotheke. | I'm looking for a pharmacy.
+v | fannen | huet fonnt | trouver | finden | to find | Ech hu mäi Schlëssel fonnt! | J'ai trouvé ma clé ! | Ich habe meinen Schlüssel gefunden! | I found my key!
+v | brauchen | huet gebraucht | avoir besoin de | brauchen | to need | Mir brauche Brout a Mëllech. | Nous avons besoin de pain et de lait. | Wir brauchen Brot und Milch. | We need bread and milk.
+adv | lénks | - | à gauche | links | left | D'Post ass lénks. | La poste est à gauche. | Die Post ist links. | The post office is on the left.
+adv | riets | - | à droite | rechts | right | Gitt déi éischt Strooss no riets. | Prenez la première rue à droite. | Nehmen Sie die erste Straße rechts. | Take the first street on the right.
+adv | riichtaus | - | tout droit | geradeaus | straight on | Gitt ëmmer riichtaus. | Allez toujours tout droit. | Gehen Sie immer geradeaus. | Keep going straight on.
+adv | hei | - | ici | hier | here | Hei ass de Musée. | Voici le musée. | Hier ist das Museum. | Here is the museum.
+adv | do | - | là | da, dort | there | D'Bäckerei ass do, hannert der Kierch. | La boulangerie est là, derrière l'église. | Die Bäckerei ist dort, hinter der Kirche. | The bakery is there, behind the church.
+adj | wäit | - | loin | weit | far | Ass et wäit bis bei d'Gare? | C'est loin jusqu'à la gare ? | Ist es weit bis zum Bahnhof? | Is it far to the station?
+adv | géigeniwwer | - | en face | gegenüber | opposite | D'Bank ass direkt géigeniwwer. | La banque est juste en face. | Die Bank ist direkt gegenüber. | The bank is right opposite.
+prep | niewent | - | à côté de | neben | next to | De Café ass niewent der Post. | Le café est à côté de la poste. | Das Café ist neben der Post. | The café is next to the post office.
+prep | hannert | - | derrière | hinter | behind | De Parking ass hannert dem Supermaart. | Le parking est derrière le supermarché. | Der Parkplatz ist hinter dem Supermarkt. | The car park is behind the supermarket.
+prep | virun | - | devant | vor | in front of | Mir treffen eis virun der Kierch. | Nous nous retrouvons devant l'église. | Wir treffen uns vor der Kirche. | We're meeting in front of the church.
+prep | tëscht | - | entre | zwischen | between | D'Apdikt ass tëscht der Bank an dem Café. | La pharmacie est entre la banque et le café. | Die Apotheke ist zwischen der Bank und dem Café. | The pharmacy is between the bank and the café.
+m | Wee | Weeër | le chemin | der Weg | way, path | Kënnt Dir mir de Wee weisen? | Vous pouvez m'indiquer le chemin ? | Können Sie mir den Weg zeigen? | Can you show me the way?
+f | Police | - | la police | die Polizei | police | Rufft d'Police! | Appelez la police ! | Rufen Sie die Polizei! | Call the police!
+m | Lift | - | l'ascenseur | der Aufzug | lift | Mir huelen de Lift. | Nous prenons l'ascenseur. | Wir nehmen den Aufzug. | We'll take the lift.
+m | Stack | Stäck | l'étage | der Stock | floor, storey | Eis Wunneng ass um drëtte Stack. | Notre logement est au troisième étage. | Unsere Wohnung ist im dritten Stock. | Our flat is on the third floor.
+f | Rolltrap | - | l'escalator | die Rolltreppe | escalator | D'Rolltrap ass a Panne. | L'escalator est en panne. | Die Rolltreppe ist kaputt. | The escalator is out of order.
+m | Ausgang | Ausgäng | la sortie | der Ausgang | exit | Wou ass den Ausgang? | Où est la sortie ? | Wo ist der Ausgang? | Where is the exit?
+m | Agank | Agäng | l'entrée | der Eingang | entrance | Den Agank ass op der anerer Säit. | L'entrée est de l'autre côté. | Der Eingang ist auf der anderen Seite. | The entrance is on the other side.
+n | Schëld | Schëlder | le panneau, l'enseigne | das Schild | sign | Op dem Schëld steet „Zou". | Sur le panneau, il est écrit « Fermé ». | Auf dem Schild steht „Geschlossen". | The sign says "Closed".
+f | Adress | Adressen | l'adresse | die Adresse | address | Wat ass Är Adress? | Quelle est votre adresse ? | Wie ist Ihre Adresse? | What is your address?
+f | Nummer | Nummeren | le numéro | die Nummer | number | Ech wunnen an der Nummer zwielef. | J'habite au numéro douze. | Ich wohne in der Nummer zwölf. | I live at number twelve.
+m | Pak | Päck | le colis, le paquet | das Paket | parcel | Fir dech ass e Pak ukomm. | Un colis est arrivé pour toi. | Für dich ist ein Paket gekommen. | A parcel has arrived for you.
+f | Bréifmark | Bréifmarken | le timbre | die Briefmarke | stamp | Ech hätt gär zéng Bréifmarken. | Je voudrais dix timbres. | Ich hätte gern zehn Briefmarken. | I'd like ten stamps.
+v | schécken | huet geschéckt | envoyer | schicken | to send | Ech hunn de Bréif gëschter geschéckt. | J'ai envoyé la lettre hier. | Ich habe den Brief gestern geschickt. | I sent the letter yesterday.
+m | Distributeur | - | le distributeur de billets | der Geldautomat | cash machine | Gëtt et hei en Distributeur? | Il y a un distributeur ici ? | Gibt es hier einen Geldautomaten? | Is there a cash machine here?
+m | Kont | Konten | le compte | das Konto | account | Ech hunn e Kont bei där Bank. | J'ai un compte dans cette banque. | Ich habe ein Konto bei dieser Bank. | I have an account at that bank.
+v | ofhiewen | huet ofgehuewen | retirer (de l'argent) | abheben | to withdraw | Ech hunn honnert Euro ofgehuewen. | J'ai retiré cent euros. | Ich habe hundert Euro abgehoben. | I withdrew a hundred euros.
+m | Kaddo | Kaddoen | le cadeau | das Geschenk | present | Ech sichen e Kaddo fir meng Mamm. | Je cherche un cadeau pour ma mère. | Ich suche ein Geschenk für meine Mutter. | I'm looking for a present for my mother.
+m | Butték | - | la boutique | der Laden | shop, boutique | De klenge Butték verkeeft Spillsaachen. | La petite boutique vend des jouets. | Der kleine Laden verkauft Spielzeug. | The little shop sells toys.
+f | Galerie | - | la galerie marchande | das Einkaufszentrum | shopping centre | An der Galerie si vill Geschäfter. | Dans la galerie marchande, il y a beaucoup de magasins. | Im Einkaufszentrum gibt es viele Geschäfte. | There are lots of shops in the shopping centre.
+v | liwweren | huet geliwwert | livrer | liefern | to deliver | De Canapé gëtt muer geliwwert. | Le canapé sera livré demain. | Das Sofa wird morgen geliefert. | The sofa will be delivered tomorrow.
+v | ëmtauschen | huet ëmgetosch | échanger | umtauschen | to exchange | Kann ech dës Box ëmtauschen? | Je peux échanger ce pantalon ? | Kann ich diese Hose umtauschen? | Can I exchange these trousers?
+v | zréckbréngen | huet zréckbruecht | rapporter | zurückbringen | to bring back | Ech hunn d'Bicher an d'Bibliothéik zréckbruecht. | J'ai rapporté les livres à la bibliothèque. | Ich habe die Bücher in die Bibliothek zurückgebracht. | I took the books back to the library.
+pl | Leit | - | les gens | die Leute | people | Samschdes si vill Leit an der Stad. | Le samedi, il y a beaucoup de monde en ville. | Samstags sind viele Leute in der Stadt. | There are lots of people in town on Saturdays.
+adj | vill | - | beaucoup | viel | many, a lot | Hei gëtt et vill Geschäfter. | Ici, il y a beaucoup de magasins. | Hier gibt es viele Geschäfte. | There are lots of shops here.
+adj | eidel | - | vide | leer | empty | Moies ass de Supermaart eidel. | Le matin, le supermarché est vide. | Morgens ist der Supermarkt leer. | The supermarket is empty in the morning.
+f | Mënz | Mënzen | la pièce de monnaie | die Münze | coin | Ech brauch eng Mënz fir de Weenchen. | J'ai besoin d'une pièce pour le caddie. | Ich brauche eine Münze für den Einkaufswagen. | I need a coin for the trolley.
+m | Geldschäin | - | le billet de banque | der Geldschein | banknote | Ech hu just e Geldschäin vu fofzeg Euro. | Je n'ai qu'un billet de cinquante euros. | Ich habe nur einen Fünfzig-Euro-Schein. | I only have a fifty-euro note.
+adj | gratis | - | gratuit | kostenlos | free | Den Transport ass zu Lëtzebuerg gratis. | Au Luxembourg, les transports sont gratuits. | In Luxemburg ist der Nahverkehr kostenlos. | Public transport is free in Luxembourg.

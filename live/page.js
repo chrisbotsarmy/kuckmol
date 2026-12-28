@@ -43,15 +43,13 @@ const VAC = [
   [/toussaint/i, { lb: 'Allerhellegevakanz', fr: 'congé de la Toussaint', de: 'Allerheiligenferien', en: 'All Saints\' holidays' }]];
 const nomVac = titre => { const v = VAC.find(x => x[0].test(titre)); return v ? v[1] : { lb: titre, fr: titre, de: titre, en: titre }; };
 
-const NATURE = [[/^VRB/, { lb: 'Verb', fr: 'verbe', de: 'Verb', en: 'verb' }], [/^SUBST|^NOUN/, { lb: 'Nomen', fr: 'nom', de: 'Nomen', en: 'noun' }],
-  [/^ADJ/, { lb: 'Adjektiv', fr: 'adjectif', de: 'Adjektiv', en: 'adjective' }], [/^ADV/, { lb: 'Adverb', fr: 'adverbe', de: 'Adverb', en: 'adverb' }]];
 
 /* Textes de la page */
 const T = {
-  titre: { lb: 'Haut zu Lëtzebuerg: Wieder, Feierdeeg, Wuert vum Dag an Autobunnen op Lëtzebuergesch', fr: 'Aujourd\'hui au Luxembourg : météo, jours fériés, mot du jour et autoroutes en luxembourgeois', de: 'Heute in Luxemburg: Wetter, Feiertage, Wort des Tages und Autobahnen auf Luxemburgisch', en: 'Today in Luxembourg: weather, holidays, word of the day and motorways in Luxembourgish' },
-  desc: { lb: 'D\'Wieder vu MeteoLux, den nächste Feierdag, d\'Schoulvakanz, d\'Wuert vum Dag an d\'Kameraen vun den Autobunnen: all Stonn nei, mat de Wierder op Lëtzebuergesch.', fr: 'Météo MeteoLux, prochain jour férié, vacances scolaires, mot du jour et webcams des autoroutes : chaque heure, les infos du Luxembourg avec leurs mots en luxembourgeois.', de: 'Wetter von MeteoLux, nächster Feiertag, Schulferien, Wort des Tages und Autobahn-Webcams: stündlich aktuell, mit den Wörtern auf Luxemburgisch.', en: 'MeteoLux weather, next public holiday, school holidays, word of the day and motorway webcams: updated every hour, with the words in Luxembourgish.' },
+  titre: { lb: 'Haut zu Lëtzebuerg: Wieder, Feierdeeg, Vakanz an Autobunnen op Lëtzebuergesch', fr: 'Aujourd\'hui au Luxembourg : météo, jours fériés, vacances et autoroutes en luxembourgeois', de: 'Heute in Luxemburg: Wetter, Feiertage, Ferien und Autobahnen auf Luxemburgisch', en: 'Today in Luxembourg: weather, holidays and motorways in Luxembourgish' },
+  desc: { lb: 'D\'Wieder vu MeteoLux, den nächste Feierdag, d\'Schoulvakanz an d\'Kameraen vun den Autobunnen: all Stonn nei, mat de Wierder op Lëtzebuergesch.', fr: 'Météo MeteoLux, prochain jour férié, vacances scolaires et webcams des autoroutes : chaque heure, les infos du Luxembourg avec leurs mots en luxembourgeois.', de: 'Wetter von MeteoLux, nächster Feiertag, Schulferien und Autobahn-Webcams: stündlich aktuell, mit den Wörtern auf Luxemburgisch.', en: 'MeteoLux weather, next public holiday, school holidays and motorway webcams: updated every hour, with the words in Luxembourgish.' },
   h1: { lb: 'Haut zu Lëtzebuerg', fr: 'Aujourd\'hui au Luxembourg', de: 'Heute in Luxemburg', en: 'Today in Luxembourg' },
-  lede: { lb: 'D\'Wieder, déi nächst Feierdeeg, d\'Wuert vum Dag an d\'Autobunnen: all Dag nei, mat de Wierder op Lëtzebuergesch.', fr: 'La météo, les prochains jours fériés, le mot du jour et les autoroutes : chaque jour, des infos utiles avec leurs mots en luxembourgeois.', de: 'Wetter, die nächsten Feiertage, das Wort des Tages und die Autobahnen: jeden Tag aktuell, mit den Wörtern auf Luxemburgisch.', en: 'The weather, upcoming public holidays, the word of the day and the motorways: updated every day, with the words in Luxembourgish.' },
+  lede: { lb: 'D\'Wieder, déi nächst Feierdeeg an d\'Autobunnen: all Stonn nei, mat de Wierder op Lëtzebuergesch. Esou léiert Dir d\'Sprooch mat dem Liewen vun haut.', fr: 'La météo, les prochains jours fériés et les autoroutes : chaque heure, des infos utiles avec leurs mots en luxembourgeois. Pour apprendre la langue avec la vie de tous les jours.', de: 'Wetter, die nächsten Feiertage und die Autobahnen: stündlich aktuell, mit den Wörtern auf Luxemburgisch. So lernen Sie die Sprache mit dem Alltag.', en: 'The weather, upcoming public holidays and the motorways: updated every hour, with the words in Luxembourgish. Learn the language through everyday life.' },
   maj: { lb: 'Aktualiséiert den', fr: 'Mis à jour le', de: 'Aktualisiert am', en: 'Updated' },
   a: { lb: 'um', fr: 'à', de: 'um', en: 'at' },
   ancien: { lb: 'Dës Donnéeë sinn net méi ganz frësch.', fr: 'Ces données ne sont plus toutes fraîches.', de: 'Diese Daten sind nicht mehr ganz aktuell.', en: 'This data is no longer fully up to date.' },
@@ -68,9 +66,6 @@ const T = {
   alerte: { lb: 'MeteoLux huet eng Warnung erausginn. Kuckt op meteolux.lu.', fr: 'MeteoLux a émis un avertissement. Consultez meteolux.lu.', de: 'MeteoLux hat eine Warnung herausgegeben. Siehe meteolux.lu.', en: 'MeteoLux has issued a warning. See meteolux.lu.' },
   fester: { lb: 'Feierdeeg a Vakanz', fr: 'Jours fériés et vacances', de: 'Feiertage und Ferien', en: 'Holidays' },
   prochains: { lb: 'Déi nächst Feierdeeg', fr: 'Les prochains jours fériés', de: 'Die nächsten Feiertage', en: 'Upcoming public holidays' },
-  wuert: { lb: 'D\'Wuert vum Dag', fr: 'Le mot du jour', de: 'Das Wort des Tages', en: 'Word of the day' },
-  beispill: { lb: 'Beispill', fr: 'Exemple', de: 'Beispiel', en: 'Example' },
-  lod: { lb: 'Am LOD lauschteren a méi liesen', fr: 'L\'écouter et en savoir plus sur le LOD', de: 'Im LOD anhören und mehr erfahren', en: 'Listen and learn more on the LOD' },
   autob: { lb: 'D\'Autobunnen', fr: 'Les autoroutes en images', de: 'Die Autobahnen im Bild', en: 'The motorways in pictures' },
   autobLede: { lb: 'Bilder vun de Kameraen vum CITA, all Minutt nei. Dréckt op e Knäppchen, fir d\'Bild ze gesinn.', fr: 'Les images des caméras du CITA, renouvelées chaque minute. Appuyez sur un bouton pour voir l\'image.', de: 'Bilder der CITA-Kameras, jede Minute neu. Tippen Sie auf eine Schaltfläche, um das Bild zu sehen.', en: 'Pictures from the CITA cameras, refreshed every minute. Tap a button to see the picture.' },
   voir: { lb: 'Bild weisen', fr: 'Voir l\'image', de: 'Bild zeigen', en: 'Show picture' },
@@ -78,6 +73,9 @@ const T = {
   observer: { lb: 'Kuckt d\'Bild: wéi ee Saz passt?', fr: 'Regardez l\'image : quelle phrase correspond ?', de: 'Schauen Sie sich das Bild an: Welcher Satz passt?', en: 'Look at the picture: which sentence fits?' },
   sources: { lb: 'Quellen', fr: 'Sources', de: 'Quellen', en: 'Sources' },
   avert: { lb: 'Dës Säit gëtt all Stonn automatesch aktualiséiert. Si ass keen offiziellen Déngscht: fir Warnungen, kuckt op meteolux.lu an op cita.lu.', fr: 'Cette page est mise à jour automatiquement chaque heure. Ce n\'est pas un service officiel : pour les alertes, consultez meteolux.lu et cita.lu.', de: 'Diese Seite wird jede Stunde automatisch aktualisiert. Sie ist kein offizieller Dienst: Warnungen finden Sie auf meteolux.lu und cita.lu.', en: 'This page updates automatically every hour. It is not an official service: for warnings, see meteolux.lu and cita.lu.' },
+  renvoi: { lb: 'Dräi nei Wierder all Moien: de Challenge 2027', fr: 'Trois nouveaux mots chaque matin : le Challenge 2027', de: 'Drei neue Wörter jeden Morgen: die Challenge 2027', en: 'Three new words every morning: Challenge 2027' },
+  resTitre: { lb: 'Haut zu Lëtzebuerg', fr: 'Le Luxembourg en direct', de: 'Luxemburg live', en: 'Luxembourg live' },
+  resVoir: { lb: 'Wieder, Feierdeeg an Autobunnen', fr: 'Météo, jours fériés et autoroutes', de: 'Wetter, Feiertage und Autobahnen', en: 'Weather, holidays and motorways' },
   indispo: { lb: 'Dës Informatioun ass grad net disponibel.', fr: 'Cette information est indisponible pour le moment.', de: 'Diese Information ist gerade nicht verfügbar.', en: 'This information is not available right now.' }
 };
 
@@ -85,7 +83,6 @@ const SOURCES = [
   ['MeteoLux, Administration de la navigation aérienne', 'CC0', 'https://data.public.lu/fr/datasets/meteolux-api/'],
   ['Jours fériés légaux, Open Data Lëtzebuerg', 'CC0', 'https://data.public.lu/fr/datasets/jours-feries-legaux-au-luxembourg/'],
   ['Vacances et congés scolaires, EducDesign', 'CC0', 'https://data.public.lu/fr/datasets/vacances-et-conges-scolaires/'],
-  ['Lëtzebuerger Online Dictionnaire (LOD), Zenter fir d\'Lëtzebuerger Sprooch', 'CC0', 'https://lod.lu/'],
   ['Webcams CITA, Administration des ponts et chaussées', 'cita.lu', 'https://cita.lu/fr/faq.html']];
 
 const CAMERAS = [['A1', 46], ['A3', 48], ['A4', 36], ['A6', 11], ['A7', 466], ['A13', 147]];
@@ -165,16 +162,6 @@ module.exports = function fabriquer(ctx){
     return h + src('<a href="https://data.public.lu/fr/datasets/jours-feries-legaux-au-luxembourg/" rel="noopener">Open Data Lëtzebuerg</a>, <a href="https://data.public.lu/fr/datasets/vacances-et-conges-scolaires/" rel="noopener">EducDesign</a> (CC0)', l);
   }
 
-  function carteMot(l){
-    const w = D.motDuJour; if (!w) return indispo(l);
-    const nat = NATURE.find(x => x[0].test(w.nature || ''));
-    let h = '<p class="lv-mot" lang="lb">' + esc(w.mot) + (nat ? ' <small>' + esc(nat[1][l]) + '</small>' : '') + '</p>';
-    const ordre = [l].concat(['fr', 'de', 'en'].filter(x => x !== l)).filter(x => x !== 'lb' && w.trad[x]);
-    if (ordre.length) h += '<ul class="lv-trads">' + ordre.map(x => '<li><b>' + x.toUpperCase() + '</b> ' + esc(w.trad[x]) + '</li>').join('') + '</ul>';
-    if (w.exemple) h += '<div class="lv-phrase"><span class="lv-etiq">' + esc(tr('beispill', l)) + '</span><p lang="lb">' + esc(w.exemple) + '</p></div>';
-    h += '<p class="lv-plus"><a href="https://lod.lu/artikel/' + encodeURIComponent(w.id) + '" rel="noopener">' + esc(tr('lod', l)) + '</a></p>';
-    return h + src('<a href="https://lod.lu/" rel="noopener">LOD, Zenter fir d\'Lëtzebuerger Sprooch</a> (CC0)', l);
-  }
 
   function carteRoutes(l){
     let h = '<p class="lv-intro">' + esc(tr('autobLede', l)) + '</p><div class="lv-cams">' + CAMERAS.map(([r, id]) =>
@@ -206,16 +193,30 @@ module.exports = function fabriquer(ctx){
     const jourTxt = { lb: 'Haut ass ' + date(auj, 'lb', { avecJour: true, annee: true }) + '.', fr: 'Nous sommes le ' + date(auj, 'fr', { avecJour: true, annee: true }) + '.', de: 'Heute ist ' + date(auj, 'de', { avecJour: true, annee: true }) + '.', en: 'Today is ' + date(auj, 'en', { avecJour: true, annee: true }) + '.' };
     const majTxt = tr('maj', l) + ' ' + date(auj, l === 'lb' ? 'lb' : l, { art: false, annee: true }) + ' ' + tr('a', l) + ' ' + heureLux(D.collecte);
     const corps = '<div class="lv-jour">' + phrase(jourTxt.lb, jourTxt, l) + '</div>' +
-      '<div class="lv-grille">' + carte('wieder', 'wieder', carteMeteo(l), l) + carte('feierdeeg', 'fester', carteFetes(l), l) + carte('wuert', 'wuert', carteMot(l), l) + carte('autobunnen', 'autob', carteRoutes(l), l) + '</div>' +
+      '<div class="lv-grille">' + carte('wieder', 'wieder', carteMeteo(l), l) + carte('feierdeeg', 'fester', carteFetes(l), l) + carte('autobunnen', 'autob', carteRoutes(l), l) + '</div>' +
+      '<p class="lv-renvoi"><a href="{{challenge}}">' + esc(tr('renvoi', l)) + '</a></p>' +
       '<section class="lv-sources"><h2>' + esc(tr('sources', l)) + '</h2><p>' + esc(tr('avert', l)) + '</p><ul>' + SOURCES.map(s => '<li><a href="' + s[2] + '" rel="noopener">' + esc(s[0]) + '</a> (' + esc(s[1]) + ')</li>').join('') + '</ul></section>';
     let h = R('modeles/live.html').replace('<!--SEO-->', seo).replace('<!--JSONLD-->', ld);
     h = h.replace('<!--H1-->', esc(tr('h1', l))).replace('<!--LEDE-->', esc(tr('lede', l)))
       .replace('<!--MAJ-->', '<time datetime="' + D.collecte + '">' + esc(majTxt) + '</time>')
       .replace('<!--ANCIEN-->', '<p class="lv-ancien" hidden data-collecte="' + D.collecte + '">' + esc(tr('ancien', l)) + '</p>')
-      .replace('<!--CORPS-->', corps);
+      .replace('<!--CORPS-->', corps).replace('href="{{haut}}" data-i18n="nav_haut">', 'href="{{haut}}" aria-current="page" data-i18n="nav_haut">');
     h = habiller(h, l, autres);
     ecrire((l === LANGS[0] ? '' : l + '/') + SLUG[l], 'index.html', h, 'modeles/live.html, live/page.js ou _live/donnees.json');
   });
   const u = {}; LANGS.forEach(l => { u[l] = pageUrl(l); });
-  return { maj: auj, u };
+  /* Bloc pour la page d'accueil : température et prochain jour férié, en luxembourgeois avec la traduction */
+  function resume(l){
+    const lignes = [];
+    if (D.meteo && D.meteo.actuel && D.meteo.actuel.temp !== null) {
+      const t = D.meteo.actuel.temp, n = t < 0 ? 'minus ' + Math.abs(t) : String(t);
+      lignes.push([Math.abs(t) === 1 ? 'Zu Lëtzebuerg ass et elo ' + n + ' Grad.' : 'Zu Lëtzebuerg sinn et elo ' + n + ' Grad.', { fr: 'Il fait ' + t + ' degrés à Luxembourg.', de: 'In Luxemburg sind es ' + t + ' Grad.', en: 'It is ' + t + ' degrees in Luxembourg.' }]);
+    }
+    const f = (D.feries || []).find(x => x.date >= auj);
+    if (f) lignes.push(['Den nächste Feierdag: ' + f.lb + ', ' + date(f.date, 'lb', { avecJour: true }) + '.', { fr: 'Prochain jour férié : ' + f.fr + ', ' + date(f.date, 'fr', { avecJour: true }) + '.', de: 'Nächster Feiertag: ' + f.de + ', ' + date(f.date, 'de', { avecJour: true }) + '.', en: 'Next public holiday: ' + f.en + ', ' + date(f.date, 'en', { avecJour: true }) + '.' }]);
+    return '<div class="acc-carte acc-live"><h2>' + esc(tr('resTitre', l)) + '</h2>' + lignes.map(x => phrase(x[0], x[1], l)).join('') +
+      '<a class="btn btn-line" href="' + u[l] + '">' + esc(tr('resVoir', l)) + '</a></div>';
+  }
+  return { maj: auj, u, resume };
 };
+module.exports.SLUG = SLUG;

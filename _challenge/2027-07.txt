@@ -1,0 +1,94 @@
+# Fräizäit a Sport | Les loisirs et le sport | Freizeit und Sport | Leisure and sport
+f | Fräizäit | - | le temps libre, les loisirs | die Freizeit | free time | Wat maacht Dir an Ärer Fräizäit? | Que faites-vous pendant votre temps libre ? | Was machen Sie in Ihrer Freizeit? | What do you do in your free time?
+m | Hobby | - | le passe-temps | das Hobby | hobby | Mäin Hobby ass Kachen. | Mon passe-temps, c'est la cuisine. | Mein Hobby ist Kochen. | My hobby is cooking.
+m | Sport | - | le sport | der Sport | sport | Ech maachen zweemol d'Woch Sport. | Je fais du sport deux fois par semaine. | Ich mache zweimal pro Woche Sport. | I do sport twice a week.
+m | Fussball | - | le football | der Fußball | football | De Jong spillt Fussball an engem Veräin. | Le garçon joue au football dans un club. | Der Junge spielt Fußball in einem Verein. | The boy plays football in a club.
+m | Ball | Bäll | le ballon, la balle | der Ball | ball | Gëff mer de Ball! | Passe-moi le ballon ! | Gib mir den Ball! | Pass me the ball!
+f | Equipe | Equippen | l'équipe | die Mannschaft | team | Eis Equipe huet haut gespillt. | Notre équipe a joué aujourd'hui. | Unsere Mannschaft hat heute gespielt. | Our team played today.
+m | Match | - | le match | das Spiel | match | De Match fänkt um aacht Auer un. | Le match commence à huit heures. | Das Spiel beginnt um acht Uhr. | The match starts at eight o'clock.
+m | Spiller | - | le joueur | der Spieler | player | De Spiller ass ganz séier. | Le joueur est très rapide. | Der Spieler ist sehr schnell. | The player is very fast.
+m | Goal | - | le but | das Tor | goal | Dat war e schéine Goal! | C'était un beau but ! | Das war ein schönes Tor! | That was a great goal!
+v | gewannen | huet gewonnen | gagner | gewinnen | to win | Lëtzebuerg huet de Match gewonnen! | Le Luxembourg a gagné le match ! | Luxemburg hat das Spiel gewonnen! | Luxembourg won the match!
+n | Resultat | Resultater | le résultat | das Ergebnis | result, score | Wat ass d'Resultat? | Quel est le score ? | Wie steht es? | What's the score?
+m | Schiedsriichter | - | l'arbitre | der Schiedsrichter | referee | De Schiedsriichter pfeift. | L'arbitre siffle. | Der Schiedsrichter pfeift. | The referee blows the whistle.
+v | schwammen | ass geschwommen | nager | schwimmen | to swim | Mir sinn am Séi geschwommen. | Nous avons nagé dans le lac. | Wir sind im See geschwommen. | We swam in the lake.
+f | Schwämm | - | la piscine | das Schwimmbad | swimming pool | D'Schwämm mécht um siwen Auer op. | La piscine ouvre à sept heures. | Das Schwimmbad öffnet um sieben Uhr. | The pool opens at seven o'clock.
+v | lafen | ass gelaf | courir | laufen | to run | Ech si fënnef Kilometer gelaf. | J'ai couru cinq kilomètres. | Ich bin fünf Kilometer gelaufen. | I ran five kilometres.
+v | danzen | huet gedanzt | danser | tanzen | to dance | Mir hunn de ganzen Owend gedanzt. | Nous avons dansé toute la soirée. | Wir haben den ganzen Abend getanzt. | We danced all evening.
+v | sangen | huet gesongen | chanter | singen | to sing | Hatt séngt an engem Chouer. | Elle chante dans une chorale. | Sie singt in einem Chor. | She sings in a choir.
+v | spillen | huet gespillt | jouer | spielen | to play | D'Kanner hunn am Gaart gespillt. | Les enfants ont joué dans le jardin. | Die Kinder haben im Garten gespielt. | The children played in the garden.
+n | Spill | Spiller | le jeu | das Spiel | game | Wëlle mir e Spill spillen? | On joue à un jeu ? | Wollen wir ein Spiel spielen? | Shall we play a game?
+f | Musek | - | la musique | die Musik | music | Ech lauschtere gär Musek. | J'aime écouter de la musique. | Ich höre gern Musik. | I like listening to music.
+n | Instrument | Instrumenter | l'instrument | das Instrument | instrument | Spills du en Instrument? | Tu joues d'un instrument ? | Spielst du ein Instrument? | Do you play an instrument?
+f | Gittar | Gittaren | la guitare | die Gitarre | guitar | Mäi Brudder spillt Gittar. | Mon frère joue de la guitare. | Mein Bruder spielt Gitarre. | My brother plays the guitar.
+m | Piano | - | le piano | das Klavier | piano | D'Meedche léiert Piano. | La fille apprend le piano. | Das Mädchen lernt Klavier. | The girl is learning the piano.
+m | Concert | - | le concert | das Konzert | concert | De Concert an der Philharmonie war super. | Le concert à la Philharmonie était super. | Das Konzert in der Philharmonie war super. | The concert at the Philharmonie was great.
+n | Lidd | Lidder | la chanson | das Lied | song | Dat Lidd kennen ech! | Je connais cette chanson ! | Das Lied kenne ich! | I know that song!
+m | Film | - | le film | der Film | film | De Film war ze laang. | Le film était trop long. | Der Film war zu lang. | The film was too long.
+f | Serie | Serien | la série | die Serie | series | Mir kucken eng nei Serie. | Nous regardons une nouvelle série. | Wir schauen eine neue Serie. | We're watching a new series.
+n | Buch | Bicher | le livre | das Buch | book | Ech liesen e Buch op Lëtzebuergesch. | Je lis un livre en luxembourgeois. | Ich lese ein Buch auf Luxemburgisch. | I'm reading a book in Luxembourgish.
+v | liesen | huet gelies | lire | lesen | to read | Hues du d'Zeitung gelies? | Tu as lu le journal ? | Hast du die Zeitung gelesen? | Have you read the newspaper?
+f | Geschicht | Geschichten | l'histoire | die Geschichte | story, history | Erziel mer eng Geschicht! | Raconte-moi une histoire ! | Erzähl mir eine Geschichte! | Tell me a story!
+v | molen | huet gemoolt | peindre, dessiner | malen | to paint | D'Kand huet e Bild gemoolt. | L'enfant a peint un tableau. | Das Kind hat ein Bild gemalt. | The child painted a picture.
+v | fotograféieren | huet fotograféiert | photographier | fotografieren | to take photos | Mir hunn d'Schlass fotograféiert. | Nous avons photographié le château. | Wir haben das Schloss fotografiert. | We took photos of the castle.
+f | Foto | Fotoen | la photo | das Foto | photo | Kuck mol déi Foto! | Regarde cette photo ! | Schau mal das Foto an! | Look at this photo!
+m | Theater | - | le théâtre | das Theater | theatre | Mir ginn e Freideg an den Theater. | Vendredi, nous allons au théâtre. | Am Freitag gehen wir ins Theater. | We're going to the theatre on Friday.
+m | Festival | - | le festival | das Festival | festival | Am Summer ginn et vill Festivallen. | En été, il y a beaucoup de festivals. | Im Sommer gibt es viele Festivals. | There are lots of festivals in summer.
+m | Veräin | Veräiner | le club, l'association | der Verein | club | Hie spillt Tennis an engem Veräin. | Il joue au tennis dans un club. | Er spielt Tennis in einem Verein. | He plays tennis in a club.
+m | Member | Memberen | le membre | das Mitglied | member | Ech si Member vum Chouer. | Je suis membre de la chorale. | Ich bin Mitglied im Chor. | I'm a member of the choir.
+m | Training | - | l'entraînement | das Training | training | Den Training ass en Dënschdeg. | L'entraînement est le mardi. | Das Training ist am Dienstag. | Training is on Tuesday.
+v | trainéieren | huet trainéiert | s'entraîner | trainieren | to train | Mir hunn eng Stonn trainéiert. | Nous nous sommes entraînés une heure. | Wir haben eine Stunde trainiert. | We trained for an hour.
+m | Yoga | - | le yoga | das Yoga | yoga | Moies maachen ech Yoga. | Le matin, je fais du yoga. | Morgens mache ich Yoga. | I do yoga in the morning.
+m | Tennis | - | le tennis | das Tennis | tennis | Spills du gär Tennis? | Tu aimes jouer au tennis ? | Spielst du gern Tennis? | Do you like playing tennis?
+m | Basket | - | le basket | der Basketball | basketball | Hatt spillt Basket an der Schoul. | Elle joue au basket à l'école. | Sie spielt in der Schule Basketball. | She plays basketball at school.
+v | wanderen | ass gewandert | faire de la randonnée | wandern | to hike | Mir si 15 Kilometer gewandert. | Nous avons marché 15 kilomètres. | Wir sind 15 Kilometer gewandert. | We hiked 15 kilometres.
+v | fëschen | huet gefëscht | pêcher | angeln | to fish | De Bopa fëscht un der Sauer. | Le grand-père pêche au bord de la Sûre. | Der Großvater angelt an der Sauer. | Grandad fishes on the Sûre.
+v | campéieren | huet campéiert | camper | zelten, campen | to camp | Mir hunn am Éislek campéiert. | Nous avons campé dans l'Oesling. | Wir haben im Ösling gezeltet. | We camped in the Éislek.
+n | Zelt | Zelter | la tente | das Zelt | tent | D'Zelt ass ze kleng fir véier. | La tente est trop petite pour quatre. | Das Zelt ist zu klein für vier. | The tent is too small for four.
+f | Spillplaz | Spillplazen | l'aire de jeux | der Spielplatz | playground | D'Kanner sinn op der Spillplaz. | Les enfants sont à l'aire de jeux. | Die Kinder sind auf dem Spielplatz. | The children are at the playground.
+m | Terrain | - | le terrain | das Spielfeld | pitch, ground | Den Terrain ass naass vum Reen. | Le terrain est mouillé par la pluie. | Das Spielfeld ist nass vom Regen. | The pitch is wet from the rain.
+adj | interessant | - | intéressant | interessant | interesting | De Musée ass ganz interessant. | Le musée est très intéressant. | Das Museum ist sehr interessant. | The museum is very interesting.
+adj | langweileg | - | ennuyeux | langweilig | boring | De Film war langweileg. | Le film était ennuyeux. | Der Film war langweilig. | The film was boring.
+adj | witzeg | - | drôle | lustig, witzig | funny | De Clown ass ganz witzeg. | Le clown est très drôle. | Der Clown ist sehr lustig. | The clown is very funny.
+adv | gär | - | volontiers, aimer (faire) | gern | gladly, like to | Ech danze gär. | J'aime danser. | Ich tanze gern. | I like dancing.
+adv | léiwer | - | plutôt, préférer | lieber | rather, prefer | Ech kucke léiwer e Film. | Je préfère regarder un film. | Ich schaue lieber einen Film. | I'd rather watch a film.
+adv | am léifsten | - | de préférence, le plus | am liebsten | most of all | Am léifste spillen ech Fussball. | Ce que je préfère, c'est jouer au football. | Am liebsten spiele ich Fußball. | Most of all I like playing football.
+f | Loscht | - | l'envie | die Lust | desire, wish | Ech hu Loscht op e Glace. | J'ai envie d'une glace. | Ich habe Lust auf ein Eis. | I feel like an ice cream.
+f | Zäit | Zäiten | le temps | die Zeit | time | Ech hu keng Zäit. | Je n'ai pas le temps. | Ich habe keine Zeit. | I don't have time.
+adj | fräi | - | libre | frei | free | Bass du e Samschdeg fräi? | Tu es libre samedi ? | Hast du am Samstag frei? | Are you free on Saturday?
+f | Medaille | Medaillen | la médaille | die Medaille | medal | Hatt huet eng Medaille gewonnen. | Elle a gagné une médaille. | Sie hat eine Medaille gewonnen. | She won a medal.
+m | Championnat | - | le championnat | die Meisterschaft | championship | D'Equipe spillt am Championnat. | L'équipe joue en championnat. | Die Mannschaft spielt in der Meisterschaft. | The team plays in the league.
+f | Course | Coursen | la course | das Rennen | race | Hien huet un der Course deelgeholl. | Il a participé à la course. | Er hat am Rennen teilgenommen. | He took part in the race.
+m | Marathon | - | le marathon | der Marathon | marathon | Am Mee ass de Marathon an der Stad. | En mai, il y a le marathon en ville. | Im Mai ist der Marathon in der Stadt. | The marathon is in the city in May.
+m | Tëlee | - | la télé | der Fernseher | TV | Owes kucke mir Tëlee. | Le soir, nous regardons la télé. | Abends sehen wir fern. | We watch TV in the evening.
+m | Radio | Radioen | la radio | das Radio | radio | Am Auto lauschteren ech Radio. | Dans la voiture, j'écoute la radio. | Im Auto höre ich Radio. | I listen to the radio in the car.
+f | Emissioun | Emissiounen | l'émission | die Sendung | programme | Dës Emissioun ass op Lëtzebuergesch. | Cette émission est en luxembourgeois. | Diese Sendung ist auf Luxemburgisch. | This programme is in Luxembourgish.
+m | Sender | - | la chaîne, la station | der Sender | channel, station | Op wéi engem Sender leeft de Match? | Sur quelle chaîne passe le match ? | Auf welchem Sender läuft das Spiel? | Which channel is the match on?
+pl | Noriichten | - | les informations | die Nachrichten | news | Um siwen Auer kommen d'Noriichten. | Les informations sont à sept heures. | Um sieben Uhr kommen die Nachrichten. | The news is on at seven o'clock.
+v | lauschteren | huet gelauschtert | écouter | hören, zuhören | to listen | Hues du d'Noriichte gelauschtert? | Tu as écouté les informations ? | Hast du die Nachrichten gehört? | Did you listen to the news?
+v | kucken | huet gekuckt | regarder | schauen | to watch, to look | Mir hunn e Film gekuckt. | Nous avons regardé un film. | Wir haben einen Film geschaut. | We watched a film.
+m | Handy | Handyen | le portable | das Handy | mobile phone | Mäin Handy ass eidel. | Mon portable n'a plus de batterie. | Mein Handy ist leer. | My phone's battery is dead.
+m | Computer | - | l'ordinateur | der Computer | computer | De Computer ass ze lues. | L'ordinateur est trop lent. | Der Computer ist zu langsam. | The computer is too slow.
+n | Schach | - | les échecs | das Schach | chess | De Bopa spillt gär Schach. | Le grand-père aime jouer aux échecs. | Der Großvater spielt gern Schach. | Grandad likes playing chess.
+m | Puzzle | - | le puzzle | das Puzzle | jigsaw puzzle | Mir maachen e Puzzle mat 1000 Stécker. | Nous faisons un puzzle de 1000 pièces. | Wir machen ein Puzzle mit 1000 Teilen. | We're doing a 1000-piece jigsaw.
+f | Spillsaach | Spillsaachen | le jouet | das Spielzeug | toy | Raum deng Spillsaachen op! | Range tes jouets ! | Räum dein Spielzeug auf! | Tidy up your toys!
+m | Muskel | Muskelen | le muscle | der Muskel | muscle | No dem Sport deet mer all Muskel wéi. | Après le sport, j'ai mal à tous les muscles. | Nach dem Sport tut mir jeder Muskel weh. | Every muscle aches after sport.
+v | schwëtzen | huet geschwëtzt | transpirer | schwitzen | to sweat | Ech hu vill geschwëtzt. | J'ai beaucoup transpiré. | Ich habe viel geschwitzt. | I sweated a lot.
+pl | Sportschong | - | les baskets | die Turnschuhe | trainers | Ech brauch nei Sportschong. | J'ai besoin de nouvelles baskets. | Ich brauche neue Turnschuhe. | I need new trainers.
+m | Ausfluch | Ausflich | l'excursion | der Ausflug | trip, outing | Sonndes maache mir en Ausfluch op Veianen. | Dimanche, nous faisons une excursion à Vianden. | Am Sonntag machen wir einen Ausflug nach Vianden. | On Sunday we're going on a trip to Vianden.
+m | Zoo | - | le zoo | der Zoo | zoo | D'Kanner wëllen an den Zoo. | Les enfants veulent aller au zoo. | Die Kinder wollen in den Zoo. | The children want to go to the zoo.
+m | Fräizäitpark | - | le parc de loisirs | der Freizeitpark | theme park | De Fräizäitpark ass am Summer op. | Le parc de loisirs est ouvert en été. | Der Freizeitpark ist im Sommer geöffnet. | The theme park is open in summer.
+m | Bal | - | le bal | der Ball (Tanz) | dance, ball | Samschdes ass Bal am Duerf. | Samedi, il y a un bal au village. | Am Samstag ist Ball im Dorf. | There's a dance in the village on Saturday.
+f | Party | Partyen | la fête, la soirée | die Party | party | D'Party war super! | La fête était super ! | Die Party war super! | The party was great!
+m | Zirkus | - | le cirque | der Zirkus | circus | Den Zirkus kënnt an d'Stad. | Le cirque arrive en ville. | Der Zirkus kommt in die Stadt. | The circus is coming to town.
+m | Clown | Clownen | le clown | der Clown | clown | D'Kanner laache mam Clown. | Les enfants rient avec le clown. | Die Kinder lachen mit dem Clown. | The children laugh with the clown.
+v | laachen | huet gelaacht | rire | lachen | to laugh | Mir hu vill gelaacht. | Nous avons beaucoup ri. | Wir haben viel gelacht. | We laughed a lot.
+m | Kayak | - | le kayak | das Kajak | kayak | Op der Sauer fuere mir Kayak. | Sur la Sûre, nous faisons du kayak. | Auf der Sauer fahren wir Kajak. | We go kayaking on the Sûre.
+v | klammen | ass geklommen | grimper | klettern | to climb | D'Kanner sinn op de Bam geklommen. | Les enfants sont montés dans l'arbre. | Die Kinder sind auf den Baum geklettert. | The children climbed the tree.
+n | Boot | Booter | la barque, le bateau | das Boot | boat | Mir fuere mam Boot iwwer de Séi. | Nous traversons le lac en barque. | Wir fahren mit dem Boot über den See. | We take the boat across the lake.
+v | sech ausrouen | huet sech ausgerout | se reposer | sich ausruhen | to rest | Nom Training hunn ech mech ausgerout. | Après l'entraînement, je me suis reposé. | Nach dem Training habe ich mich ausgeruht. | I rested after training.
+m | Applaus | - | les applaudissements | der Applaus | applause | No dem Concert gouf et vill Applaus. | Après le concert, il y a eu beaucoup d'applaudissements. | Nach dem Konzert gab es viel Applaus. | There was lots of applause after the concert.
+n | Publikum | - | le public | das Publikum | audience | D'Publikum huet matgesongen. | Le public a chanté avec. | Das Publikum hat mitgesungen. | The audience sang along.
+f | Bün | Bünen | la scène | die Bühne | stage | D'Band steet op der Bün. | Le groupe est sur scène. | Die Band steht auf der Bühne. | The band is on stage.
+f | Band | Banden | le groupe (de musique) | die Band | band | Meng Lieblingsband kënnt aus Lëtzebuerg. | Mon groupe préféré vient du Luxembourg. | Meine Lieblingsband kommt aus Luxemburg. | My favourite band is from Luxembourg.
+m | Chouer | - | la chorale | der Chor | choir | De Chouer probt all Mëttwoch. | La chorale répète tous les mercredis. | Der Chor probt jeden Mittwoch. | The choir rehearses every Wednesday.
