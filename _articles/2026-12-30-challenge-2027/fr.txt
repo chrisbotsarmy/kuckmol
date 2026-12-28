@@ -16,7 +16,7 @@ slug: challenge-2027-1000-mots-luxembourgeois
 <p>À 3 mots par jour, l'année se termine avec 1 095 mots. Il y a de la marge.</p>
 
 <h2>Pourquoi des mots « d'enfant » ?</h2>
-<p>Le conseil vient d'un professeur de l'INL, l'Institut national des langues, lors d'une journée d'orientation : apprendre les mots comme un enfant, thème par thème. L'équipe de Kuck mol! l'a suivi, et ça marche. Ce sont les mots qu'on entend le plus, à la boulangerie, à la radio ou dans {{article:2027-01-26-fox-a-fonsi|les dessins animés}}.</p>
+<p>Le conseil vient d'un professeur de l'<a href="https://www.inll.lu/" target="_blank" rel="noopener">INL</a>, l'Institut national des langues, lors d'une journée d'orientation : apprendre les mots comme un enfant, thème par thème. L'équipe de Kuck mol! l'a suivi, et ça marche. Ce sont les mots qu'on entend le plus, à la boulangerie, à la radio ou dans {{article:2027-01-26-fox-a-fonsi|les dessins animés}}.</p>
 <p>Un livre fait très bien ce travail : « Meng éischt dausend Wierder op Lëtzebuergesch », adapté par Jacqui Zimmer d'après l'imagier de Heather Amery et Stephen Cartwright (<a href="https://editions-schortgen.lu/buch/meng-eischt-dausend-wierder-op-letzebuergesch-zimmer-jacqui/" target="_blank" rel="noopener">Editions Schortgen</a>). On le trouve en librairie au Luxembourg. Le challenge ne reprend pas sa liste : il propose ses propres mots et ses propres phrases. Les deux se complètent.</p>
 
 <div class="encadre"><b>À retenir</b><p>Trois mots par jour suffisent pour dépasser 1 000 mots en un an. Le secret, c'est la régularité.</p></div>

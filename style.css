@@ -595,3 +595,11 @@ h1,h2,h3{font-stretch:112%;letter-spacing:-.015em;line-height:1.05;margin:0}
 .lv-lettres{margin:8px 0 0;font-weight:700;font-size:17px}
 .lv-jour .ch-regle{margin:8px 0 0}
 .lv-ico-titre{font-size:.9em;margin-right:2px}
+.ch-wvj{border-top:5px solid var(--amber)}
+.ch-sous{font-weight:800;margin:14px 0 6px}
+.ch-top5{margin:0 0 12px;padding-left:24px}
+.ch-top5 li{padding:5px 0;border-bottom:1px dashed var(--ink-line)}
+.ch-top5 b{font-size:18px;margin-right:10px}
+.ch-top5 span{color:var(--ink-2)}
+.ch-liens{margin:8px 0 0;padding-left:20px}
+.ch-liens a{color:#05628c;font-weight:700}

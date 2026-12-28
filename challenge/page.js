@@ -125,6 +125,34 @@ const T = {
   accDecouvrir: { lb: 'De Challenge entdecken', fr: 'Découvrir le challenge', de: 'Die Challenge entdecken', en: 'Discover the challenge' }
 };
 
+
+/* Le mot de l'année du Zenter fir d'Lëtzebuerger Sprooch (ZLS). Source : communiqué du 28/12/2026. */
+const WVJ = {
+  titre: { lb: 'D\'Wuert vum Joer 2026: Hëtztwell', fr: 'Le mot de l\'année 2026 : Hëtztwell', de: 'Das Wort des Jahres 2026: Hëtztwell', en: 'Word of the year 2026: Hëtztwell' },
+  intro: { lb: 'Den Zenter fir d\'Lëtzebuerger Sprooch (ZLS) huet d\'Wuert vum Joer 2026 gewielt: d\'Hëtztwell. Et kënnt vun Hëtzt a Well. Am Summer 2026 war et bal 40 Grad, de wäermste Summer zënter 1947.',
+    fr: 'Le Zenter fir d\'Lëtzebuerger Sprooch (ZLS, le centre de la langue luxembourgeoise) a choisi le mot de l\'année 2026 : Hëtztwell, la vague de chaleur. Le mot vient de Hëtzt (chaleur) et Well (vague). L\'été 2026 a approché les 40 degrés : l\'été le plus chaud depuis 1947.',
+    de: 'Das Zenter fir d\'Lëtzebuerger Sprooch (ZLS, das Zentrum für die luxemburgische Sprache) hat das Wort des Jahres 2026 gewählt: Hëtztwell, die Hitzewelle. Das Wort besteht aus Hëtzt (Hitze) und Well (Welle). Im Sommer 2026 waren es fast 40 Grad: der heißeste Sommer seit 1947.',
+    en: 'The Zenter fir d\'Lëtzebuerger Sprooch (ZLS, the centre for the Luxembourgish language) has chosen the word of the year 2026: Hëtztwell, heatwave. It combines Hëtzt (heat) and Well (wave). Summer 2026 came close to 40 degrees: the hottest summer since 1947.' },
+  top: [['Hëtztwell', { fr: 'la vague de chaleur', de: 'die Hitzewelle', en: 'heatwave' }], ['Logementskris', { fr: 'la crise du logement', de: 'die Wohnungskrise', en: 'housing crisis' }],
+    ['Cyberattack', { fr: 'la cyberattaque', de: 'der Cyberangriff', en: 'cyberattack' }], ['hybrid', { fr: 'hybride', de: 'hybrid', en: 'hybrid' }], ['Afenhëtzt', { fr: 'la chaleur étouffante', de: 'die Bullenhitze', en: 'sweltering heat' }]],
+  top5: { lb: 'Déi fënnef Wierder vum Palmarès', fr: 'Les cinq mots du palmarès', de: 'Die fünf Wörter der Rangliste', en: 'The top five words' },
+  wei: { lb: 'Wéi gëtt d\'Wuert gewielt? Jiddereen dierf e Wuert virschloen, bis Enn November: um Walfer Bicherdeeg oder online. 2026 waren et 750 Virschléi. Eng Jury mat Journalisten (100,7, RTL, Tageblatt, Wort) an dem Sproochekommissär wielt dono d\'Wuert.',
+    fr: 'Comment le mot est-il choisi ? Tout le monde peut proposer un mot jusqu\'à fin novembre, aux Walfer Bicherdeeg (le salon du livre de Walferdange) ou en ligne. En 2026, il y a eu 750 propositions. Un jury de journalistes (100,7, RTL, Tageblatt, Wort), avec le commissaire à la langue luxembourgeoise, choisit ensuite le mot.',
+    de: 'Wie wird das Wort gewählt? Jeder darf bis Ende November ein Wort vorschlagen: bei den Walfer Bicherdeeg (der Buchmesse in Walferdingen) oder online. 2026 gab es 750 Vorschläge. Eine Jury aus Journalisten (100,7, RTL, Tageblatt, Wort) und dem Kommissar für die luxemburgische Sprache wählt dann das Wort.',
+    en: 'How is the word chosen? Anyone can suggest a word until the end of November, at the Walfer Bicherdeeg (the Walferdange book fair) or online. In 2026 there were 750 suggestions. A jury of journalists (100,7, RTL, Tageblatt, Wort), with the commissioner for the Luxembourgish language, then picks the word.' },
+  avant: { lb: 'Déi lescht Joren: Trounwiessel (2025), Presidententrick (2024), KI (2023), Ukrainkrich (2022), boosteren (2021), Corona (2020).',
+    fr: 'Les années précédentes : Trounwiessel (2025), Presidententrick (2024), KI (2023), Ukrainkrich (2022), boosteren (2021), Corona (2020).',
+    de: 'Die letzten Jahre: Trounwiessel (2025), Presidententrick (2024), KI (2023), Ukrainkrich (2022), boosteren (2021), Corona (2020).',
+    en: 'Previous years: Trounwiessel (2025), Presidententrick (2024), KI (2023), Ukrainkrich (2022), boosteren (2021), Corona (2020).' },
+  suite: { lb: 'D\'Wuert vum Joer 2027? Mir halen Iech um Lafenden. A wien weess: vläicht schléit e Lieser vu Kuck mol! dat nächst Wuert vir!',
+    fr: 'Le mot de l\'année 2027 ? Nous vous tiendrons au courant. Et qui sait : un lecteur de Kuck mol! proposera peut-être le prochain !',
+    de: 'Das Wort des Jahres 2027? Wir halten Sie auf dem Laufenden. Und wer weiß: Vielleicht schlägt ein Leser von Kuck mol! das nächste vor!',
+    en: 'Word of the year 2027? We\'ll keep you posted. And who knows: maybe a Kuck mol! reader will suggest the next one!' },
+  liens: { lb: ['D\'Ukënnegung vum ZLS', 'Coursen um INL (Institut national des langues)', 'D\'Wierder am LOD'], fr: ['L\'annonce du ZLS', 'Les cours de l\'INL (Institut national des langues)', 'Les mots dans le LOD, le dictionnaire officiel'],
+    de: ['Die Mitteilung des ZLS', 'Kurse am INL (Institut national des langues)', 'Die Wörter im LOD, dem offiziellen Wörterbuch'], en: ['The ZLS announcement', 'Courses at the INL (Institut national des langues)', 'The words in the LOD, the official dictionary'] }
+};
+const WVJ_LIENS = ['https://zls.gouvernement.lu/lb/actualites.gouvernement2024%2Blb%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2026%2B12-decembre%2B28-wuert-vum-joer.html', 'https://www.inll.lu/', 'https://lod.lu/'];
+
 /* ---------- Lecture des fichiers de mots ---------- */
 function lire(){
   const mois = [], vus = new Map();
@@ -207,6 +235,11 @@ module.exports = function fabriquer(ctx){
           '<ul class="ch-liste ch-liste-rev">' + [].concat(...semaine.map(j => j.mots)).map(x => ligneMot(x, l)).join('') + '</ul></section>';
       }
     }
+    /* Le mot de l'année */
+    h += '<section class="ch-bloc ch-wvj"><h2><span class="lv-ico-titre" aria-hidden="true">🏆</span>' + esc(WVJ.titre[l]) + '</h2><p>' + esc(WVJ.intro[l]) + '</p>' +
+      '<p class="ch-sous">' + esc(WVJ.top5[l]) + '</p><ol class="ch-top5">' + WVJ.top.map(x => '<li><b lang="lb">' + esc(x[0]) + '</b><span>' + esc(l === 'lb' ? x[1].fr + ' · ' + x[1].de + ' · ' + x[1].en : x[1][l]) + '</span></li>').join('') + '</ol>' +
+      '<p>' + esc(WVJ.wei[l]) + '</p><p class="ch-astuce">' + esc(WVJ.avant[l]) + '</p><p><b>' + esc(WVJ.suite[l]) + '</b></p>' +
+      '<ul class="ch-liens">' + WVJ.liens[l].map((t, i) => '<li><a href="' + att(WVJ_LIENS[i]) + '" target="_blank" rel="noopener">' + esc(t) + '</a></li>').join('') + '</ul></section>';
     /* Mode d'emploi */
     h += '<section class="ch-bloc ch-regles"><h2>' + esc(tr('wei', l)) + '</h2><ul>' + T.regles[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
       '<p class="ch-legende"><span class="ch-g ch-g-m">m</span> ' + esc(ETIQ.m[l]) + ' <span class="ch-g ch-g-f">f</span> ' + esc(ETIQ.f[l]) + ' <span class="ch-g ch-g-n">n</span> ' + esc(ETIQ.n[l]) + '</p>' +
