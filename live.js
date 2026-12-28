@@ -1,7 +1,10 @@
 /* Kuck mol! - page « Haut zu Lëtzebuerg » : webcams du CITA affichées à la demande, et alerte si les données sont anciennes. */
 (function(){
   var p = document.querySelector('.lv-ancien');
-  if (p) { var t = Date.parse(p.getAttribute('data-collecte')); if (t && Date.now() - t > 3 * 3600e3) p.hidden = false; }
+  /* Alerte si les données ont plus de 2 heures, ou si elles datent d'un autre jour que celui du visiteur (heure de Luxembourg) */
+  function jourDe(t){ try { return new Date(t).toLocaleDateString('en-CA', { timeZone: 'Europe/Luxembourg' }); } catch (e) { return ''; } }
+  function verifAncien(){ if (!p) return; var t = Date.parse(p.getAttribute('data-collecte')); if (t && (Date.now() - t > 2 * 3600e3 || (Date.now() - t > 20 * 60e3 && jourDe(t) !== jourDe(Date.now())))) p.hidden = false; }
+  verifAncien(); setInterval(verifAncien, 60000);
   /* Date du jour : afficher le bloc du jour à Luxembourg, et basculer à minuit si la page reste ouverte */
   var blocs = document.querySelectorAll('.lv-jour-date');
   function jourLux(){ try { return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Luxembourg' }); } catch (e) { return ''; } }

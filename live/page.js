@@ -124,7 +124,7 @@ module.exports = function fabriquer(ctx){
     const tN = t === null ? '?' : String(t);
     const muer = m.jours.find(j => j.date > auj) || m.jours[0];
     let h = '<div class="lv-meteo"><div class="lv-temp"><span class="lv-ico lv-ico-grand" aria-hidden="true">' + icone(m.noms[a.icone] || {}) + '</span><span class="lv-deg">' + esc(tN) + '°C</span><span class="lv-ciel"><span lang="lb">' + esc(nom(a.icone, 'lb')) + '</span>' +
-      (l === 'lb' ? '' : '<small>' + esc(nom(a.icone, l)) + '</small>') + '</span></div><p class="lv-quand">' + esc(tr('elo', l)) + ' · ' + esc(a.date.slice(11, 16)) +
+      (l === 'lb' ? '' : '<small>' + esc(nom(a.icone, l)) + '</small>') + '</span></div><p class="lv-quand">' + esc(tr('elo', l)) + ' · ' + (a.date.slice(0, 10) !== auj ? esc(date(a.date.slice(0, 10), l, { art: false })) + ', ' : '') + esc(a.date.slice(11, 16)) +
       (a.vent && a.vent.speed ? ' · ' + esc(tr('vent', l)) + ' ' + esc(a.vent.speed) + ' km/h' : '') + '</p></div>';
     if (m.vigilances > 0) h += '<p class="lv-alerte"><a href="https://meteolux.public.lu/" rel="noopener">' + esc(tr('alerte', l)) + '</a></p>';
     h += phrase(lbEtat, { fr: 'Il fait actuellement ' + tN + ' degrés à Luxembourg.', de: 'In Luxemburg sind es gerade ' + tN + ' Grad.', en: 'It is currently ' + tN + ' degrees in Luxembourg.' }, l);

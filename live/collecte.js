@@ -95,10 +95,10 @@ async function vacances(){
   /* Écrire seulement si le contenu a changé (hors heure de collecte), pour ne pas multiplier les mises en ligne */
   const sansHeure = o => JSON.stringify(Object.assign({}, o, { collecte: '', sources: Object.fromEntries(Object.entries(o.sources || {}).map(([k, v]) => [k, v.etat])) }));
   /* On réécrit quand même : au changement de jour (la date affichée change à minuit, heure de Luxembourg)
-     et si la dernière écriture date de plus de 2 h 30 (l'heure de mise à jour reste juste, pas d'alerte « données anciennes » à tort) */
+     et si la dernière écriture date de plus de 55 minutes (l'heure de mise à jour reste juste) */
   const jourLux = iso => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Europe/Luxembourg' });
   const nouveauJour = !ancien.collecte || jourLux(ancien.collecte) !== jourLux(maintenant);
-  const vieux = !ancien.collecte || Date.parse(maintenant) - Date.parse(ancien.collecte) > 150 * 60e3;
+  const vieux = !ancien.collecte || Date.parse(maintenant) - Date.parse(ancien.collecte) > 55 * 60e3;
   if (sansHeure(out) === sansHeure(ancien) && !nouveauJour && !vieux) { console.log('Données inchangées.'); return; }
   fs.mkdirSync(path.dirname(FICHIER), { recursive: true });
   fs.writeFileSync(FICHIER, JSON.stringify(out, null, 1) + '\n');

@@ -5,7 +5,8 @@ name: Haut zu Lëtzebuerg
 
 on:
   schedule:
-    - cron: '41 * * * *'
+    # Quatre passages par heure : le planificateur de GitHub en saute beaucoup
+    - cron: '4,19,34,49 * * * *'
     # Juste après minuit à Luxembourg (hiver : 23:01 UTC, été : 22:01 UTC), pour la date du jour
     - cron: '1 22 * * *'
     - cron: '1 23 * * *'
