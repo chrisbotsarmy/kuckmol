@@ -51,9 +51,20 @@ const ORD = ['', 'éischt', 'zweet', 'drëtt', 'véiert', 'fënneft', 'sechst', 
   'fofzéngt', 'siechzéngt', 'siwwenzéngt', 'uechtzéngt', 'nonzéngt', 'zwanzegst', 'eenanzwanzegst', 'zweeanzwanzegst', 'dräianzwanzegst', 'véieranzwanzegst',
   'fënnefanzwanzegst', 'sechsanzwanzegst', 'siwenanzwanzegst', 'aachtanzwanzegst', 'nénganzwanzegst', 'drëssegst', 'eenandrëssegst'];
 const garderN = mot => /^[aeiouäéëöüàâèêîôûndtzh]/i.test(mot);
-function dateLettres(iso, avecJour){
+/* Année en toutes lettres, en un seul mot : 2026 = zweedausendsechsanzwanzeg (années 2000 à 2099).
+   Le « an » de liaison suit la règle du n : eenanzwanzeg, mais eenavéierzeg. */
+const UNITES = ['', 'een', 'zwee', 'dräi', 'véier', 'fënnef', 'sechs', 'siwen', 'aacht', 'néng'];
+const DIX_NEUF = ['', 'eent', 'zwee', 'dräi', 'véier', 'fënnef', 'sechs', 'siwen', 'aacht', 'néng', 'zéng', 'eelef', 'zwielef', 'dräizéng', 'véierzéng', 'fofzéng', 'siechzéng', 'siwwenzéng', 'uechtzéng', 'nonzéng'];
+const DIZAINES = ['', '', 'zwanzeg', 'drësseg', 'véierzeg', 'fofzeg', 'sechzeg', 'siwwenzeg', 'achtzeg', 'nonzeg'];
+function joerLettres(a){
+  const r = a - 2000; if (r < 0 || r > 99) return String(a);
+  if (r < 20) return 'zweedausend' + DIX_NEUF[r];
+  const d = DIZAINES[Math.floor(r / 10)], u = r % 10;
+  return 'zweedausend' + (u ? UNITES[u] + (garderN(d) ? 'an' : 'a') : '') + d;
+}
+function dateLettres(iso, avecJour, avecAnnee){
   const p = parts(iso), o = ORD[p.j], mois = MOIS.lb[p.m - 1];
-  return (avecJour ? JOURS.lb[p.js] + ', ' : '') + (garderN(o) ? 'den ' : 'de ') + o + (garderN(mois) ? 'en ' : 'e ') + mois;
+  return (avecJour ? JOURS.lb[p.js] + ', ' : '') + (garderN(o) ? 'den ' : 'de ') + o + (garderN(mois) ? 'en ' : 'e ') + mois + (avecAnnee ? ' ' + joerLettres(p.a) : '');
 }
 const plusJours = (iso, n) => new Date(Date.parse(iso.slice(0, 10) + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const joursDuMois = (a, m) => new Date(Date.UTC(a, m, 0)).getUTCDate();
@@ -115,10 +126,10 @@ const T = {
   sourcesTxt: { lb: 'D\'Wierder, d\'Sätz an d\'Iwwersetzunge sinn vu Kuck mol!. Fir d\'Schreifweis an d\'Aussprooch: de Lëtzebuerger Online Dictionnaire (lod.lu).', fr: 'Les mots, les phrases et les traductions sont de Kuck mol!. Pour l\'orthographe et la prononciation : le dictionnaire officiel en ligne (lod.lu).', de: 'Wörter, Sätze und Übersetzungen stammen von Kuck mol!. Für Schreibweise und Aussprache: das offizielle Online-Wörterbuch (lod.lu).', en: 'Words, sentences and translations are by Kuck mol!. For spelling and pronunciation: the official online dictionary (lod.lu).' },
   datum: { lb: 'D\'Datum op Lëtzebuergesch', fr: 'La date en luxembourgeois', de: 'Das Datum auf Luxemburgisch', en: 'The date in Luxembourgish' },
   ausgeschriwwen: { lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' },
-  regelDatum: { lb: ['Bis 19 kritt d\'Zuel -t: den zweeten, den nonzéngten.', 'Vun 20 un kritt se -st: den zwanzegsten, den drëssegsten.', 'De Schluss -en bleift virun engem Vokal oder virun n, d, t, z, h: den éischten Abrëll, den zweeten Dezember. Soss fält den -n ewech: den éischte Januar.', 'Den Artikel: „den" virun engem Vokal oder virun n, d, t, z, h (den aachten), soss „de" (de véierten).', '2027 = zweedausendsiwenanzwanzeg.'],
-    fr: ['Jusqu\'à 19, le nombre prend -t : den zweeten (le 2), den nonzéngten (le 19).', 'À partir de 20, il prend -st : den zwanzegsten (le 20), den drëssegsten (le 30).', 'La fin -en reste devant une voyelle ou devant n, d, t, z, h : den éischten Abrëll (le 1er avril), den zweeten Dezember. Sinon, le -n tombe : den éischte Januar (le 1er janvier).', 'L\'article : « den » devant une voyelle ou devant n, d, t, z, h (den aachten, le 8), sinon « de » (de véierten, le 4).', '2027 se dit zweedausendsiwenanzwanzeg.'],
-    de: ['Bis 19 bekommt die Zahl -t: den zweeten (der 2.), den nonzéngten (der 19.).', 'Ab 20 bekommt sie -st: den zwanzegsten (der 20.), den drëssegsten (der 30.).', 'Die Endung -en bleibt vor einem Vokal oder vor n, d, t, z, h: den éischten Abrëll (der 1. April), den zweeten Dezember. Sonst fällt das -n weg: den éischte Januar (der 1. Januar).', 'Der Artikel: „den" vor einem Vokal oder vor n, d, t, z, h (den aachten, der 8.), sonst „de" (de véierten, der 4.).', '2027 heißt zweedausendsiwenanzwanzeg.'],
-    en: ['Up to 19, the number takes -t: den zweeten (the 2nd), den nonzéngten (the 19th).', 'From 20, it takes -st: den zwanzegsten (the 20th), den drëssegsten (the 30th).', 'The ending -en stays before a vowel or before n, d, t, z, h: den éischten Abrëll (1 April), den zweeten Dezember. Otherwise the -n drops: den éischte Januar (1 January).', 'The article: "den" before a vowel or before n, d, t, z, h (den aachten, the 8th), otherwise "de" (de véierten, the 4th).', '2027 is said zweedausendsiwenanzwanzeg.'] },
+  regelDatum: { lb: ['Bis 19 kritt d\'Zuel -t: den zweeten, den nonzéngten.', 'Vun 20 un kritt se -st: den zwanzegsten, den drëssegsten.', 'De Schluss -en bleift virun engem Vokal oder virun n, d, t, z, h: den éischten Abrëll, den zweeten Dezember. Soss fält den -n ewech: den éischte Januar.', 'Den Artikel: „den" virun engem Vokal oder virun n, d, t, z, h (den aachten), soss „de" (de véierten).', 'D\'Joer seet een an engem Wuert: 2026 = zweedausendsechsanzwanzeg, 2027 = zweedausendsiwenanzwanzeg.'],
+    fr: ['Jusqu\'à 19, le nombre prend -t : den zweeten (le 2), den nonzéngten (le 19).', 'À partir de 20, il prend -st : den zwanzegsten (le 20), den drëssegsten (le 30).', 'La fin -en reste devant une voyelle ou devant n, d, t, z, h : den éischten Abrëll (le 1er avril), den zweeten Dezember. Sinon, le -n tombe : den éischte Januar (le 1er janvier).', 'L\'article : « den » devant une voyelle ou devant n, d, t, z, h (den aachten, le 8), sinon « de » (de véierten, le 4).', 'L\'année se dit en un seul mot : 2026 = zweedausendsechsanzwanzeg, 2027 = zweedausendsiwenanzwanzeg.'],
+    de: ['Bis 19 bekommt die Zahl -t: den zweeten (der 2.), den nonzéngten (der 19.).', 'Ab 20 bekommt sie -st: den zwanzegsten (der 20.), den drëssegsten (der 30.).', 'Die Endung -en bleibt vor einem Vokal oder vor n, d, t, z, h: den éischten Abrëll (der 1. April), den zweeten Dezember. Sonst fällt das -n weg: den éischte Januar (der 1. Januar).', 'Der Artikel: „den" vor einem Vokal oder vor n, d, t, z, h (den aachten, der 8.), sonst „de" (de véierten, der 4.).', 'Das Jahr sagt man in einem Wort: 2026 = zweedausendsechsanzwanzeg, 2027 = zweedausendsiwenanzwanzeg.'],
+    en: ['Up to 19, the number takes -t: den zweeten (the 2nd), den nonzéngten (the 19th).', 'From 20, it takes -st: den zwanzegsten (the 20th), den drëssegsten (the 30th).', 'The ending -en stays before a vowel or before n, d, t, z, h: den éischten Abrëll (1 April), den zweeten Dezember. Otherwise the -n drops: den éischte Januar (1 January).', 'The article: "den" before a vowel or before n, d, t, z, h (den aachten, the 8th), otherwise "de" (de véierten, the 4th).', 'The year is said as one word: 2026 = zweedausendsechsanzwanzeg, 2027 = zweedausendsiwenanzwanzeg.'] },
   accVoir: { lb: 'All d\'Wierder', fr: 'Voir tous les mots', de: 'Alle Wörter', en: 'See all the words' },
   accTitre: { lb: 'Challenge 2027: d\'Wierder vun haut', fr: 'Challenge 2027 : les mots du jour', de: 'Challenge 2027: die Wörter von heute', en: 'Challenge 2027: today\'s words' },
   accAvant: { lb: '1.000 Wierder an engem Joer, dräi pro Dag. Start e Freideg, den 1. Januar.', fr: '1 000 mots en un an, trois par jour. Départ le vendredi 1er janvier.', de: '1.000 Wörter in einem Jahr, drei pro Tag. Start am Freitag, 1. Januar.', en: '1,000 words in one year, three a day. Starts on Friday 1 January.' },
@@ -310,5 +321,6 @@ module.exports = function fabriquer(ctx){
 module.exports.SLUG = SLUG;
 module.exports.lire = lire;
 module.exports.dateLettres = dateLettres;
+module.exports.joerLettres = joerLettres;
 module.exports.REGEL_DATUM = T.regelDatum;
 module.exports.iwwersetzung = iwwersetzung;   /* pour vérifier les fichiers sans construire le site */
