@@ -233,7 +233,7 @@ module.exports = function fabriquer(ctx){
 
   /* La date du jour en toutes lettres, avec la règle */
   const tradDate = { fr: iso => 'Nous sommes le ' + dateTxt(iso, 'fr', true) + '.', de: iso => 'Heute ist ' + dateTxt(iso, 'de', true) + '.', en: iso => 'Today is ' + dateTxt(iso, 'en', true) + '.' };
-  const blocDate = (j, l) => '<div class="ch-datum"><span class="ch-etiq">' + esc(tr('datum', l)) + '</span><p class="ch-datum-lb" lang="lb">Haut ass ' + esc(dateLettres(j.date, true)) + '.</p>' +
+  const blocDate = (j, l) => '<div class="ch-datum"><span class="ch-etiq">' + esc(tr('datum', l)) + '</span><p class="ch-datum-lb" lang="lb">Haut ass ' + esc(dateLettres(j.date, true, true)) + '.</p>' +
     '<p class="ch-datum-ch" lang="lb">' + esc(dateTxt(j.date, 'lb', true)) + '</p>' + (l === 'lb' ? iwwersetzung({ fr: tradDate.fr(j.date), de: tradDate.de(j.date), en: tradDate.en(j.date) }) : '<p class="ch-datum-tr">' + esc(tradDate[l](j.date)) + '</p>') +
     '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Wéi seet een den Datum?' : l === 'fr' ? 'La règle de la date' : l === 'de' ? 'Die Regel für das Datum' : 'The date rule') + '</summary><ul>' + T.regelDatum[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details></div>';
   function corps(l){
