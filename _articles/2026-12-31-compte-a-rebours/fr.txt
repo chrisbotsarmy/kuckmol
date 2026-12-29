@@ -1,0 +1,36 @@
+titre: E gudde Rutsch ! Le compte à rebours de minuit en luxembourgeois
+description: Ce soir, comptez jusqu'à minuit en luxembourgeois : les chiffres de 10 à 1, E gudde Rutsch, Proost Neijoer et 2027 en toutes lettres.
+chapo: Dernier jour de 2026. Avant de trinquer, une petite leçon : compter jusqu'à minuit en luxembourgeois.
+slug: compte-a-rebours-minuit-en-luxembourgeois
+image_alt: Le quartier du Grund à Luxembourg-Ville à la tombée de la nuit, avec l'église Saint-Jean, l'Alzette et les remparts éclairés
+legende: Le Grund et les fortifications de Luxembourg-Ville au crépuscule, 2010.
+---
+<p>Le 31 décembre, tout le monde regarde l'horloge. À minuit, on compte à voix haute. Ce soir, faites-le en luxembourgeois : c'est la meilleure façon de commencer l'année avec la langue.</p>
+
+<h2>Le compte à rebours, de 10 à 1</h2>
+<p><em>Zéng, néng, aacht, siwen, sechs, fënnef, véier, dräi, zwee, eent!</em> Attention au dernier : quand on compte, on dit <em>eent</em>, avec un t. Puis tout le monde lève son verre : <em>Proost Neijoer!</em> Bonne année !</p>
+
+<h2>Avant et après minuit</h2>
+<p>Jusqu'à minuit, on souhaite <em>E gudde Rutsch!</em>, une bonne glissade vers la nouvelle année. Après minuit, on dit <em>Proost Neijoer!</em> ou <em>Vill Gléck am Neie Joer!</em> Pour répondre : <em>Merci, gläichfalls!</em> Tout est expliqué dans l'article {{article:2026-12-29-nouvel-an|sur le réveillon et le Nouvel An}}.</p>
+
+<div class="encadre"><b>À retenir</b><p>Avant minuit : <em>E gudde Rutsch!</em> À minuit : <em>Proost Neijoer!</em> Et la nouvelle année se dit en un seul mot : 2027 = <em>zweedausendsiwenanzwanzeg</em>.</p></div>
+
+<h2>Le vocabulaire</h2>
+<ul>
+<li><strong>d'Auer</strong> : l'horloge, l'heure</li>
+<li><strong>d'Mëtternuecht</strong> : minuit</li>
+<li><strong>zielen</strong> : compter</li>
+<li><strong>eent</strong> : un (quand on compte)</li>
+<li><strong>ustoussen</strong> : trinquer</li>
+<li><strong>Proost Neijoer!</strong> : bonne année !</li>
+<li><strong>gläichfalls</strong> : pareillement</li>
+</ul>
+
+<h2>Trois phrases pour s'entraîner</h2>
+<ul>
+<li><em>Et ass bal Mëtternuecht!</em> Il est presque minuit !</li>
+<li><em>Mir zielen zesummen: zéng, néng, aacht…</em> On compte ensemble : dix, neuf, huit…</li>
+<li><em>Proost Neijoer a vill Gléck!</em> Bonne année et beaucoup de bonheur !</li>
+</ul>
+
+<p>Demain matin à 6 h 03, le <a href="{{challenge}}">Challenge 2027</a> commence : trois mots de luxembourgeois par jour, toute l'année. Ce soir, la télé et les radios luxembourgeoises sont <a href="{{home}}">en direct ici</a> pour suivre le compte à rebours. Toute l'équipe de Kuck mol! vous souhaite e gudde Rutsch !</p>

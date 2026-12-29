@@ -1,0 +1,36 @@
+titre: E gudde Rutsch! De Countdown bis Mëtternuecht op Lëtzebuergesch
+description: Haut den Owend zielt Dir bis Mëtternuecht op Lëtzebuergesch: d'Zuele vun 10 bis 1, E gudde Rutsch, Proost Neijoer an 2027 ausgeschriwwen.
+chapo: De leschten Dag vun 2026. Ier mer ustoussen, eng kleng Lektioun: bis Mëtternuecht op Lëtzebuergesch zielen.
+slug: countdown-bis-metternuecht-op-letzebuergesch
+image_alt: De Grund an der Stad Lëtzebuerg owes, mat der Kierch Sankt Johann, der Uelzecht an de beliichte Festungsmaueren
+legende: De Grund an d'Festung vun der Stad Lëtzebuerg owes, 2010.
+---
+<p>Den 31. Dezember kucken all d'Leit op d'Auer. Um Mëtternuecht zielt een haart. Maacht dat haut den Owend op Lëtzebuergesch: Esou fänkt Dir dat neit Joer mat der Sprooch un.</p>
+
+<h2>De Countdown, vun 10 bis 1</h2>
+<p><em>Zéng, néng, aacht, siwen, sechs, fënnef, véier, dräi, zwee, eent!</em> Passt op beim leschte Wuert: Wann een zielt, seet een <em>eent</em>, mat engem t. Duerno hiewen all d'Leit hiert Glas: <em>Proost Neijoer!</em></p>
+
+<h2>Viru Mëtternuecht, no Mëtternuecht</h2>
+<p>Bis Mëtternuecht wënscht een <em>E gudde Rutsch!</em> No Mëtternuecht seet een <em>Proost Neijoer!</em> oder <em>Vill Gléck am Neie Joer!</em> D'Äntwert ass: <em>Merci, gläichfalls!</em> Alles steet am Artikel {{article:2026-12-29-nouvel-an|iwwer Silvester an Neijoerschdag}}.</p>
+
+<div class="encadre"><b>Fir ze verhalen</b><p>Viru Mëtternuecht: <em>E gudde Rutsch!</em> Um Mëtternuecht: <em>Proost Neijoer!</em> An d'Joer seet een an engem Wuert: 2027 = <em>zweedausendsiwenanzwanzeg</em>.</p></div>
+
+<h2>Wierder, déi ee kenne soll</h2>
+<ul>
+<li><strong>d'Auer</strong>: si weist, wéi spéit et ass</li>
+<li><strong>d'Mëtternuecht</strong>: zwielef Auer an der Nuecht</li>
+<li><strong>zielen</strong>: eent, zwee, dräi … soen</li>
+<li><strong>eent</strong>: d'Zuel 1, wann een zielt</li>
+<li><strong>ustoussen</strong>: mat de Glieser klénken</li>
+<li><strong>Proost Neijoer!</strong>: dat seet een um Mëtternuecht</li>
+<li><strong>gläichfalls</strong>: dat selwecht fir dech, dat selwecht fir Iech</li>
+</ul>
+
+<h2>Dräi Sätz fir ze üben</h2>
+<ul>
+<li><em>Et ass bal Mëtternuecht!</em></li>
+<li><em>Mir zielen zesummen: zéng, néng, aacht …</em></li>
+<li><em>Proost Neijoer a vill Gléck!</em></li>
+</ul>
+
+<p>Muer de Moien um 6.03 Auer fänkt den <a href="{{challenge}}">Challenge 2027</a> un: all Dag dräi Wierder op Lëtzebuergesch, dat ganzt Joer. Haut den Owend lafen d'Tele an d'Radioen <a href="{{home}}">hei live</a>, fir de Countdown mat ze verfollegen. D'ganz Equipe vu Kuck mol! wënscht Iech e gudde Rutsch!</p>

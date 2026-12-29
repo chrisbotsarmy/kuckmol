@@ -1,0 +1,36 @@
+titre: E gudde Rutsch! Der Countdown bis Mitternacht auf Luxemburgisch
+description: Heute Abend zählen Sie bis Mitternacht auf Luxemburgisch: die Zahlen von 10 bis 1, E gudde Rutsch, Proost Neijoer und 2027 in Worten.
+chapo: Der letzte Tag von 2026. Bevor angestoßen wird, eine kleine Lektion: bis Mitternacht auf Luxemburgisch zählen.
+slug: countdown-bis-mitternacht-auf-luxemburgisch
+image_alt: Der Grund in Luxemburg-Stadt in der Abenddämmerung, mit der Kirche Sankt Johann, der Alzette und den beleuchteten Festungsmauern
+legende: Der Grund und die Festung von Luxemburg-Stadt in der Abenddämmerung, 2010.
+---
+<p>Am 31. Dezember schauen alle auf die Uhr. Um Mitternacht wird laut gezählt. Machen Sie es heute Abend auf Luxemburgisch: So beginnt das neue Jahr gleich mit der Sprache.</p>
+
+<h2>Der Countdown, von 10 bis 1</h2>
+<p><em>Zéng, néng, aacht, siwen, sechs, fënnef, véier, dräi, zwee, eent!</em> Achtung beim letzten Wort: Beim Zählen sagt man <em>eent</em>, mit t. Dann heben alle ihr Glas: <em>Proost Neijoer!</em> Frohes neues Jahr!</p>
+
+<h2>Vor und nach Mitternacht</h2>
+<p>Bis Mitternacht wünscht man <em>E gudde Rutsch!</em>, einen guten Rutsch ins neue Jahr. Nach Mitternacht sagt man <em>Proost Neijoer!</em> oder <em>Vill Gléck am Neie Joer!</em> Die Antwort: <em>Merci, gläichfalls!</em> Mehr dazu im Artikel {{article:2026-12-29-nouvel-an|über Silvester und Neujahr}}.</p>
+
+<div class="encadre"><b>Zum Merken</b><p>Vor Mitternacht: <em>E gudde Rutsch!</em> Um Mitternacht: <em>Proost Neijoer!</em> Und das neue Jahr sagt man in einem Wort: 2027 = <em>zweedausendsiwenanzwanzeg</em>.</p></div>
+
+<h2>Wörter, die man kennen sollte</h2>
+<ul>
+<li><strong>d'Auer</strong>: die Uhr, die Stunde</li>
+<li><strong>d'Mëtternuecht</strong>: die Mitternacht</li>
+<li><strong>zielen</strong>: zählen</li>
+<li><strong>eent</strong>: eins (beim Zählen)</li>
+<li><strong>ustoussen</strong>: anstoßen</li>
+<li><strong>Proost Neijoer!</strong>: Frohes neues Jahr!</li>
+<li><strong>gläichfalls</strong>: gleichfalls</li>
+</ul>
+
+<h2>Drei Sätze zum Üben</h2>
+<ul>
+<li><em>Et ass bal Mëtternuecht!</em> Es ist fast Mitternacht!</li>
+<li><em>Mir zielen zesummen: zéng, néng, aacht …</em> Wir zählen zusammen: zehn, neun, acht …</li>
+<li><em>Proost Neijoer a vill Gléck!</em> Frohes neues Jahr und viel Glück!</li>
+</ul>
+
+<p>Morgen früh um 6.03 Uhr startet die <a href="{{challenge}}">Challenge 2027</a>: drei luxemburgische Wörter pro Tag, das ganze Jahr lang. Heute Abend laufen Fernsehen und Radio aus Luxemburg <a href="{{home}}">hier live</a>, für den Countdown. Das ganze Team von Kuck mol! wünscht Ihnen einen guten Rutsch!</p>
