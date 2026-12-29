@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "heure": "16:43",
+  "maj": "2026-12-31",
+  "categorie": "actu",
+  "image": {
+    "fichier": "img/blog/grund-luxembourg-crepuscule.webp",
+    "partage": "img/blog/grund-luxembourg-crepuscule.jpg",
+    "largeur": 1200,
+    "hauteur": 675,
+    "auteur": "Benh LIEU SONG",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_Night_Wikimedia_Commons.jpg"
+  }
+}

@@ -1,0 +1,36 @@
+titre: E gudde Rutsch! The midnight countdown in Luxembourgish
+description: Tonight, count down to midnight in Luxembourgish: the numbers from 10 to 1, E gudde Rutsch, Proost Neijoer and 2027 in words.
+chapo: The last day of 2026. Before the toast, a short lesson: counting down to midnight in Luxembourgish.
+slug: midnight-countdown-in-luxembourgish
+image_alt: The Grund district of Luxembourg City at dusk, with St John's Church, the Alzette river and the lit-up fortress walls
+legende: The Grund and the fortifications of Luxembourg City at dusk, 2010.
+---
+<p>On 31 December, everyone watches the clock. At midnight, people count out loud. Tonight, do it in Luxembourgish: it is the best way to start the year with the language.</p>
+
+<h2>The countdown, from 10 to 1</h2>
+<p><em>Zéng, néng, aacht, siwen, sechs, fënnef, véier, dräi, zwee, eent!</em> Watch the last one: when you count, you say <em>eent</em>, with a t. Then everyone raises a glass: <em>Proost Neijoer!</em> Happy New Year!</p>
+
+<h2>Before and after midnight</h2>
+<p>Until midnight, people wish each other <em>E gudde Rutsch!</em>, literally a good slide into the new year. After midnight, you say <em>Proost Neijoer!</em> or <em>Vill Gléck am Neie Joer!</em> The reply: <em>Merci, gläichfalls!</em> Read more in our article {{article:2026-12-29-nouvel-an|on New Year's Eve and New Year's Day}}.</p>
+
+<div class="encadre"><b>Remember</b><p>Before midnight: <em>E gudde Rutsch!</em> At midnight: <em>Proost Neijoer!</em> And the new year is said as one word: 2027 = <em>zweedausendsiwenanzwanzeg</em>.</p></div>
+
+<h2>Words to know</h2>
+<ul>
+<li><strong>d'Auer</strong>: the clock, the hour</li>
+<li><strong>d'Mëtternuecht</strong>: midnight</li>
+<li><strong>zielen</strong>: to count</li>
+<li><strong>eent</strong>: one (when counting)</li>
+<li><strong>ustoussen</strong>: to clink glasses</li>
+<li><strong>Proost Neijoer!</strong>: Happy New Year!</li>
+<li><strong>gläichfalls</strong>: the same to you</li>
+</ul>
+
+<h2>Three sentences to practise</h2>
+<ul>
+<li><em>Et ass bal Mëtternuecht!</em> It's almost midnight!</li>
+<li><em>Mir zielen zesummen: zéng, néng, aacht …</em> Let's count together: ten, nine, eight …</li>
+<li><em>Proost Neijoer a vill Gléck!</em> Happy New Year and lots of luck!</li>
+</ul>
+
+<p>Tomorrow morning at 6:03, the <a href="{{challenge}}">Challenge 2027</a> begins: three Luxembourgish words a day, all year long. Tonight, Luxembourg's TV and radio are <a href="{{home}}">live here</a> for the countdown. The whole Kuck mol! team wishes you e gudde Rutsch!</p>
