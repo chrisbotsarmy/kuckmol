@@ -208,7 +208,7 @@ module.exports = function fabriquer(ctx){
     const plus = (j, n) => new Date(utc(j) + n * 864e5).toISOString().slice(0, 10);
     const majTxt = tr('maj', l) + ' ' + date(auj, l === 'lb' ? 'lb' : l, { art: false, annee: true }) + ' ' + tr('a', l) + ' ' + heureLux(D.collecte);
     const regle = '<details class="ch-regle"><summary>' + esc(l === 'lb' ? 'Widderhuelung: wéi seet een den Datum?' : l === 'fr' ? 'Révision : comment dire la date ?' : l === 'de' ? 'Wiederholung: Wie sagt man das Datum?' : 'Review: how do you say the date?') + '</summary><ul>' + CH.REGEL_DATUM[l].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>';
-    const lettres = j => '<p class="lv-lettres"><span class="lv-etiq">' + esc({ lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' }[l]) + '</span><span lang="lb">Haut ass ' + esc(CH.dateLettres(j, true)) + '.</span></p>';
+    const lettres = j => '<p class="lv-lettres"><span class="lv-etiq">' + esc({ lb: 'Ausgeschriwwen', fr: 'En toutes lettres', de: 'Ausgeschrieben', en: 'In words' }[l]) + '</span><span lang="lb">Haut ass ' + esc(CH.dateLettres(j, true, true)) + '.</span></p>';
     const blocJour = [0, 1, 2].map(n => { const j = plus(auj, n), t = jourTxt(j); return '<div class="lv-jour-date" data-jour="' + j + '"' + (n ? ' hidden' : '') + '>' + phrase(t.lb, t, l) + lettres(j) + '</div>'; }).join('');
     const corps = '<div class="lv-jour">' + blocJour + regle + '</div>' +
       '<div class="lv-grille">' + carte('wieder', 'wieder', carteMeteo(l), l) + carte('feierdeeg', 'fester', carteFetes(l), l) + carte('autobunnen', 'autob', carteRoutes(l), l) + '</div>' +
