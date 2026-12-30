@@ -1,23 +1,23 @@
 {
- "collecte": "2026-12-30T05:19:20.299Z",
+ "collecte": "2026-12-30T06:04:20.379Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-30T05:19:20.299Z"
+   "lu": "2026-12-30T06:04:20.379Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-30T05:19:20.299Z"
+   "lu": "2026-12-30T06:04:20.379Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-30T05:19:20.299Z"
+   "lu": "2026-12-30T06:04:20.379Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-30T00:05:00",
+   "date": "2026-12-30T07:01:00",
    "icone": 5,
    "temp": 6,
    "vent": {
@@ -30,47 +30,58 @@
   },
   "jours": [
    {
-    "date": "2026-12-30",
-    "icone": 22,
-    "min": 5,
-    "max": 8,
-    "pluie": "15-20",
-    "neige": "0"
-   },
-   {
     "date": "2026-12-31",
-    "icone": 21,
-    "min": 2,
+    "icone": 30,
+    "min": 3,
     "max": 6,
-    "pluie": "3-5",
+    "pluie": "5-7",
     "neige": "0"
    },
    {
     "date": "2027-01-01",
-    "icone": 24,
+    "icone": 43,
     "min": 1,
-    "max": 4,
+    "max": 5,
     "pluie": "10-15",
     "neige": "0"
    },
    {
     "date": "2027-01-02",
-    "icone": 43,
+    "icone": 44,
+    "min": 1,
+    "max": 4,
+    "pluie": "1-2",
+    "neige": "0"
+   },
+   {
+    "date": "2027-01-03",
+    "icone": 44,
     "min": 0,
-    "max": 3,
+    "max": 4,
+    "pluie": "1-2",
+    "neige": "0-1"
+   },
+   {
+    "date": "2027-01-04",
+    "icone": 44,
+    "min": -1,
+    "max": 2,
     "pluie": "1-2",
     "neige": "0-1"
    }
   ],
   "soleil": {
-   "lever": "08:31",
-   "coucher": "16:43",
-   "date": "2026-12-29"
+   "lever": "08:32",
+   "coucher": "16:44",
+   "date": "2026-12-30"
   },
   "vigilances": 0,
   "noms": {
    "4": {
-    "de": "Wolkig"
+    "lb": "Wollekeg",
+    "fr": "Nuageux",
+    "de": "Wolkig",
+    "en": "Cloudy"
    },
    "5": {
     "lb": "Bedeckt",
@@ -84,12 +95,6 @@
     "de": "Wolkig",
     "en": "Cloudy"
    },
-   "17": {
-    "lb": "Liichte Reen mat Gefisems",
-    "fr": "Pluie et bruine faible",
-    "de": "Leichter Sprühregen mit Regen",
-    "en": "Light rain and drizzle"
-   },
    "21": {
     "lb": "Liichte Reen",
     "fr": "Pluie faible",
@@ -102,19 +107,13 @@
     "de": "Mäßiger Regen",
     "en": "Moderate rain"
    },
-   "24": {
-    "lb": "Kräftege Schnéireen",
-    "fr": "Neige et pluie",
-    "de": "Kräftiger Schneeregen",
-    "en": "Strong rain and snow"
-   },
-   "25": {
-    "lb": "Liichte Schnéi",
-    "fr": "Faibles chutes de neige",
-    "de": "Leichter Schneefall",
-    "en": "Light snowfall"
-   },
    "30": {
+    "lb": "Liicht Reeschauer",
+    "fr": "Faible averse de pluie",
+    "de": "Leichter Regenschauer",
+    "en": "Light rain shower"
+   },
+   "36": {
     "lb": "Liicht Reeschauer",
     "fr": "Faible averse de pluie",
     "de": "Leichter Regenschauer",
@@ -125,6 +124,12 @@
     "fr": "Pluie et neige faible",
     "de": "Leichter Schneeregen",
     "en": "Light mixed rain and snow"
+   },
+   "44": {
+    "lb": "Liicht Schnéireeschauer",
+    "fr": "Averse de pluie et neige faible",
+    "de": "Leichter Schneeregenschauer",
+    "en": "Light mixed rain and snow shower"
    }
   }
  },
