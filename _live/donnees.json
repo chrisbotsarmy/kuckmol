@@ -1,28 +1,28 @@
 {
- "collecte": "2026-12-30T12:34:20.583Z",
+ "collecte": "2026-12-30T12:49:20.393Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-30T12:34:20.583Z"
+   "lu": "2026-12-30T12:49:20.393Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-30T12:34:20.583Z"
+   "lu": "2026-12-30T12:49:20.393Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-30T12:34:20.583Z"
+   "lu": "2026-12-30T12:49:20.393Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-30T10:30:00",
+   "date": "2026-12-30T13:39:00",
    "icone": 4,
    "temp": 6,
    "vent": {
     "direction": "SO",
-    "speed": "10-20",
+    "speed": "20-30",
     "gusts": null
    },
    "pluie": "0",
@@ -32,18 +32,18 @@
    {
     "date": "2026-12-31",
     "icone": 30,
-    "min": 3,
+    "min": 2,
     "max": 6,
     "pluie": "5-7",
     "neige": "0"
    },
    {
     "date": "2027-01-01",
-    "icone": 43,
+    "icone": 22,
     "min": 1,
     "max": 5,
     "pluie": "10-15",
-    "neige": "0"
+    "neige": "0-1"
    },
    {
     "date": "2027-01-02",
@@ -95,10 +95,6 @@
     "de": "Wolkig",
     "en": "Cloudy"
    },
-   "18": {
-    "de": "Leichter Sprühregen",
-    "en": "Light drizzle"
-   },
    "21": {
     "lb": "Liichte Reen",
     "fr": "Pluie faible",
@@ -110,6 +106,12 @@
     "fr": "Pluie modérée",
     "de": "Mäßiger Regen",
     "en": "Moderate rain"
+   },
+   "24": {
+    "lb": "Kräftege Schnéireen",
+    "fr": "Neige et pluie",
+    "de": "Kräftiger Schneeregen",
+    "en": "Strong rain and snow"
    },
    "30": {
     "lb": "Liicht Reeschauer",
