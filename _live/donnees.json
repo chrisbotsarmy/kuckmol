@@ -1,28 +1,28 @@
 {
- "collecte": "2026-12-30T06:34:20.344Z",
+ "collecte": "2026-12-30T07:34:20.516Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-30T06:34:20.344Z"
+   "lu": "2026-12-30T07:34:20.516Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-30T06:34:20.344Z"
+   "lu": "2026-12-30T07:34:20.516Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-30T06:34:20.344Z"
+   "lu": "2026-12-30T07:34:20.516Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-30T07:31:00",
-   "icone": 10,
+   "date": "2026-12-30T08:30:00",
+   "icone": 4,
    "temp": 6,
    "vent": {
     "direction": "SO",
-    "speed": "20-30",
+    "speed": "10-20",
     "gusts": null
    },
    "pluie": "0",
