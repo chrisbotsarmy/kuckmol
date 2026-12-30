@@ -1,28 +1,28 @@
 {
- "collecte": "2026-12-30T18:04:20.346Z",
+ "collecte": "2026-12-30T19:04:20.510Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-30T18:04:20.346Z"
+   "lu": "2026-12-30T19:04:20.510Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-30T18:04:20.346Z"
+   "lu": "2026-12-30T19:04:20.510Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-30T18:04:20.346Z"
+   "lu": "2026-12-30T19:04:20.510Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-30T19:01:00",
-   "icone": 19,
+   "date": "2026-12-30T20:00:00",
+   "icone": 21,
    "temp": 6,
    "vent": {
     "direction": "S",
-    "speed": "10-20",
+    "speed": "20-30",
     "gusts": null
    },
    "pluie": "0",
@@ -94,12 +94,6 @@
     "fr": "Nuageux",
     "de": "Wolkig",
     "en": "Cloudy"
-   },
-   "19": {
-    "lb": "Méissegt Gefisems",
-    "fr": "Bruine moderee",
-    "de": "Kräftiger Sprühregen",
-    "en": "Moderate drizzle"
    },
    "21": {
     "lb": "Liichte Reen",
