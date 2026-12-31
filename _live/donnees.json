@@ -1,25 +1,25 @@
 {
- "collecte": "2026-12-31T05:19:20.295Z",
+ "collecte": "2026-12-31T06:04:20.314Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-31T05:19:20.295Z"
+   "lu": "2026-12-31T06:04:20.314Z"
   },
   "feries": {
    "etat": "frais",
-   "lu": "2026-12-31T05:19:20.295Z"
+   "lu": "2026-12-31T06:04:20.314Z"
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-31T05:19:20.295Z"
+   "lu": "2026-12-31T06:04:20.314Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-31T00:05:00",
-   "icone": 22,
-   "temp": 6,
+   "date": "2026-12-31T06:55:00",
+   "icone": 10,
+   "temp": 4,
    "vent": {
     "direction": "SO",
     "speed": "20-30",
@@ -30,42 +30,50 @@
   },
   "jours": [
    {
-    "date": "2026-12-31",
-    "icone": 30,
-    "min": 2,
-    "max": 6,
-    "pluie": "5-7",
-    "neige": "0"
-   },
-   {
     "date": "2027-01-01",
-    "icone": 22,
-    "min": 1,
-    "max": 5,
+    "icone": 24,
+    "min": 0,
+    "max": 4,
     "pluie": "10-15",
     "neige": "0-1"
    },
    {
     "date": "2027-01-02",
     "icone": 44,
-    "min": 1,
-    "max": 4,
+    "min": -1,
+    "max": 3,
     "pluie": "1-2",
     "neige": "0"
    },
    {
     "date": "2027-01-03",
     "icone": 44,
-    "min": 0,
-    "max": 4,
-    "pluie": "1-2",
+    "min": -2,
+    "max": 2,
+    "pluie": "0-1",
     "neige": "0-1"
+   },
+   {
+    "date": "2027-01-04",
+    "icone": 4,
+    "min": -3,
+    "max": 2,
+    "pluie": "0",
+    "neige": "0"
+   },
+   {
+    "date": "2027-01-05",
+    "icone": 43,
+    "min": -3,
+    "max": 2,
+    "pluie": "3-5",
+    "neige": "1-2"
    }
   ],
   "soleil": {
    "lever": "08:32",
-   "coucher": "16:44",
-   "date": "2026-12-30"
+   "coucher": "16:45",
+   "date": "2026-12-31"
   },
   "vigilances": 0,
   "noms": {
@@ -105,13 +113,13 @@
     "de": "Kräftiger Schneeregen",
     "en": "Strong rain and snow"
    },
-   "30": {
-    "lb": "Liicht Reeschauer",
-    "fr": "Faible averse de pluie",
-    "de": "Leichter Regenschauer",
-    "en": "Light rain shower"
+   "25": {
+    "lb": "Liichte Schnéi",
+    "fr": "Faibles chutes de neige",
+    "de": "Leichter Schneefall",
+    "en": "Light snowfall"
    },
-   "36": {
+   "30": {
     "lb": "Liicht Reeschauer",
     "fr": "Faible averse de pluie",
     "de": "Leichter Regenschauer",
