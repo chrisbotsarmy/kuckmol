@@ -1,9 +1,9 @@
 {
- "collecte": "2026-12-31T23:04:20.268Z",
+ "collecte": "2026-12-31T23:19:20.294Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-31T23:04:20.268Z"
+   "lu": "2026-12-31T23:19:20.294Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,15 +12,15 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-31T23:04:20.268Z"
+   "lu": "2026-12-31T23:19:20.294Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-31T23:01:00",
-   "icone": 10,
-   "temp": 4,
+   "date": "2027-01-01T00:06:00",
+   "icone": 21,
+   "temp": 3,
    "vent": {
     "direction": "SO",
     "speed": "20-30",
@@ -61,14 +61,6 @@
     "max": 2,
     "pluie": "0",
     "neige": "0"
-   },
-   {
-    "date": "2027-01-05",
-    "icone": 43,
-    "min": -3,
-    "max": 2,
-    "pluie": "3-5",
-    "neige": "1-2"
    }
   ],
   "soleil": {
@@ -115,10 +107,12 @@
     "en": "Strong rain and snow"
    },
    "25": {
-    "lb": "Liichte Schnéi",
-    "fr": "Faibles chutes de neige",
-    "de": "Leichter Schneefall",
-    "en": "Light snowfall"
+    "de": "Leichter Schneefall"
+   },
+   "30": {
+    "lb": "Liicht Reeschauer",
+    "fr": "Faible averse de pluie",
+    "en": "Light rain shower"
    },
    "43": {
     "lb": "Liichte Schnéireen",
