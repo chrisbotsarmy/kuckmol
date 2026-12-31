@@ -1,9 +1,9 @@
 {
- "collecte": "2026-12-31T17:34:20.537Z",
+ "collecte": "2026-12-31T18:04:20.433Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2026-12-31T17:34:20.537Z"
+   "lu": "2026-12-31T18:04:20.433Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,13 +12,13 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2026-12-31T17:34:20.537Z"
+   "lu": "2026-12-31T18:04:20.433Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2026-12-31T18:31:00",
+   "date": "2026-12-31T19:01:00",
    "icone": 21,
    "temp": 3,
    "vent": {
@@ -119,12 +119,6 @@
     "fr": "Faibles chutes de neige",
     "de": "Leichter Schneefall",
     "en": "Light snowfall"
-   },
-   "30": {
-    "lb": "Liicht Reeschauer",
-    "fr": "Faible averse de pluie",
-    "de": "Leichter Regenschauer",
-    "en": "Light rain shower"
    },
    "43": {
     "lb": "Liichte Schnéireen",
