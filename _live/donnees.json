@@ -1,9 +1,9 @@
 {
- "collecte": "2027-01-01T12:34:20.349Z",
+ "collecte": "2027-01-01T13:04:20.332Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2027-01-01T12:34:20.349Z"
+   "lu": "2027-01-01T13:04:20.332Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,15 +12,15 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2027-01-01T12:34:20.349Z"
+   "lu": "2027-01-01T13:04:20.332Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2027-01-01T08:30:00",
-   "icone": 4,
-   "temp": 2,
+   "date": "2027-01-01T14:02:00",
+   "icone": 26,
+   "temp": 1,
    "vent": {
     "direction": "S",
     "speed": "20-30",
@@ -34,32 +34,32 @@
     "date": "2027-01-02",
     "icone": 44,
     "min": -1,
-    "max": 2,
-    "pluie": "1-3",
+    "max": 4,
+    "pluie": "1-2",
     "neige": "0-1"
    },
    {
     "date": "2027-01-03",
     "icone": 44,
     "min": -2,
-    "max": 2,
+    "max": 3,
     "pluie": "1-2",
     "neige": "0-1"
    },
    {
     "date": "2027-01-04",
     "icone": 4,
-    "min": -3,
+    "min": -4,
     "max": 2,
-    "pluie": "0-1",
+    "pluie": "0",
     "neige": "0-1"
    },
    {
     "date": "2027-01-05",
-    "icone": 43,
+    "icone": 44,
     "min": -3,
     "max": 3,
-    "pluie": "3-5",
+    "pluie": "1-3",
     "neige": "1-2"
    },
    {
@@ -76,7 +76,7 @@
    "coucher": "16:46",
    "date": "2027-01-01"
   },
-  "vigilances": 4,
+  "vigilances": 6,
   "noms": {
    "4": {
     "lb": "Wollekeg",
@@ -119,6 +119,18 @@
     "fr": "Faibles chutes de neige",
     "de": "Leichter Schneefall",
     "en": "Light snowfall"
+   },
+   "26": {
+    "lb": "Kräftege Schnéi",
+    "fr": "Chutes de neige moderées",
+    "de": "Kräftiger Schneefall",
+    "en": "Strong snowfall"
+   },
+   "39": {
+    "lb": "Liicht Schnéischauer",
+    "fr": "Faible averse de neige",
+    "de": "Leichter Schneeschauer",
+    "en": "Light snow shower"
    },
    "43": {
     "lb": "Liichte Schnéireen",
