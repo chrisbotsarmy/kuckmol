@@ -1,9 +1,9 @@
 {
- "collecte": "2027-01-01T13:34:20.346Z",
+ "collecte": "2027-01-01T14:34:20.292Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2027-01-01T13:34:20.346Z"
+   "lu": "2027-01-01T14:34:20.292Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,18 +12,18 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2027-01-01T13:34:20.346Z"
+   "lu": "2027-01-01T14:34:20.292Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2027-01-01T14:30:00",
-   "icone": 26,
-   "temp": 1,
+   "date": "2027-01-01T15:31:00",
+   "icone": 22,
+   "temp": 2,
    "vent": {
     "direction": "S",
-    "speed": "20-30",
+    "speed": "30-40",
     "gusts": null
    },
    "pluie": "0",
@@ -119,12 +119,6 @@
     "fr": "Faibles chutes de neige",
     "de": "Leichter Schneefall",
     "en": "Light snowfall"
-   },
-   "26": {
-    "lb": "Kräftege Schnéi",
-    "fr": "Chutes de neige moderées",
-    "de": "Kräftiger Schneefall",
-    "en": "Strong snowfall"
    },
    "39": {
     "lb": "Liicht Schnéischauer",
