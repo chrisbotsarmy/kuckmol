@@ -1,16 +1,52 @@
 {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "resume": {
-    "liens_internes": 79,
+    "liens_internes": 101,
     "internes_casses": 0,
-    "liens_externes": 85,
-    "externes_en_erreur": 7,
-    "externes_bloques_aux_robots": 13,
+    "liens_externes": 96,
+    "externes_en_erreur": 11,
+    "externes_bloques_aux_robots": 8,
     "flux": 24,
     "flux_en_erreur": 0
   },
   "internes_casses": [],
   "externes_en_erreur": [
+    {
+      "url": "https://data.public.lu/fr/datasets/jours-feries-legaux-au-luxembourg/",
+      "pages": [
+        "/de/heute-in-luxemburg/",
+        "/en/today-in-luxembourg/",
+        "/fr/aujourd-hui-au-luxembourg/",
+        "/haut-zu-letzebuerg/"
+      ],
+      "statut": 0,
+      "ok": false,
+      "erreur": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "url": "https://data.public.lu/fr/datasets/vacances-et-conges-scolaires/",
+      "pages": [
+        "/de/heute-in-luxemburg/",
+        "/en/today-in-luxembourg/",
+        "/fr/aujourd-hui-au-luxembourg/",
+        "/haut-zu-letzebuerg/"
+      ],
+      "statut": 0,
+      "ok": false,
+      "erreur": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+      "url": "https://data.public.lu/fr/datasets/meteolux-api/",
+      "pages": [
+        "/de/heute-in-luxemburg/",
+        "/en/today-in-luxembourg/",
+        "/fr/aujourd-hui-au-luxembourg/",
+        "/haut-zu-letzebuerg/"
+      ],
+      "statut": 0,
+      "ok": false,
+      "erreur": "UND_ERR_CONNECT_TIMEOUT"
+    },
     {
       "url": "https://www.inll.lu/en/languages/luxembourgish/",
       "pages": [
@@ -84,6 +120,18 @@
       "bloque": false
     },
     {
+      "url": "https://www.inll.lu/en/poterkescht-the-podcast-in-luxembourgish-from-inll/",
+      "pages": [
+        "/de/ressources.html",
+        "/en/ressources.html",
+        "/fr/ressources.html",
+        "/ressources.html"
+      ],
+      "statut": 404,
+      "ok": false,
+      "bloque": false
+    },
+    {
       "url": "https://apps.apple.com/lu/app/llo/id1628802290",
       "pages": [
         "/de/ressources.html",
@@ -97,13 +145,8 @@
     }
   ],
   "externes_bloques_aux_robots": [
-    "https://www.tiktok.com/@maxfelleronline",
     "https://forvo.com/languages/lb/",
-    "https://www.tiktok.com/@rtl.letzebuerg",
-    "https://www.tiktok.com/@luxembourgishwithanne",
-    "https://www.tiktok.com/@science.lu",
-    "https://www.tiktok.com/@luxembourgdoesitbest",
-    "https://www.tiktok.com/@gellefro",
+    "https://www.netflix.com/title/81277858",
     "https://www.instagram.com/learn_luxembourgish/",
     "https://www.instagram.com/letzebuergeschleieren/",
     "https://www.instagram.com/fluentluxembourgish/",
