@@ -1,9 +1,9 @@
 {
- "collecte": "2027-01-02T05:19:20.373Z",
+ "collecte": "2027-01-02T06:19:20.559Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2027-01-02T05:19:20.373Z"
+   "lu": "2027-01-02T06:19:20.559Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,32 +12,24 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2027-01-02T05:19:20.373Z"
+   "lu": "2027-01-02T06:19:20.559Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2027-01-02T00:05:00",
-   "icone": 21,
-   "temp": 2,
+   "date": "2027-01-02T07:06:00",
+   "icone": 10,
+   "temp": 1,
    "vent": {
     "direction": "O",
-    "speed": "30-40",
+    "speed": "10-20",
     "gusts": null
    },
    "pluie": "0",
    "neige": "0"
   },
   "jours": [
-   {
-    "date": "2027-01-02",
-    "icone": 44,
-    "min": -1,
-    "max": 3,
-    "pluie": "1-3",
-    "neige": "0-1"
-   },
    {
     "date": "2027-01-03",
     "icone": 44,
@@ -61,12 +53,28 @@
     "max": 2,
     "pluie": "1-3",
     "neige": "0"
+   },
+   {
+    "date": "2027-01-06",
+    "icone": 22,
+    "min": 2,
+    "max": 9,
+    "pluie": "3-5",
+    "neige": "0"
+   },
+   {
+    "date": "2027-01-07",
+    "icone": 21,
+    "min": 5,
+    "max": 9,
+    "pluie": "5-7",
+    "neige": "0"
    }
   ],
   "soleil": {
-   "lever": "08:32",
-   "coucher": "16:46",
-   "date": "2027-01-01"
+   "lever": "08:31",
+   "coucher": "16:47",
+   "date": "2027-01-02"
   },
   "vigilances": 2,
   "noms": {
@@ -82,6 +90,12 @@
     "de": "Bedeckt",
     "en": "Overcast"
    },
+   "10": {
+    "lb": "Wollekeg",
+    "fr": "Nuageux",
+    "de": "Wolkig",
+    "en": "Cloudy"
+   },
    "21": {
     "lb": "Liichte Reen",
     "fr": "Pluie faible",
@@ -89,13 +103,10 @@
     "en": "Light rain"
    },
    "22": {
-    "de": "Mäßiger Regen"
-   },
-   "24": {
-    "lb": "Kräftege Schnéireen",
-    "fr": "Neige et pluie",
-    "de": "Kräftiger Schneeregen",
-    "en": "Strong rain and snow"
+    "lb": "Méissege Reen",
+    "fr": "Pluie modérée",
+    "de": "Mäßiger Regen",
+    "en": "Moderate rain"
    },
    "25": {
     "lb": "Liichte Schnéi",
