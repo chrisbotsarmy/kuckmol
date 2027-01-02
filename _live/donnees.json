@@ -1,9 +1,9 @@
 {
- "collecte": "2027-01-02T06:19:20.559Z",
+ "collecte": "2027-01-02T06:34:20.351Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2027-01-02T06:19:20.559Z"
+   "lu": "2027-01-02T06:34:20.351Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,17 +12,17 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2027-01-02T06:19:20.559Z"
+   "lu": "2027-01-02T06:34:20.351Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2027-01-02T07:06:00",
+   "date": "2027-01-02T07:30:00",
    "icone": 10,
    "temp": 1,
    "vent": {
-    "direction": "O",
+    "direction": "SO",
     "speed": "10-20",
     "gusts": null
    },
