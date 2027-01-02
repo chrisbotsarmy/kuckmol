@@ -1,9 +1,9 @@
 {
- "collecte": "2027-01-02T06:34:20.351Z",
+ "collecte": "2027-01-02T07:34:20.371Z",
  "sources": {
   "meteo": {
    "etat": "frais",
-   "lu": "2027-01-02T06:34:20.351Z"
+   "lu": "2027-01-02T07:34:20.371Z"
   },
   "feries": {
    "etat": "ancien",
@@ -12,14 +12,14 @@
   },
   "vacances": {
    "etat": "frais",
-   "lu": "2027-01-02T06:34:20.351Z"
+   "lu": "2027-01-02T07:34:20.371Z"
   }
  },
  "meteo": {
   "ville": "Lëtzebuerg",
   "actuel": {
-   "date": "2027-01-02T07:30:00",
-   "icone": 10,
+   "date": "2027-01-02T08:30:00",
+   "icone": 4,
    "temp": 1,
    "vent": {
     "direction": "SO",
@@ -91,8 +91,6 @@
     "en": "Overcast"
    },
    "10": {
-    "lb": "Wollekeg",
-    "fr": "Nuageux",
     "de": "Wolkig",
     "en": "Cloudy"
    },
